@@ -141,7 +141,7 @@
         function checkIframeBootAPI(iframeWindow) {
             try {
                 const iframe = iframeWindow;
-                return typeof iframe.Boot !== "undefined" && typeof iframe.isIOS !== "undefined" && typeof iframe.initVideo !== "undefined" && typeof iframe.initDPlayer !== "undefined";
+                return typeof iframe.Boot !== "undefined"
             } catch (error) {
                 log("檢查 iframe Boot API 時發生錯誤", error);
                 return false;
@@ -151,30 +151,15 @@
             try {
                 const iframe = iframeWindow;
                 const iframeBoot = iframe.Boot;
-                const iframeIsIOS = iframe.isIOS;
-                const iframeInitVideo = iframe.initVideo;
-                const iframeInitDPlayer = iframe.initDPlayer;
                 iframeBoot.getVod({
                     id: videoId,
                     line: 1
-                }, (vod => {
-                    if (!vod || !vod.vodPic) {
-                        log("無效的影片資料");
-                        return;
-                    }
-                    iframeBoot.getCover(vod.vodPic, (picUrl => {
-                        try {
-                            if (iframeIsIOS(vod, picUrl)) {
-                                iframeInitVideo(vod, picUrl);
-                            } else {
-                                iframeInitDPlayer(vod, picUrl);
-                            }
-                            log(`影片載入成功，ID: ${videoId}`);
-                        } catch (error) {
-                            log("初始化影片播放器時發生錯誤", error);
-                        }
-                    }));
-                }));
+                }, function(vod) {
+                    vod.vodPlayUrl = vod.vodPlayUrl.replace("/m3u8/", "/play/");
+                    iframeBoot.getCover(vod.vodPic, function(picUrl) {
+                        iframe.initPlayer(vod, picUrl);
+                    });
+                });
             } catch (error) {
                 log("在 iframe 上下文中載入影片時發生錯誤", error);
             }
