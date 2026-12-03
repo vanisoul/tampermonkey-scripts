@@ -27,7 +27,28 @@ export const PLATFORMS = [
   ["abema", "ABEMA", ["abema.tv"]],
   ["unext", "U-NEXT", ["video.unext.jp"]],
 ].map(([id, name, domains]) => ({ id, name, domains }));
-export const SOURCE_HOSTS = ["acgsecrets.hk", "anime.kaistarstudio.me"];
+export const SOURCE_HOSTS = [
+  "acgsecrets.hk",
+  "anime.kaistarstudio.me",
+  "ani.gamer.com.tw",
+  "www.youtube.com",
+  "www.crunchyroll.com",
+];
+export const PROVIDER_NAMES = {
+  acgsecrets: "ACG Secrets",
+  library: "Anime Library",
+  bahamut: "巴哈姆特動畫瘋",
+  youtube: "YouTube",
+  crunchyroll: "Crunchyroll",
+};
+// Stable publisher channel IDs observed on the public verified channel, not display-name matching.
+export const YOUTUBE_CHANNELS = [
+  { id: "UCgdwtyqBunlRb-i-7PnCssQ", name: "Muse木棉花-TW", platformId: "muse_tw" },
+  { id: "UCOsFUU8EtJGDd6-AouF_MwQ", name: "Muse木棉花-HK", platformId: "muse_hk" },
+  { id: "UCGbshtvS9t-8CW11W7TooQg", name: "Muse Asia", platformId: "muse_asia" },
+  { id: "UC0wNSTMWIL3qaorLx0jie6A", name: "Ani-One Asia", platformId: "anione" },
+  { id: "UC45ONEZZfMDZCnEhgYmVu-A", name: "Ani-One中文官方動畫頻道", platformId: "anione" },
+];
 export const DEFAULT_SETTINGS = { acgsecrets: true, library: true, hideCandidates: false, showAdSlot: false };
 export function safeUrl(value, hosts) {
   try {

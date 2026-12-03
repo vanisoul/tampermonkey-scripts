@@ -11,6 +11,9 @@
 // @grant        GM_registerMenuCommand
 // @connect      acgsecrets.hk
 // @connect      anime.kaistarstudio.me
+// @connect      ani.gamer.com.tw
+// @connect      www.youtube.com
+// @connect      www.crunchyroll.com
 // @noframes
 // ==/UserScript==
 
@@ -45,7 +48,27 @@
     ["abema", "ABEMA", ["abema.tv"]],
     ["unext", "U-NEXT", ["video.unext.jp"]]
   ].map(([id, name, domains]) => ({ id, name, domains }));
-  var SOURCE_HOSTS = ["acgsecrets.hk", "anime.kaistarstudio.me"];
+  var SOURCE_HOSTS = [
+    "acgsecrets.hk",
+    "anime.kaistarstudio.me",
+    "ani.gamer.com.tw",
+    "www.youtube.com",
+    "www.crunchyroll.com"
+  ];
+  var PROVIDER_NAMES = {
+    acgsecrets: "ACG Secrets",
+    library: "Anime Library",
+    bahamut: "巴哈姆特動畫瘋",
+    youtube: "YouTube",
+    crunchyroll: "Crunchyroll"
+  };
+  var YOUTUBE_CHANNELS = [
+    { id: "UCgdwtyqBunlRb-i-7PnCssQ", name: "Muse木棉花-TW", platformId: "muse_tw" },
+    { id: "UCOsFUU8EtJGDd6-AouF_MwQ", name: "Muse木棉花-HK", platformId: "muse_hk" },
+    { id: "UCGbshtvS9t-8CW11W7TooQg", name: "Muse Asia", platformId: "muse_asia" },
+    { id: "UC0wNSTMWIL3qaorLx0jie6A", name: "Ani-One Asia", platformId: "anione" },
+    { id: "UC45ONEZZfMDZCnEhgYmVu-A", name: "Ani-One中文官方動畫頻道", platformId: "anione" }
+  ];
   var DEFAULT_SETTINGS = { acgsecrets: true, library: true, hideCandidates: false, showAdSlot: false };
   function safeUrl(value, hosts) {
     try {
@@ -432,13 +455,129 @@
     });
     if (score < 95)
       return { streams: [], note: "詳細頁作品名稱不符，未採用連結" };
-    return { streams: parseLibraryDetail(doc, url, score), note: "已讀取公開搜尋與作品頁", url };
+    return {
+      streams: parseLibraryDetail(doc, url, score),
+      note: "已讀取公開搜尋與作品頁",
+      aliases: [meta?.alternateName || []].flat().filter((title) => typeof title === "string"),
+      url
+    };
   }
 
+  // src/anihk-streaming/providers/official.js
+  function isPlayable(stream) {
+    return ["series", "episode", "playlist"].includes(stream.urlType) && (stream.status === "source_reported" || stream.manual);
+  }
+  function hasPlatform(streams, id) {
+    return streams.some((s) => isPlayable(s) && (id === "youtube" ? Boolean(safeUrl(s.url, ["youtube.com", "youtu.be"])) : s.platformId === id));
+  }
+  function reported(url, label, provider, type) {
+    const record = streamRecord({ url, label, region: "UNKNOWN", provider, source: url, score: 100 });
+    if (!record)
+      return null;
+    record.status = "source_reported";
+    record.urlType = type;
+    return record;
+  }
+  function parseBahamut(doc, anime) {
+    return [...doc.querySelectorAll("a.theme-list-main[href]")].map((a) => {
+      const title = a.querySelector(".theme-name")?.textContent.trim();
+      const year = Number(a.querySelector(".theme-time")?.textContent.match(/(20\d{2})/)?.[1]) || null;
+      if (matchScore(anime, { titles: [title], year }) < 95)
+        return null;
+      const url = safeUrl(new URL(a.getAttribute("href"), "https://ani.gamer.com.tw/").href, ["ani.gamer.com.tw"]);
+      if (!url || !/\/animeRef\.php\?sn=\d+$/.test(url))
+        return null;
+      return reported(url, "巴哈姆特動畫瘋", "巴哈姆特動畫瘋", "series");
+    }).filter(Boolean).slice(0, 1);
+  }
+  async function bahamut(anime, request) {
+    const url = `https://ani.gamer.com.tw/search.php?${new URLSearchParams({ keyword: anime.titles[0] })}`;
+    const doc = parseHtml(await request(url));
+    return { streams: parseBahamut(doc, anime), note: "已搜尋動畫瘋公開作品列表；地區未確認", url };
+  }
+  function youtubeData(doc) {
+    for (const script of doc.querySelectorAll("script")) {
+      const text = script.textContent.trim();
+      if (!text.startsWith("var ytInitialData = "))
+        continue;
+      const start = text.indexOf("{");
+      try {
+        return JSON.parse(text.slice(start, text.lastIndexOf("}") + 1));
+      } catch {}
+    }
+    return null;
+  }
+  function youtubeTitle(title) {
+    if (/\bPV\d*\b|trailer|teaser|shorts|預告|宣傳|精華|剪輯|解說|解析|反應|reaction|片頭|片尾|主題曲/i.test(title))
+      return null;
+    const clean = title.replace(/^【(?:全集馬拉松|全集線上看|全集)】\s*/, "").split(/[｜|]/)[0].trim();
+    const episode = clean.match(/\s*第\s*\d+(?:\s*[-~～]\s*\d+)?\s*[話集]/);
+    return episode ? clean.slice(0, episode.index).trim() : null;
+  }
+  function parseYoutube(data, anime) {
+    const rows = [];
+    const walk = (value) => {
+      if (!value || typeof value !== "object")
+        return;
+      if (value.videoRenderer)
+        rows.push(value.videoRenderer);
+      for (const child of Object.values(value))
+        if (typeof child === "object")
+          walk(child);
+    };
+    walk(data);
+    const found = [];
+    for (const row of rows) {
+      const owner = row.ownerText?.runs?.[0] || row.longBylineText?.runs?.[0];
+      const channel = YOUTUBE_CHANNELS.find((c) => c.id === owner?.navigationEndpoint?.browseEndpoint?.browseId);
+      if (!channel || !/^[\w-]{11}$/.test(row.videoId || ""))
+        continue;
+      const title = row.title?.simpleText || row.title?.runs?.map((r) => r.text).join("") || "";
+      const seriesTitle = youtubeTitle(title);
+      if (!seriesTitle || matchScore(anime, { titles: [seriesTitle] }) < 95)
+        continue;
+      const record = reported(`https://www.youtube.com/watch?v=${row.videoId}`, channel.name, "YouTube", "episode");
+      if (!record)
+        continue;
+      record.platformId = channel.platformId;
+      record.platformName = channel.name;
+      record.channelId = channel.id;
+      found.push(record);
+    }
+    return [...new Map(found.map((record) => [record.channelId, record])).values()];
+  }
+  async function youtube(anime, request) {
+    const url = `https://www.youtube.com/results?${new URLSearchParams({ search_query: `${anime.titles[0]} 動畫 線上看` })}`;
+    const doc = parseHtml(await request(url));
+    const data = youtubeData(doc);
+    if (!data)
+      return { streams: [], note: "YouTube 未提供可解析的公開搜尋資料，請手動搜尋", url };
+    return { streams: parseYoutube(data, anime), note: "已比對官方頻道 ID、作品季數與正片標題；地區未確認", url };
+  }
+  async function crunchyroll(anime, request) {
+    const english = anime.titles.find((title) => /^[\x20-\x7e]+$/.test(title)) || anime.slug.replaceAll("-", " ");
+    const url = `https://www.crunchyroll.com/search?${new URLSearchParams({ q: english })}`;
+    let html;
+    try {
+      html = await request(url);
+    } catch (error) {
+      if ([401, 403, 429].includes(error.status))
+        return { streams: [], note: "Crunchyroll 限制自動存取，請手動開啟官方搜尋", url };
+      throw error;
+    }
+    const doc = parseHtml(html);
+    const text = doc.body?.textContent || "";
+    if (/security verification|just a moment|cf-chl|captcha|verify you are|turnstile/i.test(text))
+      return { streams: [], note: "Crunchyroll 要求安全驗證，已停止自動查詢；可手動開啟官方搜尋", url };
+    return { streams: [], note: "Crunchyroll 公開頁面沒有可確認的作品結果；可手動開啟官方搜尋", url };
+  }
+  var OFFICIAL_PROVIDERS = { bahamut, youtube, crunchyroll };
+
   // src/anihk-streaming/service.js
-  function createService(cache, request, providers = { acgsecrets, library: animeLibrary }) {
+  var DEFAULT_PROVIDERS = { acgsecrets, library: animeLibrary };
+  function createService(cache, request, providers = DEFAULT_PROVIDERS, fallbacks = providers === DEFAULT_PROVIDERS ? OFFICIAL_PROVIDERS : {}) {
     const running = new Map;
-    return (anime, settings, force = false) => {
+    return (anime, settings, force = false, progress = () => {}) => {
       if (running.has(anime.slug))
         return running.get(anime.slug);
       const execute = async () => {
@@ -462,25 +601,28 @@
         const stored = cache.set(anime.slug, data);
         if (!stored && !force)
           throw new Error("localStorage 無法寫入；已停止自動查詢。可手動重新查詢，但關閉分頁後可能無法保留結果。");
-        const enabled = Object.entries(providers).filter(([id]) => settings[id]);
-        const results = await Promise.allSettled(enabled.map(([, provider]) => provider(anime, request)));
-        const streams = [...data.streams];
-        for (let i = 0;i < results.length; i++) {
-          const result = results[i];
-          if (result.status === "fulfilled") {
-            streams.push(...result.value.streams);
-            data.providers.push({ id: enabled[i][0], status: "ok", ...result.value, streams: undefined });
-          } else {
-            data.providers.push({
-              id: enabled[i][0],
-              status: "error",
-              note: String(result.reason?.message || "查詢失敗")
-            });
-            const providerName = enabled[i][0] === "acgsecrets" ? "ACG Secrets" : "Anime Library";
-            streams.push(...(previous?.streams || []).filter((s) => !s.manual && s.sources.some((source) => source.provider === providerName)).map((s) => ({ ...s, stale: true })));
+        const collect = async (entries, target) => {
+          const results = await Promise.allSettled(entries.map(([, provider]) => provider(target, request)));
+          const streams = [...data.streams];
+          for (let i = 0;i < results.length; i++) {
+            const id = entries[i][0];
+            const result = results[i];
+            if (result.status === "fulfilled") {
+              streams.push(...result.value.streams);
+              data.providers.push({ id, status: "ok", ...result.value, streams: undefined });
+            } else {
+              data.providers.push({ id, status: "error", note: String(result.reason?.message || "查詢失敗") });
+              streams.push(...(previous?.streams || []).filter((s) => !s.manual && s.sources.some((source) => source.provider === PROVIDER_NAMES[id])).map((s) => ({ ...s, stale: true })));
+            }
           }
-        }
-        data.streams = mergeStreams(streams);
+          data.streams = mergeStreams(streams);
+        };
+        await collect(Object.entries(providers).filter(([id]) => settings[id]), anime);
+        cache.set(anime.slug, data);
+        progress(data);
+        const titles = [...new Set([...anime.titles, ...data.providers.flatMap((p) => p.aliases || [])])];
+        const missing = Object.entries(fallbacks).filter(([id]) => !hasPlatform(data.streams, id));
+        await collect(missing, { ...anime, titles });
         data.pending = false;
         return { data, stored: cache.set(anime.slug, data), cached: false };
       };
@@ -566,7 +708,7 @@
         return;
       for (const stream of streams.filter((s) => !actions.settings.hideCandidates || s.status !== "candidate")) {
         const card = element("article", "", { class: "card" });
-        card.append(element("strong", `${stream.platformName} · ${stream.regions.map((code) => REGIONS[code] || code).join("、")}`), element("span", stream.manual ? "手動設定・未驗證" : stream.status === "source_reported" ? "第三方資料庫收錄" : "候選・待確認", { class: "badge" }));
+        card.append(element("strong", `${stream.platformName} · ${stream.regions.map((code) => REGIONS[code] || code).join("、")}`), element("span", stream.manual ? "手動設定・未驗證" : stream.status === "source_reported" ? stream.sources.some((s) => ["YouTube", "巴哈姆特動畫瘋", "Crunchyroll"].includes(s.provider)) ? "平台頁面收錄・地區未確認" : "第三方資料庫收錄" : "候選・待確認", { class: "badge" }));
         const holders = [...new Set(stream.sources.map((s) => s.licenseHolder).filter(Boolean))];
         if (holders.length)
           card.append(element("p", `版權持有人：${holders.join(" ／ ")}${holders.length > 1 ? "（來源有差異）" : ""}`));
@@ -588,7 +730,9 @@
         detailContent.append(card);
       }
       for (const provider of current.providers) {
-        detailContent.append(element("p", `${provider.id === "acgsecrets" ? "ACG Secrets" : provider.id === "library" ? "Anime Library" : "Crunchyroll"}：${provider.note}`, { class: "muted" }));
+        detailContent.append(element("p", `${PROVIDER_NAMES[provider.id] || provider.id}：${provider.note}`, { class: "muted" }));
+        if (provider.url && ["bahamut", "youtube", "crunchyroll"].includes(provider.id))
+          detailContent.append(link(`手動搜尋：${PROVIDER_NAMES[provider.id]}`, provider.url, SOURCE_HOSTS));
         for (const candidate of provider.candidates || [])
           if (candidate.url)
             detailContent.append(link(`待確認：${candidate.names.join(" ／ ")}（${candidate.score}）`, candidate.url, SOURCE_HOSTS));
@@ -679,7 +823,13 @@
     state.panel.busy(true);
     state.panel.message("正在查詢正版觀看資訊…");
     try {
-      const result = await query(state.anime, settings, force);
+      const result = await query(state.anime, settings, force, (data) => {
+        state.data = data;
+        if (active === state) {
+          state.panel.show(data);
+          state.panel.message("已載入資料庫連結，正在補找缺少的平台…");
+        }
+      });
       state.data = result.data;
       if (active !== state)
         return;

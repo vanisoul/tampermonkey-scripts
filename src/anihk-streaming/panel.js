@@ -1,4 +1,4 @@
-import { REGIONS, PLATFORMS, SOURCE_HOSTS, safeUrl } from "./config.js";
+import { REGIONS, PLATFORMS, SOURCE_HOSTS, PROVIDER_NAMES, safeUrl } from "./config.js";
 
 export function element(tag, text, attrs = {}) {
   const node = document.createElement(tag);
@@ -96,7 +96,9 @@ export function createPanel(host, actions) {
           stream.manual
             ? "手動設定・未驗證"
             : stream.status === "source_reported"
-              ? "第三方資料庫收錄"
+              ? stream.sources.some((s) => ["YouTube", "巴哈姆特動畫瘋", "Crunchyroll"].includes(s.provider))
+                ? "平台頁面收錄・地區未確認"
+                : "第三方資料庫收錄"
               : "候選・待確認",
           { class: "badge" },
         ),
@@ -128,12 +130,10 @@ export function createPanel(host, actions) {
     }
     for (const provider of current.providers) {
       detailContent.append(
-        element(
-          "p",
-          `${provider.id === "acgsecrets" ? "ACG Secrets" : provider.id === "library" ? "Anime Library" : "Crunchyroll"}：${provider.note}`,
-          { class: "muted" },
-        ),
+        element("p", `${PROVIDER_NAMES[provider.id] || provider.id}：${provider.note}`, { class: "muted" }),
       );
+      if (provider.url && ["bahamut", "youtube", "crunchyroll"].includes(provider.id))
+        detailContent.append(link(`手動搜尋：${PROVIDER_NAMES[provider.id]}`, provider.url, SOURCE_HOSTS));
       for (const candidate of provider.candidates || [])
         if (candidate.url)
           detailContent.append(

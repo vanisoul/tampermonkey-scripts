@@ -45,5 +45,10 @@ export async function animeLibrary(anime, request) {
     year: Number(meta?.datePublished?.slice(0, 4)) || null,
   });
   if (score < 95) return { streams: [], note: "詳細頁作品名稱不符，未採用連結" };
-  return { streams: parseLibraryDetail(doc, url, score), note: "已讀取公開搜尋與作品頁", url };
+  return {
+    streams: parseLibraryDetail(doc, url, score),
+    note: "已讀取公開搜尋與作品頁",
+    aliases: [meta?.alternateName || []].flat().filter((title) => typeof title === "string"),
+    url,
+  };
 }

@@ -16,7 +16,7 @@ try {
   const bridge = `${temp}/bridge.js`;
   await writeFile(
     bridge,
-    `import * as core from ${JSON.stringify(pathToFileURL(resolve("src/anihk-streaming/core.js")).pathname)};\nimport {parseAcgDetail,acgsecrets} from ${JSON.stringify(resolve("src/anihk-streaming/providers/acgsecrets.js"))};\nimport {parseLibraryDetail,animeLibrary} from ${JSON.stringify(resolve("src/anihk-streaming/providers/anime-library.js"))};\nglobalThis.testing={...core,parseAcgDetail,parseLibraryDetail,acgsecrets,animeLibrary};`,
+    `import * as core from ${JSON.stringify(pathToFileURL(resolve("src/anihk-streaming/core.js")).pathname)};\nimport {parseAcgDetail,acgsecrets} from ${JSON.stringify(resolve("src/anihk-streaming/providers/acgsecrets.js"))};\nimport {parseLibraryDetail,animeLibrary} from ${JSON.stringify(resolve("src/anihk-streaming/providers/anime-library.js"))};\nimport {parseBahamut,parseYoutube,youtubeData,crunchyroll} from ${JSON.stringify(resolve("src/anihk-streaming/providers/official.js"))};\nglobalThis.testing={...core,parseAcgDetail,parseLibraryDetail,acgsecrets,animeLibrary,parseBahamut,parseYoutube,youtubeData,crunchyroll};`,
   );
   const result = spawnSync(
     "bun",
@@ -31,6 +31,9 @@ try {
     season: await fixture("acg-season.html"),
     library: await fixture("lib-detail.html"),
     search: await fixture("library-search.json"),
+    bahamut: await fixture("bahamut-search.html"),
+    youtube: await fixture("youtube-search.html"),
+    crunchyroll: await fixture("crunchyroll-blocked.html"),
   };
   const page = await browser.newPage();
   await page.route("**/*", (route) => route.fulfill({ contentType: "text/html", body: fixtures.anihk }));
@@ -53,6 +56,10 @@ try {
       .map((e) => e.querySelector(".entity_localized_name")?.textContent)
       .filter(Boolean);
     return {
+      officialBahamut: t.parseBahamut(t.parseHtml(f.bahamut), { titles: ["野生的大魔王出現了！"], year: 2025 }),
+      wrongSeasonBahamut: t.parseBahamut(t.parseHtml(f.bahamut), anime),
+      officialYoutube: t.parseYoutube(t.youtubeData(t.parseHtml(f.youtube)), { titles: ["世界最強的魔女，就此開始"] }),
+      blockedCrunchyroll: await t.crunchyroll(anime, async () => f.crunchyroll),
       anime,
       acg,
       library,
@@ -76,9 +83,23 @@ try {
   assert.ok(parsed.titles >= 10);
   assert.ok(parsed.identityChecks);
   checks += 12;
+  assert.equal(parsed.officialBahamut.length, 1);
+  checks++;
+  assert.equal(parsed.wrongSeasonBahamut.length, 0);
+  checks++;
+  assert.equal(parsed.officialYoutube.length, 1);
+  checks++;
+  assert.deepEqual(parsed.officialYoutube[0].regions, ["UNKNOWN"]);
+  checks++;
+  assert.equal(parsed.blockedCrunchyroll.streams.length, 0);
+  checks++;
+  assert.match(parsed.blockedCrunchyroll.note, /安全驗證/);
+  checks++;
 
   await page.evaluate((f) => {
     globalThis.requestCount = 0;
+    globalThis.holdOfficial = true;
+    globalThis.officialResponses = [];
     globalThis.GM_getValue = (_, fallback) => fallback;
     globalThis.GM_setValue = () => {};
     globalThis.menus = new Map();
@@ -89,14 +110,21 @@ try {
     };
     globalThis.GM_xmlhttpRequest = (options) => {
       globalThis.requestCount++;
-      const body = options.url.includes("/summaries?")
-        ? f.search
-        : options.url.includes("/bangumi/")
-          ? f.season
-          : options.url.includes("acgsecrets")
-            ? f.acg
-            : f.library;
-      setTimeout(() => options.onload({ status: 200, responseText: body, finalUrl: options.url }), 10);
+      const official = /youtube\.com|crunchyroll\.com/.test(options.url);
+      const body = options.url.includes("youtube.com")
+        ? f.youtube
+        : options.url.includes("crunchyroll.com")
+          ? f.crunchyroll
+          : options.url.includes("/summaries?")
+            ? f.search
+            : options.url.includes("/bangumi/")
+              ? f.season
+              : options.url.includes("acgsecrets")
+                ? f.acg
+                : f.library;
+      const respond = () => options.onload({ status: 200, responseText: body, finalUrl: options.url });
+      if (official && globalThis.holdOfficial) globalThis.officialResponses.push(respond);
+      else setTimeout(respond, 10);
       return { abort() {} };
     };
   }, fixtures);
@@ -113,11 +141,17 @@ try {
   checks++;
   assert.equal(await panel.locator("[data-streams] a").count(), 2);
   checks++;
+  assert.equal(await panel.locator("section").getAttribute("aria-busy"), "true");
+  checks++;
+  await page.evaluate(() => {
+    globalThis.holdOfficial = false;
+    for (const respond of globalThis.officialResponses) respond();
+  });
   await panel.getByRole("button", { name: "詳細", exact: true }).click();
   await panel.getByText("查詢完成；第三方資料不等於官方授權驗證。", { exact: true }).waitFor();
   assert.equal(await panel.locator("article").count(), 2);
   checks++;
-  assert.equal(await page.evaluate(() => globalThis.requestCount), 4);
+  assert.equal(await page.evaluate(() => globalThis.requestCount), 6);
   checks++;
   // Replacing the target content simulates an SPA remount; cache prevents all traffic.
   await page.evaluate(() => {
@@ -126,13 +160,13 @@ try {
   });
   await panel.getByRole("button", { name: "詳細", exact: true }).click();
   await panel.getByText("已讀取 localStorage 快取，未發送查詢。", { exact: true }).waitFor();
-  assert.equal(await page.evaluate(() => globalThis.requestCount), 4);
+  assert.equal(await page.evaluate(() => globalThis.requestCount), 6);
   checks++;
   assert.equal(await page.locator("#anihk-streaming-enhancer").count(), 1);
   checks++;
   await panel.getByRole("button", { name: "↻ 重抓" }).click();
   await panel.getByText("查詢完成；第三方資料不等於官方授權驗證。", { exact: true }).waitFor();
-  assert.equal(await page.evaluate(() => globalThis.requestCount), 8);
+  assert.equal(await page.evaluate(() => globalThis.requestCount), 12);
   checks++;
   await page.setViewportSize({ width: 375, height: 812 });
   assert.ok(await panel.evaluate((host) => host.shadowRoot.querySelector("section").scrollWidth <= host.clientWidth));
@@ -144,7 +178,7 @@ try {
   assert.equal(await panel.locator("[data-streams] .region").count(), 2);
   checks++;
   await panel.getByRole("button", { name: "搜尋更多平台" }).click();
-  assert.equal(await page.evaluate(() => globalThis.requestCount), 8);
+  assert.equal(await page.evaluate(() => globalThis.requestCount), 12);
   checks++;
   const answers = ["https://ani.gamer.com.tw/animeRef.php?sn=999", "TW", "巴哈姆特動畫瘋"];
   const dialog = (d) => d.accept(answers.shift());
@@ -187,7 +221,7 @@ try {
   });
   await panel.getByRole("button", { name: "詳細", exact: true }).click();
   await panel.getByText("已讀取 localStorage 快取，未發送查詢。", { exact: true }).waitFor();
-  assert.equal(await page.evaluate(() => globalThis.requestCount), 12);
+  assert.equal(await page.evaluate(() => globalThis.requestCount), 18);
   checks++;
   const pageErrors = [];
   const denied = await browser.newPage();

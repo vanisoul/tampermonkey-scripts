@@ -1,10 +1,18 @@
 import { mergeStreams } from "./core.js";
+import { PROVIDER_NAMES } from "./config.js";
 import { acgsecrets } from "./providers/acgsecrets.js";
 import { animeLibrary } from "./providers/anime-library.js";
+import { OFFICIAL_PROVIDERS, hasPlatform } from "./providers/official.js";
 
-export function createService(cache, request, providers = { acgsecrets, library: animeLibrary }) {
+const DEFAULT_PROVIDERS = { acgsecrets, library: animeLibrary };
+export function createService(
+  cache,
+  request,
+  providers = DEFAULT_PROVIDERS,
+  fallbacks = providers === DEFAULT_PROVIDERS ? OFFICIAL_PROVIDERS : {},
+) {
   const running = new Map();
-  return (anime, settings, force = false) => {
+  return (anime, settings, force = false, progress = () => {}) => {
     if (running.has(anime.slug)) return running.get(anime.slug);
     const execute = async () => {
       let previous = null;
@@ -22,34 +30,38 @@ export function createService(cache, request, providers = { acgsecrets, library:
         providers: [],
         pending: true,
       };
-      // Persist the attempt before any traffic, including negative/error results.
       const stored = cache.set(anime.slug, data);
       if (!stored && !force)
         throw new Error("localStorage 無法寫入；已停止自動查詢。可手動重新查詢，但關閉分頁後可能無法保留結果。");
-      const enabled = Object.entries(providers).filter(([id]) => settings[id]);
-      const results = await Promise.allSettled(enabled.map(([, provider]) => provider(anime, request)));
-      const streams = [...data.streams];
-      for (let i = 0; i < results.length; i++) {
-        const result = results[i];
-        if (result.status === "fulfilled") {
-          streams.push(...result.value.streams);
-          data.providers.push({ id: enabled[i][0], status: "ok", ...result.value, streams: undefined });
-        } else {
-          data.providers.push({
-            id: enabled[i][0],
-            status: "error",
-            note: String(result.reason?.message || "查詢失敗"),
-          });
-          // A failed refresh must not erase previously reported data.
-          const providerName = enabled[i][0] === "acgsecrets" ? "ACG Secrets" : "Anime Library";
-          streams.push(
-            ...(previous?.streams || [])
-              .filter((s) => !s.manual && s.sources.some((source) => source.provider === providerName))
-              .map((s) => ({ ...s, stale: true })),
-          );
+      const collect = async (entries, target) => {
+        const results = await Promise.allSettled(entries.map(([, provider]) => provider(target, request)));
+        const streams = [...data.streams];
+        for (let i = 0; i < results.length; i++) {
+          const id = entries[i][0];
+          const result = results[i];
+          if (result.status === "fulfilled") {
+            streams.push(...result.value.streams);
+            data.providers.push({ id, status: "ok", ...result.value, streams: undefined });
+          } else {
+            data.providers.push({ id, status: "error", note: String(result.reason?.message || "查詢失敗") });
+            streams.push(
+              ...(previous?.streams || [])
+                .filter((s) => !s.manual && s.sources.some((source) => source.provider === PROVIDER_NAMES[id]))
+                .map((s) => ({ ...s, stale: true })),
+            );
+          }
         }
-      }
-      data.streams = mergeStreams(streams);
+        data.streams = mergeStreams(streams);
+      };
+      await collect(
+        Object.entries(providers).filter(([id]) => settings[id]),
+        anime,
+      );
+      cache.set(anime.slug, data);
+      progress(data);
+      const titles = [...new Set([...anime.titles, ...data.providers.flatMap((p) => p.aliases || [])])];
+      const missing = Object.entries(fallbacks).filter(([id]) => !hasPlatform(data.streams, id));
+      await collect(missing, { ...anime, titles });
       data.pending = false;
       return { data, stored: cache.set(anime.slug, data), cached: false };
     };

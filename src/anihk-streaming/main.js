@@ -11,6 +11,9 @@
 // @grant        GM_registerMenuCommand
 // @connect      acgsecrets.hk
 // @connect      anime.kaistarstudio.me
+// @connect      ani.gamer.com.tw
+// @connect      www.youtube.com
+// @connect      www.crunchyroll.com
 // @noframes
 // ==/UserScript==
 
@@ -57,7 +60,13 @@ async function refresh(state, force = false) {
   state.panel.busy(true);
   state.panel.message("正在查詢正版觀看資訊…");
   try {
-    const result = await query(state.anime, settings, force);
+    const result = await query(state.anime, settings, force, (data) => {
+      state.data = data;
+      if (active === state) {
+        state.panel.show(data);
+        state.panel.message("已載入資料庫連結，正在補找缺少的平台…");
+      }
+    });
     state.data = result.data;
     if (active !== state) return;
     state.panel.show(result.data);

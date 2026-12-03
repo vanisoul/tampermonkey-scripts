@@ -4,6 +4,8 @@ import { identity, matchScore, mergeStreams, createCache, validCache } from "../
 import { safeUrl, urlType, SOURCE_HOSTS, DEFAULT_SETTINGS } from "../../src/anihk-streaming/config.js";
 import { createService } from "../../src/anihk-streaming/service.js";
 import { createRequester } from "../../src/anihk-streaming/request.js";
+import { hasPlatform, youtubeTitle, parseYoutube } from "../../src/anihk-streaming/providers/official.js";
+import { registerMenus } from "../../src/anihk-streaming/menu.js";
 
 const anime = { slug: "example", titles: ["作品 第二季"], year: 2026 };
 function storage() {
@@ -171,4 +173,92 @@ test("獨立計時器保護 anonymous fetch 逾時", async () => {
     /逾時/,
   );
   assert.equal(aborted, 3);
+});
+test("兩資料庫完成後先回報連結，只補缺少的平台且快取補找結果", async () => {
+  const stream = {
+    platformId: "bahamut",
+    platformName: "巴哈姆特動畫瘋",
+    url: "https://ani.gamer.com.tw/animeRef.php?sn=123",
+    urlType: "series",
+    status: "source_reported",
+    regions: ["TW"],
+    manual: false,
+    matchScore: 100,
+    sources: [],
+  };
+  const events = [];
+  const query = createService(
+    createCache(storage()),
+    null,
+    {
+      acgsecrets: async () => {
+        events.push("primary");
+        return { streams: [stream], note: "完成" };
+      },
+    },
+    {
+      bahamut: async () => {
+        throw new Error("不應重找巴哈");
+      },
+      youtube: async () => {
+        events.push("youtube");
+        return { streams: [], note: "無正片" };
+      },
+      crunchyroll: async () => {
+        events.push("crunchyroll");
+        throw new Error("403");
+      },
+    },
+  );
+  const first = await query(anime, DEFAULT_SETTINGS, false, (data) => {
+    assert.equal(data.streams.length, 1);
+    events.push("progress");
+  });
+  assert.deepEqual(events, ["primary", "progress", "youtube", "crunchyroll"]);
+  assert.equal(first.data.providers.find((p) => p.id === "crunchyroll").status, "error");
+  await query(anime, DEFAULT_SETTINGS);
+  assert.equal(events.length, 4);
+  assert.equal(hasPlatform([{ ...stream, status: "candidate" }], "bahamut"), false);
+});
+test("YouTube 只接受正片格式，排除 PV、精華與解說", () => {
+  assert.equal(youtubeTitle("作品 第二季 第01話【標題】｜Muse木棉花 動畫 線上看"), "作品 第二季");
+  for (const title of ["作品 PV02", "作品 第01話精華", "作品 第01話 解說", "作品 預告", "作品"])
+    assert.equal(youtubeTitle(title), null);
+});
+test("YouTube 官方頻道 ID 不因顯示名稱相同而放行", () => {
+  const row = {
+    videoId: "abcdefghijk",
+    title: { simpleText: "作品 第二季 第01話｜Muse木棉花 動畫 線上看" },
+    ownerText: {
+      runs: [{ text: "Muse木棉花-TW", navigationEndpoint: { browseEndpoint: { browseId: "fake-channel" } } }],
+    },
+  };
+  assert.equal(parseYoutube({ videoRenderer: row }, anime).length, 0);
+  row.ownerText.runs[0].navigationEndpoint.browseEndpoint.browseId = "UCgdwtyqBunlRb-i-7PnCssQ";
+  const results = parseYoutube({ videoRenderer: row }, anime);
+  assert.equal(results.length, 1);
+  assert.deepEqual(results[0].regions, ["UNKNOWN"]);
+  assert.equal(parseYoutube({ videoRenderer: row }, { titles: ["作品"] }).length, 0);
+});
+test("Tampermonkey 設定選單使用相同 ID 更新，不累積項目", () => {
+  const settings = { ...DEFAULT_SETTINGS };
+  const menus = new Map();
+  registerMenus(
+    settings,
+    {
+      setting: (key, value) => {
+        settings[key] = value;
+      },
+    },
+    (name, callback, options = {}) => {
+      const id = options.id ?? menus.size;
+      menus.set(id, { name, callback });
+      return id;
+    },
+  );
+  const count = menus.size;
+  [...menus.values()].find((m) => m.name.includes("啟用 ACG Secrets")).callback();
+  assert.equal(settings.acgsecrets, false);
+  assert.equal(menus.size, count);
+  assert.ok([...menus.values()].some((m) => m.name === "ANIHK：○ 啟用 ACG Secrets"));
 });
