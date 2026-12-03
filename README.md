@@ -3,6 +3,12 @@
 這個專案是使用 TypeScript 開發 Tampermonkey 用戶腳本的範例。
 它允許你使用 ES6 語法來 `import` 各種庫，並通過 `yarn build` 命令來構建最終的用戶腳本。
 
+## ANIHK Streaming Enhancer
+
+- [安裝與使用說明](docs/anihk-streaming/README.md)
+- [可直接安裝的腳本](dist/anihk-streaming-enhancer.user.js)
+- 建置：`node scripts/build-anihk.mjs`（需要 Bun）；不影響原有 TypeScript 建置流程。
+
 ## 功能
 
 - 使用 TypeScript 編寫 Tampermonkey 腳本
