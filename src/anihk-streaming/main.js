@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         ANIHK Streaming Enhancer
 // @namespace    anihk-streaming-enhancer
-// @version      0.1.0
+// @version      0.2.0
 // @description  整合正版觀看平台與地區資料，永久本地快取並支援手動重抓
 // @match        https://anihk.com/*
 // @run-at       document-idle
@@ -19,6 +19,7 @@ import { createCache, readAnime, structuredAnime, validCache, streamRecord, merg
 import { createRequester } from "./request.js";
 import { createService } from "./service.js";
 import { createPanel, element } from "./panel.js";
+import { registerMenus } from "./menu.js";
 
 const settings = { ...DEFAULT_SETTINGS };
 try {
@@ -122,7 +123,7 @@ function search(state) {
       element("a", name, { href: url, target: "_blank", rel: "noopener noreferrer", referrerpolicy: "no-referrer" }),
     );
   }
-  state.host.shadowRoot.querySelector("section").append(area);
+  state.host.shadowRoot.querySelector("#se-details").append(area);
 }
 function importData(state) {
   const input = element("input", "", { type: "file", accept: "application/json,.json" });
@@ -177,33 +178,10 @@ function mount() {
     refresh: () => refresh(state, true),
     search: () => search(state),
     manual: () => manual(state),
-    export: () => state.data && download(state.data),
-    import: () => importData(state),
+
     remove: (stream) => {
       state.data.streams = state.data.streams.filter((s) => s !== stream);
       save(state);
-    },
-    setting: (key, value) => {
-      settings[key] = value;
-      try {
-        GM_setValue("anihk-se:settings", settings);
-      } catch {
-        state.panel.message("設定無法永久儲存。");
-      }
-      state.panel.rerender();
-    },
-    clear: () => {
-      if (state.loading) return state.panel.message("請等候查詢完成再清除快取。");
-      if (confirm("清除全部作品快取（包含手動資料）？本頁不會立即自動重抓。")) {
-        try {
-          cache.clear();
-          state.data = null;
-          state.panel.show({ streams: [], providers: [], fetchedAt: new Date().toISOString() });
-          state.panel.message("快取已清除；按重新查詢可重抓本作品。");
-        } catch (error) {
-          report(error);
-        }
-      }
     },
   });
   active = state;
@@ -227,6 +205,43 @@ window.addEventListener("hashchange", schedule);
 setInterval(() => {
   if (active && location.pathname.match(/^\/anime\/([^/]+)\/?$/)?.[1] !== active.anime.slug) schedule();
 }, 750);
-GM_registerMenuCommand("ANIHK：重新查詢目前作品", () => active && refresh(active, true));
-GM_registerMenuCommand("ANIHK：匯出目前作品", () => active?.data && download(active.data));
+const withActive = (action) => {
+  if (active) return action(active);
+  alert("請先開啟 ANIHK 動畫詳細頁。");
+};
+registerMenus(settings, {
+  refresh: () => withActive((state) => refresh(state, true)),
+  search: () =>
+    withActive((state) => {
+      state.host.shadowRoot.querySelector("#se-details").hidden &&
+        state.host.shadowRoot.querySelector('[aria-controls="se-details"]').click();
+      search(state);
+    }),
+  manual: () => withActive(manual),
+  export: () => withActive((state) => (state.data ? download(state.data) : alert("目前還沒有可匯出的作品資料。"))),
+  import: () => withActive((state) => (state.loading ? alert("請等候查詢完成再匯入。") : importData(state))),
+  setting: (key, value) => {
+    settings[key] = value;
+    try {
+      GM_setValue("anihk-se:settings", settings);
+    } catch {
+      alert("設定無法永久儲存。");
+    }
+    active?.panel.rerender();
+  },
+  clear: () => {
+    if (active?.loading) return alert("請等候查詢完成再清除快取。");
+    if (!confirm("清除全部作品快取（包含手動資料）？本頁不會立即自動重抓。")) return;
+    try {
+      cache.clear();
+      if (active) {
+        active.data = null;
+        active.panel.show({ streams: [], providers: [], fetchedAt: new Date().toISOString() });
+        active.panel.message("快取已清除；按重抓可重新查詢本作品。");
+      }
+    } catch (error) {
+      alert(error.message);
+    }
+  },
+});
 schedule();

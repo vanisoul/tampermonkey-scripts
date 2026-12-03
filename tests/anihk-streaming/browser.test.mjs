@@ -81,7 +81,12 @@ try {
     globalThis.requestCount = 0;
     globalThis.GM_getValue = (_, fallback) => fallback;
     globalThis.GM_setValue = () => {};
-    globalThis.GM_registerMenuCommand = () => {};
+    globalThis.menus = new Map();
+    globalThis.GM_registerMenuCommand = (name, callback, options = {}) => {
+      const id = options.id ?? globalThis.menus.size;
+      globalThis.menus.set(id, { name, callback });
+      return id;
+    };
     globalThis.GM_xmlhttpRequest = (options) => {
       globalThis.requestCount++;
       const body = options.url.includes("/summaries?")
@@ -97,6 +102,18 @@ try {
   }, fixtures);
   await page.addScriptTag({ content: await readFile("dist/anihk-streaming-enhancer.user.js", "utf8") });
   const panel = page.locator("#anihk-streaming-enhancer");
+  await panel.locator("[data-streams] .region").first().waitFor();
+  assert.equal(await panel.getByRole("button").count(), 2);
+  checks++;
+  assert.equal(await panel.getByText("第三方資料庫收錄", { exact: true }).first().isVisible(), false);
+  checks++;
+  assert.equal(await panel.getByText("設定與快取管理", { exact: true }).count(), 0);
+  checks++;
+  assert.equal(await panel.getByRole("button", { name: "匯入 JSON" }).count(), 0);
+  checks++;
+  assert.equal(await panel.locator("[data-streams] a").count(), 2);
+  checks++;
+  await panel.getByRole("button", { name: "詳細", exact: true }).click();
   await panel.getByText("查詢完成；第三方資料不等於官方授權驗證。", { exact: true }).waitFor();
   assert.equal(await panel.locator("article").count(), 2);
   checks++;
@@ -107,12 +124,13 @@ try {
     document.querySelector("#anihk-streaming-enhancer").remove();
     document.querySelector("#basic-info").append(document.createTextNode(" "));
   });
+  await panel.getByRole("button", { name: "詳細", exact: true }).click();
   await panel.getByText("已讀取 localStorage 快取，未發送查詢。", { exact: true }).waitFor();
   assert.equal(await page.evaluate(() => globalThis.requestCount), 4);
   checks++;
   assert.equal(await page.locator("#anihk-streaming-enhancer").count(), 1);
   checks++;
-  await panel.getByRole("button", { name: "↻ 重新查詢" }).click();
+  await panel.getByRole("button", { name: "↻ 重抓" }).click();
   await panel.getByText("查詢完成；第三方資料不等於官方授權驗證。", { exact: true }).waitFor();
   assert.equal(await page.evaluate(() => globalThis.requestCount), 8);
   checks++;
@@ -123,8 +141,7 @@ try {
   await page.waitForTimeout(50);
   assert.equal(await panel.getAttribute("data-dark"), "");
   checks++;
-  await panel.getByRole("button", { name: "台灣", exact: true }).click();
-  assert.equal(await panel.locator("article").count(), 1);
+  assert.equal(await panel.locator("[data-streams] .region").count(), 2);
   checks++;
   await panel.getByRole("button", { name: "搜尋更多平台" }).click();
   assert.equal(await page.evaluate(() => globalThis.requestCount), 8);
@@ -136,7 +153,7 @@ try {
   page.off("dialog", dialog);
   assert.equal(await panel.getByText("手動設定・未驗證", { exact: true }).count(), 1);
   checks++;
-  await panel.getByRole("button", { name: "↻ 重新查詢" }).click();
+  await panel.getByRole("button", { name: "↻ 重抓" }).click();
   await panel.getByText("查詢完成；第三方資料不等於官方授權驗證。", { exact: true }).waitFor();
   assert.equal(await panel.getByText("手動設定・未驗證", { exact: true }).count(), 1);
   checks++;
@@ -147,7 +164,7 @@ try {
     JSON.parse(localStorage.getItem("anihk:stream:v1:a-wild-last-boss-appeared-season-2")),
   );
   const chooser = page.waitForEvent("filechooser");
-  await panel.getByRole("button", { name: "匯入 JSON" }).click();
+  await page.evaluate(() => [...globalThis.menus.values()].find((m) => m.name === "ANIHK：匯入目前作品").callback());
   page.once("dialog", (d) => d.accept());
   await (await chooser).setFiles({
     name: "data.json",
@@ -155,7 +172,7 @@ try {
     buffer: Buffer.from(JSON.stringify(cache)),
   });
   await panel.getByText("已儲存於 localStorage。", { exact: true }).waitFor();
-  assert.equal(await panel.getByText("手動設定・未驗證", { exact: true }).count(), 1);
+  assert.equal(await panel.getByText("手動設定・未驗證", { exact: true }).count(), 2);
   checks++;
   await page.evaluate(() => {
     history.pushState({}, "", "/");
@@ -168,6 +185,7 @@ try {
     history.pushState({}, "", "/anime/a-wild-last-boss-appeared-season-2");
     document.body.append(document.createElement("div"));
   });
+  await panel.getByRole("button", { name: "詳細", exact: true }).click();
   await panel.getByText("已讀取 localStorage 快取，未發送查詢。", { exact: true }).waitFor();
   assert.equal(await page.evaluate(() => globalThis.requestCount), 12);
   checks++;
@@ -190,6 +208,7 @@ try {
     });
   });
   await denied.addScriptTag({ content: await readFile("dist/anihk-streaming-enhancer.user.js", "utf8") });
+  await denied.locator("#anihk-streaming-enhancer").getByRole("button", { name: "詳細", exact: true }).click();
   await denied
     .locator("#anihk-streaming-enhancer")
     .getByText("localStorage 無法讀取；已停止自動查詢，請允許儲存後再試。", { exact: true })

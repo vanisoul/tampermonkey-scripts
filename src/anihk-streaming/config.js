@@ -28,7 +28,7 @@ export const PLATFORMS = [
   ["unext", "U-NEXT", ["video.unext.jp"]],
 ].map(([id, name, domains]) => ({ id, name, domains }));
 export const SOURCE_HOSTS = ["acgsecrets.hk", "anime.kaistarstudio.me"];
-export const DEFAULT_SETTINGS = { acgsecrets: true, library: true, hideCandidates: false, showAdSlot: true };
+export const DEFAULT_SETTINGS = { acgsecrets: true, library: true, hideCandidates: false, showAdSlot: false };
 export function safeUrl(value, hosts) {
   try {
     const url = new URL(value);
