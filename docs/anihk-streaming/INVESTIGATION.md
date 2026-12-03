@@ -65,6 +65,42 @@ GET https://anime.kaistarstudio.me/api/anime/summaries?q=%E9%87%8E%E7%94%9F&page
 
 一般頁面 `fetch` 的 CORS 能力與 Tampermonkey 的 GM 跨網域權限不同。本次驗證不代表已在擴充套件環境實測所有瀏覽器；安裝後仍可能需要使用者同意 `@connect` 權限。
 
+## 0.2.0 官方平台補找調查
+
+### 巴哈姆特動畫瘋
+
+實際首頁表單 `#frm1210` 的 action 為 `search.php`，輸入欄為 `name="keyword"`。送出後導向 `https://ani.gamer.com.tw/search.php?keyword=...`，另以無登入 GET 確認公開 HTML 可用。作品卡片為 `a.theme-list-main`，名稱 `.theme-name`，年份 `.theme-time`，作品連結 `animeRef.php?sn=...`。
+
+實際發現主測試系列在動畫瘋同一作品頁含第一季與第二季，名稱及年份仍為第一季；程式不因此放寬季數比對。資料庫已提供的連結可保留，只有補找時才要求完整作品名與年份相符。
+
+### YouTube
+
+實際瀏覽 `/results?search_query=...`，公開 HTML 中可找到 `var ytInitialData = {...}`。程式只 JSON.parse，不 eval，不呼叫未公開契約的 youtubei 端點，不載入影片。
+
+已觀察 `videoRenderer` 的 videoId、title、ownerText／longBylineText 內 browseEndpoint.browseId；verified badge 本身不代表正版代理，解說頻道也可能有認證。只採用經公開認證頻道頁與頻道說明確認的固定 ID：
+
+| 官方頻道 | channel ID |
+| --- | --- |
+| Muse木棉花-TW | `UCgdwtyqBunlRb-i-7PnCssQ` |
+| Muse木棉花-HK | `UCOsFUU8EtJGDd6-AouF_MwQ` |
+| Muse Asia | `UCGbshtvS9t-8CW11W7TooQg` |
+| Ani-One Asia | `UC0wNSTMWIL3qaorLx0jie6A` |
+| Ani-One中文官方動畫頻道 | `UC45ONEZZfMDZCnEhgYmVu-A` |
+
+查詢已驗證上述頻道 handle（MuseTW、MuseHK、MuseAsia、AniOneAsia、AniOneAnime）及代理公司說明。作品還需季數完全相符、明確第幾話／集且排除 PV、預告、精華、解說。地區未知，不根據頻道名稱推定台灣或香港可播。
+
+實際搜尋「世界最強的魔女，就此開始」可從公開結果解析 Muse TW 的正片。主測試第二季搜尋則未找到可採用的官方正片，沒有把同系列第一季 PV 或解說加入連結。
+
+### Crunchyroll
+
+實際以 Chromium 開啟 `https://www.crunchyroll.com/search?q=A%20Wild%20Last%20Boss%20Appeared`，出現 Cloudflare「Performing security verification」，沒有可檢查的作品結果 DOM。另以無登入傳輸測試可能收到客戶端空殼。沒有取得可依據的公開搜尋 JSON API 或穩定結果 selector，因此不虛構 API、不解析驗證頁成作品。
+
+每次作品首次／手動重抓，在缺少 Crunchyroll 連結時嘗試一次官方搜尋頁，遇 401／403／429、安全驗證或無可用結果，詳細模式保留原因及手動官方搜尋入口。此降級不代表 Crunchyroll 沒有該作品。
+
+### 0.2.0 實站確認
+
+主測試作品實際共六次請求：雙資料庫四次，加 YouTube、Crunchyroll 各一次。巴哈已由資料庫提供，沒有再搜尋。預設只有台灣／香港的動畫瘋連結，詳細模式保持收合。所有補找結果與空結果寫回原作品快取；沒有取得新的可靠播放網址時不湊數。
+
 ## Google 廣告調查
 
 已取得 [AdSense Program policies](https://support.google.com/adsense/answer/48182?hl=en) 官方頁，Traffic sources 明列不得由軟體（例如工具列）的動作觸發顯示 Google 廣告，Ad placement 亦限制軟體內整合。因此本版不載入廣告 script、不借用原站 publisher ID，也不提供注入 AdSense 的設定；只做可關閉的靜態預留版位。未來收益方案需另行確認。
