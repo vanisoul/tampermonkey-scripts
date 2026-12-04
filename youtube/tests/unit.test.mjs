@@ -36,11 +36,13 @@ describe("parseTriggerKeyInput（§3.2 觸發鍵輸入規則）", () => {
     assert.equal(api.parseTriggerKeyInput("\u200b").status, "invalid");
     assert.equal(api.parseTriggerKeyInput("\u0007").status, "invalid");
   });
-  it("İ 用 toLowerCase（不用 toLocaleLowerCase）", () => {
-    const r = api.parseTriggerKeyInput("İ");
-    // "İ".toLowerCase() 是 2 個 code point；規格只要求 trim 後的輸入是 1 個 code point，再 toLowerCase 儲存。
-    assert.equal(r.status, "ok");
-    assert.equal(r.key, "İ".toLowerCase());
+  it("İ 轉小寫後變 2 個 code point → invalid（§3.2 第 4 點：以轉小寫後的結果判斷長度）", () => {
+    assert.equal([..."İ".toLowerCase()].length, 2);
+    assert.deepEqual(plain(api.parseTriggerKeyInput("İ")), { status: "invalid" });
+  });
+  it("轉小寫後仍是 1 個 code point 的大寫字母 → ok（É→é、Σ→σ）", () => {
+    assert.equal(api.parseTriggerKeyInput("É").key, "é");
+    assert.equal(api.parseTriggerKeyInput("Σ").key, "σ");
   });
   it("#23 k 屬於衝突鍵", () => {
     assert.deepEqual(plain(api.parseTriggerKeyInput("k")), { status: "ok", key: "k", conflict: true });
@@ -139,6 +141,10 @@ describe("computeSeekTarget（§6）", () => {
   it("一般情況 +秒數", () => assert.equal(api.computeSeekTarget(10, 90, seekable(600)), 100));
   it("#11 超過 seekable 結尾 → 夾到結尾", () => assert.equal(api.computeSeekTarget(100, 90, seekable(150)), 150));
   it("seekable 為空 → 不夾，交給瀏覽器", () => assert.equal(api.computeSeekTarget(100, 90, { length: 0 }), 190));
+  it("seekable 結尾早於目前時間或已在結尾 → null（不倒退、不原地 seek）", () => {
+    assert.equal(api.computeSeekTarget(200, 90, seekable(150)), null);
+    assert.equal(api.computeSeekTarget(150, 90, seekable(150)), null);
+  });
   it("目標不是有限數 → null", () => {
     assert.equal(api.computeSeekTarget(Number.NaN, 90, { length: 0 }), null);
     assert.equal(api.computeSeekTarget(Number.POSITIVE_INFINITY, 90, { length: 0 }), null);

@@ -87,6 +87,8 @@
     if (s === "") return { status: "cancel" };
     if (!isSingleNonControlChar(s)) return { status: "invalid" };
     const key = s.toLowerCase();
+    // 以轉小寫後的結果判斷長度（例："İ" 轉小寫後是 2 個 code point），避免存入讀回時會退回預設的值。
+    if (!isSingleNonControlChar(key)) return { status: "invalid" };
     return { status: "ok", key, conflict: CONFLICT_KEYS.has(key) };
   }
 
@@ -152,6 +154,8 @@
       const end = seekable.end(seekable.length - 1);
       if (Number.isFinite(end) && target > end) target = end;
     }
+    // 夾值後不往前（seekable 結尾早於目前時間或已在結尾）就不 seek，避免倒退。
+    if (!(target > currentTime)) return null;
     return target;
   }
 
@@ -324,17 +328,45 @@
       showToast(TEXT.secondsSet(result.seconds));
     }
 
-    function registerMenus() {
-      menuIds.trigger = GM_registerMenuCommand(triggerLabel(), onTriggerMenu);
-      menuIds.seconds = GM_registerMenuCommand(secondsLabel(), onSecondsMenu);
+    /** 選單 callback 外層保護：例外只寫入 console.debug。 */
+    function guarded(fn) {
+      return function () {
+        try {
+          fn();
+        } catch (err) {
+          console.debug("[YouTube Enhancer] 選單處理失敗", err);
+        }
+      };
     }
+    const menuTrigger = guarded(onTriggerMenu);
+    const menuSeconds = guarded(onSecondsMenu);
+
+    function registerMenus() {
+      try {
+        menuIds.trigger = GM_registerMenuCommand(triggerLabel(), menuTrigger);
+      } catch (err) {
+        console.debug("[YouTube Enhancer] 註冊選單失敗", err);
+      }
+      try {
+        menuIds.seconds = GM_registerMenuCommand(secondsLabel(), menuSeconds);
+      } catch (err) {
+        console.debug("[YouTube Enhancer] 註冊選單失敗", err);
+      }
+    }
+
+    const hasMenuId = (id) => id !== undefined && id !== null;
 
     /** 可更新時以 { id } 重新註冊更新名稱；不可更新時不再呼叫（§3.3 第 3～5 點）。 */
     function updateMenus() {
       if (!menuUpdatable) return;
+      // 啟動時沒有取得 id 的項目不更新，避免每次改設定都新增一個選單項目。
       try {
-        GM_registerMenuCommand(triggerLabel(), onTriggerMenu, { id: menuIds.trigger });
-        GM_registerMenuCommand(secondsLabel(), onSecondsMenu, { id: menuIds.seconds });
+        if (hasMenuId(menuIds.trigger)) {
+          GM_registerMenuCommand(triggerLabel(), menuTrigger, { id: menuIds.trigger });
+        }
+        if (hasMenuId(menuIds.seconds)) {
+          GM_registerMenuCommand(secondsLabel(), menuSeconds, { id: menuIds.seconds });
+        }
       } catch (err) {
         console.debug("[YouTube Enhancer] 更新選單失敗", err);
       }

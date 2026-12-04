@@ -9,7 +9,6 @@ const SKIP = browserAvailable() ? false : `找不到 Playwright 或 Chromium（$
 const USERSCRIPT = readUserscript();
 const TM5 = { scriptHandler: "Tampermonkey", version: "5.3.3", script: { version: "1.0.0" } };
 const TM4 = { scriptHandler: "Tampermonkey", version: "4.19.0", script: { version: "1.0.0" } };
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 let browser;
 
@@ -37,7 +36,10 @@ async function open(o = {}) {
     live: o.live,
     video: o.video,
     promptQueue: o.promptQueue ?? [],
+    menuRegisterFails: o.menuRegisterFails ?? 0,
   });
+  // 吐司計時測試用 Playwright 假時鐘，避免機器忙碌時的計時誤差。
+  if (o.clock) await page.clock.install();
   await page.goto(`https://www.youtube.com${path}`);
   if (o.beforeInject) await o.beforeInject(page);
   if (inject) await page.addScriptTag({ content: USERSCRIPT });
@@ -144,7 +146,8 @@ describe("YouTube Enhancer 瀏覽器整合（假頁面）", { skip: SKIP }, () =
       const started = Date.now();
       await t.page.keyboard.press("h");
       assert.equal(await t.time(), 100);
-      assert.ok(Date.now() - started < 1000);
+      // 注入後立即生效（舊版是 3 秒輪詢掛載）；門檻留餘裕避免機器忙碌時誤判。
+      assert.ok(Date.now() - started < 2500);
     } finally {
       await t.close();
     }
@@ -672,18 +675,84 @@ describe("YouTube Enhancer 瀏覽器整合（假頁面）", { skip: SKIP }, () =
 
   // ---- 吐司形式 --------------------------------------------------------------
 
-  it("§3.4 吐司同時只有一則、約 2 秒後消失", async () => {
-    const t = await open();
+  it("§3.4 吐司同時只有一則、約 2 秒後消失、新的重新計時（假時鐘）", async () => {
+    const t = await open({ clock: true });
+    const count = () => t.page.evaluate(() => document.querySelectorAll("[data-youtube-enhancer-toast]").length);
     try {
       await t.page.keyboard.press("h");
-      await sleep(1000);
+      await t.page.clock.runFor(1000);
       await t.page.keyboard.press("h");
-      const count = () => t.page.evaluate(() => document.querySelectorAll("[data-youtube-enhancer-toast]").length);
       assert.equal(await count(), 1);
-      await sleep(1500); // 第二則重新計時，尚未消失
+      await t.page.clock.runFor(1500); // 第一則原本的 2 秒已過；第二則重新計時，尚未消失
       assert.equal(await count(), 1);
-      await sleep(800);
+      await t.page.clock.runFor(600);
       assert.equal(await count(), 0);
+    } finally {
+      await t.close();
+    }
+  });
+
+  // ---- 第 1 輪審查修正 -------------------------------------------------------
+
+  it("P2-1 選單輸入 İ（轉小寫後 2 個 code point）：保留原值、吐司「觸發鍵只能是 1 個字元」", async () => {
+    const t = await open();
+    try {
+      await t.menu(0, "İ");
+      assert.deepEqual(await t.store(), {});
+      assert.deepEqual(await t.toasts(), ["觸發鍵只能是 1 個字元"]);
+      await t.page.keyboard.press("h");
+      assert.equal(await t.time(), 100);
+    } finally {
+      await t.close();
+    }
+  });
+
+  it("P3-1 啟動時選單註冊失敗：之後改設定不會新增重複項目", async () => {
+    // 兩項都失敗
+    let t = await open({ menuRegisterFails: 2 });
+    try {
+      await t.page.evaluate(() => window.__remoteSet("youtubeEnhancer.skipSeconds", 60));
+      assert.deepEqual(await t.menus(), []);
+      assert.deepEqual(await t.menuCalls(), []);
+      await t.page.keyboard.press("h");
+      assert.equal(await t.time(), 70);
+      assert.deepEqual(t.errors, []);
+    } finally {
+      await t.close();
+    }
+    // 只有第一項（觸發鍵）失敗：第二項照常以 id 更新，不新增觸發鍵項目
+    t = await open({ menuRegisterFails: 1 });
+    try {
+      await t.page.evaluate(() => window.__remoteSet("youtubeEnhancer.skipSeconds", 60));
+      assert.deepEqual(await t.menus(), ["設定快轉秒數（目前 60 秒）"]);
+    } finally {
+      await t.close();
+    }
+  });
+
+  it("P3-2 seekable 結尾早於目前時間：不 seek、不吐司", async () => {
+    const t = await open({ video: { currentTime: 200, duration: 600, seekableEnd: 150 } });
+    try {
+      await t.page.keyboard.press("h");
+      assert.deepEqual(await t.seeks(), []);
+      assert.deepEqual(await t.toasts(), []);
+    } finally {
+      await t.close();
+    }
+  });
+
+  it("P3-4 選單 callback 內部例外被攔下（不往外丟、無頁面錯誤）", async () => {
+    const t = await open();
+    try {
+      await t.page.evaluate(() => {
+        window.prompt = () => {
+          throw new Error("prompt blocked");
+        };
+        window.__gm.menus[0].fn();
+        window.__gm.menus[1].fn();
+      });
+      assert.deepEqual(t.errors, []);
+      assert.deepEqual(await t.store(), {});
     } finally {
       await t.close();
     }

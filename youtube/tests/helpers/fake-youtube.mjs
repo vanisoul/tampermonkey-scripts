@@ -3,8 +3,11 @@
 // shim 讓 GM_* 為全域函式、unsafeWindow === window。
 import { existsSync } from "node:fs";
 
-export const PLAYWRIGHT_MODULE = "/home/ansible/.npm/_npx/a834d668983c9b97/node_modules/playwright/index.mjs";
-export const CHROMIUM_PATH = "/home/ansible/.cache/ms-playwright/chromium-1243/chrome-linux64/chrome";
+// 可用環境變數覆寫；未設定時使用本機既有路徑。
+export const PLAYWRIGHT_MODULE =
+  process.env.PLAYWRIGHT_MODULE || "/home/ansible/.npm/_npx/a834d668983c9b97/node_modules/playwright/index.mjs";
+export const CHROMIUM_PATH =
+  process.env.CHROMIUM_PATH || "/home/ansible/.cache/ms-playwright/chromium-1243/chrome-linux64/chrome";
 
 export const browserAvailable = () => existsSync(PLAYWRIGHT_MODULE) && existsSync(CHROMIUM_PATH);
 
@@ -108,7 +111,12 @@ export function gmShimInit(cfg) {
     fire(k, old, v, false);
   };
   // 模擬 TM 5：帶 { id } 且 id 已存在時更新名稱，否則新建項目。
+  let failsLeft = cfg.menuRegisterFails || 0; // 前 N 次註冊丟例外（模擬啟動時註冊失敗）
   window.GM_registerMenuCommand = (name, fn, opts) => {
+    if (failsLeft > 0) {
+      failsLeft--;
+      throw new Error("register failed");
+    }
     gm.menuCalls.push({ name, opts: opts === undefined ? null : opts });
     const id = opts && typeof opts === "object" && opts.id != null ? opts.id : undefined;
     const existing = id !== undefined ? gm.menus.find((m) => m.id === id) : undefined;
