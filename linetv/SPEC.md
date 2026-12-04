@@ -50,16 +50,17 @@
 
 ## 3. 隱藏暫停廣告
 
-- 啟用時用 `GM_addStyle` 注入，並保留回傳的 `<style>` 元素參照：
+- 初始化時用 `GM_addStyle` 注入**一次**下列樣式（不依賴它的回傳值；官方文件對回傳值的說法不一致）：
 
   ```css
-  .vjs-overlay-pause-ad { display: none !important; }
+  html[data-linetv-enhancer-hide-pause-ad] .vjs-overlay-pause-ad { display: none !important; }
   ```
 
-- 停用時移除該 `<style>` 元素。重複啟用時不重複注入。
+- 啟用或停用時，只在 `document.documentElement` 上加上或移除 `data-linetv-enhancer-hide-pause-ad` 屬性。
 - 不移除任何節點，不輪詢，不使用 MutationObserver。
-- 不處理 IMA preroll，也不碰 `.player_ima-ad-container`（Q2）。實測結果另外記錄；若要改變行為，先再次詢問使用者。
+- 不處理 IMA preroll，也不碰 `.player_ima-ad-container`（Q2）。依據是 [`research/2026-12-04-preroll-experiment.md`](research/2026-12-04-preroll-experiment.md) 的實測：舊的每秒 removeChild 做法 6 次中有 5 次讓主片卡住超過 60 秒；只用 CSS 隱藏則廣告照樣播完，主片開始時間沒有縮短，只是畫面變黑。若要改變行為，先再次詢問使用者。
 - 已知限制：CSS 只隱藏畫面，不阻止 GPT 廣告請求。
+- 已知限制：同一頁先在隱藏狀態下暫停過、之後才關閉隱藏時，容器會恢復顯示，但站方的 GPT 廣告位尺寸可能仍是 0×0，重新整理後才會完全恢復。這是站方廣告載入邏輯造成的，本腳本不處理。
 
 ## 4. 快捷鍵快轉
 
@@ -76,7 +77,10 @@
 7. `video.paused` 為 true → 顯示「影片暫停中，未快轉」，return。
 8. `video.duration` 不是有限的正數 → return。
 9. 計算 `target = min(currentTime + seconds, duration - 1)`。若 `target <= currentTime` → 顯示「已接近片尾，未快轉」，return。
-10. `event.preventDefault()`，設定 `video.currentTime = target`，顯示「⏭️ 快轉 N 秒」。N 為設定的秒數；如果因片尾保護而少跳，改為顯示實際跳過的秒數，四捨五入成整數。
+10. `event.preventDefault()`，設定 `video.currentTime = target`，顯示「⏭️ 快轉 N 秒」。N 為設定的秒數；如果因片尾保護而少跳，改為顯示實際跳過的秒數，四捨五入成整數，最少顯示 1。
+
+- 廣告判斷只看 `vjs-ad-playing`、`vjs-ad-loading`。不要改成比對 `vjs-ad-` 開頭的所有 class，因為實測時曾看到主片播放中還殘留 `vjs-ad-content-resuming`。
+- 元素型別判斷用 `tagName`，不用 `instanceof`，避免在不同執行環境（isolated world、Firefox Xray）下判斷失準。
 
 - 第 6–9 步不 `preventDefault`。整個流程**不呼叫** `stopPropagation`／`stopImmediatePropagation`。
 - 不加倒退鍵（Q3）。
@@ -104,6 +108,7 @@
 | 快轉開關 | `✅ 快轉快捷鍵 J` / `⬜ 快轉快捷鍵 J`（顯示目前按鍵的大寫） | 切換 `lineTvVideoSkipEnabled`，吐司顯示「已開啟快轉快捷鍵」或「已關閉快轉快捷鍵」 |
 | 秒數 | `⏩ 快轉秒數：90 秒` | 依序切換為 30 → 60 → 90 → 120 → 30。目前值不在清單中時，跳到第一個大於目前值的選項，超過 120 就回到 30（例如 85 → 90、150 → 30）。吐司顯示「快轉秒數：N 秒」 |
 
+- 第一次註冊時**不帶** `id`，保存 `GM_registerMenuCommand` 的回傳值；之後更新文字時一律傳 `{ id: 回傳值 }`。官方文件只保證「先前回傳的 id」可以拿來原地更新。
 - 選單點擊後的狀態變更立即生效，不需要重新整理。
 - 選單 `autoClose` 使用預設值。
 
@@ -133,12 +138,15 @@
 4. preroll 期間按 `j` → 不快轉，提示「廣告播放中，未快轉」。如果剛好沒有 preroll，記錄為未觀察到。
 5. `Ctrl+J`、`Shift+J`、按住不放（repeat）→ 不處理。
 6. 在輸入框中按 `j` → 不處理。
-7. 暫停後 `.vjs-overlay-pause-ad-pc` 的 computed `display` 為 `none`；切換選單關閉後恢復為站方原本的行為。
+7. 暫停後 `.vjs-overlay-pause-ad-pc` 的 computed `display` 為 `none`；切換選單關閉後，樣式不再作用（容器恢復由站方的 `vjs-hidden` 控制）。廣告位尺寸是否恢復不列入驗收，見 §3 已知限制。
 8. 選單：三個項目的文字和點擊效果符合第 6 節，選單 id 不變；秒數依序循環 30/60/90/120。
 9. 正規化：把 `lineTvSkipSeconds` 預先設為 `500`、`"abc"`，把 `lineTvSkipHotkey` 預先設為 `" "`、`"m"`、`"K"` → 實際使用的值為 90/90/`j`/`j`/`k`。
 10. 跨分頁同步：模擬值變更時觸發 listener → 狀態與選單文字立即更新。
 11. 全螢幕：讓 `.video-js` 進入全螢幕後按 `j` → 吐司掛在全螢幕元素底下。若 headless 無法進入全螢幕，記錄為阻礙。
 12. 站內換頁後（首頁 → 播放頁），快捷鍵仍有效。
 13. 在沒有播放器的頁面（首頁）按 `j` → 不 `preventDefault`。
+14. 片尾保護：在距片尾不到設定秒數時按 `j` → 跳到 `duration - 1`，吐司顯示實際跳過的秒數；已在最後 1 秒內時 → 不快轉，提示「已接近片尾，未快轉」。
+15. 按鍵設定實際生效：預設 `lineTvSkipHotkey="K"` → 按 `k` 會快轉、按 `j` 不會。
+16. GM shim 的選單要模擬保守行為：第一次註冊即使帶自訂 `id` 也忽略、一律產生新的數字 id；只有傳入先前回傳的 id 才原地更新。斷言多次切換後，選單項目總數仍是 3。`GM_addStyle` shim 回傳 `undefined`，斷言開關仍然有效。
 
 手動驗收（使用者在自己的 Tampermonkey 進行）：從 1.0.0 安裝 2.0.0，確認被視為升級、舊設定仍在，且選單出現三個項目。
