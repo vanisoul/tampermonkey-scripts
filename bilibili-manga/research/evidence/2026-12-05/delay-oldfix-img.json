@@ -1,0 +1,3679 @@
+{
+ "task": "T287",
+ "mode": "delay-oldfix",
+ "date": "2026-12-04T16:41:46.294Z",
+ "browser": "chromium 153.0.8010.12",
+ "playwright": "1.64.1",
+ "readerUrl": "https://manga.bilibili.com/mc26908/352109",
+ "homeInfo": {
+  "title": "哔哩哔哩漫画 - bilibili 正版漫画平台",
+  "url": "https://manga.bilibili.com/"
+ },
+ "readerInfo": {
+  "title": "预告 - 小魔头暴露啦！ - 漫画全集在线观看 - 哔哩哔哩漫画",
+  "bodyText": "载入失败了，非常抱歉，您可以再次重试一下 ( ´･_･)ﾉ(._.`) 重试 载入失败了，非常抱歉，您可以再次重试一下 ( ´･_･)ﾉ(._.`) 重试 载入失败了，非常抱歉，您可以再次重试一下 ＞△＜ 重试 下一话 ? 2 14P 预告 显示工具栏",
+  "imgs": 16,
+  "canvases": 14,
+  "iframes": [
+   "https://s1.hdslb.com/bfs/seed/jinkela/short/cols/iframe.html"
+  ],
+  "frames": [
+   "https://manga.bilibili.com/mc26908/352109?",
+   "https://s1.hdslb.com/bfs/seed/jinkela/short/cols/iframe.html"
+  ]
+ },
+ "events": [
+  {
+   "k": "fetch",
+   "u": "https://api.bilibili.com/x/web-interface/nav",
+   "m": "GET",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 1836,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.open",
+   "id": 1,
+   "m": "GET",
+   "u": "https://manga.bilibili.com/ductape/buvid",
+   "t": 1918,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.send",
+   "id": 1,
+   "u": "https://manga.bilibili.com/ductape/buvid",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 1918,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://api.bilibili.com/x/web-interface/nav",
+   "status": 200,
+   "elapsed": 151,
+   "t": 1989,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.open",
+   "id": 2,
+   "m": "GET",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "t": 2054,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.send",
+   "id": 2,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 2054,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.open",
+   "id": 3,
+   "m": "GET",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "t": 2067,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.send",
+   "id": 3,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 2067,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.open",
+   "id": 4,
+   "m": "GET",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "t": 2068,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.send",
+   "id": 4,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 2068,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.open",
+   "id": 5,
+   "m": "GET",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "t": 2068,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.send",
+   "id": 5,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 2070,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.open",
+   "id": 6,
+   "m": "GET",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "t": 2071,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.send",
+   "id": 6,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 2071,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.open",
+   "id": 7,
+   "m": "GET",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "t": 2072,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.send",
+   "id": 7,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 2072,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.open",
+   "id": 8,
+   "m": "GET",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "t": 2072,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.send",
+   "id": 8,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 2072,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 1,
+   "u": "https://manga.bilibili.com/ductape/buvid",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 154,
+   "t": 2072,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.open",
+   "id": 9,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetConf?nov=27&device=pc&platform=web",
+   "t": 2255,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 9,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetConf?nov=27&device=pc&platform=web",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-SF9QJdQU.js:3:5439 |     at new Promise (<anonymous>) |     at xhr (https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-SF9QJdQU.js:3:5080)",
+   "t": 2255,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 9,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetConf?nov=27&device=pc&platform=web",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-SF9QJdQU.js:3:7028 |     at new Promise (<anonymous>)",
+   "t": 2265,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.send",
+   "id": 9,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetConf?nov=27&device=pc&platform=web",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 2265,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 9,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetConf?nov=27&device=pc&platform=web",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 179,
+   "t": 2444,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 3,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 451,
+   "t": 2518,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 7,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 513,
+   "t": 2585,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 2,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 602,
+   "t": 2662,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 6,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 621,
+   "t": 2692,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 5,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 649,
+   "t": 2720,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 8,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 659,
+   "t": 2730,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 4,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 691,
+   "t": 2759,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.open",
+   "id": 10,
+   "m": "GET",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "t": 6968,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.send",
+   "id": 10,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 6971,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 10,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 423,
+   "t": 7394,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/"
+  },
+  {
+   "k": "delay.rule",
+   "re": "/manga\\.hdslb\\.com\\/bfs\\/manga\\//",
+   "ms": 25000
+  },
+  {
+   "k": "nav.reader",
+   "u": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch",
+   "u": "https://api.bilibili.com/x/frontend/finger/spi",
+   "m": "get",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 27343,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch",
+   "u": "https://i0.hdslb.com/bfs/polaris_web_conf/polaris/webcnf/event.cnf",
+   "m": "get",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 27359,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js",
+   "m": "GET",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 27623,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/reader.f90749a25f.js",
+   "m": "GET",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 27626,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/a5b84fd26eefaff32016.wasm",
+   "m": "GET",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 27629,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 1,
+   "m": "GET",
+   "u": "https://api.bilibili.com/x/web-interface/nav",
+   "t": 27726,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 1,
+   "v": 0,
+   "phase": "before-send",
+   "u": "https://api.bilibili.com/x/web-interface/nav",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 27728,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 1,
+   "u": "https://api.bilibili.com/x/web-interface/nav",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 27728,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 2,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/search.v1.Search/GetHotSearch?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "t": 27731,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 2,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/search.v1.Search/GetHotSearch?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 27731,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 2,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/search.v1.Search/GetHotSearch?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 27731,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 2,
+   "u": "https://manga.bilibili.com/twirp/search.v1.Search/GetHotSearch?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 27731,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 3,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/user.v1.User/GetInitInfo?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "t": 27732,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 3,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/user.v1.User/GetInitInfo?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 27732,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 3,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/user.v1.User/GetInitInfo?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 27732,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 3,
+   "u": "https://manga.bilibili.com/twirp/user.v1.User/GetInitInfo?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 27732,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 4,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetEpisode?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "t": 27733,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 4,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetEpisode?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 27733,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 4,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetEpisode?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 27733,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 4,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetEpisode?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 27733,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://api.bilibili.com/x/frontend/finger/spi",
+   "status": 200,
+   "elapsed": 403,
+   "t": 27746,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/a5b84fd26eefaff32016.wasm",
+   "status": 200,
+   "elapsed": 120,
+   "t": 27749,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://i0.hdslb.com/bfs/polaris_web_conf/polaris/webcnf/event.cnf",
+   "status": 200,
+   "elapsed": 413,
+   "t": 27772,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js",
+   "status": 200,
+   "elapsed": 220,
+   "t": 27843,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 5,
+   "m": "GET",
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=%3Credacted%3E&nscode=%3Credacted%3E&unlimit=%3Credacted%3E",
+   "t": 27848,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 5,
+   "v": 2000,
+   "phase": "before-send",
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=%3Credacted%3E&nscode=%3Credacted%3E&unlimit=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/seed/jinkela/kv-sdk/index.js:1:4046 |     at new Promise (<anonymous>) |     at Promise.resolve.timeout (https://s1.hdslb.com/bfs/seed/jinkela/kv-sdk/index.js:1:3521)",
+   "t": 27849,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 5,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=%3Credacted%3E&nscode=%3Credacted%3E&unlimit=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/seed/jinkela/kv-sdk/index.js:1:4649 |     at new Promise (<anonymous>)",
+   "t": 27849,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 5,
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=%3Credacted%3E&nscode=%3Credacted%3E&unlimit=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 27849,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 6,
+   "m": "GET",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "t": 28913,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 6,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 28914,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/reader.f90749a25f.js",
+   "status": 200,
+   "elapsed": 2389,
+   "t": 30015,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 1,
+   "u": "https://api.bilibili.com/x/web-interface/nav",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 3213,
+   "t": 30941,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 2,
+   "u": "https://manga.bilibili.com/twirp/search.v1.Search/GetHotSearch?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 3223,
+   "t": 30954,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 7,
+   "m": "GET",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "t": 30957,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 7,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 30957,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 3,
+   "u": "https://manga.bilibili.com/twirp/user.v1.User/GetInitInfo?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 401,
+   "timeoutFinal": 60000,
+   "elapsed": 3230,
+   "t": 30962,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 4,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetEpisode?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 3232,
+   "t": 30965,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "iframe.added",
+   "u": "https://s1.hdslb.com/bfs/seed/jinkela/short/cols/iframe.html",
+   "t": 31014,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "m": "GET",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 31414,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 6,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 2502,
+   "t": 31416,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 5,
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=%3Credacted%3E&nscode=%3Credacted%3E&unlimit=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 3567,
+   "t": 31416,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 7,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 459,
+   "t": 31417,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 8,
+   "m": "GET",
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=%3Credacted%3E&nscode=%3Credacted%3E&unlimit=%3Credacted%3E",
+   "t": 31418,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 8,
+   "v": 2000,
+   "phase": "before-send",
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=%3Credacted%3E&nscode=%3Credacted%3E&unlimit=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/seed/jinkela/kv-sdk/index.js:1:4046 |     at new Promise (<anonymous>) |     at Promise.resolve.timeout (https://s1.hdslb.com/bfs/seed/jinkela/kv-sdk/index.js:1:3521)",
+   "t": 31418,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 8,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=%3Credacted%3E&nscode=%3Credacted%3E&unlimit=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/seed/jinkela/kv-sdk/index.js:1:4649 |     at new Promise (<anonymous>)",
+   "t": 31418,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 8,
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=%3Credacted%3E&nscode=%3Credacted%3E&unlimit=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 31418,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "elapsed": 191,
+   "t": 31605,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 8,
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=%3Credacted%3E&nscode=%3Credacted%3E&unlimit=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 237,
+   "t": 31654,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch",
+   "u": "https://data.bilibili.com/v2/log/web?%3Credacted-log-payload%3E",
+   "m": "post",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 31673,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://data.bilibili.com/v2/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "elapsed": 143,
+   "t": 31815,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 9,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailLite?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "t": 32286,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 9,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailLite?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 32286,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 9,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailLite?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 32287,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 9,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailLite?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 32287,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 10,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailPro?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "t": 32287,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 10,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailPro?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 32287,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 10,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailPro?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 32287,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 10,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailPro?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 32287,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "iframe.added",
+   "u": "about:blank",
+   "t": 32341,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "iframe.added",
+   "u": "",
+   "t": 32418,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 9,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailLite?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 228,
+   "t": 32515,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 11,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetImageIndex?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "t": 32526,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 11,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetImageIndex?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 32527,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 11,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetImageIndex?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 32527,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 11,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetImageIndex?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 32527,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch",
+   "u": "https://data.bilibili.com/v2/log/web?%3Credacted-log-payload%3E",
+   "m": "post",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 32747,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://data.bilibili.com/v2/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "elapsed": 96,
+   "t": 32842,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 12,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AdInfoConfig?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "t": 33975,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 12,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AdInfoConfig?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 33975,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 12,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AdInfoConfig?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 33975,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 12,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AdInfoConfig?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 33975,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 10,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailPro?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 1689,
+   "t": 33976,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 13,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "t": 34105,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 13,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 34105,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 13,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 34105,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 13,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 34105,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 11,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetImageIndex?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 1579,
+   "t": 34106,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 12,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AdInfoConfig?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 142,
+   "t": 34118,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 14,
+   "m": "GET",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "t": 34241,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 14,
+   "v": 15000,
+   "phase": "before-send",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 34241,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.send",
+   "id": 14,
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "timeoutAtSend": 15000,
+   "hasOnTimeout": true,
+   "t": 34241,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 13,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 136,
+   "t": 34241,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "route.delay",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "ms": 25000
+  },
+  {
+   "k": "fetch",
+   "u": "https://data.bilibili.com/v2/log/web?%3Credacted-log-payload%3E",
+   "m": "post",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 35094,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://data.bilibili.com/v2/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "elapsed": 97,
+   "t": 35191,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "m": "GET",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 39842,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "elapsed": 95,
+   "t": 39937,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109"
+  },
+  {
+   "k": "xhr.open",
+   "id": 15,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/AddHistory?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "t": 49333,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 15,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/AddHistory?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 49334,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 15,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/AddHistory?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 49335,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.send",
+   "id": 15,
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/AddHistory?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 49335,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.event.timeout",
+   "id": 14,
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "timeout": 15000,
+   "elapsed": 15095,
+   "t": 49336,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 14,
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "status": 0,
+   "timeoutFinal": 15000,
+   "elapsed": 15095,
+   "t": 49336,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.open",
+   "id": 16,
+   "m": "GET",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "t": 49374,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 16,
+   "v": 15000,
+   "phase": "before-send",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 49375,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.send",
+   "id": 16,
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "timeoutAtSend": 15000,
+   "hasOnTimeout": true,
+   "t": 49375,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "route.delay",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "ms": 25000
+  },
+  {
+   "k": "xhr.open",
+   "id": 17,
+   "m": "GET",
+   "u": "https://api.bilibili.com/x/dm/filter/user?is_comic=%3Credacted%3E",
+   "t": 49391,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 17,
+   "v": 0,
+   "phase": "before-send",
+   "u": "https://api.bilibili.com/x/dm/filter/user?is_comic=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 49392,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.send",
+   "id": 17,
+   "u": "https://api.bilibili.com/x/dm/filter/user?is_comic=%3Credacted%3E",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 49392,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.open",
+   "id": 18,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/HasFavorite?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "t": 49393,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 18,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/HasFavorite?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 49393,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 18,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/HasFavorite?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 49393,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.send",
+   "id": 18,
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/HasFavorite?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 49394,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.open",
+   "id": 19,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AppInit?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "t": 49394,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 19,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AppInit?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 49394,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 19,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AppInit?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 49395,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.send",
+   "id": 19,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AppInit?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 49395,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 15,
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/AddHistory?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 401,
+   "timeoutFinal": 60000,
+   "elapsed": 341,
+   "t": 49676,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 18,
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/HasFavorite?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 401,
+   "timeoutFinal": 60000,
+   "elapsed": 295,
+   "t": 49689,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 19,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AppInit?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 305,
+   "t": 49700,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 17,
+   "u": "https://api.bilibili.com/x/dm/filter/user?is_comic=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 311,
+   "t": 49704,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "m": "GET",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 49860,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "elapsed": 108,
+   "t": 49968,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch",
+   "u": "https://data.bilibili.com/v2/log/web?%3Credacted-log-payload%3E",
+   "m": "post",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 50333,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://data.bilibili.com/v2/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "elapsed": 127,
+   "t": 50461,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "m": "GET",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 88512,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.event.timeout",
+   "id": 16,
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "timeout": 15000,
+   "elapsed": 51618,
+   "t": 100995,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 16,
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "status": 0,
+   "timeoutFinal": 15000,
+   "elapsed": 51645,
+   "t": 101021,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "elapsed": 13226,
+   "t": 101747,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "m": "GET",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 107019,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "elapsed": 4946,
+   "t": 112003,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.open",
+   "id": 20,
+   "m": "GET",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "t": 112588,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 20,
+   "v": 15000,
+   "phase": "before-send",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 112661,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.send",
+   "id": 20,
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "timeoutAtSend": 15000,
+   "hasOnTimeout": true,
+   "t": 112670,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "route.delay",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "ms": 25000
+  },
+  {
+   "k": "xhr.open",
+   "id": 21,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "t": 112739,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 21,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 112747,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 21,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 112755,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.send",
+   "id": 21,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 112755,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.open",
+   "id": 22,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "t": 112764,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 22,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 112764,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 22,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 112764,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.send",
+   "id": 22,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 112764,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.open",
+   "id": 23,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "t": 112766,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 23,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 112767,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 23,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 112769,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.send",
+   "id": 23,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 112769,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.open",
+   "id": 24,
+   "m": "POST",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "t": 112780,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 24,
+   "v": 5000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 112781,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 24,
+   "v": 60000,
+   "phase": "before-send",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "stack": "    at XMLHttpRequest.send (<anonymous>:5:128) |     at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1260950 |     at new Promise (<anonymous>)",
+   "t": 112782,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.send",
+   "id": 24,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "timeoutAtSend": 60000,
+   "hasOnTimeout": true,
+   "t": 112782,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.open",
+   "id": 25,
+   "m": "GET",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "t": 113146,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.send",
+   "id": 25,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "timeoutAtSend": 0,
+   "hasOnTimeout": true,
+   "t": 113146,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 24,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 855,
+   "t": 113637,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "m": "GET",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 116034,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 23,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 3509,
+   "t": 116278,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.open",
+   "id": 26,
+   "m": "GET",
+   "u": "https://manga.hdslb.com/bfs/manga/18a6e2e4739e7e3eb9888e7220b398fb2d0def9d.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "t": 116299,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 26,
+   "v": 15000,
+   "phase": "before-send",
+   "u": "https://manga.hdslb.com/bfs/manga/18a6e2e4739e7e3eb9888e7220b398fb2d0def9d.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 116303,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.send",
+   "id": 26,
+   "u": "https://manga.hdslb.com/bfs/manga/18a6e2e4739e7e3eb9888e7220b398fb2d0def9d.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "timeoutAtSend": 15000,
+   "hasOnTimeout": true,
+   "t": 116305,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 22,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 3545,
+   "t": 116309,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.open",
+   "id": 27,
+   "m": "GET",
+   "u": "https://manga.hdslb.com/bfs/manga/4cd38fde6581e146c249373c9ed120b75047004a.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "t": 116478,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.timeout.set",
+   "id": 27,
+   "v": 15000,
+   "phase": "before-send",
+   "u": "https://manga.hdslb.com/bfs/manga/4cd38fde6581e146c249373c9ed120b75047004a.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "stack": "    at https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259667 |     at new Promise (<anonymous>) |     at t.exports (https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js:2:1259161)",
+   "t": 116479,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.send",
+   "id": 27,
+   "u": "https://manga.hdslb.com/bfs/manga/4cd38fde6581e146c249373c9ed120b75047004a.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "timeoutAtSend": 15000,
+   "hasOnTimeout": true,
+   "t": 116479,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 21,
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "timeoutFinal": 60000,
+   "elapsed": 3726,
+   "t": 116481,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "route.delay",
+   "u": "https://manga.hdslb.com/bfs/manga/18a6e2e4739e7e3eb9888e7220b398fb2d0def9d.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "ms": 25000
+  },
+  {
+   "k": "route.delay",
+   "u": "https://manga.hdslb.com/bfs/manga/4cd38fde6581e146c249373c9ed120b75047004a.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "ms": 25000
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 25,
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "timeoutFinal": 0,
+   "elapsed": 3356,
+   "t": 116502,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "elapsed": 569,
+   "t": 116626,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "m": "GET",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 120836,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "elapsed": 939,
+   "t": 121781,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.event.timeout",
+   "id": 20,
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "timeout": 15000,
+   "elapsed": 15192,
+   "t": 127862,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 20,
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "status": 0,
+   "timeoutFinal": 15000,
+   "elapsed": 15200,
+   "t": 127870,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.event.timeout",
+   "id": 26,
+   "u": "https://manga.hdslb.com/bfs/manga/18a6e2e4739e7e3eb9888e7220b398fb2d0def9d.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "timeout": 15000,
+   "elapsed": 18011,
+   "t": 134316,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 26,
+   "u": "https://manga.hdslb.com/bfs/manga/18a6e2e4739e7e3eb9888e7220b398fb2d0def9d.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "status": 0,
+   "timeoutFinal": 15000,
+   "elapsed": 18011,
+   "t": 134316,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.event.timeout",
+   "id": 27,
+   "u": "https://manga.hdslb.com/bfs/manga/4cd38fde6581e146c249373c9ed120b75047004a.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "timeout": 15000,
+   "elapsed": 18394,
+   "t": 134873,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "xhr.loadend",
+   "id": 27,
+   "u": "https://manga.hdslb.com/bfs/manga/4cd38fde6581e146c249373c9ed120b75047004a.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "status": 0,
+   "timeoutFinal": 15000,
+   "elapsed": 18408,
+   "t": 134887,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "m": "GET",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 135702,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "elapsed": 489,
+   "t": 136191,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "m": "GET",
+   "hasSignal": false,
+   "signalKind": null,
+   "t": 140241,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  },
+  {
+   "k": "fetch.done",
+   "u": "https://data.bilibili.com/log/web?%3Credacted-log-payload%3E",
+   "status": 200,
+   "elapsed": 164,
+   "t": 140406,
+   "frame": "top",
+   "page": "https://manga.bilibili.com/mc26908/352109?"
+  }
+ ],
+ "console": [
+  {
+   "type": "log",
+   "text": "[BiliManga] Timeout: 5000 → 60000"
+  }
+ ],
+ "net": [
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/vike-react-d3f68f9e.BcWtY8Ol.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/layouts_tailwind-00e65532.DJDKRD8E.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/layouts_theme-967ab266.CGvYX6Ny.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/layouts_style-b34a8e57.BLc-COlW.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/components_Navbar_UserPanel.yfn44Zvm.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/components_Toast_Toast-e69f99bb.CUMLxqVW.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/utils_toast-b985df37.BxrrCYZw.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/perfect-scrollbar-cb312a41.DALuiRUK.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/components_NewbieAwarder_NewbieAwarder.9EgPCyWj.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/components_SectionNavigator_SectionNavigator.DcV8wXxl.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/pages_index_Ranking_Ranking.zKFxGgfp.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/pages_index_Banner_Banner-73835387.B_Kzll-_.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/swiper-835a1c72.C100J-uT.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/activity-plat/static/20250320/1e16455b3e0f77ddb2522c3ae2aba5d9/SgyyYc4rbJ.ico",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/img/manga-logo.99e0a7fae4.png@.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/qrcode.-ve0iAix.png@.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/faa35ecbedeadf3eacf78e2a06aff0a040adb192.png@484w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/4b06f9788a207e42ee0c444e39efa5c6c13b52f6.png@66w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/407c172018e3bbb6466a8427ea396fbe465390d2.jpg@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/63eb0d12867473f344186b0f7cb84a19d694d26e.jpg@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/b7c9cafdb3424cff6aea55761880d91ea5c050cf.png@484w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/b86a966fc475b9b8bfa603d397ed422521147e07.png@66w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/0ba7e22dba57320ce740c2b0a0c7f0c0446f0df8.jpg@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/c62668e300b5212fe5504f6fa9b4b5c630f8ebeb.jpg@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/ce07c53b822ccf77fd79deed00b65b8fca630352.png@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/80e9805d75ec017ab423f274de97b046ce5ab340.png@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/c5f17911203f0768c204c1dfc1bd482c23483290.png@484w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/23d30de675eed762263bc6564ab0d90a8f1f6017.png@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/3853279c3e248a67c7ccd9cb785600e0af0dfda7.png@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/25d82f724d8637156799a505fd8c8823cc88f120.png@484w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/d2c0ad3bb27c1836be860501d38d13f01528e34a.png@66w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/f4d7f0f2a3e5f82cd7af5dff5668af6b13b1fb2f.png@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/e79378436e02fd7f227b901efb9fe79c2df9499c.jpg@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/385507104ec944f636b47537282c31e766db2056.jpg@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/b196c120aca9e3f0975bbfee60a9fa55125c899a.png@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/b09936e505b992f41bc436574bc9b6ed0c94ff46.png@484w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/255d376eb17498742c3705089a65eb4b7e67bdc0.png@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/86c5eafcfabd3dd6af7f8030ee16e90c83f32100.jpg@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/e5779bbb9b2ffb9e646bb3b35254ae596f607b99.jpg@484w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/d57a4bc43398a15b6369486af4398030110ca3b8.jpg@66w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/0ba73c39d7b4829267e9e6d860d8a9ef1d6b6319.png@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/1572f58dd448a1361350eb4079472d361a292181.jpg@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/b794cacfa92bb7115f9efc8956156f56739f15fd.png@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/14dd12816850a531b3f0c756e404b825ace4fc0b.png@282w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/f5da447bc82d0d2d868713d5dae4fe84dcf2d769.png@1124w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/aa755324783e352f0a2f5dda603fc2c4e72821e4.jpg@128w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/b64e971ed903b7b4f7105c5397c2346fbb127c40.jpg@128w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/57bf8b25a06c4d1f8ad80e6e9b4af39d6c336f5d.png@128w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/4c4b0666f1d4dd762d0a5d580ba94ee92dfa805f.jpg@128w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/a89fd50845db680951846c2bcae13d6a10198fa2.jpg@128w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/2958043a10024ddebfafc4fd47d3566043689300.jpg@128w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/3276766a5af9340332c57b4272863c2da04205f4.jpg@128w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/icon-manga.Bn9LwAiF.png@.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/qrcode-weibo.RHlYur7u.png@.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/qrcode-download.CANTCxIP.png@.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/icon-kankan.B_o2wppQ.png@.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/entries/pages_index.COkx5jty.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-C77V4nOG.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-DmQ4TtoQ.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-SF9QJdQU.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-C28h_lXd.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-BQBQSf40.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-Bx4lNPgj.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-vbLG9o0F.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-ZHXkRpAj.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-VLrL2Jr-.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-Bv0gHZsT.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-CoKUdLYh.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/faa35ecbedeadf3eacf78e2a06aff0a040adb192.png@484w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/vike-react-d3f68f9e.BcWtY8Ol.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/layouts_tailwind-00e65532.DJDKRD8E.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/layouts_theme-967ab266.CGvYX6Ny.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/utils_toast-b985df37.BxrrCYZw.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/components_Toast_Toast-e69f99bb.CUMLxqVW.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/components_Navbar_UserPanel.yfn44Zvm.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/swiper-835a1c72.C100J-uT.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/layouts_style-b34a8e57.BLc-COlW.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/pages_index_Banner_Banner-73835387.B_Kzll-_.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/pages_index_Ranking_Ranking.zKFxGgfp.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/components_NewbieAwarder_NewbieAwarder.9EgPCyWj.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/components_SectionNavigator_SectionNavigator.DcV8wXxl.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/perfect-scrollbar-cb312a41.DALuiRUK.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-DmQ4TtoQ.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/4b06f9788a207e42ee0c444e39efa5c6c13b52f6.png@66w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/qrcode.-ve0iAix.png@.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/407c172018e3bbb6466a8427ea396fbe465390d2.jpg@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/b7c9cafdb3424cff6aea55761880d91ea5c050cf.png@484w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/img/manga-logo.99e0a7fae4.png@.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/qrcode-weibo.RHlYur7u.png@.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/icon-kankan.B_o2wppQ.png@.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/icon-manga.Bn9LwAiF.png@.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/qrcode-download.CANTCxIP.png@.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/b86a966fc475b9b8bfa603d397ed422521147e07.png@66w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/0ba7e22dba57320ce740c2b0a0c7f0c0446f0df8.jpg@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/c62668e300b5212fe5504f6fa9b4b5c630f8ebeb.jpg@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/ce07c53b822ccf77fd79deed00b65b8fca630352.png@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-C28h_lXd.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/80e9805d75ec017ab423f274de97b046ce5ab340.png@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/c5f17911203f0768c204c1dfc1bd482c23483290.png@484w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-BQBQSf40.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-VLrL2Jr-.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-CoKUdLYh.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-Bv0gHZsT.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-vbLG9o0F.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-C77V4nOG.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/23d30de675eed762263bc6564ab0d90a8f1f6017.png@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/entries/pages_client.Dvn9DfKu.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/entries/entry-client-routing.C6pM6-ws.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/activity-plat/static/20250317/1e16455b3e0f77ddb2522c3ae2aba5d9/WIUXTE66WX.svg",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/activity-plat/static/20250318/1e16455b3e0f77ddb2522c3ae2aba5d9/OiDbdZQ0EC.png",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/activity-plat/static/20250317/1e16455b3e0f77ddb2522c3ae2aba5d9/ZJgpA72IbJ.svg",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/activity-plat/static/20250331/1e16455b3e0f77ddb2522c3ae2aba5d9/XpEEr7Jq2O.svg",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/activity-plat/static/20250331/1e16455b3e0f77ddb2522c3ae2aba5d9/CmMHN3Loo4.svg",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/3853279c3e248a67c7ccd9cb785600e0af0dfda7.png@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/d2c0ad3bb27c1836be860501d38d13f01528e34a.png@66w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/f4d7f0f2a3e5f82cd7af5dff5668af6b13b1fb2f.png@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/e79378436e02fd7f227b901efb9fe79c2df9499c.jpg@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/385507104ec944f636b47537282c31e766db2056.jpg@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/b196c120aca9e3f0975bbfee60a9fa55125c899a.png@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/b09936e505b992f41bc436574bc9b6ed0c94ff46.png@484w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/63eb0d12867473f344186b0f7cb84a19d694d26e.jpg@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/86c5eafcfabd3dd6af7f8030ee16e90c83f32100.jpg@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/2958043a10024ddebfafc4fd47d3566043689300.jpg@128w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/25d82f724d8637156799a505fd8c8823cc88f120.png@484w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/255d376eb17498742c3705089a65eb4b7e67bdc0.png@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/e5779bbb9b2ffb9e646bb3b35254ae596f607b99.jpg@484w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/d57a4bc43398a15b6369486af4398030110ca3b8.jpg@66w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/0ba73c39d7b4829267e9e6d860d8a9ef1d6b6319.png@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/b794cacfa92bb7115f9efc8956156f56739f15fd.png@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/1572f58dd448a1361350eb4079472d361a292181.jpg@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/14dd12816850a531b3f0c756e404b825ace4fc0b.png@282w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/b64e971ed903b7b4f7105c5397c2346fbb127c40.jpg@128w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/aa755324783e352f0a2f5dda603fc2c4e72821e4.jpg@128w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/3276766a5af9340332c57b4272863c2da04205f4.jpg@128w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/a89fd50845db680951846c2bcae13d6a10198fa2.jpg@128w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/4c4b0666f1d4dd762d0a5d580ba94ee92dfa805f.jpg@128w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/57bf8b25a06c4d1f8ad80e6e9b4af39d6c336f5d.png@128w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/f5da447bc82d0d2d868713d5dae4fe84dcf2d769.png@1124w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-ZHXkRpAj.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-Bx4lNPgj.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/entries/pages_index.COkx5jty.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/entries/entry-client-routing.C6pM6-ws.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/entries/pages_client.Dvn9DfKu.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-SF9QJdQU.js",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-DtKT4STI.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-DtKT4STI.js",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-Caqd0SpT.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/chunks/chunk-Caqd0SpT.js",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetConf?nov=27&device=pc&platform=web",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetConf?nov=27&device=pc&platform=web",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/animation.B9rGvt6z.png",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/indicator.Maxjr4ap.png",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/ce4f3ff22bbf09e8f475154af9d29301e377317c.png@1124w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/indicator.Maxjr4ap.png",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc-ssr/assets/static/animation.B9rGvt6z.png",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/ce4f3ff22bbf09e8f475154af9d29301e377317c.png@1124w.avif",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/1c09d18862113a27de0858df301f6af24f754d4b.png@1124w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/1c09d18862113a27de0858df301f6af24f754d4b.png@1124w.avif",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/d46db3934dba8bd0972db71925f71342d25e0ea3.jpg@1124w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/d46db3934dba8bd0972db71925f71342d25e0ea3.jpg@1124w.avif",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/18cdc38428d1ce9fb20fa81c334155f290a03f8f.jpg@1124w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/a16640f77d7e2aafbc9c2ab3fbac29eaff506979.jpg@1124w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/18cdc38428d1ce9fb20fa81c334155f290a03f8f.jpg@1124w.avif",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/a16640f77d7e2aafbc9c2ab3fbac29eaff506979.jpg@1124w.avif",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/manga-static/5bcbf4b3f561f0b2ffc81f73a8c8d33861839346.png@1124w.avif",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://i0.hdslb.com/bfs/manga-static/5bcbf4b3f561f0b2ffc81f73a8c8d33861839346.png@1124w.avif",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/a5b84fd26eefaff32016.wasm",
+   "type": "other",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://activity.hdslb.com/blackboard/static/20250424/79521623691a9889a71defd0f4d0a43b/XdNhUHQNH1.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/protection/fingerprint.2d3e30a8516b.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/protection/client.da3b2a100b75.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/css/reader.f451e4e528.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/bili.f1909de385.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/reader.f90749a25f.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/css/reader.f451e4e528.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/a5b84fd26eefaff32016.wasm",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/protection/fingerprint.2d3e30a8516b.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/protection/client.da3b2a100b75.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/bili.f1909de385.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/reader.f90749a25f.js",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://i0.hdslb.com/bfs/polaris_web_conf/polaris/webcnf/event.cnf",
+   "type": "fetch",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/seed/jinkela/kv-sdk/index.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js",
+   "type": "fetch",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/reader.f90749a25f.js",
+   "type": "fetch",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/141.acc7a19356.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/img/manga-logo.99e0a7fae4.png",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/search.v1.Search/GetHotSearch?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/user.v1.User/GetInitInfo?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetEpisode?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/vendors.f4fc24f88d.js",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/seed/jinkela/short/reporter-pb/index.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/141.acc7a19356.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/img/manga-logo.99e0a7fae4.png",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/reader.f90749a25f.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/user.v1.User/GetInitInfo?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 401
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetEpisode?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/search.v1.Search/GetHotSearch?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/seed/jinkela/short/cols/iframe.html",
+   "type": "document",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailLite?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailPro?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailLite?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailPro?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetImageIndex?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AdInfoConfig?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetImageIndex?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "code": 0,
+   "msg": "",
+   "topKeys": [
+    "code",
+    "msg",
+    "data",
+    "bytesData"
+   ],
+   "dataType": "object",
+   "shape": null
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AdInfoConfig?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "code": 0,
+   "msg": "",
+   "topKeys": [
+    "code",
+    "msg",
+    "data",
+    "bytesData"
+   ],
+   "dataType": "array",
+   "shape": {
+    "n": 0,
+    "keys": []
+   },
+   "reqUrls": 1
+  },
+  {
+   "k": "req",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "type": "xhr",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/2776.3ab4901885.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/css/7584.9d49ae0345.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/7584.076a4e697b.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/css/1407.2103494a57.css",
+   "type": "stylesheet",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/1407.52d185e834.js",
+   "type": "script",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/AddHistory?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "failed",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "type": "xhr",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "k": "req",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "type": "xhr",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/HasFavorite?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AppInit?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/css/7584.9d49ae0345.css",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/AddHistory?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 401
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/HasFavorite?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 401
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AppInit?device=pc&platform=web&nov=27&a=%3Credacted%3E",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/7584.076a4e697b.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/1407.52d185e834.js",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/js/2776.3ab4901885.js",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/img/app-promo-vertical.fff9af950d.png",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/img/hint-img.09b2de77bc.png",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/css/1407.2103494a57.css",
+   "status": 200
+  },
+  {
+   "k": "req",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/img/keymap.d723329612.png",
+   "type": "image",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/img/app-promo-vertical.fff9af950d.png",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/img/hint-img.09b2de77bc.png",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://s1.hdslb.com/bfs/manga-static/manga-pc/static/img/keymap.d723329612.png",
+   "status": 200
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "status": 200
+  },
+  {
+   "k": "failed",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "type": "xhr",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "k": "req",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "type": "xhr",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "type": "xhr",
+   "m": "POST",
+   "worker": false
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "code": 0,
+   "msg": "",
+   "topKeys": [
+    "code",
+    "msg",
+    "data",
+    "bytesData"
+   ],
+   "dataType": "array",
+   "shape": {
+    "n": 0,
+    "keys": []
+   },
+   "reqUrls": 1
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "code": 0,
+   "msg": "",
+   "topKeys": [
+    "code",
+    "msg",
+    "data",
+    "bytesData"
+   ],
+   "dataType": "array",
+   "shape": {
+    "n": 0,
+    "keys": []
+   },
+   "reqUrls": 1
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "code": 0,
+   "msg": "",
+   "topKeys": [
+    "code",
+    "msg",
+    "data",
+    "bytesData"
+   ],
+   "dataType": "array",
+   "shape": {
+    "n": 0,
+    "keys": []
+   },
+   "reqUrls": 1
+  },
+  {
+   "k": "resp",
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=pc&platform=web&ultra_sign=%3Credacted%3E&nov=27&a=%3Credacted%3E",
+   "status": 200,
+   "code": 0,
+   "msg": "",
+   "topKeys": [
+    "code",
+    "msg",
+    "data",
+    "bytesData"
+   ],
+   "dataType": "array",
+   "shape": {
+    "n": 0,
+    "keys": []
+   },
+   "reqUrls": 1
+  },
+  {
+   "k": "req",
+   "u": "https://manga.hdslb.com/bfs/manga/18a6e2e4739e7e3eb9888e7220b398fb2d0def9d.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "type": "xhr",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "req",
+   "u": "https://manga.hdslb.com/bfs/manga/4cd38fde6581e146c249373c9ed120b75047004a.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "type": "xhr",
+   "m": "GET",
+   "worker": false
+  },
+  {
+   "k": "failed",
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "type": "xhr",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "k": "failed",
+   "u": "https://manga.hdslb.com/bfs/manga/18a6e2e4739e7e3eb9888e7220b398fb2d0def9d.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "type": "xhr",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "k": "failed",
+   "u": "https://manga.hdslb.com/bfs/manga/4cd38fde6581e146c249373c9ed120b75047004a.jpg@1100w.avif?token=%3Credacted%3E&ts=%3Credacted%3E&code=%3Credacted%3E",
+   "type": "xhr",
+   "err": "net::ERR_ABORTED"
+  }
+ ]
+}
