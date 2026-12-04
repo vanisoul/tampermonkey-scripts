@@ -1,0 +1,74 @@
+[
+  {
+    "mode": "control",
+    "react418": 1,
+    "errs": [
+      "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text"
+    ],
+    "entries": 0,
+    "asides": [
+      "NEW",
+      "NEW"
+    ]
+  },
+  {
+    "mode": "script-dcl",
+    "react418": 1,
+    "errs": [
+      "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML"
+    ],
+    "entries": 2,
+    "asides": [
+      "NEW",
+      "NEW"
+    ]
+  },
+  {
+    "mode": "script-load",
+    "react418": 1,
+    "errs": [
+      "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text"
+    ],
+    "entries": 2,
+    "asides": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "mode": "control",
+    "react418": 1,
+    "errs": [
+      "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text"
+    ],
+    "entries": 0,
+    "asides": [
+      "NEW",
+      "NEW"
+    ]
+  },
+  {
+    "mode": "script-dcl",
+    "react418": 1,
+    "errs": [
+      "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML"
+    ],
+    "entries": 2,
+    "asides": [
+      "NEW",
+      "NEW"
+    ]
+  },
+  {
+    "mode": "script-load",
+    "react418": 1,
+    "errs": [
+      "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text"
+    ],
+    "entries": 2,
+    "asides": [
+      "0",
+      "1"
+    ]
+  }
+]

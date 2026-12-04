@@ -25,7 +25,10 @@
 
 | T# | 工作 | Pane / agent | 寫入範圍 | 狀態 |
 | --- | --- | --- | --- | --- |
-| T262 | 主任務 | w3H:p1 / orch-gamer-question | gamer-question/ | blocked：等使用者確認 SPEC Q1–Q15 |
+| T262 | 主任務 | w3H:p1 / orch-gamer-question | gamer-question/ | started：SPEC r3 已確認；等使用者登入實測（Q10） |
+| T280 | 實作原生 JS 單檔 | w3H:p7 / gq-impl（tab w3H:t3） | gamer-question.user.js、README.md、research/verification/impl-* | review：修正 3 回合 |
+| T281 | 審查與獨立實測 | w3H:p8 / gq-verify（tab w3H:t3） | research/verification/review-* | review：3 輪通過，157/157（含未登入實站） |
+| T282 | 移除舊 TS 專用檔（Q9） | 調度者 | 舊 src/dist/docs 專用檔 | 待執行 |
 | T267 | 舊碼行為與依賴分析 | w3H:p3 / gq-legacy（tab w3H:t2） | research/2026-12-04-legacy-behavior-analysis.md | review：已核對，commit 5b5720c |
 | T268 | 主站／論壇唯讀探查 | w3H:p4 / gq-probe（tab w3H:t2） | research/2026-12-04-live-site-probe.md、research/evidence/2026-12-04-probe/ | review：已核對，commit 5b5720c |
 | T269 | SPEC 草稿獨立審查 | w3H:p5 / gq-review（tab w3H:t2） | 只讀 | review：3 輪審查，意見已併入 SPEC r2 |
@@ -34,7 +37,8 @@
 
 ## 待決事項
 
-- 規格待使用者確認：`SPEC.md` §5 的 Q1–Q15。確認前不寫 `gamer-question.user.js`。
+- 使用者決議（2026-12-04）：除 Q5（答題後倒數 5 秒自動關閉）、Q9（移除舊檔）、Q12（以吐司訊息顯示）、Q15（不處理更新來源）外，其餘照建議。
+- 待使用者在登入的瀏覽器實測（Q10）：成功／已答過／答錯格式、B/C 頁 `.TOP-btn` 外觀。
 - 一旦有實測需要登入或送出答案，須先請使用者授權。
 
 ## Lessons
@@ -42,3 +46,4 @@
 - 新 Pi Worker 的第一則 prompt 可能停在佇列（畫面顯示 `↳`，狀態為 done）卻沒有開始執行；派工後要讀畫面確認已進入 Working，必要時補送一則簡短訊息推動。
 - 驗收用的 GM stub 不經過頁面網路，`page.route` 攔不到；要斷言「不送答」，必須以 stub 的呼叫紀錄判斷。
 - 有副作用的 POST（例如送答）不可因 timeout 或關閉 UI 而 abort 後當作失敗；應呈現「結果不明」並禁止重試。
+- 不要在原地用不同參數重跑別人的驗收腳本：它會覆寫結果檔。需要重跑時，先複製到 /tmp，或改用相同的完整參數。
