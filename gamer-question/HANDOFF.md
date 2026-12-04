@@ -28,7 +28,7 @@
 | T262 | 主任務 | w3H:p1 / orch-gamer-question | gamer-question/ | started：SPEC r3 已確認；等使用者登入實測（Q10） |
 | T280 | 實作原生 JS 單檔 | w3H:p7 / gq-impl（tab w3H:t3） | gamer-question.user.js、README.md、research/verification/impl-* | review：修正 3 回合 |
 | T281 | 審查與獨立實測 | w3H:p8 / gq-verify（tab w3H:t3） | research/verification/review-* | review：3 輪通過，157/157（含未登入實站） |
-| T282 | 移除舊 TS 專用檔（Q9） | 調度者 | 舊 src/dist/docs 專用檔 | 待執行 |
+| T282 | 移除舊 TS 專用檔（Q9） | 調度者 | 舊 src/dist/docs 專用檔 | review：已刪除 7 檔（0508cb6） |
 | T267 | 舊碼行為與依賴分析 | w3H:p3 / gq-legacy（tab w3H:t2） | research/2026-12-04-legacy-behavior-analysis.md | review：已核對，commit 5b5720c |
 | T268 | 主站／論壇唯讀探查 | w3H:p4 / gq-probe（tab w3H:t2） | research/2026-12-04-live-site-probe.md、research/evidence/2026-12-04-probe/ | review：已核對，commit 5b5720c |
 | T269 | SPEC 草稿獨立審查 | w3H:p5 / gq-review（tab w3H:t2） | 只讀 | review：3 輪審查，意見已併入 SPEC r2 |
