@@ -1,0 +1,5364 @@
+{
+  "startedAt": "2026-12-04T14:29:01.370Z",
+  "epPath": "/drama/23569/eps/1",
+  "events": [
+    {
+      "at": "2026-12-04T14:29:07.940Z",
+      "name": "initial",
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content vjs-paused player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-user-active vjs-hls-quality-selector",
+      "main": {
+        "paused": true,
+        "t": 0,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": false
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": true,
+      "snack": "",
+      "toast": ""
+    },
+    {
+      "at": "2026-12-04T14:29:09.552Z",
+      "name": "after-direct-watch",
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content vjs-paused player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-user-active vjs-hls-quality-selector vjs-ad-loading vjs-ad-playing vjs-has-started",
+      "main": {
+        "paused": true,
+        "t": 0,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "block",
+        "visibility": "visible",
+        "w": 764,
+        "h": 430,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": false
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "",
+      "toast": ""
+    },
+    {
+      "at": "2026-12-04T14:29:55.430Z",
+      "name": "after-75s",
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 40.5,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": ""
+    },
+    {
+      "at": "2026-12-04T14:29:56.938Z",
+      "name": "paused+500",
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-active vjs-paused",
+      "main": {
+        "paused": true,
+        "t": 41.5,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "block",
+          "visibility": "visible",
+          "w": 336,
+          "h": 280,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "block",
+          "visibility": "visible",
+          "w": 336,
+          "h": 280,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": ""
+    },
+    {
+      "at": "2026-12-04T14:29:58.943Z",
+      "name": "paused+2000",
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-active vjs-paused",
+      "main": {
+        "paused": true,
+        "t": 41.5,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "block",
+          "visibility": "visible",
+          "w": 336,
+          "h": 280,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "block",
+          "visibility": "visible",
+          "w": 336,
+          "h": 280,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": ""
+    },
+    {
+      "at": "2026-12-04T14:30:02.949Z",
+      "name": "paused+4000",
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-active vjs-paused",
+      "main": {
+        "paused": true,
+        "t": 41.5,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "block",
+          "visibility": "visible",
+          "w": 336,
+          "h": 280,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "block",
+          "visibility": "visible",
+          "w": 336,
+          "h": 280,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": ""
+    },
+    {
+      "at": "2026-12-04T14:30:15.574Z",
+      "name": "keys",
+      "keyResults": [
+        {
+          "key": "ArrowRight",
+          "focusTarget": "video-js",
+          "before": {
+            "t": 43.515517,
+            "paused": false
+          },
+          "after": {
+            "t": 54.661937,
+            "paused": false
+          },
+          "deltaT": 11.1
+        },
+        {
+          "key": "ArrowLeft",
+          "focusTarget": "video-js",
+          "before": {
+            "t": 54.663365,
+            "paused": false
+          },
+          "after": {
+            "t": 45.806971,
+            "paused": false
+          },
+          "deltaT": -8.9
+        },
+        {
+          "key": "j",
+          "focusTarget": "video-js",
+          "before": {
+            "t": 45.810075,
+            "paused": false
+          },
+          "after": {
+            "t": 47.015723,
+            "paused": false
+          },
+          "deltaT": 1.2
+        },
+        {
+          "key": "l",
+          "focusTarget": "video-js",
+          "before": {
+            "t": 47.01747,
+            "paused": false
+          },
+          "after": {
+            "t": 48.225408,
+            "paused": false
+          },
+          "deltaT": 1.2
+        },
+        {
+          "key": "k",
+          "focusTarget": "video-js",
+          "before": {
+            "t": 48.228476,
+            "paused": false
+          },
+          "after": {
+            "t": 49.433611,
+            "paused": false
+          },
+          "deltaT": 1.2
+        },
+        {
+          "key": " ",
+          "focusTarget": "video-js",
+          "before": {
+            "t": 49.435202,
+            "paused": false
+          },
+          "after": {
+            "t": 49.438197,
+            "paused": true
+          },
+          "deltaT": 0
+        },
+        {
+          "key": "ArrowRight",
+          "focusTarget": "body",
+          "before": {
+            "t": 50.261626,
+            "paused": false
+          },
+          "after": {
+            "t": 51.468186,
+            "paused": false
+          },
+          "deltaT": 1.2
+        },
+        {
+          "key": " ",
+          "focusTarget": "body",
+          "before": {
+            "t": 51.469928,
+            "paused": false
+          },
+          "after": {
+            "t": 52.675548,
+            "paused": false
+          },
+          "deltaT": 1.2
+        }
+      ]
+    },
+    {
+      "at": "2026-12-04T14:30:15.584Z",
+      "name": "key-listeners",
+      "window": [],
+      "document": [
+        {
+          "type": "keydown",
+          "capture": true,
+          "script": "https://scripts.clarity.ms/0.8.79-beta/clarity.js",
+          "line": 1
+        },
+        {
+          "type": "keydown",
+          "capture": false,
+          "script": "https://imasdk.googleapis.com/js/sdkloader/ima3.js",
+          "line": 246
+        },
+        {
+          "type": "keyup",
+          "capture": false,
+          "script": "https://www.googletagmanager.com/gtag/js",
+          "line": 604
+        }
+      ],
+      "document.querySelector('.video-js')": [
+        {
+          "type": "keydown",
+          "capture": true,
+          "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+          "line": 1
+        },
+        {
+          "type": "keyup",
+          "capture": true,
+          "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+          "line": 1
+        },
+        {
+          "type": "keypress",
+          "capture": true,
+          "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+          "line": 1
+        },
+        {
+          "type": "keydown",
+          "capture": false,
+          "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+          "line": 1
+        },
+        {
+          "type": "keydown",
+          "capture": false,
+          "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+          "line": 1
+        },
+        {
+          "type": "keyup",
+          "capture": false,
+          "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+          "line": 1
+        },
+        {
+          "type": "keyup",
+          "capture": false,
+          "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+          "line": 1
+        },
+        {
+          "type": "keypress",
+          "capture": false,
+          "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+          "line": 1
+        }
+      ]
+    }
+  ],
+  "videoEvents": [
+    {
+      "type": "play",
+      "t": 0,
+      "at": 1796394554914
+    },
+    {
+      "type": "playing",
+      "t": 0,
+      "at": 1796394554964
+    }
+  ],
+  "timeline": [
+    {
+      "i": 0,
+      "ms": 2,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content vjs-paused player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-user-active vjs-hls-quality-selector vjs-ad-loading vjs-ad-playing vjs-has-started",
+      "main": {
+        "paused": true,
+        "t": 0,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "block",
+        "visibility": "visible",
+        "w": 764,
+        "h": 430,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": false
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 0
+    },
+    {
+      "i": 1,
+      "ms": 510,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content vjs-paused player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-user-active vjs-hls-quality-selector vjs-ad-loading vjs-ad-playing vjs-has-started",
+      "main": {
+        "paused": true,
+        "t": 0,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "block",
+        "visibility": "visible",
+        "w": 764,
+        "h": 430,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": false
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 0
+    },
+    {
+      "i": 2,
+      "ms": 1014,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content vjs-paused player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-ad-loading vjs-ad-playing vjs-has-started vjs-user-inactive",
+      "main": {
+        "paused": true,
+        "t": 0,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "block",
+        "visibility": "visible",
+        "w": 764,
+        "h": 430,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": false
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 0
+    },
+    {
+      "i": 3,
+      "ms": 1571,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content vjs-paused player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-ad-playing vjs-has-started vjs-user-inactive",
+      "main": {
+        "paused": true,
+        "t": 0,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "block",
+        "visibility": "visible",
+        "w": 764,
+        "h": 430,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": false,
+        "t": 0.3,
+        "dur": 4.017052,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 0
+    },
+    {
+      "i": 4,
+      "ms": 2078,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content vjs-paused player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-ad-playing vjs-has-started vjs-user-inactive",
+      "main": {
+        "paused": true,
+        "t": 0,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "block",
+        "visibility": "visible",
+        "w": 764,
+        "h": 430,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": false,
+        "t": 0.8,
+        "dur": 4.017052,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 0
+    },
+    {
+      "i": 5,
+      "ms": 2583,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content vjs-paused player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-ad-playing vjs-has-started vjs-user-inactive",
+      "main": {
+        "paused": true,
+        "t": 0,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "block",
+        "visibility": "visible",
+        "w": 764,
+        "h": 430,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": false,
+        "t": 1.3,
+        "dur": 4.017052,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 0
+    },
+    {
+      "i": 6,
+      "ms": 3093,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content vjs-paused player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-ad-playing vjs-has-started vjs-user-inactive",
+      "main": {
+        "paused": true,
+        "t": 0,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "block",
+        "visibility": "visible",
+        "w": 764,
+        "h": 430,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": false,
+        "t": 1.8,
+        "dur": 4.017052,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 0
+    },
+    {
+      "i": 7,
+      "ms": 3599,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content vjs-paused player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-ad-playing vjs-has-started vjs-user-inactive",
+      "main": {
+        "paused": true,
+        "t": 0,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "block",
+        "visibility": "visible",
+        "w": 764,
+        "h": 430,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": false,
+        "t": 2.3,
+        "dur": 4.017052,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 0
+    },
+    {
+      "i": 8,
+      "ms": 4106,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content vjs-paused player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-ad-playing vjs-has-started vjs-user-inactive",
+      "main": {
+        "paused": true,
+        "t": 0,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "block",
+        "visibility": "visible",
+        "w": 764,
+        "h": 430,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": false,
+        "t": 2.9,
+        "dur": 4.017052,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 0
+    },
+    {
+      "i": 9,
+      "ms": 4611,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content vjs-paused player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-ad-playing vjs-has-started vjs-user-inactive",
+      "main": {
+        "paused": true,
+        "t": 0,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "block",
+        "visibility": "visible",
+        "w": 764,
+        "h": 430,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": false,
+        "t": 3.4,
+        "dur": 4.017052,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 0
+    },
+    {
+      "i": 10,
+      "ms": 5116,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content vjs-paused player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-ad-playing vjs-has-started vjs-user-inactive",
+      "main": {
+        "paused": true,
+        "t": 0,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "block",
+        "visibility": "visible",
+        "w": 764,
+        "h": 430,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": false,
+        "t": 3.9,
+        "dur": 4.017052,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 0
+    },
+    {
+      "i": 11,
+      "ms": 5674,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 0.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 12,
+      "ms": 6179,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 0.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 13,
+      "ms": 6684,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 1.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 14,
+      "ms": 7191,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 1.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 15,
+      "ms": 7697,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 2.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 16,
+      "ms": 8205,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 2.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 17,
+      "ms": 8709,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 3.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 18,
+      "ms": 9215,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 3.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 19,
+      "ms": 9723,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 4.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 20,
+      "ms": 10229,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 4.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 21,
+      "ms": 10733,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 5.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 22,
+      "ms": 11238,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 5.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 23,
+      "ms": 11747,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 6.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 24,
+      "ms": 12253,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 6.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 25,
+      "ms": 12759,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 7.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 26,
+      "ms": 13264,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 7.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 27,
+      "ms": 13769,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 8.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 28,
+      "ms": 14276,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 29,
+      "ms": 14781,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 9.5,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 30,
+      "ms": 15289,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 10,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 31,
+      "ms": 15853,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 10.5,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 32,
+      "ms": 16359,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 11,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 33,
+      "ms": 16868,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 11.5,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 34,
+      "ms": 17375,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 12.1,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 35,
+      "ms": 17881,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 12.6,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 36,
+      "ms": 18386,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 13.1,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 37,
+      "ms": 18890,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 13.6,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 38,
+      "ms": 19395,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 14.1,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 39,
+      "ms": 19900,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 14.6,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 40,
+      "ms": 20406,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 15.1,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 41,
+      "ms": 20916,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 15.6,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 42,
+      "ms": 21421,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 16.1,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 43,
+      "ms": 21927,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 16.6,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 44,
+      "ms": 22434,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 17.1,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 45,
+      "ms": 22938,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 17.6,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 46,
+      "ms": 23447,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 18.1,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 47,
+      "ms": 23954,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 18.6,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 48,
+      "ms": 24465,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 19.1,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 49,
+      "ms": 24974,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 19.7,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 50,
+      "ms": 25481,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 20.2,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 51,
+      "ms": 25988,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 20.7,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 52,
+      "ms": 26494,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 21.2,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 53,
+      "ms": 26999,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 21.7,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 54,
+      "ms": 27504,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 22.2,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 55,
+      "ms": 28012,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 22.7,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 56,
+      "ms": 28517,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 23.2,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 57,
+      "ms": 29025,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 23.7,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 58,
+      "ms": 29535,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 24.2,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 59,
+      "ms": 30040,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 24.7,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 60,
+      "ms": 30545,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 25.2,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 61,
+      "ms": 31111,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 25.8,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 62,
+      "ms": 31617,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 26.3,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 63,
+      "ms": 32123,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 26.8,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 64,
+      "ms": 32632,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 27.3,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 65,
+      "ms": 33140,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 27.8,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 66,
+      "ms": 33646,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 28.3,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 67,
+      "ms": 34154,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 28.8,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 68,
+      "ms": 34659,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 29.3,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 69,
+      "ms": 35165,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 29.8,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 70,
+      "ms": 35670,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 30.3,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 71,
+      "ms": 36179,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 30.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 72,
+      "ms": 36683,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 31.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 73,
+      "ms": 37188,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 31.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 74,
+      "ms": 37697,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 32.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 75,
+      "ms": 38205,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 32.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 76,
+      "ms": 38714,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 33.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 77,
+      "ms": 39222,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 33.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 78,
+      "ms": 39730,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 34.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 79,
+      "ms": 40236,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 34.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 80,
+      "ms": 40741,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 35.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 81,
+      "ms": 41246,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 35.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 82,
+      "ms": 41754,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 36.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 83,
+      "ms": 42259,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 36.9,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 84,
+      "ms": 42767,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 37.4,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 85,
+      "ms": 43272,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 38,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 86,
+      "ms": 43777,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 38.5,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 87,
+      "ms": 44283,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 39,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 88,
+      "ms": 44789,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 39.5,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    },
+    {
+      "i": 89,
+      "ms": 45295,
+      "url": "/drama/23569/eps/1",
+      "vjsClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimensions vjs-controls-enabled vjs-workinghover vjs-v7 vjs-hls-quality-selector vjs-has-started vjs-user-inactive vjs-playing",
+      "main": {
+        "paused": false,
+        "t": 40,
+        "dur": 2567,
+        "muted": true
+      },
+      "imaContainer": {
+        "display": "none",
+        "visibility": "visible",
+        "w": 0,
+        "h": 0,
+        "cls": "player_ima-ad-container ima-ad-container"
+      },
+      "imaVideo": {
+        "paused": true,
+        "t": 0,
+        "dur": null,
+        "src": true
+      },
+      "pauseAdPc": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "pauseAd": [
+        {
+          "display": "none",
+          "visibility": "visible",
+          "w": 0,
+          "h": 0,
+          "cls": "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+        }
+      ],
+      "qualityCover": [],
+      "overlays": [
+        "vjs-overlay vjs-overlay-center vjs-overlay-pause-ad vjs-overlay-pause-ad-pc vjs-overlay-no-background vjs-hidden"
+      ],
+      "modalOpen": false,
+      "snack": "您可以免費觀看 1 集，完整觀看請升級 VIP 會員",
+      "toast": "",
+      "errorDisplay": "This is a modal window.",
+      "videoEvents": 2
+    }
+  ],
+  "keyResults": [
+    {
+      "key": "ArrowRight",
+      "focusTarget": "video-js",
+      "before": {
+        "t": 43.515517,
+        "paused": false
+      },
+      "after": {
+        "t": 54.661937,
+        "paused": false
+      },
+      "deltaT": 11.1
+    },
+    {
+      "key": "ArrowLeft",
+      "focusTarget": "video-js",
+      "before": {
+        "t": 54.663365,
+        "paused": false
+      },
+      "after": {
+        "t": 45.806971,
+        "paused": false
+      },
+      "deltaT": -8.9
+    },
+    {
+      "key": "j",
+      "focusTarget": "video-js",
+      "before": {
+        "t": 45.810075,
+        "paused": false
+      },
+      "after": {
+        "t": 47.015723,
+        "paused": false
+      },
+      "deltaT": 1.2
+    },
+    {
+      "key": "l",
+      "focusTarget": "video-js",
+      "before": {
+        "t": 47.01747,
+        "paused": false
+      },
+      "after": {
+        "t": 48.225408,
+        "paused": false
+      },
+      "deltaT": 1.2
+    },
+    {
+      "key": "k",
+      "focusTarget": "video-js",
+      "before": {
+        "t": 48.228476,
+        "paused": false
+      },
+      "after": {
+        "t": 49.433611,
+        "paused": false
+      },
+      "deltaT": 1.2
+    },
+    {
+      "key": " ",
+      "focusTarget": "video-js",
+      "before": {
+        "t": 49.435202,
+        "paused": false
+      },
+      "after": {
+        "t": 49.438197,
+        "paused": true
+      },
+      "deltaT": 0
+    },
+    {
+      "key": "ArrowRight",
+      "focusTarget": "body",
+      "before": {
+        "t": 50.261626,
+        "paused": false
+      },
+      "after": {
+        "t": 51.468186,
+        "paused": false
+      },
+      "deltaT": 1.2
+    },
+    {
+      "key": " ",
+      "focusTarget": "body",
+      "before": {
+        "t": 51.469928,
+        "paused": false
+      },
+      "after": {
+        "t": 52.675548,
+        "paused": false
+      },
+      "deltaT": 1.2
+    }
+  ],
+  "keyListeners": {
+    "window": [],
+    "document": [
+      {
+        "type": "keydown",
+        "capture": true,
+        "script": "https://scripts.clarity.ms/0.8.79-beta/clarity.js",
+        "line": 1
+      },
+      {
+        "type": "keydown",
+        "capture": false,
+        "script": "https://imasdk.googleapis.com/js/sdkloader/ima3.js",
+        "line": 246
+      },
+      {
+        "type": "keyup",
+        "capture": false,
+        "script": "https://www.googletagmanager.com/gtag/js",
+        "line": 604
+      }
+    ],
+    "document.querySelector('.video-js')": [
+      {
+        "type": "keydown",
+        "capture": true,
+        "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+        "line": 1
+      },
+      {
+        "type": "keyup",
+        "capture": true,
+        "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+        "line": 1
+      },
+      {
+        "type": "keypress",
+        "capture": true,
+        "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+        "line": 1
+      },
+      {
+        "type": "keydown",
+        "capture": false,
+        "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+        "line": 1
+      },
+      {
+        "type": "keydown",
+        "capture": false,
+        "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+        "line": 1
+      },
+      {
+        "type": "keyup",
+        "capture": false,
+        "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+        "line": 1
+      },
+      {
+        "type": "keyup",
+        "capture": false,
+        "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+        "line": 1
+      },
+      {
+        "type": "keypress",
+        "capture": false,
+        "script": "https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js",
+        "line": 1
+      }
+    ]
+  }
+}
