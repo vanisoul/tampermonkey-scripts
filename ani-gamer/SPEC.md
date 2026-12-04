@@ -72,6 +72,7 @@
   - 以下兩種情況記下調速意圖的時間：
     - `window` capture 階段收到 `isTrusted` 的 keydown，且 `shiftKey` 為 true、`code` 為 `Comma` 或 `Period`
     - `document` capture 階段收到 `isTrusted` 的 click，且 `composedPath()` 含有 `.vjs-playback-rate`（播放器速度選單）
+    - `window` capture 階段收到 `isTrusted` 的 Enter 或 Space keydown，且 `composedPath()` 含有 `.vjs-playback-rate`（用鍵盤操作速度選單）
   - 只有 `ratechange` 發生在意圖之後約 1 秒內、不在播廣告，而且新速度不等於腳本剛套用的值時，才視為手動調速。
   - 換 src（`emptied`／`loadstart`）時，同時清除調速意圖，避免換集前 1 秒內的調速，讓站方換集時的速度還原被誤判。
   - 站方載入正片時的 `playbackRate(Al)` 還原、Space 長按時暫時的 2 倍速及放開後的還原，都不算手動調速。
