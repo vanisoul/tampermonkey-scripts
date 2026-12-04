@@ -20,6 +20,9 @@
 | T272 | 公開頁唯讀觀察與原生快捷鍵研究 | w3J:p4 / yt-probe | youtube/research/2026-12-04-site-probe.md、youtube/research/site-probe/** | review（調度者已驗證並提交） |
 | T273 | 評估報告與 SPEC 草案（after T271、T272；上游 review 中，以 --force 開始） | w3J:p5 / yt-spec | youtube/2026-12-04-youtube-native-assessment.md、youtube/SPEC.md、youtube/README.md | review（經 T274 三輪審查後提交） |
 | T274 | 獨立審查評估與 SPEC 草案（after T273；以 --force 開始） | w3J:p6 / yt-review | 只讀；報告由調度者存為 youtube/research/2026-12-04-spec-review-round{1,2,3}.md | review（3 輪：P1×1、P2×8、P3×16 全數處理，無剩餘 P1/P2） |
+| T299 | 實作單檔 youtube-enhancer.user.js 與 youtube/tests | w3J:p8 / yt-impl | youtube/youtube-enhancer.user.js、youtube/tests/**、README 安裝/測試段 | review（83/83，調度者驗證後提交） |
+| T300 | 實站驗收（Playwright 注入，after T299） | 未建立 | youtube/research/live-test/**、youtube/research/2026-12-04-live-test.md | open |
+| T301 | 獨立程式審查（after T299） | 未建立 | 只讀 | open |
 
 本檔（youtube/HANDOFF.md）只由調度者維護。
 
@@ -30,11 +33,14 @@
 - 「可以」只代表同意開始 YouTube 評估，不代表所有優化行為都已核准。
 - T272 第 1 輪探查時，曾在未登入狀態下意外改動前置廣告 video 的時間（研究 §1 已記錄）；之後各輪遇到 `.ad-showing` 都不操作。
 
-## 待決事項
+## 使用者決定（2026-12-05 台灣時間）
 
-- 等使用者回答評估檔 §0「快速確認」：(A) 8 項關鍵題（Q9/Q9a、Q10、Q11/Q11a、Q12、Q5+Q6、Q8、Q16、Q1+Q19），(B) 其餘 12 題可整批「其餘照建議」。
-- 回答後：更新 SPEC.md（移除 DRAFT 與所有 ⟨待決⟩），再另開實作任務（單檔 youtube/youtube-enhancer.user.js）、測試與審查。
-- 限制：研究使用 headless Chromium，沒有實際以 Tampermonkey 安裝驗證，也沒有在 Firefox 驗收；未登入，所以未觀察留言 contenteditable；跨緩衝 seek 與 Ctrl+H 是否送達網頁都未驗證。
+- Q16 改 B（每次快轉顯示吐司「+N 秒」）；其餘全照建議。SPEC 已定案 c505c8d，授權實作。
+- T273 自訂的吐司文案、選單名稱與 GM key（youtubeEnhancer.triggerKey／skipSeconds）屬細節，交付時向使用者列出供調整。
+
+## 限制
+
+- 研究使用 headless Chromium，沒有實際以 Tampermonkey 安裝驗證，也沒有在 Firefox 驗收；未登入，所以未觀察留言 contenteditable。
 
 ## Lessons
 
