@@ -1,0 +1,130 @@
+{
+  "cat874.html": {
+    "title": "86－不存在的戰區－ – Anime1.me 動畫線上看",
+    "videoCount": 14,
+    "articleCount": 14,
+    "iframeCount": 0,
+    "videoAttrs": {
+      "id": "vjs-G_M0P",
+      "cls": "video-js vjs-big-play-centered",
+      "preload": "none",
+      "controls": true,
+      "hasApireq": true,
+      "dataTserver": "pt2",
+      "parentCls": "vjscontainer"
+    },
+    "legacyGetVideo": {
+      "id": "vjs-G_M0P",
+      "articleTitle": "86－不存在的戰區－ [23]"
+    },
+    "legacyFindNext": {
+      "href": "/?p=17173",
+      "articleTitle": "86－不存在的戰區－ [22]",
+      "parentTag": "P",
+      "sameArticleAsFirstVideo": false
+    },
+    "perArticle": [
+      {
+        "id": "post-17173",
+        "title": "86－不存在的戰區－ [23]",
+        "video": "vjs-G_M0P",
+        "links": [
+          "全集連結 -> /?cat=874"
+        ]
+      },
+      {
+        "id": "post-17126",
+        "title": "86－不存在的戰區－ [22]",
+        "video": "vjs-LCjgC",
+        "links": [
+          "全集連結 -> /?cat=874",
+          "下一集 -> /?p=17173"
+        ]
+      },
+      {
+        "id": "post-17086",
+        "title": "86－不存在的戰區－ [21.5]",
+        "video": "vjs-QzdKU",
+        "links": [
+          "全集連結 -> /?cat=874",
+          "下一集 -> /?p=17126"
+        ]
+      },
+      {
+        "id": "post-16679",
+        "title": "86－不存在的戰區－ [21]",
+        "video": "vjs-vx-0g",
+        "links": [
+          "全集連結 -> /?cat=874",
+          "下一集 -> /?p=17086"
+        ]
+      }
+    ],
+    "prevEpisodeTextCount": 0,
+    "pagination": [
+      "上一頁 -> https://anime1.me/category/2021%e5%b9%b4%e6%98%a5%e5%ad%a3/86-%e4%b8%8d%e5%ad%98%e5%9c%a8%e7%9a%84%e6%88%b0%e5%8d%80/page/2",
+      "上一頁 -> https://anime1.me/category/2021%e5%b9%b4%e6%98%a5%e5%ad%a3/86-%e4%b8%8d%e5%ad%98%e5%9c%a8%e7%9a%84%e6%88%b0%e5%8d%80/page/2"
+    ],
+    "externalScripts": [
+      "https://www.googletagmanager.com/gtm.js?id=GTM-K9RXXFK",
+      "https://sta.anicdn.com/jquery/3.6.1/jquery.min.js",
+      "https://comments.anime1.me/web/counter.mjs",
+      "https://anime1.me/wp-content/themes/basic-shop/js/navigation.js?ver=20151215",
+      "https://anime1.me/wp-content/themes/basic-shop/js/skip-link-focus-fix.js?ver=20151215",
+      "https://anime1.me/wp-content/themes/basic-shop/js/theme.js?ver=1.0",
+      "//www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1",
+      "//sta.anicdn.com/videojs.bundle.js?ver=8",
+      "//anime1.me/assets/1dacbdebee16d9e839589e0f2091c81a.js"
+    ]
+  },
+  "post28052.html": {
+    "title": "葬送的芙莉蓮 第二季 [33] – Anime1.me 動畫線上看",
+    "videoCount": 1,
+    "articleCount": 1,
+    "iframeCount": 0,
+    "videoAttrs": {
+      "id": "vjs-JwLEu",
+      "cls": "video-js vjs-big-play-centered",
+      "preload": "none",
+      "controls": true,
+      "hasApireq": true,
+      "dataTserver": "pt2",
+      "parentCls": "vjscontainer"
+    },
+    "legacyGetVideo": {
+      "id": "vjs-JwLEu",
+      "articleTitle": "葬送的芙莉蓮 第二季 [33]"
+    },
+    "legacyFindNext": {
+      "href": "/?p=28170",
+      "articleTitle": "葬送的芙莉蓮 第二季 [33]",
+      "parentTag": "P",
+      "sameArticleAsFirstVideo": true
+    },
+    "perArticle": [
+      {
+        "id": "post-28052",
+        "title": "葬送的芙莉蓮 第二季 [33]",
+        "video": "vjs-JwLEu",
+        "links": [
+          "全集連結 -> /?cat=1833",
+          "下一集 -> /?p=28170"
+        ]
+      }
+    ],
+    "prevEpisodeTextCount": 0,
+    "pagination": [],
+    "externalScripts": [
+      "https://www.googletagmanager.com/gtm.js?id=GTM-K9RXXFK",
+      "https://sta.anicdn.com/jquery/3.6.1/jquery.min.js",
+      "https://comments.anime1.me/web/embed.mjs",
+      "https://anime1.me/wp-content/themes/basic-shop/js/navigation.js?ver=20151215",
+      "https://anime1.me/wp-content/themes/basic-shop/js/skip-link-focus-fix.js?ver=20151215",
+      "https://anime1.me/wp-includes/js/comment-reply.min.js?ver=7.0.7",
+      "https://anime1.me/wp-content/themes/basic-shop/js/theme.js?ver=1.0",
+      "//www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1",
+      "//sta.anicdn.com/videojs.bundle.js?ver=8",
+      "//anime1.me/assets/1dacbdebee16d9e839589e0f2091c81a.js"
+    ]
+  }
+}
