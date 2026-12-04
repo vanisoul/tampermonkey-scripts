@@ -1,0 +1,147 @@
+{
+  "at": "2026-12-04T17:31:58.529Z",
+  "egress": {
+    "ip": "118.165.196.79",
+    "hostname": "118-165-196-79.dynamic-ip.hinet.net",
+    "city": "Taoyuan",
+    "region": "Taiwan",
+    "country": "TW",
+    "loc": "24.9937,121.2970",
+    "org": "AS3462 Data Communication Business Group",
+    "timezone": "Asia/Taipei"
+  },
+  "playPages": [
+    {
+      "url": "https://www.iqiyi.com/v_158oj8dlyzk.html",
+      "status": 302,
+      "location": "https://tw.iqiyi.com/v_158oj8dlyzk.html",
+      "server": "AkamaiGHost"
+    },
+    {
+      "url": "https://www.iqiyi.com/v_1dhuy1x2w78.html",
+      "status": 302,
+      "location": "https://tw.iqiyi.com/v_1dhuy1x2w78.html",
+      "server": "AkamaiGHost"
+    },
+    {
+      "url": "https://www.iqiyi.com/v_xk2c3uibdc.html",
+      "status": 302,
+      "location": "https://tw.iqiyi.com/v_xk2c3uibdc.html",
+      "server": "AkamaiGHost"
+    },
+    {
+      "url": "https://www.iqiyi.com/v_1wvr4zp2n3s.html",
+      "status": 302,
+      "location": "https://tw.iqiyi.com/v_1wvr4zp2n3s.html",
+      "server": "AkamaiGHost"
+    }
+  ],
+  "twHost": {
+    "cname": [
+      "scache.dns.iqiyi.com"
+    ],
+    "a": [
+      "124.237.225.4",
+      "110.242.72.90",
+      "111.63.147.5",
+      "116.211.202.163"
+    ],
+    "aaaa": [
+      "2409:8c4c:e01:312::d",
+      "240e:e1:a400:1c::4",
+      "240e:e1:a400:1c::2",
+      "2409:8c4c:e01:312::e"
+    ],
+    "tcp443": {
+      "124.237.225.4": {
+        "ok": false,
+        "error": "timeout 10s"
+      },
+      "110.242.72.90": {
+        "ok": false,
+        "error": "timeout 10s"
+      },
+      "111.63.147.5": {
+        "ok": false,
+        "error": "timeout 10s"
+      },
+      "116.211.202.163": {
+        "ok": false,
+        "error": "timeout 10s"
+      },
+      "control:www.iqiyi.com": {
+        "ok": true,
+        "ms": 46
+      },
+      "control:static.iqiyi.com": {
+        "ok": true,
+        "ms": 87
+      },
+      "control:pcw-api.iqiyi.com": {
+        "ok": true,
+        "ms": 92
+      }
+    }
+  },
+  "home": {
+    "status": 200,
+    "finalUrl": "https://www.iqiyi.com/",
+    "scripts": [
+      "//www.iqiyi.com/prelw/portal/lw/v7/channel/recommend?lwaFastKey=Page_recommend_1&v=17.121.27187&adExt=%7B%22r%22%3A%223.1.4-ares6-pure%22%7D",
+      "https://static.iqiyi.com/js/player_v3/pcweb.phm.v3.js",
+      "/static/js/react.c1bfdbbd.js",
+      "/static/js/qysdk_536eaa00.41486554.js",
+      "/static/js/qysdk_a18415e4.68f98159.js",
+      "/static/js/iqiyi-sdk.d81b3d4f.js",
+      "/static/js/libs_49d0a293.ee0de2f8.js",
+      "/static/js/libs_059be3de.9bad9239.js",
+      "/static/js/common-channel_43dd7041.409a503c.js",
+      "/static/js/common-channel_315ae690.354d6745.js",
+      "/static/js/common-channel_31743c5a.ad894c2f.js",
+      "/static/js/common-channel_aa14f5eb.1082e348.js",
+      "/static/js/common-channel_88d3322f.0159cbb4.js",
+      "/static/js/common-channel_84781932.eb41f837.js",
+      "/static/js/common-channel_ef7d455c.29a8fea0.js",
+      "/static/js/common-channel_389e2277.851823fc.js",
+      "/static/js/channel.488debbb.js"
+    ],
+    "createPlayerIn": [
+      "/static/js/common-channel_315ae690.354d6745.js",
+      "/static/js/common-channel_84781932.eb41f837.js"
+    ]
+  },
+  "player": {
+    "urls": [
+      "https://static.iqiyi.com/js/player_v3/pcweb.wonder.17.121.online.js"
+    ],
+    "url": "https://static.iqiyi.com/js/player_v3/pcweb.wonder.17.121.online.js",
+    "size": 1843948,
+    "counts": {
+      "iqp-player": 410,
+      "iqp-player-g": 0,
+      "iqp-player-pc": 0,
+      "inner-video": 9,
+      "keyCode": 0,
+      "_keydown": 0,
+      "attachShadow": 0,
+      "\"KeyJ\"": 0,
+      "\"KeyK\"": 1,
+      "\"KeyL\"": 1,
+      "\"Space\"": 1,
+      "\"ArrowRight\"": 1,
+      "\"ArrowLeft\"": 1,
+      "ti()(\"video\"": 3
+    },
+    "snippets": {
+      "containerView": "ntrolBar&&!r&&!a,s=o&&this.store.isPicInPic,d=null===(t=null===(e=this.store)||void 0===e?void 0:e.background)||void 0===t?void 0:t.url,l=(null==r?void 0:r.isZxOrYlhAd)&&!(null==r?void 0:r.midReward)?\"iqp-player roll-container\":\"iqp-player\",c=\"iqp-player-videolayer\".concat((null==r?void 0:r.isZxOrYlhAd)&&!(null==r?void 0:r.midReward)?\" ad-clickable\":\"\");return ti()(\"div\",{\"data-player-hook\":\"container\",className:\"iqp-player use-pc-bridge\",\"data-alpha-style\":!0!==h.alphastyle||this.store.isPicInPic?void 0:\"true\",oncreate:function(e){i._bindControlBarMouseHandlers(e.dom)}},ti()(\"div\",{className:l,\"data-player-hook\":\"outlayer\",id:\"outlayer\"},d&&ti()(\"div\",{className:\"background-layer\"},ti()(\"img\",{className:\"background-layer__image\",src:d,alt:\"\"})),d&&ti()(\"div\",{className:\"background-layer__mask background-layer__mask--video\"}),ti()(\"div\",{className:c,\"data-player-hook\":\"videolayer\",tabindex:\"-1\",oncreate:function(e){i.store.videoLayer=e.dom},ontouchstart:function(){return i.markTouched()},onclick:function(){return i.singleClick()},ondblclick:function(e){return i.doubleClick(e)}},ti()(\"div\",{onclick:function(e){i.handleAdClick(\"roll\",i.store.rollAd,\"videoRoll\",null,e)},style:\"width:100%; height:100%;\",\"data-player-hook\":\"videolayerwrap\"},ti()(\"video\",{className:\"inner-video\",width:\"100%\",height:\"100%\",\"x-webkit-airplay\":\"allow\",playsinline:!0,autoplay:!0,oncreate:function(e){i.store.videoElement=e.dom}}))),ti()(\"div\",{\"data-player-hook\":\"post-container\",className:\"post-container\"},n&&ti()(_s,{store:this.store,handleAdClick:this.handleAdClick})),a&&ti()(xo,{store:this.store,handleAdClick:this.handleAdClick}),ti()(\"div\",{className:\"plugin-layer\"},ti()(\"div\",{className:\"iqp-subtitle-cont\",\"data-player-hook\":\"subtitles\",id:\"subtitleContainer\"}),s&&!this.store.hideControls&&ti",
+      "shortcutPanel": ")}}])}(ni);xi([di(\"tvid\")],Ti.prototype,\"onTvchg\",null),xi([di(\"videoLayer\")],Ti.prototype,\"onVideoLayerChg\",null);var Ii=function(){return u(function e(){d(this,e),this.hotKeyCls=\"iqp-pic-f\"},[{key:\"getKeyDom\",value:function(e,t,i){var r=this;return ti()(\"div\",{className:\"iqp-shortcut-item\",onmouseenter:function(){r.hotKeyCls=e}},ti()(\"div\",{className:\"iqp-shortcut-con\"},ti()(\"label\",{className:\"iqp-shortcut-key\"},t),ti()(\"label\",null,\"：\",i)))}},{key:\"view\",value:function(e){var t=this;return ti()(\"div\",{className:\"iqp-short-cut\"},ti()(\"div\",{className:\"iqp-shortcut-title\"},ti()(\"label\",null,\"播放快捷键\")),ti()(Ai,{className:\"iqp-icon iqp-icon-close\",onclick:function(){e.attrs.onclose()}}),ti()(\"div\",{className:\"iqp-shortcut-info\"},ti()(\"div\",{className:\"iqp-shortcut-info\"},this.getKeyDom(\"iqp-pic-space\",\"空格\",\"播放 / 暂停\"),ti()(\"div\",{className:\"iqp-shortcut-item  \",onmouseenter:function(){t.hotKeyCls=\"iqp-pic-voice\"}},ti()(\"div\",{className:\"iqp-shortcut-con\"},ti()(\"div\",{className:\"iqp-shortcut-leftlabel\"},ti()(\"label\",{className:\"iqp-shortcut-key\"},\"↑\"),ti()(\"label\",null,\"：音量提高5%\")),ti()(\"label\",{className:\"iqp-shortcut-key\"},\"↓\"),ti()(\"label\",null,\"：音量降低5%\"))),[this.getKeyDom(\"iqp-pic-fast\",\"←\",\"快退5秒\"),this.getKeyDom(\"iqp-pic-speed\",\"→\",\"单次快进5秒  长按倍速播放\")],ti()(\"div\",{className:\"iqp-shortcut-item \",onmouseenter:function(){t.hotKeyCls=\"iqp-pic-p\"}},ti()(\"div\",{className:\"iqp-shortcut-con\"},ti()(\"div\",{className:\"iqp-shortcut-leftlabel\"},ti()(\"label\",{className:\"iqp-shortcut-key\"},\"Shift+P\"),ti()(\"label\",null,\"：播放上一集\")),ti()(\"label\",{className:\"iqp-shortcut-key\"},\"Shift+N\"),ti()(\"label\",null,\"：播放下一集\"))),[this.getKeyDom(\"iqp-pic-f\",\"F\",\"进入全屏 / 退出全屏\"),this.getKeyDom(\"iqp-pic-m\",\"M\",\"开启静音 / 取消静音\"),this.getKeyDom(\"iqp-pic-home\",\"0\",\"重播\"),this.getKeyDom(\"iqp-pic-esc\",\"Esc\",\"退出全屏\")])),ti()(\"div\",{className:\"iqp-shortcut-pic  \"+this.hotKeyCls}))}}])}(),Pi=function(e){function t(){var e;return d(this,t),(e=wi(this,t,arguments)).proxyInfo={},e.drMap={\"-1\":\"SDR \",1:\"DOLBY_VISION\",2:\"HDR\",3:\"SDR_PLUS\",4:\"EDR\",7:\"SDR10\",8:\"EDR10\"},e.prop1=[{field:\"SpeedValue\",txt:\"加载速度\"},{field:\"WaitingValue\",txt:\"缓冲时长\"}],e.prop2=[{field:\"CdnValue\",txt:\"CDN\"},{field:\"SolutionValue\",txt:\"分辨率\"},{field:\"VideoSizeValue\",txt:\"视频尺寸\"},{field:\"VoiceValue\",txt:\"音量大小\"},{field:\"EngineValue\",txt:\"播放器版本\"},{f",
+      "docPipHotkey": "_handleDocPipHotkey=function(e){if(!(e.defaultPrevented||e.ctrlKey||e.metaKey||e.altKey||t._isEditableHotkeyTarget(e.target))){if((\"Space\"===e.code||\"KeyK\"===e.code)&&\"keydown\"===e.type){if(t._isHotkeyBanned(\"play\")||t._shortcutDisabled(\"playPause\"))return;return e.preventDefault(),e.stopPropagation(),void t._toggleDocPipPlayState()}if(\"ArrowRight\"===e.code){if(t._isHotkeyBanned(\"seek\")||t._shortcutDisabled(\"forward\")&&t._shortcutDisabled(\"longPressSpeed\"))return;return e.preventDefault(),e.stopPropagation(),void(\"keydown\"===e.type?t._startDocPipFastForwardHold():\"keyup\"===e.type&&t._finishDocPipFastForwardHold())}if(\"ArrowLeft\"===e.code&&\"keydown\"===e.type){if(t._isHotkeyBanned(\"seek\")||t._shortcutDisabled(\"rewind\"))return;e.preventDefault(),e.stopPropagation(),t._seekDocPipBy(-t._DOC_PIP_SEEK_STEP)}}}},[{key:\"initView\",value:function(e){var t=this;this._view=new tm(e),e.callAdapter.restoreSound&&this._view.store.videoElement&&(this._soundPrompt=new pm({media:this._view.store.videoElement,restore:e.callAdapter.restoreSound,stream:function(){var t,i;return(null===(i=(t=e.callAdapter).getAudioStream)||void 0===i?void 0:i.call(t))||\"unknown\"},update:function(e){var i;return null===(i",
+      "shiftLLogger": "t,[{key:\"oncreate\",value:function(){this._resizeHandler=function(){ti().redraw()},gi.on(vi.WrapperResize,this._resizeHandler),window.document.addEventListener(\"keyup\",function(e){var t;if(e.shiftKey&&\"KeyL\"===e.code){var i=null===(t=e.target.tagName)||void 0===t?void 0:t.toLowerCase();if([\"input\",\"select\",\"textarea\"].includes(i))return;It.getLog(function(e){ki(\"pcw_player_logger.txt\",e)})}})}},{key:\"onremove\",value:function(){this._resizeHandler&&(gi.off(vi.WrapperResize,this._resizeHandler),thi",
+      "editableCheck": "key:\"_isEditableHotkeyTarget\",value:function(e){var t,i=e;if(!i||!i.tagName)return!1;var r=i.tagName.toLowerCase();return\"input\"===r||\"textarea\"===r||\"select\"===r||i.isContentEditable||!!(null===(t=i.closest)||void 0===t?void 0:t.call(i,'[contenteditable=\"true\"]'))}},{key:\"setDisableHotKey\",value:function(e){var t,i;Array.isArra",
+      "pauseAdVideos": [
+        "id 0:vo.voice),ti()(\"div\",{className:\"common-pause ad-clickable\",style:s,onclick:d},l?ti()(\"video\",{className:\"pause-video\",style:{width:\"100%\",height:\"100%\",objectFit:\"cover\",background:\"#000\",display:\"block\"},muted:this.videoMuted,volume:(null==vo?void 0:vo.voice)||0,playsInline:!0,oncreate:functi",
+        "e-main maxPauseAd-container\",style:Object.assign({},this.styles.pauseMain),onclick:b},ti()(\"video\",{className:\"main-video ad-clickable\",\"data-player-hook\":\"pausead-videolayer\",preload:\"auto\",muted:this.videoMuted,volume:(null==vo?void 0:vo.voice)||0,src:this.videoSrc,playsInline:!0,\"webkit-playsinli"
+      ]
+    }
+  }
+}

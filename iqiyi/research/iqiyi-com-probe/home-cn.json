@@ -1,0 +1,60 @@
+{
+  "url": "https://www.iqiyi.com/",
+  "title": "爱奇艺 iQIYI-热门独播剧集在线观看",
+  "lang": "zh",
+  "blockHeader": 0,
+  "iqpPlayer": 0,
+  "videos": 1,
+  "ids": [
+    "playerDstId2",
+    "playerInstId",
+    "playerSrcId"
+  ],
+  "bodyText": "筛选 两京十五日（古装剧）爆 搜索 开通会员·新客特惠 首月12元 游戏 客户端 快捷访问 消息 历史 上传 登录 最高热度破万 十五日奔袭终功成 热播总榜No.1 男性传奇 古装 成毅 王和 | 限时闯关“京”险不断 限免10-12集 两京十五日 原始传奇176 2026爱奇艺尖叫之夜 无限月灵 欢迎来龙餐馆 传奇页游专区 正在热播 推荐 最热 最新 立即购买 尖叫之夜·15点30见 围观！群星共赴年度盛典 12-04期 音乐缘计划3 薛之谦细腻演绎全是情感 9.2 欢迎来龙餐馆 沈腾异国开店笑料百出 12-04期 打歌2026·X舞台 房东的猫歌声满满治愈感 限免第2集 风生水起 猎奇罪案，连环迷局 更新至22集 择日飞升 蚖七顺手牵羊 仙使暴怒！ 12-04期 中国唱将2026 周深温柔鼓励张丽秒落泪 这才是老玩家想要的传奇！ 复古传奇 微信上可以借钱了！打开微信-服务，看看你的微粒贷额度是多少？ 微粒贷 全员大合唱给音乐人的情书！ 音乐缘计划第3季 猜你喜欢 最新免费解锁VIP！《天地剑心》《一笑随歌》等你来看！ 限免10-12集 两京十五日 成毅王和|限时闯关“京”险不断 本周三更新 最高热度破万 电视剧热播榜No.1 男性传奇 古装 限免第2集 风生水起 韩东君傅菁|猎奇罪案，连环迷局 今日12:00更新 悬疑剧榜No.1 警匪罪案 悬疑 复仇 广告 这才是老玩家想要的",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "",
+      "cls": "",
+      "placeholder": "",
+      "visible": true
+    }
+  ],
+  "links": [
+    "https://www.iqiyi.com/v_158oj8dlyzk.html?qyTrace=ub8q2toSxyFniABx",
+    "https://www.iqiyi.com/v_158oj8dlyzk.html?qyTrace=dmYhyW0CiBaYfXD7",
+    "https://www.iqiyi.com/v_1dhuy1x2w78.html?qyTrace=nTk988ob6DrXr3sk",
+    "https://www.iqiyi.com/v_1dhuy1x2w78.html?qyTrace=CIRZvPDLNgk5Q1sx",
+    "https://www.iqiyi.com/v_xk2c3uibdc.html?qyTrace=e2SHkEDosl3kyrUP",
+    "https://www.iqiyi.com/v_xk2c3uibdc.html?qyTrace=XmbAKKyDGHAM618B",
+    "https://www.iqiyi.com/v_1wvr4zp2n3s.html?p1=&creativeid=67142666662"
+  ],
+  "input": "https://www.iqiyi.com/",
+  "navigations": [
+    {
+      "t": 1796404678040,
+      "url": "https://www.iqiyi.com/"
+    }
+  ],
+  "redirects": [
+    {
+      "status": 200,
+      "url": "https://www.iqiyi.com/",
+      "location": null
+    }
+  ],
+  "cookies": [
+    ".iqiyi.com:QC005",
+    ".iqiyi.com:QC008",
+    ".iqiyi.com:QC007",
+    ".iqiyi.com:acc_abTest",
+    ".iqiyi.com:QC234",
+    ".iqiyi.com:QC235",
+    ".iqiyi.com:T00404",
+    ".iqiyi.com:IMS",
+    "www.iqiyi.com:__uuid",
+    ".iqiyi.com:__dfp",
+    ".iqiyi.com:QC006"
+  ]
+}

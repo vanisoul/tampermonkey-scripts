@@ -1,0 +1,20 @@
+{
+  "input": "https://www.iqiyi.com/v_158oj8dlyzk.html",
+  "headless": true,
+  "startedAt": "2026-12-04T17:24:51.514Z",
+  "navigations": [],
+  "console": [],
+  "navResponses": [
+    {
+      "status": 302,
+      "url": "https://www.iqiyi.com/v_158oj8dlyzk.html",
+      "location": "https://tw.iqiyi.com/v_158oj8dlyzk.html"
+    }
+  ],
+  "requestFailed": [],
+  "gotoError": "page.goto: Timeout 60000ms exceeded.",
+  "finalUrl": "about:blank",
+  "closedAt": 1796405288298,
+  "errorPageText": null,
+  "phase": "goto-error"
+}
