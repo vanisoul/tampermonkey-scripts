@@ -121,14 +121,25 @@ async function press(page, key, wait = 150) {
   return { before, after, delta: Math.round((after.ct - before.ct) * 100) / 100 };
 }
 
-async function setAd(page, playing) {
-  await page.evaluate(async (playing) => {
+// 廣告狀態（依 site-probe 與 evidence/live-ad-pause.json 的實站觀察）：
+// playing：廣告 video 可見且播放（按鈕可見）；paused：可見但暫停；gap：交替空檔（播完的那支已 0×0、下一支可見但尚未播放）；
+// skipOnly：廣告 video 都是 0×0，只有「VIP跳廣告」鈕可見；ended：可見但已 ended；off：全部 0×0、按鈕隱藏。
+async function setAd(page, mode) {
+  await page.evaluate(async (mode) => {
     const container = document.querySelector("#adcontainer");
     const ad = document.querySelector("#ad");
-    container.classList.toggle("playing", playing);
-    if (playing) await ad.play();
+    const ad2 = document.querySelector("#ad2");
+    const visible = ["playing", "paused", "ended"].includes(mode);
+    container.classList.toggle("playing", visible);
+    ad2.classList.toggle("shown", mode === "gap");
+    // paused／gap 刻意隱藏按鈕，只靠廣告 video 規則判斷（實站兩者同時成立，見 live-ad-pause.json）
+    document.querySelector(".skipad-btn").hidden = !["playing", "skipOnly"].includes(mode);
+    if (mode === "ended") Object.defineProperty(ad, "ended", { configurable: true, get: () => true });
+    else Reflect.deleteProperty(ad, "ended");
+    if (mode === "playing") await ad.play();
     else ad.pause();
-  }, playing);
+    ad2.pause();
+  }, mode);
   await sleep(100);
 }
 
@@ -149,13 +160,33 @@ try {
   );
 
   // ── 廣告中 ──
-  await setAd(page, true);
+  await setAd(page, "playing");
   await reset(page, { ct: 0 });
   let r = await press(page, "j");
   check("廣告中按 J：主片不動作", r.delta === 0, { delta: r.delta });
   check("廣告中按 J：吐司「廣告播放中，無法快轉」", r.after.toast === "廣告播放中，無法快轉", r.after.toast);
   check("廣告中按 J：不 preventDefault", r.after.lastKey?.defaultPrevented === false, r.after.lastKey);
-  await setAd(page, false);
+  for (const [mode, label] of [
+    ["paused", "廣告暫停中（廣告 video 可見但 paused，按鈕隱藏）"],
+    ["gap", "兩支廣告交替空檔（皆 paused，下一支可見，按鈕隱藏）"],
+    ["skipOnly", "廣告 video 皆 0×0、只有「VIP跳廣告」鈕可見"],
+  ]) {
+    await setAd(page, mode);
+    await reset(page, { ct: 0 });
+    r = await press(page, "j");
+    check(`${label}：主片不動作且吐司`, r.delta === 0 && r.after.toast === "廣告播放中，無法快轉", {
+      delta: r.delta,
+      toast: r.after.toast,
+    });
+  }
+  await setAd(page, "ended");
+  await reset(page, { ct: 0 });
+  r = await press(page, "j");
+  check("廣告 video 可見但已 ended、按鈕隱藏：不視為廣告（+90）", r.delta === 90, {
+    delta: r.delta,
+    toast: r.after.toast,
+  });
+  await setAd(page, "off");
 
   // ── 正常快轉（單次啟動：重複注入後仍只 +90） ──
   await reset(page);
@@ -262,7 +293,15 @@ try {
   check("dialog 為 modal", modal);
   check("開啟時焦點在快轉鍵欄位", s.activeShadow === "skipKey", s.activeShadow);
   r = await press(page, "j");
-  check("視窗開啟時按 J：不作用於背景影片", r.delta === 0, { delta: r.delta });
+  check("視窗開啟時在欄位按 J：不作用於背景影片", r.delta === 0, { delta: r.delta });
+  r = await page.evaluate(() => {
+    // 焦點不在輸入框、事件路徑也不經過本腳本宿主：只剩「視窗開啟中」這條規則能擋
+    const main = document.querySelector("#main");
+    const before = main.currentTime;
+    document.body.dispatchEvent(new KeyboardEvent("keydown", { key: "j", bubbles: true, cancelable: true }));
+    return { delta: main.currentTime - before };
+  });
+  check("視窗開啟時在 body 上的 J：不作用於背景影片（isOpen）", r.delta === 0, r);
   await page.keyboard.press("Backspace");
   r = await press(page, "m");
   check("視窗內輸入 m：站方 document hotkey 不會收到（不會靜音）", r.after.site.muted === 0, r.after.site);
@@ -365,25 +404,57 @@ try {
     check("全螢幕吐司（headless 無法進入全螢幕，略過）", true, { fullscreen });
   }
 
-  // ── 主片未就緒／找不到主片 ──
+  // ── 找不到主片（主片已載入，只是不再是播放器直接子元素） ──
+  await reset(page);
   await page.evaluate(() => {
     const main = document.querySelector("#main");
+    const wrap = document.createElement("div");
+    main.replaceWith(wrap);
+    wrap.append(main);
+  });
+  r = await press(page, "j");
+  check("找不到 `.iqp-player… > video`（主片已就緒）：不動作、不吐司", r.delta === 0 && r.after.toast === "", {
+    delta: r.delta,
+    toast: r.after.toast,
+    duration: r.after.duration,
+  });
+  await page.evaluate(() => {
+    const main = document.querySelector("#main");
+    const wrap = main.parentElement;
+    wrap.replaceWith(main);
+  });
+
+  // ── 主片未就緒：readyState 0（片長仍為有限值，只靠 readyState 規則擋） ──
+  await reset(page);
+  await page.evaluate(() => {
+    Object.defineProperty(document.querySelector("#main"), "readyState", { configurable: true, get: () => 0 });
+  });
+  r = await press(page, "j");
+  check(
+    "readyState 0（片長有限）：不動作、不吐司、不 preventDefault",
+    r.delta === 0 && r.after.toast === "" && r.after.lastKey?.defaultPrevented === false,
+    {
+      delta: r.delta,
+      toast: r.after.toast,
+      duration: r.after.duration,
+    },
+  );
+  await page.evaluate(() => {
+    const main = document.querySelector("#main");
+    Reflect.deleteProperty(main, "readyState");
     main.removeAttribute("src");
     main.load();
   });
   await reset(page, { ct: 0 });
   r = await press(page, "j");
-  check("readyState 0：不動作、不吐司", r.after.toast === "" && r.after.lastKey?.defaultPrevented === false, {
-    toast: r.after.toast,
-  });
-  await page.evaluate(() => {
-    const main = document.querySelector("#main");
-    const wrap = document.createElement("div");
-    main.replaceWith(wrap);
-    wrap.append(main); // 不再是播放器直接子元素
-  });
-  r = await press(page, "j");
-  check("找不到 `.iqp-player… > video`：不動作、不吐司", r.after.toast === "", { toast: r.after.toast });
+  check(
+    "未載入（readyState 0、片長 NaN）：不動作、不吐司",
+    r.after.toast === "" && r.after.lastKey?.defaultPrevented === false,
+    {
+      toast: r.after.toast,
+      duration: r.after.duration,
+    },
+  );
 
   // ── pagehide ──
   await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent("pagehide", { persisted: true })));

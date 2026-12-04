@@ -10,7 +10,9 @@
       .iqp-player-g > video { width: 100%; height: 100%; }
       #adcontainer { position: absolute; inset: 0; }
       #adcontainer video { width: 0; height: 0; }
-      #adcontainer.playing video { width: 640px; height: 360px; }
+      #adcontainer.playing #ad,
+      #adcontainer #ad2.shown { width: 640px; height: 360px; }
+      .skipad-btn { position: absolute; right: 8px; bottom: 8px; }
     </style>
   </head>
   <body>
@@ -26,7 +28,9 @@
             <video id="main" src="/main.webm" preload="auto" muted></video>
             <div id="adcontainer" class="iqp-google-adcontainer">
               <div><div><video id="ad" src="/main.webm" preload="auto" muted loop></video></div></div>
+              <div><div><video id="ad2" src="/main.webm" preload="auto" muted></video></div></div>
             </div>
+            <div class="skipad-btn" hidden>VIP跳廣告</div>
           </div>
         </div>
       </div>

@@ -1,6 +1,6 @@
 {
-  "when": "2026-12-04T17:51:03.830Z",
-  "total": 48,
+  "when": "2026-12-04T18:12:25.578Z",
+  "total": 54,
   "failed": 0,
   "results": [
     {
@@ -39,6 +39,38 @@
       "detail": {
         "key": "j",
         "defaultPrevented": false
+      }
+    },
+    {
+      "name": "廣告暫停中（廣告 video 可見但 paused，按鈕隱藏）：主片不動作且吐司",
+      "pass": true,
+      "detail": {
+        "delta": 0,
+        "toast": "廣告播放中，無法快轉"
+      }
+    },
+    {
+      "name": "兩支廣告交替空檔（皆 paused，下一支可見，按鈕隱藏）：主片不動作且吐司",
+      "pass": true,
+      "detail": {
+        "delta": 0,
+        "toast": "廣告播放中，無法快轉"
+      }
+    },
+    {
+      "name": "廣告 video 皆 0×0、只有「VIP跳廣告」鈕可見：主片不動作且吐司",
+      "pass": true,
+      "detail": {
+        "delta": 0,
+        "toast": "廣告播放中，無法快轉"
+      }
+    },
+    {
+      "name": "廣告 video 可見但已 ended、按鈕隱藏：不視為廣告（+90）",
+      "pass": true,
+      "detail": {
+        "delta": 90,
+        "toast": "快轉 90 秒"
       }
     },
     {
@@ -217,7 +249,14 @@
       "detail": "skipKey"
     },
     {
-      "name": "視窗開啟時按 J：不作用於背景影片",
+      "name": "視窗開啟時在欄位按 J：不作用於背景影片",
+      "pass": true,
+      "detail": {
+        "delta": 0
+      }
+    },
+    {
+      "name": "視窗開啟時在 body 上的 J：不作用於背景影片（isOpen）",
       "pass": true,
       "detail": {
         "delta": 0
@@ -271,7 +310,10 @@
         "toast": "",
         "dialogOpen": false,
         "errors": [],
-        "lastKey": null,
+        "lastKey": {
+          "key": "j",
+          "defaultPrevented": false
+        },
         "site": {
           "muted": 0,
           "escPrevented": 0
@@ -331,17 +373,29 @@
       "pass": true
     },
     {
-      "name": "readyState 0：不動作、不吐司",
+      "name": "找不到 `.iqp-player… > video`（主片已就緒）：不動作、不吐司",
       "pass": true,
       "detail": {
-        "toast": ""
+        "delta": 0,
+        "toast": "",
+        "duration": 200
       }
     },
     {
-      "name": "找不到 `.iqp-player… > video`：不動作、不吐司",
+      "name": "readyState 0（片長有限）：不動作、不吐司、不 preventDefault",
       "pass": true,
       "detail": {
-        "toast": ""
+        "delta": 0,
+        "toast": "",
+        "duration": 200
+      }
+    },
+    {
+      "name": "未載入（readyState 0、片長 NaN）：不動作、不吐司",
+      "pass": true,
+      "detail": {
+        "toast": "",
+        "duration": null
       }
     },
     {

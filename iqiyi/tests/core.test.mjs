@@ -249,3 +249,30 @@ describe("bootstrap（GM 替身、無 DOM）", () => {
     assert.notEqual(bootstrap({ window: win, gm }), first);
   });
 });
+
+describe("isAdPlaying（廣告判斷）", () => {
+  const { isAdPlaying } = api;
+  const video = (o = {}) => ({ paused: false, ended: false, offsetWidth: 966, offsetHeight: 543, ...o });
+  const hidden = { paused: true, ended: false, offsetWidth: 0, offsetHeight: 0 };
+  const doc = (ads, buttons = []) => ({
+    querySelectorAll: (selector) =>
+      selector === "#adcontainer video" ? ads : selector === ".skipad-btn" ? buttons : [],
+  });
+  const button = (visible) => ({ offsetWidth: visible ? 80 : 0, offsetHeight: visible ? 30 : 0 });
+
+  test("可見的廣告 video：播放中或暫停中都算廣告", () => {
+    assert.equal(isAdPlaying(doc([video(), hidden])), true);
+    assert.equal(isAdPlaying(doc([video({ paused: true }), hidden])), true);
+    assert.equal(isAdPlaying(doc([hidden, video({ paused: true })])), true); // 交替空檔
+  });
+
+  test("只有「VIP跳廣告」鈕可見也算廣告", () => {
+    assert.equal(isAdPlaying(doc([hidden, hidden], [button(true)])), true);
+  });
+
+  test("廣告 video 皆 0×0 或已 ended、按鈕隱藏：不是廣告", () => {
+    assert.equal(isAdPlaying(doc([hidden, hidden], [button(false)])), false);
+    assert.equal(isAdPlaying(doc([video({ ended: true, paused: true })])), false);
+    assert.equal(isAdPlaying(doc([])), false);
+  });
+});

@@ -1,0 +1,278 @@
+{
+  "input": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC1%E9%9B%86-2d9r925j7po",
+  "lite": true,
+  "startedAt": "2026-12-04T18:06:14.846Z",
+  "steps": [
+    {
+      "label": "廣告播放中",
+      "snap": {
+        "t": 1796407580740,
+        "main": {
+          "ct": 0,
+          "paused": true,
+          "duration": 3379.84
+        },
+        "ads": [
+          {
+            "paused": false,
+            "ended": false,
+            "w": 880,
+            "h": 495,
+            "ct": 0.13
+          },
+          {
+            "paused": true,
+            "ended": false,
+            "w": 0,
+            "h": 0,
+            "ct": 0
+          }
+        ],
+        "skipVisible": true,
+        "oldRule": true,
+        "newRule": true,
+        "toast": null
+      }
+    },
+    {
+      "label": "暫停廣告後",
+      "method": "video.pause()",
+      "snap": {
+        "t": 1796407582249,
+        "main": {
+          "ct": 0,
+          "paused": true,
+          "duration": 3379.84
+        },
+        "ads": [
+          {
+            "paused": true,
+            "ended": false,
+            "w": 880,
+            "h": 495,
+            "ct": 0.14
+          },
+          {
+            "paused": true,
+            "ended": false,
+            "w": 0,
+            "h": 0,
+            "ct": 0
+          }
+        ],
+        "skipVisible": true,
+        "oldRule": false,
+        "newRule": true,
+        "toast": null
+      }
+    },
+    {
+      "label": "廣告暫停中按 J",
+      "before": {
+        "t": 1796407585262,
+        "main": {
+          "ct": 0,
+          "paused": true,
+          "duration": 3379.84
+        },
+        "ads": [
+          {
+            "paused": true,
+            "ended": false,
+            "w": 880,
+            "h": 495,
+            "ct": 0.14
+          },
+          {
+            "paused": true,
+            "ended": false,
+            "w": 0,
+            "h": 0,
+            "ct": 0
+          }
+        ],
+        "skipVisible": true,
+        "oldRule": false,
+        "newRule": true,
+        "toast": null
+      },
+      "after": {
+        "t": 1796407585899,
+        "main": {
+          "ct": 0,
+          "paused": true,
+          "duration": 3379.84
+        },
+        "ads": [
+          {
+            "paused": true,
+            "ended": false,
+            "w": 880,
+            "h": 495,
+            "ct": 0.14
+          },
+          {
+            "paused": true,
+            "ended": false,
+            "w": 0,
+            "h": 0,
+            "ct": 0
+          }
+        ],
+        "skipVisible": true,
+        "oldRule": false,
+        "newRule": true,
+        "toast": "廣告播放中，無法快轉"
+      },
+      "delta": 0
+    },
+    {
+      "label": "廣告期間取樣（300ms）",
+      "total": 436,
+      "oldRuleFalse": 0,
+      "newRuleFalse": 0,
+      "gapSamples": []
+    },
+    {
+      "label": "廣告結束後按 J",
+      "before": {
+        "t": 1796407721442,
+        "main": {
+          "ct": 3.19,
+          "paused": false,
+          "duration": 3379.84
+        },
+        "ads": [
+          {
+            "paused": true,
+            "ended": false,
+            "w": 0,
+            "h": 0,
+            "ct": 0
+          },
+          {
+            "paused": true,
+            "ended": false,
+            "w": 0,
+            "h": 0,
+            "ct": 0
+          }
+        ],
+        "skipVisible": false,
+        "oldRule": false,
+        "newRule": false,
+        "toast": ""
+      },
+      "after": {
+        "t": 1796407722054,
+        "main": {
+          "ct": 93.62,
+          "paused": false,
+          "duration": 3379.84
+        },
+        "ads": [
+          {
+            "paused": true,
+            "ended": false,
+            "w": 0,
+            "h": 0,
+            "ct": 0
+          },
+          {
+            "paused": true,
+            "ended": false,
+            "w": 0,
+            "h": 0,
+            "ct": 0
+          }
+        ],
+        "skipVisible": false,
+        "oldRule": false,
+        "newRule": false,
+        "toast": "快轉 90 秒"
+      },
+      "delta": 90.43
+    }
+  ],
+  "checks": [
+    {
+      "name": "廣告暫停後：廣告 video 仍可見、跳廣告鈕可見（新條件成立、舊條件不成立）",
+      "pass": true,
+      "detail": {
+        "method": "video.pause()",
+        "ads": [
+          {
+            "paused": true,
+            "ended": false,
+            "w": 880,
+            "h": 495,
+            "ct": 0.14
+          },
+          {
+            "paused": true,
+            "ended": false,
+            "w": 0,
+            "h": 0,
+            "ct": 0
+          }
+        ],
+        "skipVisible": true
+      }
+    },
+    {
+      "name": "廣告暫停中按 J：主片不動作且吐司",
+      "pass": true,
+      "detail": {
+        "delta": 0,
+        "toast": "廣告播放中，無法快轉",
+        "main": {
+          "ct": 0,
+          "paused": true,
+          "duration": 3379.84
+        }
+      }
+    },
+    {
+      "name": "廣告期間（主片暫停於 0 秒）的取樣：新條件都判為廣告",
+      "pass": true,
+      "detail": {
+        "total": 436,
+        "oldRuleFalse": 0,
+        "newRuleFalse": 0
+      }
+    },
+    {
+      "name": "廣告結束後：新條件不成立（廣告 video 0×0、跳廣告鈕不可見）",
+      "pass": true,
+      "detail": {
+        "ads": [
+          {
+            "paused": true,
+            "ended": false,
+            "w": 0,
+            "h": 0,
+            "ct": 0
+          },
+          {
+            "paused": true,
+            "ended": false,
+            "w": 0,
+            "h": 0,
+            "ct": 0
+          }
+        ],
+        "skipVisible": false
+      }
+    },
+    {
+      "name": "廣告結束後按 J：currentTime 約 +90 秒",
+      "pass": true,
+      "detail": {
+        "delta": 90.43,
+        "toast": "快轉 90 秒"
+      }
+    }
+  ],
+  "phase": "finished",
+  "endedAt": "2026-12-04T18:08:42.056Z"
+}
