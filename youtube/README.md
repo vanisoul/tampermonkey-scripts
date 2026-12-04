@@ -2,7 +2,7 @@
 
 ## 現況
 
-- **規格已確認（2026-12-05），實作中；尚無可安裝的腳本。**
+- **規格已確認（2026-12-05）；`youtube-enhancer.user.js` 已完成實作與假頁面自動測試，實站驗收與程式審查進行中。**
 - 新版會是單檔原生 JS：`youtube/youtube-enhancer.user.js`（`@name YouTube Enhancer`、1.0.0、author Vanisoul）。
 - 舊版是 `src/youtube-video-skip.tsx`（TypeScript＋React，Tampermonkey 名稱 `youtube Video Skip`），新版不會覆蓋它，也不會讀取它的設定。
 - 功能摘要：
@@ -10,10 +10,30 @@
   - 廣告中不動作並提示；直播與 Shorts 不動作。
   - 詳細規格見 [`SPEC.md`](SPEC.md)。
 
-## 安裝注意
+## 安裝
+
+1. 在 Tampermonkey **停用或刪除**舊的 `youtube Video Skip`。
+2. 開啟 Tampermonkey 控制台 →「新增腳本」，把 [`youtube-enhancer.user.js`](youtube-enhancer.user.js) 的完整內容貼上後存檔；或在 Tampermonkey「公用程式」用「從檔案匯入」選這個檔案。不需要 build，也沒有外部依賴。
+3. 重新整理 YouTube 分頁。在影片頁按 `h` 會往後跳 90 秒，右下角顯示「+90 秒」。
+4. 要改觸發鍵或秒數：點 Tampermonkey 圖示 → `YouTube Enhancer` → 「設定觸發鍵」或「設定快轉秒數」。
+
+注意：
 
 - 新版是另一支腳本，使用新的設定 key，舊設定不會帶過來，觸發鍵與秒數會回到預設 `h`／90 秒。
-- 安裝新版前，請先在 Tampermonkey **停用或刪除** `youtube Video Skip`。兩支同時啟用時，按一次 `h` 兩支都會動作，等於跳 180 秒（SPEC §7 #33）。
+- 安裝新版前，請先在 Tampermonkey **停用或刪除** `youtube Video Skip`。兩者觸發鍵相同時，新版會先攔下按鍵，只跳一次；但兩者觸發鍵不同時，舊版仍會獨立快轉（SPEC §7 #33）。
+- 未發布到 Greasy Fork，也沒有自動更新網址；更新時重新貼上新版內容。
+
+## 測試
+
+```bash
+node --test youtube/tests
+```
+
+- 使用 Node 內建 `node:test`，零 npm 依賴；在 repo 根目錄執行。
+- `unit.test.mjs`：以 `node:vm` 載入 userscript，測試輸入驗證、讀取儲存值、按鍵判斷、seek 邊界、選單版本判斷等純函式。userscript 檔尾只有在「沒有 `GM_getValue` 且有 CommonJS `module`」時才匯出這些函式並略過初始化；Tampermonkey 一定有 `GM_getValue`，所以不影響實際執行。
+- `static.test.mjs`：metadata 與 SPEC §2 逐字比對、`node --check`、禁止事項（`eval`、`focus()`、`unsafeWindow` 用途等）。
+- `browser.test.mjs`：Playwright＋Chromium 開假的 YouTube 頁面（`page.route` 攔截，**不連實站**），以 shim 模擬 `GM_*`、`unsafeWindow` 與播放器，涵蓋 SPEC §7 可自動化的情境。需要本機已有的 Playwright 模組與 Chromium（路徑見 `tests/helpers/fake-youtube.mjs`）；找不到時這組測試會標記為 skip。
+- 實站驗收（真的 Tampermonkey、YouTube、Firefox）不在自動測試範圍，另外手測。
 
 ## 文件導覽
 
