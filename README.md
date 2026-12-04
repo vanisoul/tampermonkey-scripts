@@ -13,7 +13,7 @@
 
 - [安裝、使用與驗證說明](bilibili/README.md)／[規格](bilibili/SPEC.md)
 - [可直接安裝的單一主檔](bilibili/bilibili-enhancer.user.js)：原生 JavaScript，不需建置。
-- 四功能預設全關、CDN 候選全未勾；新舊四支 Bilibili 腳本不要同時啟用。
+- 四功能預設全關、CDN 候選全未勾。取代原本四支 Bilibili 影片腳本（快轉、緩衝、畫質、CDN），舊版原始碼與 dist 已移除；曾安裝舊版者請在 Tampermonkey 停用，避免同時執行。漫畫 timeout 腳本不在本次範圍，維持原狀。
 - `npm run test:bilibili` 執行測試；實際 Tampermonkey／Firefox 支援狀態請以使用說明的驗證界線為準。
 
 ## 功能
