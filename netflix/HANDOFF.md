@@ -19,7 +19,7 @@
 | --- | --- | --- | --- | --- |
 | T289 | 根任務 | w3K:p1 / orch-netflix-native | netflix/HANDOFF.md | started |
 | T290 | 舊碼行為與問題分析 | w3K:p3 / nf-legacy | netflix/research/2026-12-05-legacy-behavior.md | review（調度者已驗證並提交） |
-| T291 | 現行播放器 DOM／選擇器公開資料研究 | w3K:p4 / nf-dom | netflix/research/2026-12-05-player-dom-research.md、netflix/research/dom-evidence/** | started |
+| T291 | 現行播放器 DOM／選擇器公開資料研究 | w3K:p4 / nf-dom | netflix/research/2026-12-05-player-dom-research.md、netflix/research/dom-evidence/** | review（調度者已驗證並提交） |
 
 後續（使用者確認範圍後才建立）：SPEC 定稿 → 實作與自動測試 → 獨立審查 → 實站驗收 → 移除舊程式。
 

@@ -1,0 +1,32 @@
+# Cadmium playercore 摘錄（唯讀 grep）
+# 來源：https://assets.nflxext.com/player/html/ffe/cadmium-playercore-6.0066.291.911.js
+# 取得方式：未登入 /tw/title/80057281 頁面載入的公開 script；2026-12-04T16:42:03Z 以 curl 下載到 /tmp 後 grep，原檔未存入 repo。
+# sha256: 4219e81e0c21e23bc50e63afe21649480c6270e2c8e4eb1ea5fe32b6a2aefc8e  size: 3529960 bytes
+
+## [A] 公開 API：setPlaybackRate / getPlaybackRate
+Volume(e){this.playback.volume.set(this.numberClamp(e,0,1))}setPlaybackRate(e){this.playback.playbackRate.set(e)}getPlaybackRate(){return this.playback.playbackRate.value}skipAd(e,t,n){this.p
+this.setPlaybackRate=e=>this.getInternalPlayer().setPlaybackRate(e)
+
+## [B] maxPlaybackRate 設定（預設 2，允許範圍 0..16）與 clamp
+maxPlaybackRate:l(_,m(`maxPlaybackRate`),2,0,16)
+aWe=class extends $N{constructor(e,t){super(e),this.maxPlaybackRate=t}set(e){super.set(D1(e,0,this.maxPlaybackRate))}}
+this.playbackRate=new aWe(1,q.maxPlaybackRate)
+
+## [C] 內部 rate 變化時回寫 <video>.playbackRate
+this.segmentData.playbackRate.addListener(e=>{this.videoElement.playbackRate=e.newValue,this.firePublicEvent(dL.ratechange)})
+updatePlaybackRate(){this.isClosed()||this.videoElement&&(this.videoElement.playbackRate=this.playback.playbackRate.value)}
+this.playback.playbackRate.addListener(this.playbackEventListeners.playbackRate=()=>this.updatePlaybackRate())
+
+## [D] 換段（segment）時把 playback 層的 rate 帶入新 segment
+this.playbackRate.addListener(({newValue:e})=>this.currentSegment.playbackRate.set(e))
+this.currentSegment.playbackRate.set(this.playbackRate.value)
+typeof this.currentSegment.playbackParams.playbackState.playbackRate==`number`&&this.playbackRate.set(this.currentSegment.playbackParams.playbackState.playbackRate)
+
+## [E] Cadmium 自身的 Ctrl+Alt+Shift 除錯快捷鍵
+e.ctrlKey&&e.altKey&&e.shiftKey&&(e.keyCode==PZ.L?this.toggle():e.keyCode==PZ.E&&EBe.copyToClipboard(this.deviceFactory().esn))
+n.ctrlKey&&n.altKey&&n.shiftKey&&n.keyCode==PZ.T
+e.ctrlKey&&e.altKey&&e.shiftKey&&e.keyCode==PZ.B&&this.globalConfig.isTestAccount&&this.toggle()
+e.ctrlKey&&e.altKey&&e.shiftKey&&(e.keyCode==PZ.D||e.keyCode==PZ.Q)&&this.toggle()
+
+## [F] PZ 為 keyCode 列舉（確認 PZ.L 等即字母鍵）
+e[e.J=74]=`J`,e[e.K=75]=`K`,e[e.L=76]=`L`
