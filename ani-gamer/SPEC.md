@@ -38,7 +38,7 @@
 
 | 欄位 | 預設 | 規則 |
 | --- | --- | --- |
-| `skipKey` | `"j"` | 單一可列印字元，不分大小寫，一律存成小寫。不可使用站方已占用的鍵：空白、`0`–`9`、`m`、`t`、`f`、`d`、`,`、`.`，也不可使用方向鍵 |
+| `skipKey` | `"j"` | 單一可列印字元，不分大小寫，一律存成小寫。不可使用站方已占用的鍵：空白、`0`–`9`、`m`、`t`、`f`、`d`、`,`、`.`、`<`、`>`，也不可使用方向鍵 |
 | `skipSeconds` | `90` | 整數，範圍 1–600 |
 | `defaultRate` | `1.5` | 數字，範圍 0.5–5，四捨五入到小數 2 位 |
 | `rememberManualRate` | `false` | 開啟後，手動調速會存成新的預設速度 |
@@ -57,7 +57,9 @@
   - 按著 Ctrl、Meta 或 Alt
   - `e.repeat` 為 true（長按不連跳）
 - 比對方式：`e.key.toLowerCase() === skipKey`。
-- 目標元素為 `#ani_video_html5_api`。若 `duration` 不是有限值，或 `#ani_video` 帶有 `vjs-ad-playing` class（正在播廣告），就不動作。
+- 目標元素為 `#ani_video_html5_api`。若 `duration` 不是有限值，或正在播廣告（判斷方式見下方「廣告判斷」），就不動作。
+
+**廣告判斷**（2026-12-05 審查修正）：`#ani_video` 帶有 `vjs-ad-playing`、`vjs-anigamer-m3u8-ad-playing`、`vjs-anigamer-ad-playing` 任一個 class，就視為播廣告。站方在送出廣告 src 前，就會加上 `vjs-anigamer-m3u8-ad-playing`，正片 `loadedmetadata` 後才移除；VAST 廣告要等 `loadedmetadata` 之後才加上 `vjs-ad-playing`。
 - 新時間為 `min(currentTime + skipSeconds, duration - 1)`；若新時間不大於目前時間，就不動作。
 - 只有真的執行快轉時才 `preventDefault()`，並顯示吐司「⏩ +90 秒」。
 
@@ -66,7 +68,13 @@
 - 媒體事件以 `document` 的 capture 階段監聽，只處理 `target.id === "ani_video_html5_api"` 的事件。這樣不需要綁在 video 元素上，元素被替換時也能正常運作。
 - **套用時機**：`loadedmetadata` 與 `playing` 時，若同時滿足「不在播廣告」與「本集沒有手動速度」，就把 `playbackRate` 設為 `defaultRate`。
 - **本集的界定**：發生 `emptied` 或 `loadstart` 時（換 src，例如廣告切到正片、SPA 換集），清除「本集手動速度」。
-- **手動調速判定**：`ratechange` 發生時，若新速度不等於腳本最後一次套用的值、`readyState >= 1`，而且不在播廣告，就視為使用者手動調整（站方的 Shift+,/. 或播放器選單）。
+- **手動調速判定**（2026-12-05 審查修正，以使用者的調速意圖為準）：
+  - 以下兩種情況記下調速意圖的時間：
+    - `window` capture 階段收到 `isTrusted` 的 keydown，且 `shiftKey` 為 true、`code` 為 `Comma` 或 `Period`
+    - `document` capture 階段收到 `isTrusted` 的 click，且 `composedPath()` 含有 `.vjs-playback-rate`（播放器速度選單）
+  - 只有 `ratechange` 發生在意圖之後約 1 秒內、不在播廣告，而且新速度不等於腳本剛套用的值時，才視為手動調速。
+  - 站方載入正片時的 `playbackRate(Al)` 還原、Space 長按時暫時的 2 倍速及放開後的還原，都不算手動調速。
+- **設定變更立即套用**：`defaultRate` 變更（不論是本分頁或其他分頁）時，若影片 `readyState >= 1`、不在播廣告，而且本集沒有手動速度，就立即套用新的預設速度。
   - `rememberManualRate` 關閉：記為本集手動速度，本集不再覆蓋，換 src 後回到預設值。
   - `rememberManualRate` 開啟：把新速度（範圍外則夾到 0.5–5）存成 `defaultRate`，並顯示吐司「已存為預設速度 2x」。
 - 播廣告時不設定速度，不加速廣告。
@@ -87,6 +95,7 @@
   3. `手動調速存為預設：開／關`：點一下切換，並顯示吐司
 - **設定視窗**：建在掛於 `document.documentElement` 的 Shadow DOM 中，不受站方 CSS 影響。
   - 欄位：快轉鍵、快轉秒數、預設速度，以及兩個開關。
+  - 開啟視窗時記下 `document.activeElement`，關閉時若該元素仍在頁面上，就把焦點還給它，避免站方快捷鍵因焦點遺失而失效。
   - 「儲存」前逐欄驗證，錯誤以行內文字提示，不使用 `alert`。
   - `Esc` 或「取消」關閉視窗。
   - 視窗內的鍵盤事件不觸發快轉，也不傳到站方快捷鍵（在 shadow host 上 `stopPropagation`）。
@@ -110,6 +119,6 @@
 | # | 項目 | 方法 |
 | --- | --- | --- |
 | A1 | 語法 | `node --check ani-gamer/ani-gamer-player.user.js` |
-| A2 | 本機 fixture | 用本機 HTML 模擬 `#ani_video`、`#ani_video_html5_api`、`.R18 #adult`、`#danmutxt`，並模擬 GM API，以 Playwright 驗證 F1–F3、設定視窗與吐司：輸入框內不觸發、Ctrl+J 不觸發、長按不連跳、片尾夾住、手動調速兩種模式、廣告 class 存在時不動作、遮罩重建後再點一次、設定預設關閉時不點 |
+| A2 | 本機 fixture | 用本機 HTML 模擬 `#ani_video`、`#ani_video_html5_api`、`.R18 #adult`、`#danmutxt`，並模擬 GM API，以 Playwright 驗證 F1–F3、設定視窗與吐司：輸入框內不觸發、Ctrl+J 不觸發、長按不連跳、片尾夾住、手動調速兩種模式、廣告 class 存在時不動作、遮罩重建後再點一次、設定預設關閉時不點。另外 fixture 要模擬站方的事件順序：VAST 廣告先加 `vjs-anigamer-m3u8-ad-playing`，`loadedmetadata` 後才加 `vjs-ad-playing`；正片 `loadedmetadata` 時移除廣告 class，再執行 `playbackRate(Al)` 與 `play()`；Space 長按暫時 2 倍速；IMA 期間只有 m3u8 廣告 class |
 | A3 | 公開頁注入 | 未登入，用 Playwright 在 `animeVideo.php` 注入腳本，**`autoAgreeAgeGate` 維持關閉**：確認沒有錯誤、選單只註冊一次、沒有輪詢計時器、SPA 換集後監聽器沒有重複 |
 | A4 | 使用者實測 | 正片、廣告、換集後的速度、分級自動同意，需由使用者在已登入的瀏覽器確認，README 附檢查清單 |
