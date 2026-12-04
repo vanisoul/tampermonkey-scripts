@@ -1,6 +1,6 @@
 # YouTube Enhancer 規格
 
-> **狀態：已確認，待實作。**
+> **狀態：已確認，已實作（`youtube-enhancer.user.js` 1.0.0）；真正 Tampermonkey／Firefox 手測待完成。**
 >
 > - 定案日期：2026-12-05。
 > - 決策來源：使用者回答評估檔 [`2026-12-04-youtube-native-assessment.md`](2026-12-04-youtube-native-assessment.md) 的待決題，由調度者 orch-youtube-native 於 T273 轉達。決定摘要見評估檔「使用者決定」一節。

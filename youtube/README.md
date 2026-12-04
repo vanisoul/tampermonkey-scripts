@@ -2,8 +2,9 @@
 
 ## 現況
 
-- **規格已確認（2026-12-05）；`youtube-enhancer.user.js` 已完成實作與假頁面自動測試，實站驗收與程式審查進行中。**
-- 新版會是單檔原生 JS：`youtube/youtube-enhancer.user.js`（`@name YouTube Enhancer`、1.0.0、author Vanisoul）。
+- **規格已確認（2026-12-05）；`youtube-enhancer.user.js` 已實作，通過 89 項自動測試、兩輪獨立程式審查，以及 Playwright 在公開 YouTube 頁的注入驗收（30 條 pass、0 fail）。**
+- 尚未在真正的 Tampermonkey 或 Firefox 上驗收，請依下方「待手測」項目確認。
+- 新版是單檔原生 JS：`youtube/youtube-enhancer.user.js`（`@name YouTube Enhancer`、1.0.0、author Vanisoul）。
 - 舊版是 `src/youtube-video-skip.tsx`（TypeScript＋React，Tampermonkey 名稱 `youtube Video Skip`），新版不會覆蓋它，也不會讀取它的設定。
 - 功能摘要：
   - 按 `h` 讓影片往後跳 90 秒，觸發鍵與秒數都能在 Tampermonkey 選單修改，跳轉成功時顯示「+90 秒」小提示。
@@ -33,18 +34,30 @@ node --test youtube/tests
 - `unit.test.mjs`：以 `node:vm` 載入 userscript，測試輸入驗證、讀取儲存值、按鍵判斷、seek 邊界、選單版本判斷等純函式。userscript 檔尾只有在「沒有 `GM_getValue` 且有 CommonJS `module`」時才匯出這些函式並略過初始化；Tampermonkey 一定有 `GM_getValue`，所以不影響實際執行。
 - `static.test.mjs`：metadata 與 SPEC §2 逐字比對、`node --check`、禁止事項（`eval`、`focus()`、`unsafeWindow` 用途等）。
 - `browser.test.mjs`：Playwright＋Chromium 開假的 YouTube 頁面（`page.route` 攔截，**不連實站**），以 shim 模擬 `GM_*`、`unsafeWindow` 與播放器，涵蓋 SPEC §7 可自動化的情境。需要本機已有的 Playwright 模組與 Chromium（路徑見 `tests/helpers/fake-youtube.mjs`）；找不到時這組測試會標記為 skip。
-- 實站驗收（真的 Tampermonkey、YouTube、Firefox）不在自動測試範圍，另外手測。
+- 實站驗收另見 [`research/2026-12-04-live-test.md`](research/2026-12-04-live-test.md)：以 Playwright 在公開 YouTube 頁注入原文腳本，GM API 與 `unsafeWindow` 為模擬，headless、未登入。
+
+## 待手測（真正 Tampermonkey＋Chrome，最好再加 Firefox）
+
+1. 一般影片按 `h`：往後跳 90 秒並繼續播放，右下角顯示「+90 秒」（headless 下跳出緩衝範圍會出錯，無法代驗）。
+2. 直播頁按 `h`：不動作（確認 Tampermonkey 的 `unsafeWindow` 能讀到直播狀態）。
+3. 改設定後，選單名稱是否更新成目前值，且不會出現重複項目。
+4. 登入後在留言框、直播聊天室打 `h`：不觸發。
+5. Firefox 上重複第 1～4 點。
 
 ## 文件導覽
 
 | 檔案 | 用途 |
 | --- | --- |
-| [`SPEC.md`](SPEC.md) | 定案規格（已確認，待實作）：metadata、設定 key、事件流程、驗收情境。 |
+| [`youtube-enhancer.user.js`](youtube-enhancer.user.js) | 可直接安裝的主要腳本。 |
+| [`SPEC.md`](SPEC.md) | 定案規格：metadata、設定 key、事件流程、驗收情境。 |
 | [`2026-12-04-youtube-native-assessment.md`](2026-12-04-youtube-native-assessment.md) | 評估報告。開頭「使用者決定」記錄各題的最終選擇；其餘保留評估當時的分析與選項，供追溯理由。 |
 | [`research/2026-12-04-legacy-behavior.md`](research/2026-12-04-legacy-behavior.md) | T271：舊碼逐行分析、metadata、發布狀態。 |
 | [`research/2026-12-04-site-probe.md`](research/2026-12-04-site-probe.md) | T272：YouTube 公開頁實測，包括快捷鍵、監聽階段、Shorts、廣告、直播、embed。 |
 | `research/site-probe/` | T272 的探查腳本、原始結果 JSON 與截圖。 |
 | `research/2026-12-04-spec-review-round*.md` | T274 對評估與規格草案的審查紀錄。 |
+| `research/2026-12-04-live-test.md`、`research/live-test/` | T300：實站注入驗收報告與證據。 |
+| `research/2026-12-05-code-review-round*.md` | T301：程式審查紀錄。 |
+| `tests/` | 自動測試。 |
 | `HANDOFF.md` | 調度紀錄（由調度者維護）。 |
 
 ## 重跑研究

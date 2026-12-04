@@ -20,9 +20,9 @@
 | T272 | 公開頁唯讀觀察與原生快捷鍵研究 | w3J:p4 / yt-probe | youtube/research/2026-12-04-site-probe.md、youtube/research/site-probe/** | review（調度者已驗證並提交） |
 | T273 | 評估報告與 SPEC 草案（after T271、T272；上游 review 中，以 --force 開始） | w3J:p5 / yt-spec | youtube/2026-12-04-youtube-native-assessment.md、youtube/SPEC.md、youtube/README.md | review（經 T274 三輪審查後提交） |
 | T274 | 獨立審查評估與 SPEC 草案（after T273；以 --force 開始） | w3J:p6 / yt-review | 只讀；報告由調度者存為 youtube/research/2026-12-04-spec-review-round{1,2,3}.md | review（3 輪：P1×1、P2×8、P3×16 全數處理，無剩餘 P1/P2） |
-| T299 | 實作單檔 youtube-enhancer.user.js 與 youtube/tests | w3J:p8 / yt-impl | youtube/youtube-enhancer.user.js、youtube/tests/**、README 安裝/測試段 | review（83/83，調度者驗證後提交） |
-| T300 | 實站驗收（Playwright 注入，after T299） | 未建立 | youtube/research/live-test/**、youtube/research/2026-12-04-live-test.md | open |
-| T301 | 獨立程式審查（after T299） | 未建立 | 只讀 | open |
+| T299 | 實作單檔 youtube-enhancer.user.js 與 youtube/tests | w3J:p8 / yt-impl | youtube/youtube-enhancer.user.js、youtube/tests/**、README 安裝/測試段 | review（5e4a62a、71abfea；89/89） |
+| T300 | 實站驗收（Playwright 注入，after T299） | w3J:p9 / yt-live | youtube/research/live-test/**、youtube/research/2026-12-04-live-test.md | review（30 pass／0 fail，ab62201） |
+| T301 | 獨立程式審查（after T299） | w3J:pA / yt-codereview | 只讀；紀錄 youtube/research/2026-12-05-code-review-round{1,2}.md | review（2 輪，無剩餘 P1/P2；e93a283 補 SPEC） |
 
 本檔（youtube/HANDOFF.md）只由調度者維護。
 
@@ -39,6 +39,9 @@
 - T273 自訂的吐司文案、選單名稱與 GM key（youtubeEnhancer.triggerKey／skipSeconds）屬細節，交付時向使用者列出供調整。
 
 ## 限制
+
+- 待使用者手測：真正 Tampermonkey 中 +90 後續播、直播 unsafeWindow 判斷、選單名稱更新、登入後留言框、Firefox（README「待手測」）。
+- 捨棄的審查意見：P3-3 吐司 aria-live 朗讀（影響低）、P3-7 迷你播放器假頁面測試（需實站；T300 以 i 鍵開啟迷你播放器實測 +90 正常）。
 
 - 研究使用 headless Chromium，沒有實際以 Tampermonkey 安裝驗證，也沒有在 Firefox 驗收；未登入，所以未觀察留言 contenteditable。
 
