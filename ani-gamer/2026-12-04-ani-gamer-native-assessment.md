@@ -57,6 +57,19 @@
 | Q7 | 腳本名稱與版本：沿用 `@name ani gamer video` 並升級到 2.0.0、`@namespace` 照舊？檔名用 `ani-gamer/ani-gamer-player.user.js`？ | 沿用名稱與 namespace（Tampermonkey 才會當成同一支腳本升級），版本設為 2.0.0 |
 | Q8 | 舊的 `src/ani-gamer-tools.tsx`、`dist/src/ani-gamer-tools.js`、`src/lib/ani-gamer-player.ts`：新版完成後要刪除嗎？ | 新版驗證後再另外確認；`ani-gamer-player.ts` 沒有其他腳本依賴，可以一起刪除 |
 
+## 4.1 使用者決定（2026-12-04）
+
+| # | 決定 |
+| --- | --- |
+| Q1 | 刪除全螢幕鍵設定 |
+| Q2 | 刪除自動下一集（交給站方 `#autoPlay` 倒數） |
+| Q3 | 保留自動同意分級提示（預設值待確認） |
+| Q4 | 刪除隱藏觀看紀錄 |
+| Q5 | 速度預設 1.5，範圍改為 0.5–5（手動調整的處理方式待確認） |
+| Q6 | J 鍵沿用 `j`、90 秒（使用者未提出異議） |
+| Q7 | 可以更名，接受完全重新安裝 |
+| Q8 | 新版開發完成後即刪除 `src/ani-gamer-tools.tsx`、`dist/src/ani-gamer-tools.js`、`src/lib/ani-gamer-player.ts`（共用的 composable/lib 仍有其他腳本使用，不刪） |
+
 ## 5. 驗收方式（實作階段）
 
 - 本機用 Node 執行語法檢查；用 Playwright 在未登入的公開頁注入腳本（模擬 GM API），驗證：載入不報錯、J 鍵在播放器與 `#danmutxt` 的行為差異、SPA 換集後監聽器沒有重複、選單只註冊一次、沒有每秒輪詢。
