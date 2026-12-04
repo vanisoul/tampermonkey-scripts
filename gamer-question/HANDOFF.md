@@ -25,16 +25,20 @@
 
 | T# | 工作 | Pane / agent | 寫入範圍 | 狀態 |
 | --- | --- | --- | --- | --- |
-| T262 | 主任務 | w3H:p1 / orch-gamer-question | gamer-question/ | started |
-| T267 | 舊碼行為與依賴分析 | w3H:p3 / gq-legacy（tab w3H:t2） | gamer-question/research/2026-12-04-legacy-behavior-analysis.md | started |
-| T268 | 主站／論壇唯讀探查 | w3H:p4 / gq-probe（tab w3H:t2） | gamer-question/research/2026-12-04-live-site-probe.md、research/evidence/2026-12-04-probe/ | started |
-| T269 | 規格草稿獨立審查 | 尚未建立 | 只讀 | 等待 T267、T268 完成 |
+| T262 | 主任務 | w3H:p1 / orch-gamer-question | gamer-question/ | blocked：等使用者確認 SPEC Q1–Q15 |
+| T267 | 舊碼行為與依賴分析 | w3H:p3 / gq-legacy（tab w3H:t2） | research/2026-12-04-legacy-behavior-analysis.md | review：已核對，commit 5b5720c |
+| T268 | 主站／論壇唯讀探查 | w3H:p4 / gq-probe（tab w3H:t2） | research/2026-12-04-live-site-probe.md、research/evidence/2026-12-04-probe/ | review：已核對，commit 5b5720c |
+| T269 | SPEC 草稿獨立審查 | w3H:p5 / gq-review（tab w3H:t2） | 只讀 | review：3 輪審查，意見已併入 SPEC r2 |
+
+注意：T267 研究檔引用的 `gamer-api.ts` 行號（24-27、29-35）有誤，正確為 30-33、36-42；SPEC 已改用正確行號。
 
 ## 待決事項
 
-- 規格待使用者確認：功能清單、預設值、掛載位置、UI 形式、選單設定。
+- 規格待使用者確認：`SPEC.md` §5 的 Q1–Q15。確認前不寫 `gamer-question.user.js`。
 - 一旦有實測需要登入或送出答案，須先請使用者授權。
 
 ## Lessons
 
 - 新 Pi Worker 的第一則 prompt 可能停在佇列（畫面顯示 `↳`，狀態為 done）卻沒有開始執行；派工後要讀畫面確認已進入 Working，必要時補送一則簡短訊息推動。
+- 驗收用的 GM stub 不經過頁面網路，`page.route` 攔不到；要斷言「不送答」，必須以 stub 的呼叫紀錄判斷。
+- 有副作用的 POST（例如送答）不可因 timeout 或關閉 UI 而 abort 後當作失敗；應呈現「結果不明」並禁止重試。
