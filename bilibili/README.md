@@ -14,7 +14,7 @@
 ## 使用
 
 - **快轉**：啟用並儲存後，預設 `J` 向前 90 秒。
-- **緩衝**：啟用後嘗試設定可安全還原的向前緩衝，預設 250 秒；`V` 以不搶焦點的短暫吐司顯示目前影像緩衝。
+- **緩衝**：原站會在開播後動態調整緩衝。本腳本啟用時立即套用，並攔截目前播放器的向前緩衝設定，維持至少預設 250 秒（ahead 至少 260 秒）；若原站要求更高則保留較高值。停用時還原原站最後要求值，之後原站設定直接生效；後向緩衝不改動。`V` 以不搶焦點的短暫吐司顯示目前影像緩衝。這是設定目標，不保證網路或媒體實際可下載足量內容。
 - **畫質**：依解析度優先序，再依同解析度 bitrate 選擇。只使用當下播放器可提供的品質，不解鎖會員或不存在的畫質。
 - **CDN**：候選清單、勾選與功能開關分離，勾選不等於啟用。只改寫當前完整媒體資源已通過有限 Range 驗證的候選；未知、CORS 阻擋或不相容時沿用原站。
 - **CDN 模式**：智慧分配採一小時實際時間半衰期的 discounted Thompson Sampling 工程適配；無權重輪詢不依效能加權。這不是持續下載速度保證。
@@ -25,7 +25,7 @@
 
 初始候選為 `upos-sz-mirrorcosov.bilivideo.com` 與 `upos-hz-mirrorakam.akamaized.net`。它們來自有限公開影片的相容性研究，不是所有地區、影片、codec 或時間都可用的承諾。Akamai 僅接受同 representation manifest 內完整 URL，不能任意替換 host 或重組簽章。DNS 解析、HTTP 200 與 MIME 標籤都不能單獨證明可用。
 
-正式腳本只在記憶體暫存完整媒體 URL，不輸出 signed URL。測試候選會發出受限 Range 請求，跨來源使用 `strict-origin-when-cross-origin` 僅送來源 origin 級 Referer（不含頁面路徑或查詢參數），`credentials: omit` 不帶 Cookie，且拒絕重新導向；仍可能因 CORS、區域或簽章政策而顯示未知。停用或離開頁面會盡量還原本腳本修改且未被原站再次變更的設定；缺少 getter 的項目會略過。
+正式腳本只在記憶體暫存完整媒體 URL，不輸出 signed URL。測試候選會發出受限 Range 請求，跨來源使用 `strict-origin-when-cross-origin` 僅送來源 origin 級 Referer（不含頁面路徑或查詢參數），`credentials: omit` 不帶 Cookie，且拒絕重新導向；仍可能因 CORS、區域或簽章政策而顯示未知。停用、換播放器或離開頁面會移除本腳本緩衝攔截並還原原站最後要求值；ahead 即使沒有 getter 也會啟用，若從未觀察到原站 ahead 要求值，則依原站 stable + 10 推估還原並記錄於 diagnostics。後來第三方加入的 wrapper 不會被覆蓋。畫質仍需對應 getter 才套用，並盡量避免覆寫原站後續變更。
 
 ## 驗證
 

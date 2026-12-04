@@ -677,8 +677,13 @@ function createPlayerController({ window = globalThis.window, getSettings = () =
   let destroyed = false;
   let signature = "";
   const snapshots = new Map();
+  const bufferHooks = new Map();
+  let bufferWriteDepth = 0;
+  // Ordering of site requests: a site setter may cascade into the other buffer setters.
+  let bufferSeq = 0;
+  let bufferCascadeSeq = 0;
   const listeners = [];
-  const diagnostics = { skipped: [], applied: [] };
+  const diagnostics = { skipped: [], applied: [], bufferRestoration: [] };
   const report = () => safely(() => onDiagnostic?.({ ...diagnostics, skipped: [...diagnostics.skipped], applied: [...diagnostics.applied] }));
   const restore = (group) => {
     for (const [id, snapshot] of snapshots) {
@@ -706,6 +711,98 @@ function createPlayerController({ window = globalThis.window, getSettings = () =
       diagnostics.applied.push(name);
     });
   };
+  function restoreBuffer() {
+    // Disable every wrapper before restoring: setters may call one another.
+    for (const hook of bufferHooks.values()) hook.active = false;
+    const stable = bufferHooks.get("StableBufferTime")?.last;
+    if (bufferHooks.size) diagnostics.bufferRestoration = [];
+    for (const hook of bufferHooks.values()) {
+      safely(() => {
+        if (hook.target[hook.method] === hook.wrapper) {
+          if (hook.descriptor) Object.defineProperty(hook.target, hook.method, hook.descriptor);
+          else delete hook.target[hook.method];
+        }
+      });
+    }
+    // Replay the site's requests oldest first. A value last written by another setter's
+    // cascade is not restored on its own; replaying the parent reproduces it.
+    const order = [...bufferHooks].sort(([, a], [, b]) => (a.seq || 0) - (b.seq || 0));
+    for (const [name, hook] of order) {
+      if ((hook.cascadeSeq || 0) > (hook.seq || 0)) continue;
+      if (!hook.seq) {
+        // Only an enable-time snapshot: if the site changed this value through a path we
+        // did not intercept, keep the site's value instead of writing the snapshot back.
+        const current = safely(() => hook.target[`get${name}`]?.());
+        if (Number.isFinite(current) && current !== hook.written) {
+          diagnostics.bufferRestoration.push(`${name}: 原站已另行變更，保留目前值`);
+          continue;
+        }
+      }
+      let value = hook.last;
+      if (name === "BufferAheadToKeep" && !Number.isFinite(value)) {
+        const currentStable = Number.isFinite(stable) ? stable : safely(() => hook.target.getStableBufferTime());
+        if (Number.isFinite(currentStable)) {
+          value = currentStable + 10;
+          diagnostics.bufferRestoration.push("BufferAheadToKeep: 未觀察原站要求值，依 stable + 10 推估還原");
+        } else diagnostics.bufferRestoration.push("BufferAheadToKeep: 無法推估原站值，維持目前值");
+      }
+      if (Number.isFinite(value)) safely(() => Reflect.apply(hook.original, hook.target, [value]));
+    }
+    bufferHooks.clear();
+  }
+  function applyBuffer(seconds) {
+    for (const name of ["StableBufferTime", "BufferTimeAtTopQuality", "BufferTimeAtTopQualityLongForm", "BufferAheadToKeep"]) {
+      let hook = bufferHooks.get(name);
+      if (!hook) {
+        const target = inner;
+        const method = `set${name}`;
+        const original = target[method];
+        const descriptor = Object.getOwnPropertyDescriptor(target, method);
+        if (typeof original !== "function" || (descriptor && (!descriptor.configurable && !descriptor.writable))) {
+          diagnostics.skipped.push(`${name}: 缺少可攔截的 setter，沿用原站`);
+          continue;
+        }
+        const value = safely(() => target[`get${name}`]?.());
+        hook = { target, method, original, descriptor, last: Number.isFinite(value) ? value : undefined, active: true, floor: 0 };
+        hook.wrapper = function (...args) {
+          if (!hook.active || this !== target || !Number.isFinite(args[0])) return Reflect.apply(original, this, args);
+          const requested = args[0];
+          const applied = [...args];
+          applied[0] = Math.max(requested, hook.floor);
+          const direct = !bufferWriteDepth;
+          const seq = direct ? ++bufferSeq : 0;
+          if (!direct && bufferCascadeSeq) hook.cascadeSeq = bufferCascadeSeq;
+          const outerCascade = bufferCascadeSeq;
+          bufferWriteDepth++;
+          if (direct) bufferCascadeSeq = seq;
+          try {
+            const returned = Reflect.apply(original, this, applied);
+            hook.written = applied[0];
+            if (direct) { hook.last = requested; hook.seq = seq; }
+            return returned;
+          } finally { bufferWriteDepth--; bufferCascadeSeq = outerCascade; }
+        };
+        const installed = safely(() => {
+          Object.defineProperty(target, method, descriptor ? { ...descriptor, value: hook.wrapper } : {
+            configurable: true, enumerable: false, writable: true, value: hook.wrapper,
+          });
+          return true;
+        });
+        if (!installed) { diagnostics.skipped.push(`${name}: setter 無法攔截，沿用原站`); continue; }
+        bufferHooks.set(name, hook);
+      }
+      hook.floor = seconds + (name === "BufferAheadToKeep" ? 10 : 0);
+      diagnostics.applied.push(name);
+    }
+    // Snapshot/install all methods first: one setter can cascade into another.
+    bufferWriteDepth++;
+    try {
+      for (const hook of bufferHooks.values()) {
+        const initial = Number.isFinite(hook.last) ? Math.max(hook.last, hook.floor) : hook.floor;
+        safely(() => { Reflect.apply(hook.original, hook.target, [initial]); hook.written = initial; });
+      }
+    } finally { bufferWriteDepth--; }
+  }
   function updateSettings() {
     if (destroyed || !inner) return;
     const settings = normalizeSettings(getSettings());
@@ -715,11 +812,8 @@ function createPlayerController({ window = globalThis.window, getSettings = () =
     restore();
     diagnostics.skipped = [];
     diagnostics.applied = [];
-    if (settings.bufferEnabled) {
-      for (const name of ["StableBufferTime", "BufferTimeAtTopQuality", "BufferTimeAtTopQualityLongForm"]) setting("buffer", name, settings.bufferSeconds);
-      setting("buffer", "BufferAheadToKeep", settings.bufferSeconds + 10);
-      setting("buffer", "BufferToKeep", 30);
-    }
+    if (settings.bufferEnabled) applyBuffer(settings.bufferSeconds);
+    else restoreBuffer();
     if (settings.qualityEnabled) {
       const list = safely(() => inner.getBitrateInfoListFor("video"));
       const best = rankQualities(list, settings.qualityOrder, settings.highBitratePriority)[0];
@@ -732,6 +826,7 @@ function createPlayerController({ window = globalThis.window, getSettings = () =
   }
   function detach() {
     for (const remove of listeners.splice(0)) safely(remove);
+    restoreBuffer();
     restore();
     signature = "";
   }

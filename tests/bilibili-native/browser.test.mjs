@@ -83,6 +83,7 @@ test("單一 userscript：GM 選單、儲存、快捷鍵、SPA、bfcache 與清�
         const state = { time: 10, buffer: 20, top: 20, long: 20, quality: 0, defaultQuality: 0 };
         const inner = {
           getSource: () => source,
+          setBufferAheadToKeep: (value) => { state.ahead = value; },
           getBufferLength: () => 12.5,
           getStableBufferTime: () => state.buffer,
           setStableBufferTime: (value) => { state.buffer = value; },
@@ -137,6 +138,18 @@ test("單一 userscript：GM 選單、儲存、快捷鍵、SPA、bfcache 與清�
     assert.equal(settings.cdnEnabled, false);
     assert.equal(settings.selectedCdns.length, 1);
     assert.equal(await page.evaluate(() => window.first.state.buffer), 250);
+    assert.equal(await page.evaluate(() => window.first.state.ahead), 260);
+    await page.evaluate(() => {
+      for (const value of [40, 70]) {
+        const inner = window.first.outer.player;
+        inner.setStableBufferTime(value);
+        inner.setBufferTimeAtTopQuality(value);
+        inner.setBufferTimeAtTopQualityLongForm(value);
+        inner.setBufferAheadToKeep(value + 10);
+      }
+    });
+    assert.equal(await page.evaluate(() => window.first.state.buffer), 250, "原站動態40→70仍維持目標");
+    assert.equal(await page.evaluate(() => window.first.state.ahead), 260);
     assert.equal(await page.evaluate(() => window.first.state.quality), 1);
     await page.locator("#focus").focus();
     await page.keyboard.press("j");
@@ -172,7 +185,8 @@ test("單一 userscript：GM 選單、儲存、快捷鍵、SPA、bfcache 與清�
     assert.equal(await host.count(), 1);
     assert.equal(await page.evaluate(() => window.menus.size), 1);
     await page.evaluate(() => { window.second = window.fixture("two"); });
-    assert.equal(await page.evaluate(() => window.first.state.buffer), 20, "SPA 舊播放器還原");
+    assert.equal(await page.evaluate(() => window.first.state.buffer), 70, "SPA 舊播放器還原原站最後要求值");
+    assert.equal(await page.evaluate(() => window.first.state.ahead), 80);
     assert.equal(await page.evaluate(() => window.second.state.buffer), 250);
     await menu();
     for (const row of await host.locator(".result").all()) assert.match(await row.textContent(), /未知/, "A片成功不能沿用為B片可用");

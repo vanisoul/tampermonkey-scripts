@@ -64,7 +64,7 @@ test("player preserves this/return/throw, captures after initialize, restores sa
   player.initialize(source);
   assert.equal(changes, 1);
   assert.equal(sources.length, 1);
-  assert.ok(controller.diagnostics.skipped.some((line) => line.includes("BufferToKeep")));
+  assert.ok(!controller.diagnostics.applied.includes("BufferToKeep"));
   settings = {};
   controller.updateSettings();
   assert.equal(player.player.values.StableBufferTime, 20);
@@ -88,6 +88,147 @@ test("player SPA restores old instance, preserves third-party wrappers and handl
   assert.equal(second.player.values.StableBufferTime, 20);
   assert.equal(Player.prototype.initialize, thirdParty);
   assert.equal(controller.current, null);
+});
+
+test("dynamic site buffer 40→70 stays at 250/260, restores latest values and preserves setter semantics", () => {
+  const window = realm();
+  let settings = { bufferEnabled: true };
+  class Player { initialize() { this.player = inner(); } on() {} }
+  window.DashPlayer = Player;
+  const controller = createPlayerController({ window, getSettings: () => settings });
+  const instance = new Player();
+  // Install site methods before capture; ahead intentionally has no getter.
+  instance.player = inner();
+  const target = instance.player;
+  target.setBufferAheadToKeep = function (value) { this.ahead = value; return "ahead-return"; };
+  target.setBufferToKeep = function (value) { this.behind = value; };
+  const marker = new Error("site setter");
+  const originalStable = target.setStableBufferTime = function (value, tag) {
+    if (tag === "throw") throw marker;
+    this.values.StableBufferTime = value;
+    return { receiver: this, value, tag };
+  };
+  instance.on();
+  const wrapper = target.setStableBufferTime;
+  assert.equal(target.values.StableBufferTime, 250);
+  assert.equal(target.ahead, 260, "ahead without getter is applied immediately");
+  for (const value of [40, 70]) {
+    const returned = target.setStableBufferTime(value, "site");
+    assert.equal(returned.receiver, target);
+    assert.equal(returned.value, 250);
+    assert.equal(returned.tag, "site");
+    target.setBufferTimeAtTopQuality(value);
+    target.setBufferTimeAtTopQualityLongForm(value);
+    assert.equal(target.setBufferAheadToKeep(value + 10), "ahead-return");
+    target.setBufferToKeep(20);
+    assert.deepEqual(target.values, { StableBufferTime: 250, BufferTimeAtTopQuality: 250, BufferTimeAtTopQualityLongForm: 250 });
+    assert.equal(target.ahead, 260);
+    assert.equal(target.behind, 20, "backward buffer remains site-owned");
+  }
+  assert.throws(() => target.setStableBufferTime(50, "throw"), (error) => error === marker);
+  controller.updateSettings();
+  instance.on();
+  assert.equal(target.setStableBufferTime, wrapper, "duplicate capture/settings do not stack wrappers");
+  settings = { bufferEnabled: true, bufferSeconds: 300 };
+  controller.updateSettings();
+  assert.equal(target.values.StableBufferTime, 300);
+  assert.equal(target.ahead, 310);
+  assert.equal(target.setStableBufferTime, wrapper, "target edits reuse the wrapper");
+  settings = {};
+  controller.updateSettings();
+  assert.equal(target.setStableBufferTime, originalStable);
+  assert.deepEqual(target.values, { StableBufferTime: 70, BufferTimeAtTopQuality: 70, BufferTimeAtTopQualityLongForm: 70 });
+  assert.equal(target.ahead, 80);
+  target.setStableBufferTime(90);
+  assert.equal(target.values.StableBufferTime, 90);
+  controller.destroy();
+});
+
+test("cascading site stable setter restores derived buffer values instead of enable-time snapshots", () => {
+  const window = realm();
+  let settings = { bufferEnabled: true };
+  class Player { initialize() { this.player = inner(); } on() {} }
+  window.DashPlayer = Player;
+  const controller = createPlayerController({ window, getSettings: () => settings });
+  const instance = new Player();
+  instance.player = inner();
+  const target = instance.player;
+  target.setBufferAheadToKeep = function (value) { this.ahead = value; };
+  // Like the site player: one stable request also writes the derived settings.
+  target.setStableBufferTime = function (value) {
+    this.values.StableBufferTime = value;
+    this.setBufferTimeAtTopQuality(value);
+    this.setBufferTimeAtTopQualityLongForm(value);
+    this.setBufferAheadToKeep(value + 10);
+  };
+  instance.on();
+  assert.deepEqual(target.values, { StableBufferTime: 250, BufferTimeAtTopQuality: 250, BufferTimeAtTopQualityLongForm: 250 });
+  assert.equal(target.ahead, 260);
+  target.setStableBufferTime(70);
+  assert.deepEqual(target.values, { StableBufferTime: 250, BufferTimeAtTopQuality: 250, BufferTimeAtTopQualityLongForm: 250 });
+  assert.equal(target.ahead, 260);
+  settings = {};
+  controller.updateSettings();
+  assert.deepEqual(target.values, { StableBufferTime: 70, BufferTimeAtTopQuality: 70, BufferTimeAtTopQualityLongForm: 70 });
+  assert.equal(target.ahead, 80);
+  // A later direct request on a derived setter still wins over the cascade.
+  settings = { bufferEnabled: true };
+  controller.updateSettings();
+  target.setStableBufferTime(70);
+  target.setBufferTimeAtTopQuality(90);
+  settings = {};
+  controller.updateSettings();
+  assert.equal(target.values.StableBufferTime, 70);
+  assert.equal(target.values.BufferTimeAtTopQuality, 90);
+  assert.equal(target.ahead, 80);
+  controller.destroy();
+});
+
+test("site change through an unintercepted path is kept instead of the enable-time snapshot", () => {
+  const window = realm();
+  let settings = { bufferEnabled: true };
+  class Player { initialize() { this.player = inner(); } on() {} }
+  window.DashPlayer = Player;
+  const controller = createPlayerController({ window, getSettings: () => settings });
+  const instance = new Player(); instance.initialize();
+  const target = instance.player;
+  assert.equal(target.values.BufferTimeAtTopQualityLongForm, 250);
+  target.values.BufferTimeAtTopQualityLongForm = 120;
+  settings = {};
+  controller.updateSettings();
+  assert.equal(target.values.BufferTimeAtTopQualityLongForm, 120);
+  assert.equal(target.values.StableBufferTime, 20);
+  assert.ok(controller.diagnostics.bufferRestoration.some((line) => line.startsWith("BufferTimeAtTopQualityLongForm")));
+  controller.destroy();
+});
+
+test("buffer SPA/destroy restore site requests, inferred ahead and later third-party wrappers survive", () => {
+  const window = realm();
+  class Player {
+    initialize() { this.player = inner(); this.player.setBufferAheadToKeep = function (value) { this.ahead = value; }; }
+    on() {}
+  }
+  window.DashPlayer = Player;
+  const controller = createPlayerController({ window, getSettings: () => ({ bufferEnabled: true }) });
+  const first = new Player(); first.initialize();
+  first.player.setStableBufferTime(70);
+  first.player.setBufferTimeAtTopQuality(70);
+  first.player.setBufferTimeAtTopQualityLongForm(70);
+  const originalWrapper = first.player.setStableBufferTime;
+  const thirdParty = function (...args) { return Reflect.apply(originalWrapper, this, args); };
+  first.player.setStableBufferTime = thirdParty;
+  const second = new Player(); second.initialize();
+  assert.equal(first.player.setStableBufferTime, thirdParty);
+  assert.equal(first.player.values.StableBufferTime, 70);
+  assert.equal(first.player.ahead, 80, "unobserved ahead restored using latest site stable + 10");
+  assert.ok(controller.diagnostics.bufferRestoration.some((line) => line.includes("推估還原")));
+  first.player.setStableBufferTime(90);
+  assert.equal(first.player.values.StableBufferTime, 90, "retained third-party wrapper calls inactive pass-through");
+  second.player.setStableBufferTime(40);
+  second.player.setBufferAheadToKeep(50);
+  controller.destroy();
+  assert.equal(second.player.values.StableBufferTime, 40);
+  assert.equal(second.player.ahead, 50);
 });
 
 test("player leaves nonconfigurable global and methods intact", () => {

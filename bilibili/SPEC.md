@@ -17,11 +17,15 @@
 
 ## 播放器
 
-initialize／on 採低頻攔截，保存原 this、參數、回傳值與例外；不以高頻 fire 長期捕捉。設定僅在具對應 getter 可快照時套用，還原前比對目前值仍為本腳本套用值，避免覆寫原站後續變更。
+initialize／on 採低頻攔截，保存原 this、參數、回傳值與例外；不以高頻 fire 長期捕捉。原站會在開播後動態調整緩衝，例如把 stable 由 40 秒改成 70 秒，因此只在 initialize 套用一次 250 秒會被覆蓋。
 
-緩衝設定優先向前 250 秒；後向保留 30 秒只在能安全快照時套用，不設定舊版的 30000 秒。品質排序以解析度順位為主、同解析度 bitrate 為次，僅套用目前品質清單；不鎖死 ABR 或無條件重複強制設定。
+緩衝啟用期間，攔截目前 inner player 的 setStableBufferTime、setBufferTimeAtTopQuality、setBufferTimeAtTopQualityLongForm，以 `max(原站要求值, bufferSeconds)` 維持至少預設 250 秒；setBufferAheadToKeep 則維持 `max(原站要求值, bufferSeconds + 10)`，預設 260 秒。保留原 this、額外參數、回傳值與例外，每項記錄原站最後成功要求值；啟用或目標變更時立即套用，不等待原站下次呼叫。ahead 沒有 getter 也立即套用目標。setBufferToKeep（後向）不攔截、不設定，維持原站。
 
-公開頁研究確認部分 getter 可讀、部分 getter 不存在；這不是 setter 或還原已在實站通過的證據。缺 getter 或清單時保守略過，模擬測試與實站研究分開陳述。
+停用、SPA 換播放器與 destroy 時，將攔截設為不再改值，僅在方法仍為本腳本 wrapper 時移除，再還原各項原站最後要求值；沒有新要求則使用啟用前 getter 值。若 ahead 無 getter 且從未觀察到原站要求值，依原站慣例使用原站 stable 值 + 10 推估還原，並在 diagnostics.bufferRestoration 標明。後來第三方加入的 wrapper 不覆蓋；保留在其內的本腳本 wrapper 會變成單純傳遞。重複捕捉與設定不疊加 wrapper。
+
+品質排序以解析度順位為主、同解析度 bitrate 為次，僅套用目前品質清單；不鎖死 ABR 或無條件重複強制設定。畫質設定仍需對應 getter 可快照，還原前比對目前值仍為本腳本套用值。原站的 stable 設定會連帶寫入 topQuality／LongForm／ahead；還原時依原站要求先後重播，連帶寫入的項目由其上游重播產生，不還原成啟用當下的快照。只有啟用當下快照、之後原站又經未攔截路徑改值的項目，保留原站目前值並記於 diagnostics.bufferRestoration；ahead 既無觀察值也無法由 stable 推估時維持目前值並記錄。
+
+2026-12-04 以正式主檔於公開頁 BV1mK4y1C7Bz、BV1Q541167Qg 實測（Playwright Chromium、GM 替身、僅啟用緩衝）：播放 20／45／60 秒時 stable 維持 250，往前緩衝約 250～255 秒（後者為約 248 秒短片，已緩衝至片尾）；修正前同條件僅約 72 秒。destroy 後還原為原站最後要求值 20，之後原站設定 90 直接生效。
 
 ## manifest 與 CDN 安全邊界
 
@@ -39,7 +43,7 @@ initialize／on 採低頻攔截，保存原 this、參數、回傳值與例外�
 
 三支公開影片的有限研究支持 cosov 與 Akamai 原完整 URL 作為未勾選種子，不支持全球／任意影片可用。研究補測已對三片×兩候選六筆驗證 206、Content-Range、video/mp4 與完整 BMFF box；去識別結果見 [LIVE-EVIDENCE.md](LIVE-EVIDENCE.md)。
 
-2026-12-04 調度者以 Playwright Chromium 在公開頁 `BV1xx411c7mD`、`BV1mK4y1C7Bz` 於 document-start 載入最終單檔（GM API 為測試替身，四功能與兩候選手動啟用）實測：`J` 實際約 +90 秒且焦點不變；StableBufferTime／TopQuality／LongForm、QualityFor／DefaultQualityFor 實際套用，ahead／後向缺 getter 沿用原站。智慧與輪詢兩模式皆無 403、無頁面例外，cosov 與 Akamai 皆有實際 206 媒體傳輸（各片約 80～100 筆）。改為 origin 級 Referer 前，no-referrer 探測會使 cosov 全部 403。此為短時、未登入、單一網路的 Chromium 頁面 realm 驗證。
+2026-12-04 調度者以 Playwright Chromium 在公開頁 `BV1xx411c7mD`、`BV1mK4y1C7Bz` 於 document-start 載入最終單檔（GM API 為測試替身，四功能與兩候選手動啟用）實測：`J` 實際約 +90 秒且焦點不變；StableBufferTime／TopQuality／LongForm、QualityFor／DefaultQualityFor 實際套用，這是動態緩衝修正前的短時紀錄，不能視為持續維持 250 秒的驗收；目前 ahead 採上節攔截策略，後向維持原站。智慧與輪詢兩模式皆無 403、無頁面例外，cosov 與 Akamai 皆有實際 206 媒體傳輸（各片約 80～100 筆）。改為 origin 級 Referer 前，no-referrer 探測會使 cosov 全部 403。此為短時、未登入、單一網路的 Chromium 頁面 realm 驗證。
 
 核心、UI、runtime 與瀏覽器測試讀同一個最終 userscript；測試 loader 只在記憶體替換 `/* TEST_EXPORTS */` 與末尾啟動，不在正式腳本暴露測試或 privileged API。模擬 GM／播放器測試不能替代 Tampermonkey、Firefox、登入會員、番劇、地域差異或實際 SPA／bfcache 驗收。
 
