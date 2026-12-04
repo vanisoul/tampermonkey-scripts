@@ -1,0 +1,376 @@
+{
+  "when": "2026-12-04T17:51:03.830Z",
+  "total": 48,
+  "failed": 0,
+  "results": [
+    {
+      "name": "選單只有一項「開啟愛奇藝快轉設定」",
+      "pass": true,
+      "detail": [
+        "開啟愛奇藝快轉設定"
+      ]
+    },
+    {
+      "name": "重複注入：guard 防止重複啟動（選單仍 1 項）",
+      "pass": true,
+      "detail": [
+        "開啟愛奇藝快轉設定"
+      ]
+    },
+    {
+      "name": "正式腳本不暴露測試 API",
+      "pass": true
+    },
+    {
+      "name": "廣告中按 J：主片不動作",
+      "pass": true,
+      "detail": {
+        "delta": 0
+      }
+    },
+    {
+      "name": "廣告中按 J：吐司「廣告播放中，無法快轉」",
+      "pass": true,
+      "detail": "廣告播放中，無法快轉"
+    },
+    {
+      "name": "廣告中按 J：不 preventDefault",
+      "pass": true,
+      "detail": {
+        "key": "j",
+        "defaultPrevented": false
+      }
+    },
+    {
+      "name": "廣告結束後按 J：+90 秒（重複注入也只觸發一次）",
+      "pass": true,
+      "detail": {
+        "delta": 90
+      }
+    },
+    {
+      "name": "吐司「快轉 90 秒」",
+      "pass": true,
+      "detail": "快轉 90 秒"
+    },
+    {
+      "name": "成功時 preventDefault",
+      "pass": true,
+      "detail": {
+        "key": "j",
+        "defaultPrevented": true
+      }
+    },
+    {
+      "name": "吐司不搶焦點（activeElement 仍為 BODY）",
+      "pass": true,
+      "detail": "BODY"
+    },
+    {
+      "name": "吐司屬性：role=status、aria-live=polite、pointer-events:none、固定右上",
+      "pass": true,
+      "detail": {
+        "role": "status",
+        "live": "polite",
+        "pointer": "none",
+        "position": "fixed",
+        "top": "24px",
+        "right": "24px"
+      }
+    },
+    {
+      "name": "吐司約 2.6 秒後消失",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "焦點在播放器上按 J：+90 秒",
+      "pass": true,
+      "detail": {
+        "delta": 90
+      }
+    },
+    {
+      "name": "大寫 J（無 Shift）：+90 秒",
+      "pass": true,
+      "detail": {
+        "delta": 90,
+        "key": {
+          "key": "J",
+          "defaultPrevented": true
+        }
+      }
+    },
+    {
+      "name": "Shift+J：不動作",
+      "pass": true,
+      "detail": {
+        "delta": 0,
+        "toast": ""
+      }
+    },
+    {
+      "name": "Alt+j：不動作",
+      "pass": true,
+      "detail": {
+        "delta": 0,
+        "toast": ""
+      }
+    },
+    {
+      "name": "Control+j：不動作",
+      "pass": true,
+      "detail": {
+        "delta": 0,
+        "toast": ""
+      }
+    },
+    {
+      "name": "Meta+j：不動作",
+      "pass": true,
+      "detail": {
+        "delta": 0,
+        "toast": ""
+      }
+    },
+    {
+      "name": "聚焦搜尋框打 j：不觸發且字元正常輸入",
+      "pass": true,
+      "detail": {
+        "delta": 0,
+        "searchValue": "j"
+      }
+    },
+    {
+      "name": "contenteditable 打 j：不觸發",
+      "pass": true,
+      "detail": {
+        "delta": 0
+      }
+    },
+    {
+      "name": "defaultPrevented 的事件：不觸發",
+      "pass": true,
+      "detail": {
+        "delta": 0,
+        "prevented": true
+      }
+    },
+    {
+      "name": "repeat／keyCode 229／isComposing：不觸發",
+      "pass": true,
+      "detail": {
+        "delta": 0
+      }
+    },
+    {
+      "name": "片尾：跳到 duration-1",
+      "pass": true,
+      "detail": {
+        "ct": 199,
+        "duration": 200
+      }
+    },
+    {
+      "name": "片尾吐司「已跳到片尾前 1 秒」",
+      "pass": true,
+      "detail": "已跳到片尾前 1 秒"
+    },
+    {
+      "name": "已在最後 1 秒內：不動作、不吐司",
+      "pass": true,
+      "detail": {
+        "delta": 0,
+        "toast": ""
+      }
+    },
+    {
+      "name": "選單開啟 Shadow DOM 原生 dialog（showModal）",
+      "pass": true,
+      "detail": {
+        "ct": 10,
+        "duration": 200,
+        "toast": "",
+        "dialogOpen": true,
+        "errors": [
+          "",
+          ""
+        ],
+        "lastKey": null,
+        "site": {
+          "muted": 0,
+          "escPrevented": 0
+        },
+        "active": "DIV",
+        "activeShadow": "skipKey",
+        "setValueCalls": 0,
+        "stored": null
+      }
+    },
+    {
+      "name": "dialog 為 modal",
+      "pass": true
+    },
+    {
+      "name": "開啟時焦點在快轉鍵欄位",
+      "pass": true,
+      "detail": "skipKey"
+    },
+    {
+      "name": "視窗開啟時按 J：不作用於背景影片",
+      "pass": true,
+      "detail": {
+        "delta": 0
+      }
+    },
+    {
+      "name": "視窗內輸入 m：站方 document hotkey 不會收到（不會靜音）",
+      "pass": true,
+      "detail": {
+        "muted": 0,
+        "escPrevented": 0
+      }
+    },
+    {
+      "name": "Esc 關閉且不儲存",
+      "pass": true,
+      "detail": {
+        "dialogOpen": false,
+        "set": 0
+      }
+    },
+    {
+      "name": "站方攔下 Esc 預設行為時仍關閉",
+      "pass": true
+    },
+    {
+      "name": "儲存驗證：不合法顯示欄位錯誤、不關閉、不寫入",
+      "pass": true,
+      "detail": {
+        "errors": [
+          "M 是站方的靜音鍵，請改用其他按鍵。",
+          "快轉秒數必須是 1–600 的整數。"
+        ],
+        "open": true
+      }
+    },
+    {
+      "name": "小數秒數不接受",
+      "pass": true,
+      "detail": [
+        "",
+        "快轉秒數必須是 1–600 的整數。"
+      ]
+    },
+    {
+      "name": "取消：關閉且不儲存",
+      "pass": true,
+      "detail": {
+        "ct": 10,
+        "duration": 200,
+        "toast": "",
+        "dialogOpen": false,
+        "errors": [],
+        "lastKey": null,
+        "site": {
+          "muted": 0,
+          "escPrevented": 0
+        },
+        "active": "BODY",
+        "activeShadow": null,
+        "setValueCalls": 0,
+        "stored": null
+      }
+    },
+    {
+      "name": "儲存：寫入 GM（小寫）、關閉、吐司「設定已儲存」",
+      "pass": true,
+      "detail": {
+        "stored": {
+          "skipKey": "k",
+          "skipSeconds": 30
+        },
+        "toast": "設定已儲存"
+      }
+    },
+    {
+      "name": "儲存後立即生效：K +30 秒",
+      "pass": true,
+      "detail": {
+        "delta": 30,
+        "toast": "快轉 30 秒"
+      }
+    },
+    {
+      "name": "舊鍵 J 不再作用",
+      "pass": true,
+      "detail": {
+        "delta": 0
+      }
+    },
+    {
+      "name": "GM_addValueChangeListener：其他分頁設定同步（L +60）",
+      "pass": true,
+      "detail": {
+        "delta": 60
+      }
+    },
+    {
+      "name": "同步到不合法值時逐欄回到預設（J +90）",
+      "pass": true,
+      "detail": {
+        "delta": 90
+      }
+    },
+    {
+      "name": "全螢幕時吐司掛在 fullscreenElement 內",
+      "pass": true
+    },
+    {
+      "name": "離開全螢幕後吐司回到 body",
+      "pass": true
+    },
+    {
+      "name": "readyState 0：不動作、不吐司",
+      "pass": true,
+      "detail": {
+        "toast": ""
+      }
+    },
+    {
+      "name": "找不到 `.iqp-player… > video`：不動作、不吐司",
+      "pass": true,
+      "detail": {
+        "toast": ""
+      }
+    },
+    {
+      "name": "persisted pagehide：不清理",
+      "pass": true
+    },
+    {
+      "name": "非 persisted pagehide：清理選單、UI、guard",
+      "pass": true,
+      "detail": {
+        "menus": 0,
+        "hosts": 0,
+        "guard": false
+      }
+    },
+    {
+      "name": "舊設定（iqiyiSkipKey／iqiyiOPTime）不讀取：K 無作用、J +90",
+      "pass": true,
+      "detail": {
+        "k": 0,
+        "j": 90
+      }
+    },
+    {
+      "name": "讀取已存設定：N +45",
+      "pass": true,
+      "detail": {
+        "delta": 45
+      }
+    }
+  ]
+}
