@@ -1,0 +1,150 @@
+{
+ "case": "index",
+ "mode": "script",
+ "date": "2026-12-04T17:28:51.219Z",
+ "browser": "chromium 153.0.8010.12",
+ "playwright": "1.64.1",
+ "readerUrl": "https://manga.bilibili.com/mc26908/352109",
+ "delay": {
+  "re": "/twirp\\/comic\\.v1\\.Comic\\/GetImageIndex/",
+  "ms": 8000
+ },
+ "reader": {
+  "bodyText": "下一话 ? 1 14P 预告 显示工具栏",
+  "mangaImages": 14
+ },
+ "pageErrors": [],
+ "getImageIndex": [
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetImageIndex?device=<redacted>&platform=<redacted>&ultra_sign=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load",
+   "status": 200,
+   "sentAt": 5445,
+   "elapsed": 8278
+  }
+ ],
+ "images": [
+  {
+   "u": "https://manga.hdslb.com/bfs/manga/a39f3fd06e540fe14b7e591ced413f372bd9f85f.jpg@1100w.avif?token=<redacted>&ts=<redacted>&code=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load",
+   "status": 200,
+   "sentAt": 13855,
+   "elapsed": 54
+  },
+  {
+   "u": "https://manga.hdslb.com/bfs/manga/4cd38fde6581e146c249373c9ed120b75047004a.jpg@1100w.avif?token=<redacted>&ts=<redacted>&code=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load",
+   "status": 200,
+   "sentAt": 14175,
+   "elapsed": 25
+  },
+  {
+   "u": "https://manga.hdslb.com/bfs/manga/18a6e2e4739e7e3eb9888e7220b398fb2d0def9d.jpg@1100w.avif?token=<redacted>&ts=<redacted>&code=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load",
+   "status": 200,
+   "sentAt": 14185,
+   "elapsed": 60
+  }
+ ],
+ "kvFrontend": [
+  {
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=<redacted>&nscode=<redacted>&unlimit=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load",
+   "status": 200,
+   "sentAt": 2996,
+   "elapsed": 404
+  },
+  {
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=<redacted>&nscode=<redacted>&unlimit=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load",
+   "status": 200,
+   "sentAt": 3419,
+   "elapsed": 481
+  }
+ ],
+ "otherTwirp": [
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetEpisode?device=<redacted>&platform=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/user.v1.User/GetInitInfo?device=<redacted>&platform=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/search.v1.Search/GetHotSearch?device=<redacted>&platform=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailLite?device=<redacted>&platform=<redacted>&ultra_sign=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailPro?device=<redacted>&platform=<redacted>&ultra_sign=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AdInfoConfig?device=<redacted>&platform=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=<redacted>&platform=<redacted>&ultra_sign=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/AddHistory?device=<redacted>&platform=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AppInit?device=<redacted>&platform=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=<redacted>&platform=<redacted>&ultra_sign=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/bookshelf.v1.Bookshelf/HasFavorite?device=<redacted>&platform=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=<redacted>&platform=<redacted>&ultra_sign=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ImageToken?device=<redacted>&platform=<redacted>&ultra_sign=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 60000,
+   "result": "load"
+  }
+ ],
+ "debugLogSample": [
+  "[BiliManga] timeout 5000 → 60000 https://manga.bilibili.com/twirp/search.v1.Search/GetHotSearch?<redacted>",
+  "[BiliManga] timeout 5000 → 60000 https://manga.bilibili.com/twirp/user.v1.User/GetInitInfo?<redacted>",
+  "[BiliManga] timeout 5000 → 60000 https://manga.bilibili.com/twirp/comic.v1.Comic/GetEpisode?<redacted>",
+  "[BiliManga] timeout 2000 → 60000 https://api.bilibili.com/x/kv-frontend/namespace/data?<redacted>",
+  "[BiliManga] timeout 2000 → 60000 https://api.bilibili.com/x/kv-frontend/namespace/data?<redacted>",
+  "[BiliManga] timeout 5000 → 60000 https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailLite?<redacted>",
+  "[BiliManga] timeout 5000 → 60000 https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailPro?<redacted>",
+  "[BiliManga] timeout 5000 → 60000 https://manga.bilibili.com/twirp/comic.v1.Comic/GetImageIndex?<redacted>"
+ ],
+ "debugLogCount": 19,
+ "leakedSecrets": false
+}

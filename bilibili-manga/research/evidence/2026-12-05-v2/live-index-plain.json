@@ -1,0 +1,81 @@
+{
+ "case": "index",
+ "mode": "plain",
+ "date": "2026-12-04T17:28:51.002Z",
+ "browser": "chromium 153.0.8010.12",
+ "playwright": "1.64.1",
+ "readerUrl": "https://manga.bilibili.com/mc26908/352109",
+ "delay": {
+  "re": "/twirp\\/comic\\.v1\\.Comic\\/GetImageIndex/",
+  "ms": 8000
+ },
+ "reader": {
+  "bodyText": "出错了：漫画阅读器初始化失败 漫画图片索引载入失败 肥肠抱歉，您可以点击下方按钮重试，嗦不腚有奇迹花森哦 Σ(ﾟдﾟ;) 重试",
+  "mangaImages": 0
+ },
+ "pageErrors": [],
+ "getImageIndex": [
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetImageIndex?device=<redacted>&platform=<redacted>&ultra_sign=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 5000,
+   "result": "timeout",
+   "status": 0,
+   "sentAt": 5449,
+   "elapsed": 5029
+  }
+ ],
+ "images": [],
+ "kvFrontend": [
+  {
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=<redacted>&nscode=<redacted>&unlimit=<redacted>",
+   "timeoutAtSend": 2000,
+   "result": "load",
+   "status": 200,
+   "sentAt": 2956,
+   "elapsed": 403
+  },
+  {
+   "u": "https://api.bilibili.com/x/kv-frontend/namespace/data?appKey=<redacted>&nscode=<redacted>&unlimit=<redacted>",
+   "timeoutAtSend": 2000,
+   "result": "load",
+   "status": 200,
+   "sentAt": 3359,
+   "elapsed": 579
+  }
+ ],
+ "otherTwirp": [
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/GetEpisode?device=<redacted>&platform=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 5000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/user.v1.User/GetInitInfo?device=<redacted>&platform=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 5000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/search.v1.Search/GetHotSearch?device=<redacted>&platform=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 5000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailLite?device=<redacted>&platform=<redacted>&ultra_sign=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 5000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/ComicDetailPro?device=<redacted>&platform=<redacted>&ultra_sign=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 5000,
+   "result": "load"
+  },
+  {
+   "u": "https://manga.bilibili.com/twirp/comic.v1.Comic/AdInfoConfig?device=<redacted>&platform=<redacted>&nov=<redacted>&a=<redacted>",
+   "timeoutAtSend": 5000,
+   "result": "load"
+  }
+ ],
+ "debugLogSample": [],
+ "debugLogCount": 0,
+ "leakedSecrets": false
+}
