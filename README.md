@@ -9,6 +9,13 @@
 - [可直接安裝的腳本](dist/anihk-streaming-enhancer.user.js)
 - 建置：`node scripts/build-anihk.mjs`（需要 Bun）；不影響原有 TypeScript 建置流程。
 
+## Bilibili Native Enhancer
+
+- [安裝、使用與驗證說明](bilibili/README.md)／[規格](bilibili/SPEC.md)
+- [可直接安裝的單一主檔](bilibili/bilibili-enhancer.user.js)：原生 JavaScript，不需建置。
+- 四功能預設全關、CDN 候選全未勾。取代原本四支 Bilibili 影片腳本（快轉、緩衝、畫質、CDN），舊版原始碼與 dist 已移除；曾安裝舊版者請在 Tampermonkey 停用，避免同時執行。漫畫 timeout 腳本不在本次範圍，維持原狀。
+- `npm run test:bilibili` 執行測試；實際 Tampermonkey／Firefox 支援狀態請以使用說明的驗證界線為準。
+
 ## 功能
 
 - 使用 TypeScript 編寫 Tampermonkey 腳本

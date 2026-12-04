@@ -8,7 +8,7 @@
 - 保留快轉、緩衝、畫質、CDN，四項功能各自可啟用／停用。
 - 緩衝快捷鍵避開 Ctrl／Meta 等組合鍵，不干擾複製／貼上；資訊採非阻塞吐司，不使用 alert。
 - CDN 新增候選延遲／可用性測試，重新調查預設候選，而非沿用舊名單。
-- 安裝後 CDN 關閉、候選全部未勾選。設定視窗內可用膠囊開關，勾選候選與啟用分開處理。
+- 安裝後四項功能全部關閉、候選全部未勾選。設定視窗內可用膠囊開關，勾選候選與啟用分開處理。
 - 只分配到使用者勾選、對目前資源驗證可用的節點，近期表現好的節點有較高機會被選到；歷史資料依實際經過時間衰減。
 - 共用播放器攔截，取得實例後由各功能使用；不是只刪除 TypeScript 型別。
 - 舊版 GM 設定捨棄，新版使用獨立儲存 key；不設舊設定遷移介面。
@@ -46,6 +46,16 @@
 
 方法存在只代表這次頁面可用，未逐項更改設定；也尚未測試番劇、多 P、SPA 下一支、播放器銷毀再建及其他瀏覽器。
 
+### 最新低頻比較結論（2026-12-04）
+
+三支公開影片皆觀察到 initialize 每頁 1 次、on 每頁 9 次，fire 約 31～36 次。initialize 進入時 inner player 尚未就緒，但原方法返回後已就緒。因此推薦先原樣呼叫 initialize，再以 try/catch 隔離的通知擷取實例；on 作備援，fire 僅作短期一次性降級，不長期逐事件處理。wrapper 必須回傳原回傳值，原呼叫拋錯時不得吞掉或觸發成功通知。
+
+實測可讀（研究階段未驗 setter／還原）：getStableBufferTime、getBufferTimeAtTopQuality、getBufferTimeAtTopQualityLongForm（本次皆20秒）、getQualityFor(video)（0）、getAutoSwitchQualityFor(video)（false）。getBufferToKeep、getBufferAheadToKeep、getBufferPruningInterval 皆不存在，對應項目保留原站值。未更改這些值驗證設定效果，僅確認 getter 與生命週期。
+
+### 已驗證的 representation 資料來源
+
+單頁補測確認 initialize args[0] 與返回後 player.getSource() 提供 video/audio 陣列，每個 representation 同物件含 baseUrl／backupUrl、mimeType、codecs、id、bandwidth。mediaType 取自所屬陣列，XHR URL 精確匹配該項 base／backup 後才建立相容候選；不靠檔名或id猜codec。getTracksFor 有 type／mimeType／codec／bitrateList，但無URL，只能交叉檢查。原始signed URL只留記憶體，不進GM儲存或紀錄。完整去識別結構見證據文件。
+
 ### 正式實作應保留的條件
 
 - `document-start`，單一共享攔截。播放器替換時辨識新實例，清除舊實例事件。
@@ -70,7 +80,15 @@ Tampermonkey 文件說明 `document-start` 是「盡可能早」，不是絕對�
 
 以上社群資料不是 Bilibili 官方保證可用的清單。不能把文中聲稱的效能／地域視為本環境已驗證事實。
 
-### 建議預設候選
+### 最新實測短名單
+
+完整證據與可重跑方式見 `bilibili/LIVE-EVIDENCE.md` 與 `tests/bilibili-native/live-probe.mjs`。
+
+- `upos-sz-mirrorcosov.bilivideo.com`：三支不同公開影片均為 16384 bytes、HTTP 206、正確 Content-Range、video/mp4 與完整 BMFF box；僅作當前資源需重新驗證的候選，不保證所有影片可互換。
+- `upos-hz-mirrorakam.akamaized.net`：三支不同公開影片的原播放器完整 URL 均通過相同 Range 驗證；只使用原站提供的完整相容 URL，不把其他 host 任意改成 Akamai。
+- 以上候選全部不勾選；CDN 啟用獨立且預設關閉。`mirroraliov` 本次三片皆 403，不列入短名單。
+
+### 舊研究候選（不是新版預設短名單）
 
 全部未勾選，不預先標示可用、最快或推薦順位：
 
@@ -143,7 +161,7 @@ sample = Beta(1 + S, 1 + F)
 一次真實有效傳輸後，依明確定義的成功／失敗回饋累積 S 或 F。若採延遲／吞吐量綜合的 0～1 reward，依論文作 Bernoulli 試驗，而不是把任意加權公式冒充原始算法。reward 的門檻與影片 bitrate 安全裕度需先用 fixture／模擬校準；HTTP 200 本身不是成功播放的證明。
 
 - 論文的每回合折扣改為實際時間折扣，避免關閉瀏覽器數日後仍保留陳舊偏好；這是工程適配，不能直接沿用論文效能保證。
-- 建議初始半衰期 **6 小時**，可調整。經過 24 小時只保留約 1/16 舊證據，幾天後接近相同先驗。此參數是初始建議，不是標準固定值。
+- 已定案半衰期 **1 小時**；經過 4 小時只保留 1/16 舊證據。智慧 dTS 與無權重輪詢皆提供膠囊切換，輪詢仍須遵守勾選與當前資源相容性限制。
 - 同樣好用的節點都累積成功證據，不是永遠綁定第一次最快的節點；使用次數不等於品質。
 - 探索限定在使用者已選且通過相容性檢查的候選，不拿未勾選或已知不相容的節點冒險。
 - 切片並行造成的資訊延遲需以 in-flight 限制／分流節流處理；不能每次 XHR 無條件隨機換 host。
@@ -157,10 +175,11 @@ sample = Beta(1 + S, 1 + F)
 - 停用快轉就不攔對應按鍵；停用緩衝就停止調整與資訊快捷鍵；畫質停用後不繼續強制套用。
 - 緩衝與畫質需先保存本次播放器原值，再決定能安全還原的項目，避免關閉開關卻留下不可解釋的設定。
 
-## 待使用者確認／實測後才能定案
+## 已定案的緩衝與驗證邊界
 
-1. 舊 `setBufferToKeep(30000)` 的用途，是否接受新版改為較保守可調值；目前不擅自照抄或更改。
-2. 快轉／緩衝／畫質的預設開關暫建議沿用原有效果為開啟，CDN 確定關閉；這三項的預設值仍可補充。
-3. 6 小時半衰期、reward 條件與重新測試頻率需要模擬與實際播放驗證，尚非驗收完成。
-4. 真正 Tampermonkey 安裝、Chrome／Firefox realm、SPA、多 P 與播放器重建生命週期測試。
-5. 正式新版實作前，不刪除現有四支腳本；新舊不得同時啟用，以免重複包裝與快捷鍵衝突。
+- 向前緩衝目標 250 秒；ahead 260 秒、後向保留 30 秒、pruning 3 秒僅在對應 getter 可取得可靠原值時套用。本次實測三項 getter 均缺失，因此保留原站 ahead／後向／pruning，不宣稱已調整。舊 30000 秒不沿用，不需再詢問使用者。
+- 啟用前逐項以可用 getter 保存原值；停用時只還原已知原值。缺少 getter 的設定若無可靠快照就不修改，明確顯示需重新載入才能完全回復；不可猜測原站預設值。
+- 四功能全關、CDN 候選全不勾選；啟用與勾選分離。管理走 GM 選單與原生 dialog／Shadow DOM；新 namespace，不遷移舊設定。漫畫與其他站依賴不在本次範圍。
+- 新版短名單須至少三支不同公開影片，每支均有實際媒體 HTTP 206 與正確 Content-Range 證據；舊十二 host DNS 與單影片結果不構成驗收。
+- reward 條件與重測頻率需模擬驗證；Tampermonkey 安裝、Firefox realm、SPA、多 P 與播放器重建仍須另外驗收。
+- 新舊腳本避免同時啟用，以免重複包裝與快捷鍵衝突。
