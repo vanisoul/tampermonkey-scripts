@@ -176,7 +176,7 @@
 10. 直播判斷（Q11 A＋Q11a a）：`const p = unsafeWindow.document.querySelector("#movie_player")`；若 `typeof p?.getVideoData === "function"` 且 `p.getVideoData()?.isLive === true` → return，不提示。取不到元素、方法不存在或丟出例外，都視為「不是直播」，繼續執行。
     - 〔推論〕必須經由 `unsafeWindow.document` 取得元素，從沙盒的 `document` 取得的元素通常看不到頁面掛上的方法（評估檔 §7 第 1 點）。
     - 不可用 `.ytp-live-badge` 是否存在來判斷：一般影片頁也有這個元素（R `pages.watch.snap.live_badge`、`pages.live.snap.live_badge`）。
-11. 計算目標時間（§6）；目標無效 → return。
+11. 計算目標時間（§6）；目標無效（非有限數，或夾值後不晚於目前時間）→ return，不顯示吐司。
 12. 寫入 `video.currentTime = target`。
 13. 顯示吐司「+N 秒」（Q16 B）。
 
@@ -198,6 +198,7 @@
 - `target = video.currentTime + 秒數`（舊碼 `:58`）；秒數一定是 1～3600 的整數（§3.2）。
 - `target` 不是有限數 → 不 seek（避免 TypeError，L §7）。
 - `video.seekable.length > 0` 且 `target` 超過最後一段的結尾 → 夾到該段結尾。
+- 夾值後 `target` 不晚於目前時間（例如已在片尾，或 seekable 結尾早於目前時間）→ 不 seek、不顯示吐司，避免倒退（T301 審查後補定）。
 - 超過片尾：交給瀏覽器夾到片尾，可能觸發影片結束與自動播放下一部（Q14 A；HTML 規格行為，L §7）。
 - 沒有倒轉，不會產生負值（Q4 A）。
 
