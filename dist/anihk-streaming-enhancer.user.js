@@ -1,5 +1,6 @@
 // ==UserScript==
 // @name         ANIHK Streaming Enhancer
+// @author       Vanisoul
 // @namespace    anihk-streaming-enhancer
 // @version      0.2.1
 // @description  整合正版觀看平台與地區資料，永久本地快取並支援手動重抓

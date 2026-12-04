@@ -3,7 +3,7 @@
 // @namespace      http://tampermonkey.net/
 // @version        1.0.0
 // @description    支援自訂快轉按鍵、快轉秒數、自動下一集、結束偏移秒數
-// @author         vanisoul
+// @author         Vanisoul
 // @match          *://anime1.me/*
 // @grant          GM_getValue
 // @grant          GM_setValue

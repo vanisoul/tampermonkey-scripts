@@ -43,3 +43,4 @@ yarn build
 1. 只會 build 無 export 的 ts 檔案
 2. 發布位置在 dist 資料夾
 3. ts 檔案, 自我管理其 `UserScript` 區段, lib 使用的 `grant UserScript` 也是自我管理
+4. 本專案自行維護的腳本，`UserScript` metadata 統一填寫 `@author Vanisoul`；原始碼與發布產物保持一致。第三方程式碼的授權與原作者聲明另行保留。

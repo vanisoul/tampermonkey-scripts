@@ -1,5 +1,6 @@
 // ==UserScript==
 // @name         Bilibili Manga Timeout Fix
+// @author       Vanisoul
 // @namespace    local
 // @version      1.0
 // @description  延長漫畫閱讀器的 XHR Timeout
