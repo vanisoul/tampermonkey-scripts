@@ -59,3 +59,12 @@
 4. 快轉超過片長時：跳到片尾前 1 秒，或不動作並吐司提示？
 5. 範圍外但可選：倒退鍵（站方已有 ← 退 10 秒）。預設不做。廣告期間不快轉（S2b）屬於避免誤動作，預設納入，除非使用者反對。
 6. 刪除範圍：`src/iqiyi-tools.tsx`、`dist/src/iqiyi-tools.js`。共用的 `src/component/prompt`、`src/composable/use-value`、`use-menu`、`src/lib/react-mount-after` 仍被其他腳本使用，不刪。
+
+### 4.1 使用者決定（2026-12-05）
+
+1. 改名（重新安裝，不移轉舊設定）→ 「愛奇藝快轉」2.0.0。
+2. 兩個站都有用就都加 → 先由 T304 探查 www.iqiyi.com，可用才加入 `@match`。
+3. 設定方式比照 main 的 Bilibili Native Enhancer：油猴選單開啟 Shadow DOM 原生 `<dialog>`，吐司不搶焦點。
+4. 超過片長：跳到片尾前 1 秒。
+5. 倒退鍵不做。
+6. 完成後刪除 `src/iqiyi-tools.tsx`、`dist/src/iqiyi-tools.js`。
