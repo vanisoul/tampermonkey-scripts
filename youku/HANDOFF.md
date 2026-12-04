@@ -18,7 +18,7 @@
 | 任務 | 內容 | Pane / agent | 寫入範圍 | 狀態 |
 | --- | --- | --- | --- | --- |
 | T292 | 舊碼行為與問題分析 | w3N:p3 / yk-legacy | youku/research/2026-12-05-legacy-behavior.md | review（調度者已驗證並提交） |
-| T293 | 實站唯讀探查播放器緩衝設定 | w3N:p4 / yk-probe | youku/research/2026-12-05-site-probe.md、youku/research/site-probe/** | started |
+| T293 | 實站唯讀探查播放器緩衝設定 | w3N:p4 / yk-probe | youku/research/2026-12-05-site-probe.md、youku/research/site-probe/** | review（調度者已驗證並提交；實站被滑塊驗證擋，僅靜態分析） |
 | T294 | 評估與功能盤點提案、SPEC 草案（after T292、T293） | 未建立 | youku/2026-12-05-youku-native-assessment.md、youku/SPEC.md | open |
 | T295 | 獨立審查評估與 SPEC 草案（after T294） | 未建立 | 只讀 | open |
 
