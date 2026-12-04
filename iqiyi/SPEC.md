@@ -1,8 +1,8 @@
 # SPEC：愛奇藝快轉（原生 JS 2.0.0）
 
-> 依據：`2026-12-05-iqiyi-native-assessment.md`（含 §4.1 使用者決定）、`research/2026-12-05-site-probe.md`（T288，www.iq.com）、`research/2026-12-05-iqiyi-com-probe.md`（T304，www.iqiyi.com，進行中）。
+> 依據：`2026-12-05-iqiyi-native-assessment.md`（含 §4.1 使用者決定）、`research/2026-12-05-site-probe.md`（T288，www.iq.com）、`research/2026-12-05-iqiyi-com-probe.md`（T304，www.iqiyi.com）。
 > 取代舊版 `src/iqiyi-tools.tsx`（iqiyi video tools 1.0.2）與 `dist/src/iqiyi-tools.js`（1.0.1）。
-> 狀態：草稿，`@match` 是否含 www.iqiyi.com 待 T304 結果。
+> 狀態：定稿（2026-12-05）。T304 確認台灣 IP 無法載入大陸站播放頁（導向 tw.iqiyi.com 後連線逾時），且其播放器結構不同，依使用者「兩站都有用才都加」的條件，只支援 www.iq.com。
 
 ## 1. 交付
 
@@ -23,7 +23,6 @@
 // @author       Vanisoul
 // @license      MIT
 // @match        https://www.iq.com/*
-// @match        https://www.iqiyi.com/*        ← 待 T304 確認
 // @noframes
 // @run-at       document-idle
 // @grant        GM_getValue
@@ -62,7 +61,7 @@ GM 鍵 `iqiyi-skip:v1:settings`，內容為物件；讀取時逐欄驗證，不�
 - 比對：`event.key.toLowerCase() === skipKey`。
 - 每次按鍵重新尋找主片，不快取（SPA 換集沿用或重建 video 都適用）：
   1. `.iqp-player-g.iqp-player.iqp-player-pc > video`
-  2. 找不到時（www.iqiyi.com 結構不同時依 T304 補充）不動作
+  2. 找不到時不動作、不吐司
 - 不動作並吐司的情況：
   - 片頭廣告播放中：`#adcontainer` 內有可見且未暫停的 video →「廣告播放中，無法快轉」
   - 主片 `duration` 不是有限值，或 `readyState === 0` → 不動作、不吐司
