@@ -113,3 +113,69 @@
 - 輸入：`composedPath()[0]` 是 input／textarea／select／contenteditable 時完全不介入。實站搜尋框打 j 可以正常輸入（`live-results.json`），fixture 也驗證了 contenteditable。
 - 設定視窗：只攔截從本腳本 dialog 內冒泡出去的按鍵，以及視窗開啟期間的 Esc（capture）；視窗關閉後就不再攔截（`:203` abort）。
 - 廣告：不碰廣告 video，也不 seek 主片（S1 的情況除外）。
+
+## 複審第 2 輪
+
+- 範圍：`git diff 8cb4d20..9ca0bfe`（84ade43 SPEC F1 廣告條件修訂、bb6b8ea 腳本與 README、9ca0bfe 測試與證據）。HEAD=`9ca0bfe`，工作區乾淨。
+- 方式：逐行閱讀 diff；重跑 Node 測試、README 列的 Biome 指令、fixture；在 `/tmp/t310b` 副本重跑突變 M2/M4，另外對新的廣告規則加做 M5–M7；對照 T288 `research/site-probe/yzy-ep1-postad.json` 和新證據 `tests/evidence/live-ad-pause.json` 的廣告後樣本。依指示沒有跑實站。
+
+### 結論
+
+**必修 0 項、建議 1 項、新增可略 2 項。** S1–S4 都已確實修好，沒有發現回歸。S5 和第 1 輪的 7 項可略依調度者決定不處理，S5 交給使用者實機確認。
+
+### 已執行的指令與結果
+
+| # | 指令 | 結果 |
+| --- | --- | --- |
+| 1 | `git rev-parse --short HEAD; git status --short` | `9ca0bfe`，工作區乾淨 |
+| 2 | `node --check iqiyi/iqiyi-skip.user.js` | 通過 |
+| 3 | `node --test iqiyi/tests/` | 22/22 通過 |
+| 4 | `npx -y @biomejs/biome@1.9.4 check iqiyi/iqiyi-skip.user.js iqiyi/tests/*.mjs iqiyi/tests/fixture`（README:68 原文照做） | Checked 7 files，**結束碼 0** |
+| 5 | `git archive 9ca0bfe … \| tar -x -C /tmp/t310b`，在副本執行 `node iqiyi/tests/run-fixture.mjs` | 54/54 通過 |
+| 6 | 在副本做突變，每個都重跑 fixture（見下表） | 6 個突變全部被抓到 |
+| 7 | 讀 `live-ad-pause.json`／`.log`、`yzy-ep1-postad.json` 的 `timelineAfterAds`／`episodeSwitch` | 見下方「正片中誤判評估」 |
+
+### S1–S4 驗證
+
+| 項目 | 修正 | 判定 |
+| --- | --- | --- |
+| S1 廣告暫停／交替空檔 | `iqiyi-skip.user.js:121-135`：可見且尚未 `ended` 的廣告 video（不論是否暫停），或可見的 `.skipad-btn`；SPEC F1 同步修訂 | **已修好**。實站證據：廣告用 `video.pause()` 暫停後，廣告 video 仍是 880×495、跳廣告鈕仍可見，按 J 主片不動並吐司；廣告期間 300ms 取樣 436 筆全部判為廣告 |
+| S2 README 描述相反 | `README.md:38` 移除「設定視窗」，新增 `:45` 一行說明 | **已修好**，和 `:176-177` 的行為一致 |
+| S3 Biome 指令失敗 | `README.md:68` 改成腳本＋`tests/*.mjs`＋`tests/fixture` | **已修好**，照做結束碼 0 |
+| S4 測試沒有隔離分支 | `run-fixture.mjs:296-304`（在 body 上 dispatch J，只剩 `isOpen` 擋得住）；`:407-457`（主片已就緒時測「找不到」；用 `readyState` getter 做出「片長有限但 readyState 0」） | **已修好**，見突變表 |
+
+### 突變測試（fixture 基準 54/54）
+
+| 突變 | 位置 | 結果 |
+| --- | --- | --- |
+| M2 拿掉 `ui?.isOpen` | `:405` | 53/54，「視窗開啟時在 body 上的 J（isOpen）」失敗 ✅ |
+| M4 拿掉 `readyState`／`duration` 檢查 | `:413` | 53/54，「readyState 0（片長有限）」失敗 ✅ |
+| M5 退回舊規則（要求 `!paused`） | `:129` | 52/54，「廣告暫停中」「交替空檔」失敗 ✅ |
+| M6 拿掉 `.skipad-btn` 判斷 | `:132` | 53/54，「只有 VIP 跳廣告鈕」失敗 ✅ |
+| M7 拿掉 `!ended` | `:129` | 53/54，「可見但已 ended 不視為廣告」失敗 ✅ |
+
+M2、M4 這次都被抓到；新規則的每個條件也都有測試守住。
+
+### 回歸檢查
+
+- 腳本的 diff 只有新增 `AD_SKIP_BUTTON_SELECTOR` 和改寫 `isAdPlaying`（`:31`、`:121-135`），其他流程（按鍵過濾、`preventDefault` 時機、設定視窗、吐司、生命週期）都沒有改動，第 1 輪的 48 項 fixture 斷言在 54 項中仍然全過。
+- 廣告中仍然不 `preventDefault`（`run-fixture.mjs` 原本的斷言還在），新規則沒有增加任何攔截站方按鍵的路徑。
+
+### 正片中誤判評估
+
+- **證據**：廣告結束後，兩次獨立觀察的結果一致——T288 `yzy-ep1-postad.json` 的 `timelineAfterAds[0]`（主片 ct 0.46，播放中）和本次 `live-ad-pause.json`（主片 ct > 3）：兩支廣告 video 都是 0×0、`paused=true`、`ended=false`，`.skipad-btn` 不可見，新規則不成立；同一頁按 J 實際 +90.43 秒。換集後的廣告樣本（`episodeSwitch.after`）也只有正在播放的那支廣告是 966×543，另一支是 0×0。
+- **注意**：廣告結束後兩支廣告 video 的 `ended` 都是 `false`，所以能判斷「不是廣告」**完全是靠尺寸變回 0×0**，`!ended` 在實站沒有發揮作用。萬一站方改成廣告後不收起 video，新規則會**一直**判成廣告（每次按 J 都吐司「廣告播放中」，永遠不快轉）。舊規則的失敗方向是「廣告中誤快轉」，新規則是「正片中無法快轉」，後者使用者比較容易察覺，但功能會整個失效。
+- **還沒取樣的正片狀態**：廣告後的樣本都只在主片剛開始播放後幾秒內取得；**使用者在正片中暫停**時的狀態沒有取樣。T288 記錄的 `iqp-gpt-pause-ad-wrap`（暫停廣告）不在 `#adcontainer` 內，不會觸發 video 規則；但 `.skipad-btn` 是用全頁選擇器查詢，暫停廣告或其他區塊如果也用了同一個 class，就會誤判。「先暫停再按 J 快轉」是常見操作。
+
+### 意見
+
+**建議**
+
+**S6（低）正片暫停狀態下的廣告判斷沒有實站樣本** — `iqiyi-skip.user.js:127-135`、`tests/run-live-ad-pause.mjs:172-177`
+- 可能性：低（兩次廣告後樣本都乾淨，暫停廣告的容器也不在 `#adcontainer` 內）。影響：中（一旦誤判，正片中就完全不能快轉，只會一直吐司「廣告播放中」）。
+- 建議：交給使用者實機確認 S5 時一併確認「正片中按空白暫停、等暫停廣告出現後按 J 會快轉」；或在 `run-live-ad-pause.mjs` 廣告結束後加一步：暫停主片、等約 5 秒再取樣並按 J，斷言 `newRule === false`。另外可以在 README「已知限制」（`:106`）補上這種失敗的症狀：「正片中按 J 一直顯示『廣告播放中』，代表廣告判斷失準，請回報」。
+
+**可略**
+
+- **N8** `.skipad-btn` 用全頁 `document.querySelectorAll` 查詢（`:131`）。可以改成只查播放器容器 `.iqp-player-g.iqp-player.iqp-player-pc .skipad-btn`，降低 S6 的誤判面；但目前沒有證據顯示頁面其他地方有同名 class。
+- **N9** `run-live-ad-pause.mjs:59-81` 那 436 筆取樣用的是測試裡另外複製的一份判斷條件，不是腳本本身的 `isAdPlaying`；兩邊以後可能不同步。端到端的「暫停中按 J」和「廣告後 +90」是用正式腳本驗證的，所以目前的結論成立。
