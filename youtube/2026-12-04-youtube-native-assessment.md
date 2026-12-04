@@ -1,7 +1,7 @@
 # YouTube 快轉腳本原生 JS 重寫評估（T273）
 
 - 日期：2026-12-04（第 1 輪審查修正：依 T274 報告修訂）
-- 狀態：**評估稿，等待使用者回答「§0 快速確認」（完整說明見 §5 待決清單）**。本文件不是規格，也不代表任何優化已經核准。規格草案見 [`SPEC.md`](SPEC.md)（同樣是 DRAFT）。
+- 狀態：**已由使用者回答（2026-12-05）**，決定見下方「使用者決定」；定案規格見 [`SPEC.md`](SPEC.md)。以下 §0～§7 保留評估當時的原文（含未選選項與保守預設），供追溯理由，不再代表待決狀態。
 - 範圍：只評估舊腳本 `src/youtube-video-skip.tsx` 改寫成單檔原生 JS（未來 `youtube/youtube-enhancer.user.js`）。不沿用 Bilibili／LINE TV 的特殊規格。
 - 證據來源與簡稱：
 
@@ -18,7 +18,38 @@
   - 〔實測〕〔文件〕研究中實際觀察到或官方文件寫明的事實，有章節出處。
   - 〔推論〕〔建議〕本文作者依上述事實做的推論或提案，**尚未驗證或尚未核准**。
 
-## 0. 快速確認（給使用者，先看這節）
+## 使用者決定（2026-12-05）
+
+- 來源：使用者回覆，由調度者 orch-youtube-native 於 T273 轉達。
+- 總結：**Q16 改選 B**；其餘題目全部照本文的建議。
+- 定案規格：[`SPEC.md`](SPEC.md)（狀態：已確認，待實作）。
+
+| 題號 | 決定 | 內容 |
+| --- | --- | --- |
+| Q1＋Q19 | Q1 B＋Q19 A | 新腳本 `YouTube Enhancer` 1.0.0，不發布、不設更新網址；使用新 GM key（`youtubeEnhancer.triggerKey`、`youtubeEnhancer.skipSeconds`，由 SPEC 定義）與預設值；安裝前停用舊 `youtube Video Skip` |
+| Q2 | B | 預設 `h`／90；衝突鍵警告但仍儲存；字元規則（trim、1 個 code point、不可空白鍵） |
+| Q3 | A | 正整數 1～3600，trim，全形轉半形 |
+| Q4 | A | 不加倒轉鍵 |
+| Q5 | A | Ctrl／Alt／Meta 不觸發，Shift 照樣觸發 |
+| Q6 | A | 長按只跳一次 |
+| Q7 | A | 可編輯目標與輸入法組字時不觸發 |
+| Q8 | B2 | `window` capture；符合觸發鍵就攔截（含長按與略過情況） |
+| Q9 | A | Shorts 不支援，安靜略過 |
+| Q9a | a | 迷你播放器支援 |
+| Q10 | A | 加 `@noframes`；直接開啟的 `/embed/` 頁仍執行 |
+| Q11＋Q11a | A＋a | 直播不動作；`@grant unsafeWindow`，只經 `unsafeWindow.document.querySelector("#movie_player").getVideoData().isLive` 讀取，不做其他用途 |
+| Q12 | B | 廣告中不動作並顯示吐司 |
+| Q13 | A | 找不到影片安靜略過 |
+| Q14 | A | 超過片尾交給瀏覽器夾到片尾 |
+| Q15 | A | `prompt` 輸入，結果與錯誤用吐司 |
+| **Q16** | **B**（未照建議） | 每次快轉成功顯示非阻塞吐司「+N 秒」，N 為目前設定秒數 |
+| Q17 | A | 兩項選單，名稱顯示目前值（可用 id 更新時） |
+| Q18 | A | `GM_addValueChangeListener` 跨分頁同步 |
+| Q20 | A | 只有 `https://www.youtube.com/*` |
+| Q21 | A | 直接寫入 `video.currentTime` |
+| Q22 | A | `event.key` 轉小寫比對 |
+
+## 0. 快速確認（評估當時給使用者的問題，已回答）
 
 共 22 題（Q1～Q22），另有 2 個子題（Q9a、Q11a）。題號與 §5 及 [`SPEC.md`](SPEC.md) 的 `⟨待決 Qn⟩` 相同。只有 (A) 需要你逐題回答；(B) 可以用一句「其餘照建議」一次接受。
 
