@@ -18,8 +18,8 @@
 | --- | --- | --- | --- | --- |
 | T271 | 舊碼行為與發布狀態逐行分析 | w3J:p3 / yt-legacy | youtube/research/2026-12-04-legacy-behavior.md | review（調度者已驗證並提交） |
 | T272 | 公開頁唯讀觀察與原生快捷鍵研究 | w3J:p4 / yt-probe | youtube/research/2026-12-04-site-probe.md、youtube/research/site-probe/** | review（調度者已驗證並提交） |
-| T273 | 評估報告與 SPEC 草案（after T271、T272） | 未建立 | youtube/2026-12-04-youtube-native-assessment.md、youtube/SPEC.md、youtube/README.md | open |
-| T274 | 獨立審查評估與 SPEC 草案（after T273） | 未建立 | 只讀 | open |
+| T273 | 評估報告與 SPEC 草案（after T271、T272；上游 review 中，以 --force 開始） | w3J:p5 / yt-spec | youtube/2026-12-04-youtube-native-assessment.md、youtube/SPEC.md、youtube/README.md | review（經 T274 三輪審查後提交） |
+| T274 | 獨立審查評估與 SPEC 草案（after T273；以 --force 開始） | w3J:p6 / yt-review | 只讀；報告由調度者存為 youtube/research/2026-12-04-spec-review-round{1,2,3}.md | review（3 輪：P1×1、P2×8、P3×16 全數處理，無剩餘 P1/P2） |
 
 本檔（youtube/HANDOFF.md）只由調度者維護。
 
@@ -28,12 +28,18 @@
 - 已授權：開本任務 worker panes 與新 Pi、處理 Pi 目錄信任提示、讀碼、公開網站唯讀觀察、在 youtube/ 寫評估與規格。
 - 未授權：使用者確認規格前寫正式 youtube/youtube-enhancer.user.js；改舊 src/dist/docs/specs、根目錄共用檔與其他站；登入、繞過 CAPTCHA、帳號副作用；merge/push/rebase/amend/清理 worktree。
 - 「可以」只代表同意開始 YouTube 評估，不代表所有優化行為都已核准。
+- T272 第 1 輪探查時，曾在未登入狀態下意外改動前置廣告 video 的時間（研究 §1 已記錄）；之後各輪遇到 `.ad-showing` 都不操作。
 
 ## 待決事項
 
-（待 T273 彙整後填入）
+- 等使用者回答評估檔 §0「快速確認」：(A) 8 項關鍵題（Q9/Q9a、Q10、Q11/Q11a、Q12、Q5+Q6、Q8、Q16、Q1+Q19），(B) 其餘 12 題可整批「其餘照建議」。
+- 回答後：更新 SPEC.md（移除 DRAFT 與所有 ⟨待決⟩），再另開實作任務（單檔 youtube/youtube-enhancer.user.js）、測試與審查。
+- 限制：研究使用 headless Chromium，沒有實際以 Tampermonkey 安裝驗證，也沒有在 Firefox 驗收；未登入，所以未觀察留言 contenteditable；跨緩衝 seek 與 Ctrl+H 是否送達網頁都未驗證。
 
 ## Lessons
+
+- 實站探查腳本必須先檢查 `.ad-showing`，有廣告就不操作 video，避免改動廣告播放或讓測量結果失效。
+- 新 split 的 pane，zsh 可能還沒畫出提示字元，此時 `agent start` 會回 `agent_pane_busy`；等幾秒、確認前景程序是 shell 後再重試。
 
 - tsk TUI 在 worktree 目錄啟動時，會把 worktree basename 當成另一個 project；需手動切回原 repo project。CLI 一律加 `-p <原 repo 絕對路徑>`。
 - `--after` 要等上游變成 done 才會解除，而 done 只能由使用者設定；下游任務若要在上游 review 後開始，需用 `start --no-dispatch --force`，並在任務紀錄說明原因。
