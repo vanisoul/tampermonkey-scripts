@@ -19,8 +19,8 @@
 | --- | --- | --- | --- | --- |
 | T292 | 舊碼行為與問題分析 | w3N:p3 / yk-legacy | youku/research/2026-12-05-legacy-behavior.md | review（調度者已驗證並提交） |
 | T293 | 實站唯讀探查播放器緩衝設定 | w3N:p4 / yk-probe | youku/research/2026-12-05-site-probe.md、youku/research/site-probe/** | review（調度者已驗證並提交；實站被滑塊驗證擋，僅靜態分析） |
-| T294 | 評估與功能盤點提案、SPEC 草案（after T292、T293） | 未建立 | youku/2026-12-05-youku-native-assessment.md、youku/SPEC.md | open |
-| T295 | 獨立審查評估與 SPEC 草案（after T294） | 未建立 | 只讀 | open |
+| T294 | 評估與功能盤點提案、SPEC 草案（after T292、T293） | w3N:p5（未取得 herdr 名稱，以 pane ID 指定） | youku/2026-12-05-youku-native-assessment.md、youku/SPEC.md | review（三輪修正，T295 兩輪審查通過，已提交） |
+| T295 | 獨立審查評估與 SPEC 草案（after T294） | w3N:p6 / yk-review | youku/research/2026-12-05-spec-review.md | review（兩輪，已提交） |
 
 本檔只由調度者維護。
 
@@ -32,8 +32,10 @@
 
 ## 待決事項
 
-（待 T294 彙整後填入）
+- 等待使用者確認 youku/2026-12-05-youku-native-assessment.md 第 4 節 D1–D17 與第 5 節移除範圍。
+- 是否請使用者在自己的瀏覽器執行 site-probe/devtools-readonly-check.js（唯讀），以及是否授權 R4 改值實測。
 
 ## Lessons
 
 - tsk TUI 在 worktree 目錄啟動會把 worktree basename 當成另一個 project；需在 TUI 按 p 切回 tampermonkey-typescript。CLI 一律指向原 repo project。
+- 新 split 出來的 pane 在 shell（conda 初始化）還沒就緒前執行 `agent start`，會逾時，而且 pi 指令會延後才執行，herdr 也不會綁定 agent name。應先用 `pane wait-output` 等提示字元出現，再啟動 agent。
