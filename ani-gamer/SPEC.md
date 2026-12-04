@@ -1,0 +1,115 @@
+# SPEC：動畫瘋播放增強（原生 JS 2.0.0）
+
+> 依據：`2026-12-04-ani-gamer-native-assessment.md`（含 §4.1 使用者決定）及兩份研究：`research/2026-12-04-legacy-code-review.md`、`research/2026-12-04-public-page-observation.md`。
+> 2026-12-04 經使用者確認。取代舊版 `src/ani-gamer-tools.tsx`（ani gamer video 1.1.3）。
+
+## 1. 交付
+
+| 檔案 | 內容 |
+| --- | --- |
+| `ani-gamer/ani-gamer-player.user.js` | 唯一正式腳本，原生 JS，不需建置，不依賴 jQuery、React 或站方全域物件 |
+| `ani-gamer/SPEC.md` | 本規格 |
+| `ani-gamer/README.md` | 安裝、從舊版移轉、設定、快捷鍵、變更紀錄 |
+
+## 2. Metadata
+
+```
+// @name         動畫瘋播放增強
+// @namespace    https://greasyfork.org/users/429936
+// @version      2.0.0
+// @description  動畫瘋播放頁：J 鍵快轉、預設播放速度、可選的自動同意分級提示
+// @author       Vanisoul
+// @license      MIT
+// @match        https://ani.gamer.com.tw/animeVideo.php*
+// @noframes
+// @run-at       document-idle
+// @grant        GM_getValue
+// @grant        GM_setValue
+// @grant        GM_registerMenuCommand
+// @grant        GM_unregisterMenuCommand
+// @grant        GM_addValueChangeListener
+```
+
+改名後，Tampermonkey 會把新版視為另一支腳本。使用者需要停用或移除舊的「ani gamer video」，否則兩支腳本會同時處理 J 鍵。舊版的設定值不會移轉。
+
+## 3. 設定
+
+所有設定都以 GM 值儲存，鍵名為 `aniPlayer.settings`，內容是一個物件。讀取時逐欄驗證，不合法的欄位改用預設值。
+
+| 欄位 | 預設 | 規則 |
+| --- | --- | --- |
+| `skipKey` | `"j"` | 單一可列印字元，不分大小寫，一律存成小寫。不可使用站方已占用的鍵：空白、`0`–`9`、`m`、`t`、`f`、`d`、`,`、`.`，也不可使用方向鍵 |
+| `skipSeconds` | `90` | 整數，範圍 1–600 |
+| `defaultRate` | `1.5` | 數字，範圍 0.5–5，四捨五入到小數 2 位 |
+| `rememberManualRate` | `false` | 開啟後，手動調速會存成新的預設速度 |
+| `autoAgreeAgeGate` | `false` | 開啟後，分級提示出現時自動按「同意」 |
+
+其他分頁修改設定時，透過 `GM_addValueChangeListener` 同步到本分頁。
+
+## 4. 功能
+
+### F1. 快轉鍵（預設 J，90 秒）
+
+- 在 `window` 以 capture 階段監聽 `keydown`。
+- 以下情況直接略過：
+  - 按鍵事件源（以 `composedPath()[0]` 判斷）是 `input`、`textarea`、`select` 或 `contenteditable` 元素，或位於腳本自己的設定視窗內
+  - `e.isComposing` 為 true
+  - 按著 Ctrl、Meta 或 Alt
+  - `e.repeat` 為 true（長按不連跳）
+- 比對方式：`e.key.toLowerCase() === skipKey`。
+- 目標元素為 `#ani_video_html5_api`。若 `duration` 不是有限值，或 `#ani_video` 帶有 `vjs-ad-playing` class（正在播廣告），就不動作。
+- 新時間為 `min(currentTime + skipSeconds, duration - 1)`；若新時間不大於目前時間，就不動作。
+- 只有真的執行快轉時才 `preventDefault()`，並顯示吐司「⏩ +90 秒」。
+
+### F2. 預設播放速度
+
+- 媒體事件以 `document` 的 capture 階段監聽，只處理 `target.id === "ani_video_html5_api"` 的事件。這樣不需要綁在 video 元素上，元素被替換時也能正常運作。
+- **套用時機**：`loadedmetadata` 與 `playing` 時，若同時滿足「不在播廣告」與「本集沒有手動速度」，就把 `playbackRate` 設為 `defaultRate`。
+- **本集的界定**：發生 `emptied` 或 `loadstart` 時（換 src，例如廣告切到正片、SPA 換集），清除「本集手動速度」。
+- **手動調速判定**：`ratechange` 發生時，若新速度不等於腳本最後一次套用的值、`readyState >= 1`，而且不在播廣告，就視為使用者手動調整（站方的 Shift+,/. 或播放器選單）。
+  - `rememberManualRate` 關閉：記為本集手動速度，本集不再覆蓋，換 src 後回到預設值。
+  - `rememberManualRate` 開啟：把新速度（範圍外則夾到 0.5–5）存成 `defaultRate`，並顯示吐司「已存為預設速度 2x」。
+- 播廣告時不設定速度，不加速廣告。
+
+### F3. 自動同意分級提示（預設關閉）
+
+- 只在 `autoAgreeAgeGate` 為 true 時啟用。
+- 用一個 `MutationObserver` 監看 `#ani_video` 子樹（`childList` + `subtree`）；`#ani_video` 還沒出現前，先監看 `document.body`，找到後改為只監看 `#ani_video`。
+- 發現 `#adult` 且可見（`offsetParent !== null`）時點擊一次。已點過的元素記在 `WeakSet`，同一個元素不重複點。點集數清單換集時遮罩會重新出現，新的元素會再點一次。
+- 啟用時先檢查一次頁面上是否已有遮罩。關閉時中斷 observer。
+- 不使用 `setInterval`。
+
+## 5. 介面
+
+- **Tampermonkey 選單**：啟動時註冊，設定變更後全部重新註冊，以更新標題。
+  1. `⚙️ 設定…`：開啟設定視窗
+  2. `自動同意分級提示：開／關`：點一下切換，並顯示吐司
+  3. `手動調速存為預設：開／關`：點一下切換，並顯示吐司
+- **設定視窗**：建在掛於 `document.documentElement` 的 Shadow DOM 中，不受站方 CSS 影響。
+  - 欄位：快轉鍵、快轉秒數、預設速度，以及兩個開關。
+  - 「儲存」前逐欄驗證，錯誤以行內文字提示，不使用 `alert`。
+  - `Esc` 或「取消」關閉視窗。
+  - 視窗內的鍵盤事件不觸發快轉，也不傳到站方快捷鍵（在 shadow host 上 `stopPropagation`）。
+- **吐司**：同樣使用 Shadow DOM，顯示在右下角，約 2 秒後消失，設有 `aria-live="polite"`，不阻擋操作。
+  - 全螢幕時，若 `document.fullscreenElement` 不是 `documentElement`，就把 host 移進 `fullscreenElement`，否則吐司會看不到。站方的 F 鍵是整頁全螢幕，fullscreenElement 為 `HTML`。
+
+## 6. 已刪除的舊功能（使用者決定）
+
+- 全螢幕鍵：站方已內建 F 鍵。
+- 自動下一集：交給站方的「自動播放」5 秒倒數；也避免替使用者略過閒置確認。
+- 隱藏觀看紀錄。
+
+## 7. 限制與不做的事
+
+- 不加速、不跳過廣告；不呼叫站方的私有方法（例如 `agreeAgeGate`）。
+- 不使用任何 `setInterval` 輪詢，不在主控台輸出例行 log。
+- 不處理登入、付費或年齡驗證錯誤頁（錯誤碼 1009、1016、1017）。
+
+## 8. 驗收
+
+| # | 項目 | 方法 |
+| --- | --- | --- |
+| A1 | 語法 | `node --check ani-gamer/ani-gamer-player.user.js` |
+| A2 | 本機 fixture | 用本機 HTML 模擬 `#ani_video`、`#ani_video_html5_api`、`.R18 #adult`、`#danmutxt`，並模擬 GM API，以 Playwright 驗證 F1–F3、設定視窗與吐司：輸入框內不觸發、Ctrl+J 不觸發、長按不連跳、片尾夾住、手動調速兩種模式、廣告 class 存在時不動作、遮罩重建後再點一次、設定預設關閉時不點 |
+| A3 | 公開頁注入 | 未登入，用 Playwright 在 `animeVideo.php` 注入腳本，**`autoAgreeAgeGate` 維持關閉**：確認沒有錯誤、選單只註冊一次、沒有輪詢計時器、SPA 換集後監聽器沒有重複 |
+| A4 | 使用者實測 | 正片、廣告、換集後的速度、分級自動同意，需由使用者在已登入的瀏覽器確認，README 附檢查清單 |
