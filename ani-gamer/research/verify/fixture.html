@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>動畫瘋播放頁 fixture</title>
+<style>
+  body { margin: 0; font-family: sans-serif; }
+  #ani_video { display: block; position: relative; width: 640px; height: 360px; background: #000; }
+  #ani_video_html5_api { width: 100%; height: 100%; }
+  .R18 { position: absolute; inset: 0; background: rgba(0,0,0,.8); display: flex; align-items: center; justify-content: center; }
+  .vjs-control-bar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 5; display: flex; gap: 4px; background: #333; }
+</style>
+</head>
+<body>
+<!--
+  模擬 ani.gamer.com.tw/animeVideo.php 的必要 DOM：
+  #ani_video（video-js 自訂元素）> #ani_video_html5_api、.R18 #adult 分級遮罩、#danmutxt 彈幕輸入框。
+  query 參數：?late=1 時 #ani_video 延後 500ms 才建立（測試 F3 先監看 body）。
+
+  站方事件順序模擬（依站方 anime_player.js 原始碼推得，見 research/2026-12-05-code-review.md 附錄 A）：
+  - __site.changeSrc()：換集開始時記住目前速度 Al（初始值 1）
+  - __site.playVastAd()：先加 vjs-anigamer-m3u8-ad-playing，換廣告 src；loadedmetadata（target 階段）才 play() 並加 vjs-ad-playing
+  - __site.playMain(ep)：移除 vjs-ad-playing、換正片 src；loadedmetadata 時移除 m3u8 廣告 class，再 playbackRate(Al) 與 play()
+  - __site.startImaAd()/endImaAd()：IMA 期間只有 m3u8 廣告 class（IMA 在自己的 video 播，內容 video 暫停）
+  - 快捷鍵（#ani_video keydown）：Shift+Comma／Shift+Period 依 0.5–2 共 7 級調速；Space 長按（300ms）暫時 2x，放開還原
+  - .vjs-playback-rate 速度選單：點選項設定速度（另有 8x 用來測試夾到 5）
+-->
+<div id="page"></div>
+<input id="danmutxt" type="text" placeholder="彈幕">
+<div id="editable" contenteditable="true">可編輯區</div>
+<button id="fs" type="button">全螢幕（模擬站方 F：整頁）</button>
+<button id="fs-player" type="button">全螢幕（只有播放器）</button>
+<script>
+  window.__site = { adultClicks: 0, windowKeydowns: [], playerKeydowns: [] };
+  const VIDEO_SRC = "/video.webm";
+
+  function buildAgeGate() {
+    const player = document.getElementById("ani_video");
+    player.querySelector(".R18")?.remove();
+    const r18 = document.createElement("div");
+    r18.className = "R18";
+    r18.innerHTML =
+      '<div class="video-cover-ncc"><div class="ncc-choose-btn">' +
+      '<button class="choose-btn-agree" id="adult">同意</button>' +
+      '<button class="choose-btn-disagree" id="not-adult">不同意</button></div></div>';
+    r18.querySelector("#adult").addEventListener("click", () => {
+      window.__site.adultClicks++;
+      r18.remove(); // 站方同意後整個遮罩 remove()
+    });
+    player.appendChild(r18);
+  }
+
+  function buildPlayer() {
+    const player = document.createElement("video-js");
+    player.id = "ani_video";
+    player.className = "video-js vjs-v8";
+    player.tabIndex = -1;
+    const video = document.createElement("video");
+    video.id = "ani_video_html5_api";
+    video.className = "vjs-tech";
+    video.muted = true;
+    video.preload = "auto";
+    video.src = VIDEO_SRC + "?ep=1";
+    player.appendChild(video);
+    player.addEventListener("keydown", (e) => window.__site.playerKeydowns.push(e.key));
+    player.addEventListener("keydown", siteHotkeys);
+    player.addEventListener("keyup", siteHotkeyUp);
+    const bar = document.createElement("div");
+    bar.className = "vjs-control-bar";
+    bar.innerHTML =
+      '<div class="vjs-playback-rate vjs-menu-button"><ul class="vjs-menu-content">' +
+      [0.5, 1, 1.25, 2, 8]
+        .map((r) => `<li class="vjs-menu-item" role="menuitemradio" tabindex="-1" data-rate="${r}">${r}x</li>`)
+        .join("") +
+      "</ul></div>" +
+      '<button type="button" class="vjs-other-control" id="other-control">其他控制項</button>';
+    bar.addEventListener("click", (e) => {
+      const rate = e.target.closest("[data-rate]")?.dataset.rate;
+      if (rate) video.playbackRate = Number(rate);
+    });
+    // video.js 選單項目的鍵盤操作：Enter／Space 由 video.js 自己的事件系統觸發選項，不會產生 DOM click；
+    // 選單內的按鍵不再傳到播放器快捷鍵（避免 Space 被當成長按）
+    bar.addEventListener("keydown", (e) => {
+      const rate = e.target.closest?.("[data-rate]")?.dataset.rate;
+      if (rate && (e.key === "Enter" || e.key === " ")) {
+        e.preventDefault();
+        e.stopPropagation();
+        video.playbackRate = Number(rate);
+      }
+    });
+    player.appendChild(bar);
+    document.getElementById("page").appendChild(player);
+    buildAgeGate();
+  }
+
+  // 站方 hotkeys（簡化）
+  const RATES = [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2];
+  let spaceTimer = 0;
+  let spaceRestore = null;
+  function siteHotkeys(e) {
+    if (e.target.matches?.("input, textarea")) return;
+    const v = document.getElementById("ani_video_html5_api");
+    if (e.shiftKey && (e.code === "Comma" || e.code === "Period")) {
+      e.preventDefault();
+      // 取最接近的一級，再升／降一級
+      const cur = RATES.reduce(
+        (best, r, i) => (Math.abs(r - v.playbackRate) < Math.abs(RATES[best] - v.playbackRate) ? i : best),
+        0,
+      );
+      const next = e.code === "Period" ? Math.min(cur + 1, RATES.length - 1) : Math.max(cur - 1, 0);
+      v.playbackRate = RATES[next];
+    } else if (e.code === "Space" && !e.repeat) {
+      e.preventDefault();
+      spaceTimer = setTimeout(() => {
+        spaceRestore = v.playbackRate;
+        v.playbackRate = 2;
+      }, 300);
+    }
+  }
+  function siteHotkeyUp(e) {
+    if (e.code !== "Space") return;
+    clearTimeout(spaceTimer);
+    if (spaceRestore !== null) {
+      document.getElementById("ani_video_html5_api").playbackRate = spaceRestore;
+      spaceRestore = null;
+    }
+  }
+
+  // 站方播放流程（簡化）
+  window.__site.Al = 1;
+  window.__site.changeSrc = () => {
+    window.__site.Al = document.getElementById("ani_video_html5_api").playbackRate;
+  };
+  window.__site.playVastAd = () => {
+    const p = document.getElementById("ani_video");
+    const v = document.getElementById("ani_video_html5_api");
+    p.classList.add("vjs-anigamer-m3u8-ad-playing");
+    v.addEventListener(
+      "loadedmetadata",
+      () => {
+        v.play();
+        p.classList.add("vjs-ad-playing");
+      },
+      { once: true },
+    );
+    v.src = VIDEO_SRC + "?ad=" + Math.random();
+    v.load();
+  };
+  window.__site.playMain = (ep) => {
+    const p = document.getElementById("ani_video");
+    const v = document.getElementById("ani_video_html5_api");
+    p.classList.remove("vjs-ad-playing");
+    v.addEventListener(
+      "loadedmetadata",
+      () => {
+        p.classList.remove("vjs-anigamer-m3u8-ad-playing");
+        v.playbackRate = window.__site.Al; // videoLoaded → playbackRate(Al)
+        v.play();
+      },
+      { once: true },
+    );
+    v.src = VIDEO_SRC + "?main=" + ep;
+    v.load();
+  };
+  window.__site.startImaAd = () => {
+    document.getElementById("ani_video_html5_api").pause();
+    document.getElementById("ani_video").classList.add("vjs-anigamer-m3u8-ad-playing");
+  };
+  window.__site.endImaAd = () => {
+    document.getElementById("ani_video").classList.remove("vjs-anigamer-m3u8-ad-playing");
+  };
+
+  // 模擬 SPA 換集：同一個 <video>，只換 src，並重建分級遮罩
+  window.__site.changeEpisode = (ep) => {
+    const video = document.getElementById("ani_video_html5_api");
+    video.src = VIDEO_SRC + "?ep=" + ep;
+    video.load();
+    buildAgeGate();
+  };
+  window.__site.buildAgeGate = buildAgeGate;
+  window.addEventListener("keydown", (e) => window.__site.windowKeydowns.push(e.key));
+  document.getElementById("fs").addEventListener("click", () => document.documentElement.requestFullscreen());
+  document.getElementById("fs-player").addEventListener("click", () =>
+    document.getElementById("ani_video").requestFullscreen(),
+  );
+
+  if (new URLSearchParams(location.search).get("late") === "1") setTimeout(buildPlayer, 500);
+  else buildPlayer();
+</script>
+</body>
+</html>
