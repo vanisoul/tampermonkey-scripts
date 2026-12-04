@@ -19,21 +19,23 @@
 | --- | --- | --- | --- | --- |
 | T288 | www.iq.com 播放頁唯讀探查 | `w3M:p3` `probe-iqiyi-t288` | `iqiyi/research/2026-12-05-site-probe.md`、`iqiyi/research/site-probe/` | review（已驗收，commit 3e089fe） |
 | T304 | www.iqiyi.com 播放頁唯讀探查 | `w3M:p5` `probe-iqiyi-t304` | `iqiyi/research/2026-12-05-iqiyi-com-probe.md`、`iqiyi/research/iqiyi-com-probe/` | review（已驗收，commit bec8a00；結論不加入 match） |
-| T308 | 實作 2.0.0 單檔腳本、README、測試、實站驗證 | `w3M:p6` `impl-iqiyi-t308` | `iqiyi/iqiyi-skip.user.js`、`iqiyi/README.md`、`iqiyi/tests/**` | 進行中 |
-| （待開） | 獨立程式審查（T308 之後） | — | `iqiyi/research/2026-12-05-code-review.md` | 等待 |
+| T308 | 實作 2.0.0 單檔腳本、README、測試、實站驗證 | `w3M:p6` `impl-iqiyi-t308` | `iqiyi/iqiyi-skip.user.js`、`iqiyi/README.md`、`iqiyi/tests/**` | review（c53ba66、c2f89fc；修正輪 bb6b8ea、9ca0bfe） |
+| T310 | 獨立程式審查（2 輪） | `w3M:p7` `rev-iqiyi-t310` | `iqiyi/research/2026-12-05-code-review.md` | review（8cb4d20、32b075f；必修 0） |
 
 調度者自己的檔案：`iqiyi/2026-12-05-iqiyi-native-assessment.md`、`iqiyi/HANDOFF.md`、之後的 `iqiyi/SPEC.md`。
 
 ## 範圍與授權
 
 - 只處理愛奇藝；成果只寫 `iqiyi/`，最後刪除舊檔（範圍待確認）。
-- 規格已確認，進入實作階段。
+- 實作、審查完成，等待使用者實機確認。
 - Git：調度者聚焦提交；不 merge、push、rebase、amend。
 
 ## 待決事項
 
 - 使用者決定已記錄於評估稿 §4.1；SPEC 定稿 c416c6f（只支援 www.iq.com）。
-- 完成後刪除 `src/iqiyi-tools.tsx`、`dist/src/iqiyi-tools.js`（使用者已同意）。
+- 舊檔已刪除（d5fa635）。
+- 待使用者 Tampermonkey 實機確認：安裝與停用舊版、J 快轉、設定視窗、全螢幕吐司（S5）、正片暫停中按 J 不被誤判為廣告（S6）。
+- 未經使用者允許不 merge／push。
 
 ## Lessons
 
