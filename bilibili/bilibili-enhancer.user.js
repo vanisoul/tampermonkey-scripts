@@ -586,6 +586,14 @@ function createUI({
       event.preventDefault();
       close();
     });
+    // The site calls preventDefault() on Escape, which suppresses the native dialog
+    // cancel; handle it in the capture phase while the dialog is open.
+    view.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || event.isComposing || event.keyCode === 229 || !dialog?.open) return;
+      event.preventDefault();
+      event.stopPropagation();
+      close();
+    }, { capture: true, signal: listeners.signal });
     listen(dialog, "close", () => close());
     dialog.append(form);
     root.append(dialog);

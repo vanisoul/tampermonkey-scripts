@@ -154,7 +154,12 @@ test("原生設定介面、候選分離、驗證、焦點與非同步生命週�
     );
     assert.match(await host.locator(".result").textContent(), /失敗.*HTTP 403/);
     await host.getByRole("button", { name: "測試候選", exact: true }).click();
+    // Like Bilibili: a page listener prevents the default action of Escape.
+    await page.evaluate(() => {
+      document.addEventListener("keydown", (event) => { if (event.key === "Escape") event.preventDefault(); });
+    });
     await page.keyboard.press("Escape");
+    assert.equal(await host.locator("dialog[open]").count(), 0, "Escape closes even when the site prevents its default");
     assert.equal(await page.evaluate(() => window.probes[3].signal.aborted), true);
     await page.evaluate(() => window.probes[3].resolve([]));
     await page.locator("#menu").click();
