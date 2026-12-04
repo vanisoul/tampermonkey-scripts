@@ -63,7 +63,7 @@ GM 鍵 `iqiyi-skip:v1:settings`，內容為物件；讀取時逐欄驗證，不�
   1. `.iqp-player-g.iqp-player.iqp-player-pc > video`
   2. 找不到時不動作、不吐司
 - 不動作並吐司的情況：
-  - 片頭廣告播放中：`#adcontainer` 內有可見且未暫停的 video →「廣告播放中，無法快轉」
+  - 片頭廣告中：`#adcontainer` 內有可見（寬高 > 0）且尚未 `ended` 的 video（不論是否暫停，涵蓋使用者暫停與兩支廣告交替的空檔），或 `.skipad-btn`（VIP 跳廣告）可見 →「廣告播放中，無法快轉」（2026-12-05 依審查 T310 S1 修訂）
   - 主片 `duration` 不是有限值，或 `readyState === 0` → 不動作、不吐司
 - 目標時間 `t = currentTime + skipSeconds`：
   - `t < duration - 1` → `currentTime = t`，吐司「快轉 90 秒」
@@ -96,6 +96,6 @@ GM 鍵 `iqiyi-skip:v1:settings`，內容為物件；讀取時逐欄驗證，不�
 
 1. Node 測試：設定正規化、快捷鍵過濾、目標時間計算（含片尾前 1 秒）。
 2. Playwright fixture（GM 替身）：主片／廣告 video 結構、輸入框不觸發、Esc 關閉設定視窗、吐司。
-3. 實站（www.iq.com 免費集，LITE 模式）：廣告中按 J 吐司不動作；廣告後按 J 前進約 90 秒；搜尋框打 j 不觸發；SPA 換集後仍可用。
+3. 實站（www.iq.com 免費集，LITE 模式）：廣告中（含廣告暫停中）按 J 吐司不動作；廣告後按 J 前進約 90 秒；搜尋框打 j 不觸發；SPA 換集後仍可用。
 4. 獨立程式審查（規格符合度、輸入干擾、選擇器穩健性）。
 5. 使用者以 Tampermonkey 實裝確認。
