@@ -20,7 +20,10 @@
 | T265 | 動畫瘋公開頁唯讀觀察（Playwright，未登入） | `w3G:p3` `obs-ani-t265` | `ani-gamer/research/2026-12-04-public-page-observation.md`、`ani-gamer/research/assets/` | review（已驗收，未點同意、未登入） |
 | T266 | 舊 TS 行為與問題獨立審查 | `w3G:p4` `rev-ani-t266` | `ani-gamer/research/2026-12-04-legacy-code-review.md` | review（已抽查 commit 引用） |
 
-調度者自己的檔案：`ani-gamer/HANDOFF.md`、`ani-gamer/2026-12-04-ani-gamer-native-assessment.md`。
+| T277 | 實作 2.0.0 單檔腳本、README、驗證 | `w3G:p7` `impl-ani-t277` | `ani-gamer/ani-gamer-player.user.js`、`README.md`、`research/verify/`、`research/2026-12-05-implementation-verification.md` | 進行中 |
+| T278 | 獨立審查 2.0.0（排在 T277 之後） | 待開 | `ani-gamer/research/2026-12-05-code-review.md` | 等待 |
+
+調度者自己的檔案：`ani-gamer/SPEC.md`、`ani-gamer/HANDOFF.md`、`ani-gamer/2026-12-04-ani-gamer-native-assessment.md`。
 
 ## 範圍與授權
 
@@ -31,8 +34,9 @@
 
 ## 待決事項
 
-- 評估文件已完成，等待使用者回覆 Q1–Q8（見 `2026-12-04-ani-gamer-native-assessment.md` 第 4 節）。T263 設為 blocked。
-- 未能自動驗證：正片、廣告、片尾、閒置提示、觀看紀錄（需同意分級或登入）。
+- 規格已經使用者確認（見評估文件 §4.1、`SPEC.md`）：刪除全螢幕鍵、自動下一集與隱藏觀看紀錄；J 鍵維持 90 秒；速度範圍 0.5–5，可設定手動調速是否存為預設；自動同意分級提示預設關閉；改名為「動畫瘋播放增強」2.0.0，使用者接受重新安裝。
+- 開發完成後刪除 `src/ani-gamer-tools.tsx`、`dist/src/ani-gamer-tools.js`、`src/lib/ani-gamer-player.ts`（使用者已授權；共用的 composable/lib 不刪）。
+- 未能自動驗證：正片、廣告、片尾、分級自動同意的實際效果，需使用者實測。
 
 ## Lessons
 
