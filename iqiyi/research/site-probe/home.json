@@ -1,0 +1,63 @@
+{
+  "url": "https://www.iq.com/",
+  "title": "iQIYI 愛奇藝 -正版高清內容免費線上看！強檔韓劇、韓綜、陸劇、陸綜、電影、動漫、泰劇 –愛奇藝 iQIYI | iQ.com",
+  "lang": "zh",
+  "blockHeader": 1,
+  "iqpPlayer": 0,
+  "videos": 0,
+  "iframes": [],
+  "bodyIds": [
+    "block-header"
+  ],
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "",
+      "cls": "",
+      "placeholder": "search"
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "",
+      "cls": "fix-auto-complete",
+      "placeholder": ""
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "",
+      "cls": "fix-auto-complete",
+      "placeholder": ""
+    },
+    {
+      "tag": "INPUT",
+      "type": "text",
+      "id": "",
+      "cls": "fix-auto-complete",
+      "placeholder": ""
+    }
+  ],
+  "links": [
+    {
+      "href": "https://www.iq.com/play/best-episode",
+      "text": ""
+    }
+  ],
+  "cookies": [
+    "lang",
+    "mod",
+    "random-uuid",
+    "QC005",
+    "QC173",
+    "QC007",
+    "QC006",
+    "_axwrt_ts",
+    "_axwrt",
+    "ax_visitor",
+    "adcookie",
+    "QC008",
+    "QCVtype"
+  ]
+}

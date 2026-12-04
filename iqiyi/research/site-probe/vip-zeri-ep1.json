@@ -1,0 +1,5271 @@
+{
+  "input": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+  "headless": true,
+  "startedAt": "2026-12-04T16:29:22.273Z",
+  "navigations": [
+    {
+      "t": 1796401764892,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+    },
+    {
+      "t": 1796401766064,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+    },
+    {
+      "t": 1796401928669,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC2%E9%9B%86-12vxqezwans?lang=zh_tw"
+    }
+  ],
+  "console": [
+    "%c[2026-12-04 16:29:28:546 (北京:2026-12-05 00:29:28:546) IQIYI_PLAYER_ERROR] [DataReq[flashbox]] %c get movieInfo ok, but vd is null  background-color:#699f00;color:#fff; background-color:#F30;color:#f",
+    "Blocked script execution in 'about:blank' because the document's frame is sandboxed and the 'allow-scripts' permission is not set.",
+    "Blocked script execution in 'about:blank' because the document's frame is sandboxed and the 'allow-scripts' permission is not set.",
+    "Provider's accounts list is empty.",
+    "[GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token.",
+    "%c[2026-12-04 16:32:08:121 (北京:2026-12-05 00:32:08:121) IQIYI_PLAYER_ERROR] [DataReq[flashbox]] %c get movieInfo ok, but vd is null  background-color:#699f00;color:#fff; background-color:#F30;color:#f"
+  ],
+  "timeline": [
+    {
+      "t": 1796401767829,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 0,
+      "iqpPlayerVideo": false,
+      "iqpPlayerCls": null,
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [],
+      "shadowRoots": 0,
+      "videos": [],
+      "adHints": []
+    },
+    {
+      "t": 1796401771724,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401775590,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "sidebar-above-medium-rect-ad-unit block-fan-ad ads-btm hd-adv newHeaderAd",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "t": 1796401779709,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401781742,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401783895,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401785938,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401788224,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401790721,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401793320,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401796333,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401798584,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401801267,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401807313,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401810904,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401817041,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401827229,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401829484,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401831562,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401833733,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401836122,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401838379,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401841161,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401843425,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    },
+    {
+      "t": 1796401845627,
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "title": "線上看 【獨家】擇日飛昇 第1集 帶字幕 –愛奇藝 iQIYI | iQ.com",
+      "blockHeader": 1,
+      "iqpPlayer": 1,
+      "iqpPlayerVideo": true,
+      "iqpPlayerCls": "iqp-player-g iqp-player iqp-player-pc",
+      "fullscreen": false,
+      "activeElement": "BODY.",
+      "iframes": [
+        {
+          "src": "https://imasdk.googleapis.com/js/core/bridge3.801.1_zh_tw.html#compression_dictionary_version=%22m202612030101%22&deid=%",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?gdpr=0&us_privacy=1---&gpp_sid=-1&client=ca-pub-1884996073990846&output=h",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "about:blank",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL&mlc_cm",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Fwww.iq.com%2Fplay%2F%25E7",
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "shadowRoots": 0,
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "adHints": [
+        {
+          "cls": "ad-close",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-box",
+          "text": "請稍候， 精彩即將開始..."
+        },
+        {
+          "cls": "iqp-logoload-gif",
+          "text": ""
+        },
+        {
+          "cls": "iqp-logoload-txt",
+          "text": "請稍候，"
+        },
+        {
+          "cls": "iqp-logoload-txt iqp-logoload-link",
+          "text": "精彩即將開始..."
+        },
+        {
+          "cls": "download-btn-text",
+          "text": "客戶端播放"
+        },
+        {
+          "cls": "download-font ",
+          "text": "客戶端播放"
+        }
+      ]
+    }
+  ],
+  "dom": {
+    "playerTree": {
+      "tag": "IQPDIV",
+      "cls": "iqp-player-g iqp-player iqp-player-pc",
+      "kids": [
+        {
+          "tag": "VIDEO",
+          "kids": []
+        },
+        {
+          "tag": "IQPDIV",
+          "kids": [
+            {
+              "tag": "IQPDIV",
+              "cls": "iqp-barrage",
+              "kids": []
+            },
+            {
+              "tag": "OBJECT",
+              "kids": []
+            }
+          ]
+        },
+        {
+          "tag": "IQPDIV",
+          "kids": [
+            {
+              "tag": "IQPDIV",
+              "cls": "iqp-layer iqp-logo-loading",
+              "kids": [
+                {
+                  "tag": "IQPDIV",
+                  "cls": "iqp-layer-con",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "tag": "IQPDIV",
+              "cls": "iqp-layer iqp-layer-loading",
+              "kids": [
+                {
+                  "tag": "IQPDIV",
+                  "cls": "iqp-layer-con",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "IQPDIV",
+          "id": "adcontainer",
+          "cls": "iqp-google-adcontainer",
+          "kids": [
+            {
+              "tag": "DIV",
+              "kids": [
+                {
+                  "tag": "DIV",
+                  "kids": []
+                },
+                {
+                  "tag": "DIV",
+                  "kids": []
+                },
+                {
+                  "tag": "IFRAME",
+                  "id": "goog_213958074",
+                  "kids": []
+                },
+                {
+                  "tag": "IFRAME",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "tag": "IQPDIV",
+              "cls": "iqp-google-ad-wrap",
+              "kids": [
+                {
+                  "tag": "IQPDIV",
+                  "cls": "iqp-ad-voice",
+                  "kids": []
+                },
+                {
+                  "tag": "IQPDIV",
+                  "cls": "iqp-ad-voice",
+                  "kids": []
+                },
+                {
+                  "tag": "IQPDIV",
+                  "cls": "iqp-google-ad-content",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "IQPDIV",
+          "cls": "ad-bar",
+          "kids": [
+            {
+              "tag": "IQPDIV",
+              "cls": "iqp-adbar-left",
+              "kids": [
+                {
+                  "tag": "IQPDIV",
+                  "cls": "iqp-ad-control",
+                  "kids": []
+                },
+                {
+                  "tag": "IQPDIV",
+                  "cls": "iqp-adbar-voice",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "tag": "IQPDIV",
+              "cls": "iqp-adbar-right",
+              "kids": [
+                {
+                  "tag": "IQPDIV",
+                  "cls": "iqp-skip-btn",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "inputs": [
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "",
+        "name": "",
+        "cls": "",
+        "placeholder": "兩京十五日",
+        "visible": true,
+        "closest": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "",
+        "name": "",
+        "cls": "fix-auto-complete",
+        "placeholder": "",
+        "visible": true,
+        "closest": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "",
+        "name": "",
+        "cls": "fix-auto-complete",
+        "placeholder": "",
+        "visible": true,
+        "closest": ""
+      },
+      {
+        "tag": "INPUT",
+        "type": "text",
+        "id": "",
+        "name": "",
+        "cls": "fix-auto-complete",
+        "placeholder": "",
+        "visible": true,
+        "closest": ""
+      }
+    ],
+    "ids": [
+      "block-header",
+      "ic/header/vip",
+      "intl-video-wrap",
+      "Layer/Header/Download备份-4",
+      "block-album_information",
+      "block-video_information",
+      "block-video_information",
+      "block-play_recommend",
+      "block-play",
+      "google_ads_iframe_/21822724539/iQIYI_Banner/PCW_video_related_banner_0__container__"
+    ],
+    "nextBtn": [
+      "webtv-to-next-page"
+    ],
+    "keyLogBefore": 0,
+    "videoEvents": [
+      {
+        "t": 1796401768116,
+        "ev": "added",
+        "id": "1"
+      },
+      {
+        "t": 1796401768509,
+        "ev": "added",
+        "id": "2"
+      },
+      {
+        "t": 1796401768509,
+        "ev": "added",
+        "id": "3"
+      },
+      {
+        "t": 1796401768509,
+        "ev": "added",
+        "id": "2"
+      },
+      {
+        "t": 1796401768509,
+        "ev": "added",
+        "id": "2"
+      },
+      {
+        "t": 1796401768509,
+        "ev": "added",
+        "id": "3"
+      },
+      {
+        "t": 1796401768509,
+        "ev": "added",
+        "id": "3"
+      }
+    ]
+  },
+  "keys": [
+    {
+      "key": "j",
+      "before": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "after": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "elapsedMs": 12548,
+      "log": [
+        {
+          "phase": "window-capture",
+          "key": "j",
+          "t": 1796401856045,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": "j",
+          "t": 1796401856142,
+          "defaultPrevented": false
+        }
+      ]
+    },
+    {
+      "key": "J",
+      "before": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "after": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "elapsedMs": 25137,
+      "log": [
+        {
+          "phase": "window-capture",
+          "key": "Shift",
+          "t": 1796401885871,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": "Shift",
+          "t": 1796401886395,
+          "defaultPrevented": false
+        },
+        {
+          "phase": "window-capture",
+          "key": "J",
+          "t": 1796401895765,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": "J",
+          "t": 1796401895771,
+          "defaultPrevented": false
+        }
+      ]
+    },
+    {
+      "key": "l",
+      "before": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "after": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "elapsedMs": 2117,
+      "log": [
+        {
+          "phase": "window-capture",
+          "key": "l",
+          "t": 1796401906705,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": "l",
+          "t": 1796401906705,
+          "defaultPrevented": false
+        }
+      ]
+    },
+    {
+      "key": "k",
+      "before": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "after": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "elapsedMs": 1365,
+      "log": [
+        {
+          "phase": "window-capture",
+          "key": "k",
+          "t": 1796401909216,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": "k",
+          "t": 1796401909217,
+          "defaultPrevented": false
+        }
+      ]
+    },
+    {
+      "key": "ArrowRight",
+      "before": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "after": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "elapsedMs": 1427,
+      "log": [
+        {
+          "phase": "window-capture",
+          "key": "ArrowRight",
+          "t": 1796401911099,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": "ArrowRight",
+          "t": 1796401911111,
+          "defaultPrevented": false
+        }
+      ]
+    },
+    {
+      "key": "ArrowLeft",
+      "before": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "after": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "elapsedMs": 1257,
+      "log": [
+        {
+          "phase": "window-capture",
+          "key": "ArrowLeft",
+          "t": 1796401913081,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": "ArrowLeft",
+          "t": 1796401913081,
+          "defaultPrevented": false
+        }
+      ]
+    },
+    {
+      "key": "ArrowUp",
+      "before": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "after": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "elapsedMs": 1278,
+      "log": [
+        {
+          "phase": "window-capture",
+          "key": "ArrowUp",
+          "t": 1796401914860,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": "ArrowUp",
+          "t": 1796401914860,
+          "defaultPrevented": false
+        }
+      ]
+    },
+    {
+      "key": "ArrowDown",
+      "before": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "after": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "elapsedMs": 1255,
+      "log": [
+        {
+          "phase": "window-capture",
+          "key": "ArrowDown",
+          "t": 1796401916681,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": "ArrowDown",
+          "t": 1796401916682,
+          "defaultPrevented": false
+        }
+      ]
+    },
+    {
+      "key": "Space",
+      "before": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "after": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "elapsedMs": 1245,
+      "log": [
+        {
+          "phase": "window-capture",
+          "key": " ",
+          "t": 1796401918440,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": " ",
+          "t": 1796401918440,
+          "defaultPrevented": false
+        }
+      ]
+    },
+    {
+      "key": "f",
+      "before": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "after": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "elapsedMs": 1210,
+      "log": [
+        {
+          "phase": "window-capture",
+          "key": "f",
+          "t": 1796401920185,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": "f",
+          "t": 1796401920185,
+          "defaultPrevented": false
+        }
+      ]
+    },
+    {
+      "key": "m",
+      "before": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "after": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "elapsedMs": 1211,
+      "log": [
+        {
+          "phase": "window-capture",
+          "key": "m",
+          "t": 1796401921902,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": "m",
+          "t": 1796401921902,
+          "defaultPrevented": false
+        }
+      ]
+    },
+    {
+      "key": "n",
+      "before": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "after": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "elapsedMs": 1346,
+      "log": [
+        {
+          "phase": "window-capture",
+          "key": "n",
+          "t": 1796401923619,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": "n",
+          "t": 1796401923619,
+          "defaultPrevented": false
+        }
+      ]
+    },
+    {
+      "key": "p",
+      "before": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "after": {
+        "id": "1",
+        "ct": 0,
+        "paused": false,
+        "vol": 1,
+        "muted": false,
+        "fs": false,
+        "rate": 1,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0"
+      },
+      "elapsedMs": 1209,
+      "log": [
+        {
+          "phase": "window-capture",
+          "key": "p",
+          "t": 1796401925477,
+          "target": "IQPDIV.iqp-player-g iqp-player iqp-player-pc"
+        },
+        {
+          "phase": "window-bubble",
+          "key": "p",
+          "t": 1796401925478,
+          "defaultPrevented": false
+        }
+      ]
+    }
+  ],
+  "playerBox": {
+    "x": 60,
+    "y": 80,
+    "width": 966,
+    "height": 542.890625
+  },
+  "focusAttempt": "IQPDIV.iqp-player-g iqp-player iqp-player-pc",
+  "episodeSwitch": {
+    "target": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC2%E9%9B%86-12vxqezwans?lang=zh_tw",
+    "before": {
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC1%E9%9B%86-1acbd8ffba0",
+      "videoIds": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "after": {
+      "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC2%E9%9B%86-12vxqezwans?lang=zh_tw",
+      "videoIds": [
+        "1",
+        "2",
+        "3"
+      ],
+      "videos": [
+        {
+          "id": "1",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": false,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            966,
+            543
+          ],
+          "cls": "",
+          "chain": [
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area",
+            "DIV#intl-video-wrap.intl-video-wrap",
+            "DIV.intl-play-left",
+            "DIV.intl-play-area"
+          ]
+        },
+        {
+          "id": "2",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        },
+        {
+          "id": "3",
+          "src": "",
+          "srcObject": false,
+          "currentTime": 0,
+          "duration": null,
+          "paused": true,
+          "muted": false,
+          "volume": 1,
+          "readyState": 0,
+          "rect": [
+            0,
+            0
+          ],
+          "cls": "",
+          "chain": [
+            "DIV",
+            "DIV",
+            "IQPDIV#adcontainer.iqp-google-adcontainer",
+            "IQPDIV.iqp-player-g.iqp-player.iqp-player-pc",
+            "DIV#flashbox.sc-8127041d-0.cPonzo",
+            "DIV.intl-video-area"
+          ]
+        }
+      ],
+      "iqpPlayer": 1,
+      "blockHeader": 1
+    },
+    "markerSurvived": true,
+    "newNavigations": [
+      {
+        "t": 1796401928669,
+        "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E6%93%87%E6%97%A5%E9%A3%9B%E6%98%87-%E7%AC%AC2%E9%9B%86-12vxqezwans?lang=zh_tw"
+      }
+    ],
+    "videoEvents": [
+      {
+        "t": 1796401768116,
+        "ev": "added",
+        "id": "1"
+      },
+      {
+        "t": 1796401768509,
+        "ev": "added",
+        "id": "2"
+      },
+      {
+        "t": 1796401768509,
+        "ev": "added",
+        "id": "3"
+      },
+      {
+        "t": 1796401768509,
+        "ev": "added",
+        "id": "2"
+      },
+      {
+        "t": 1796401768509,
+        "ev": "added",
+        "id": "2"
+      },
+      {
+        "t": 1796401768509,
+        "ev": "added",
+        "id": "3"
+      },
+      {
+        "t": 1796401768509,
+        "ev": "added",
+        "id": "3"
+      }
+    ]
+  },
+  "finishedAt": "2026-12-04T16:32:20.611Z"
+}

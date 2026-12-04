@@ -1,0 +1,101 @@
+[
+  {
+    "album": "https://www.iq.com/album/%E7%8D%A8%E5%AE%B6-%E8%88%AA%E6%B5%B7%E7%8E%8B-one-piece-1999-1bk9icvr331",
+    "ep": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E8%88%AA%E6%B5%B7%E7%8E%8B-one-piece-%E7%AC%AC1045%E9%9B%86-cweod530r8",
+    "url": "https://www.iq.com/play/%E7%8D%A8%E5%AE%B6-%E8%88%AA%E6%B5%B7%E7%8E%8B-one-piece-%E7%AC%AC1045%E9%9B%86-cweod530r8",
+    "videos": [
+      {
+        "src": "",
+        "ct": 0,
+        "dur": null,
+        "paused": false,
+        "rs": 0,
+        "w": 966
+      },
+      {
+        "src": "",
+        "ct": 0,
+        "dur": null,
+        "paused": true,
+        "rs": 0,
+        "w": 0
+      },
+      {
+        "src": "",
+        "ct": 0,
+        "dur": null,
+        "paused": true,
+        "rs": 0,
+        "w": 0
+      }
+    ],
+    "playerText": "請稍候， 精彩即將開始...",
+    "vipBadges": 20
+  },
+  {
+    "album": "https://www.iq.com/album/%E9%9B%B2%E4%B9%8B%E7%BE%BD-2023-29gizl2g5jp",
+    "ep": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC1%E9%9B%86-2d9r925j7po",
+    "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC1%E9%9B%86-2d9r925j7po",
+    "videos": [
+      {
+        "src": "blob:https://www.iq.com/d5b1a876-24e1-42",
+        "ct": 0,
+        "dur": 3379.84,
+        "paused": true,
+        "rs": 1,
+        "w": 966
+      },
+      {
+        "src": "",
+        "ct": 0,
+        "dur": null,
+        "paused": true,
+        "rs": 0,
+        "w": 0
+      },
+      {
+        "src": "",
+        "ct": 0,
+        "dur": null,
+        "paused": true,
+        "rs": 0,
+        "w": 966
+      }
+    ],
+    "playerText": "請稍候， 精彩即將開始...",
+    "vipBadges": 44
+  },
+  {
+    "album": "https://www.iq.com/album/%E5%85%A9%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5-2026-1e54n0qquep",
+    "ep": "https://www.iq.com/play/%E5%85%A9%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5-%E7%AC%AC1%E9%9B%86-146u7uhfeyg",
+    "url": "https://www.iq.com/play/%E5%85%A9%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5-%E7%AC%AC1%E9%9B%86-146u7uhfeyg",
+    "videos": [
+      {
+        "src": "blob:https://www.iq.com/fce884eb-a955-47",
+        "ct": 0,
+        "dur": 2739,
+        "paused": true,
+        "rs": 0,
+        "w": 966
+      },
+      {
+        "src": "",
+        "ct": 0,
+        "dur": null,
+        "paused": true,
+        "rs": 0,
+        "w": 0
+      },
+      {
+        "src": "",
+        "ct": 0,
+        "dur": null,
+        "paused": true,
+        "rs": 0,
+        "w": 0
+      }
+    ],
+    "playerText": "請稍候， 精彩即將開始...",
+    "vipBadges": 41
+  }
+]
