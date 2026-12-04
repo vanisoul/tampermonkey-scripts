@@ -35,18 +35,20 @@
 
 以下情況**不動作**，按鍵照常交給網頁：
 
-- 正在輸入：搜尋框等 `input`、`textarea`、`select`、可編輯區（`contenteditable`），以及本腳本的設定視窗
+- 正在輸入：搜尋框等 `input`、`textarea`、`select`、可編輯區（`contenteditable`）
 - 中文輸入法組字中
 - 同時按著 Ctrl、Alt、Meta（⌘）或 **Shift**（大寫鎖定下直接按 J 仍可快轉）
 - 長按產生的重複按鍵
 - 其他程式已攔下這次按鍵（`defaultPrevented`）
 - 找不到主片（`.iqp-player-g.iqp-player.iqp-player-pc > video`），或主片尚未載入（`readyState` 0、片長未知）
 
+設定視窗開啟中：本腳本不快轉，按鍵也不會傳給站方快捷鍵（避免在欄位輸入 M／空白時靜音或暫停影片）。
+
 站方已占用的鍵：空白（播放／暫停）、M（靜音）、方向鍵（快轉／倒退 10 秒、音量），所以快轉鍵只能設定英數字且排除 M。
 
 ## 廣告與片尾
 
-- **片頭廣告播放中**（`#adcontainer` 內有可見且正在播放的 video）：不快轉，顯示「廣告播放中，無法快轉」。本腳本不會略過、關閉或加速廣告；廣告結束、主片開始後再按即可。
+- **片頭廣告中**（`#adcontainer` 內有可見且尚未結束的 video，不論是否暫停；或「VIP跳廣告」按鈕 `.skipad-btn` 可見）：不快轉，顯示「廣告播放中，無法快轉」。本腳本不會略過、關閉或加速廣告；廣告結束、主片開始後再按即可。
 - **快轉超過片長**：跳到片尾前 1 秒，顯示「已跳到片尾前 1 秒」；已在最後 1 秒內則不動作。
 - 換集（站內 SPA 導覽）後不需重新整理，仍可使用；換集後通常會再播一次片頭廣告。
 - 全螢幕時吐司會顯示在全螢幕畫面內。
@@ -63,9 +65,9 @@ cd -   # 回到 repo 根目錄
 
 # 語法與格式
 node --check iqiyi/iqiyi-skip.user.js
-npx @biomejs/biome@1.9.4 check iqiyi/iqiyi-skip.user.js iqiyi/tests
+npx @biomejs/biome@1.9.4 check iqiyi/iqiyi-skip.user.js iqiyi/tests/*.mjs iqiyi/tests/fixture
 
-# 1. 純函式測試（設定正規化、按鍵過濾、目標時間、Metadata、生命週期）
+# 1. 純函式測試（設定正規化、按鍵過濾、目標時間、廣告判斷、Metadata、生命週期）
 node --test iqiyi/tests/
 
 # 2. Fixture 測試（需要 ffmpeg；GM 替身＋仿 www.iq.com 的播放器、廣告、搜尋框，約 15 秒）
@@ -73,22 +75,27 @@ node iqiyi/tests/run-fixture.mjs
 
 # 3. 實站驗證（www.iq.com 雲之羽第 1、2 集；會等兩次片頭廣告，約 6–10 分鐘）
 LITE=1 node iqiyi/tests/run-live.mjs
+
+# 4. 實站補充：片頭廣告暫停中按 J、廣告期間以 300ms 取樣比對廣告判斷、廣告後不誤判（約 3–5 分鐘）
+LITE=1 node iqiyi/tests/run-live-ad-pause.mjs
 ```
 
 - 路徑可用 `PW_MODULE`（`playwright-core/index.mjs`）與 `PW_CHROME`（Chromium 執行檔）覆寫。
-- `run-fixture.mjs` 結果寫到 `tests/evidence/fixture-results.json`；`run-live.mjs` 結果寫到 `tests/evidence/live-results.json` 與截圖 `live-*.jpg`（`LITE=1` 擋圖片與字型以節省記憶體；`MAXWAIT` 為等待廣告秒數上限，預設 480）。
+- `run-fixture.mjs` 結果寫到 `tests/evidence/fixture-results.json`；`run-live.mjs` 結果寫到 `tests/evidence/live-results.json` 與截圖 `live-*.jpg`；`run-live-ad-pause.mjs` 寫到 `tests/evidence/live-ad-pause.json`（`LITE=1` 擋圖片與字型以節省記憶體；`MAXWAIT` 為等待廣告秒數上限，預設 480）。
 - 測試以 `/* TEST_EXPORTS */` 標記在記憶體中替換出內部函式（見 `tests/load-userscript.mjs`）；安裝的正式腳本不暴露任何內部 API。
 
 ### 2026-12-05 驗證結果
 
 | 項目 | 結果 | 證據 |
 | --- | --- | --- |
-| `node --test iqiyi/tests/` | 19/19 通過 | — |
-| `run-fixture.mjs` | 48/48 通過 | `tests/evidence/fixture-results.json` |
+| `node --test iqiyi/tests/` | 22/22 通過 | — |
+| `run-fixture.mjs` | 54/54 通過（含廣告暫停、交替空檔、只有跳廣告鈕、已 ended 廣告） | `tests/evidence/fixture-results.json` |
 | 實站：第 1 集廣告中按 J | 主片不動、吐司「廣告播放中，無法快轉」 | `live-results.json`、`live-ep1-ad-toast.jpg` |
 | 實站：聚焦搜尋框打 j | 不觸發，搜尋框正常輸入 | `live-results.json` |
 | 實站：廣告後按 J | `currentTime` +90 秒、吐司「快轉 90 秒」 | `live-results.json`、`live-ep1-skip-toast.jpg` |
 | 實站：片尾（設定 600 秒） | 跳到 `duration - 1`（3378.84／3379.84） | `live-results.json` |
+| 實站：片頭廣告暫停中按 J | 廣告 video 仍可見（880×495）、跳廣告鈕可見；主片不動、吐司 | `live-ad-pause.json` |
+| 實站：廣告期間 300ms 取樣 436 筆 | 全部判為廣告；廣告結束後廣告 video 皆 0×0、按鈕不可見，按 J +90.43 秒 | `live-ad-pause.json` |
 | 實站：SPA 換到第 2 集 | 同一個腳本實例；廣告中按 J 吐司不動；廣告後按 J +90.5 秒 | `live-results.json`、`live-ep2-skip-toast.jpg` |
 
 實站驗證在 headless Chromium（未登入、台灣 IP）以 GM 替身執行，並非 Tampermonkey 實機。
@@ -96,7 +103,9 @@ LITE=1 node iqiyi/tests/run-live.mjs
 ## 已知限制
 
 - 只支援 `www.iq.com`；VIP 帳號（無廣告）、其他地區、Tampermonkey 實機尚待使用者確認。
-- 廣告判斷依 `#adcontainer` 內 video 的播放狀態；站方改版廣告結構時，可能出現廣告中仍嘗試快轉主片（主片暫停於 0 秒，快轉通常沒有效果）。
+- 廣告判斷依 `#adcontainer` 內 video 的尺寸與 `.skipad-btn`；站方改版廣告結構時，可能出現廣告中仍嘗試快轉主片，或廣告前載入階段（廣告 video 已可見但尚未播放）就先顯示「廣告播放中」。
+- 兩支廣告交替的空檔在本次實站 300ms 取樣中沒有出現；依 T288 探查的一筆紀錄（兩支都暫停、下一支可見、跳廣告鈕可見）判斷會被視為廣告，fixture 已模擬。
+- 全螢幕時吐司的位置只在 fixture 驗證；若站方讓 `<video>` 本身全螢幕，吐司會掛回 body 而看不到（瀏覽器限制），請以 Tampermonkey 實機確認。
 - 主片選擇器 `.iqp-player-g.iqp-player.iqp-player-pc > video` 失效時，按鍵不會有任何反應（也不會吐司）。
 - 留言區、登入視窗的輸入框未在實站驗證；腳本以通用規則（`input`、`textarea`、`select`、`contenteditable`）略過。
 - 不提供倒退、自動下一集、播放速度、片頭片尾偵測。

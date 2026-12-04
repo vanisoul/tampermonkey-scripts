@@ -28,6 +28,7 @@
   const RESERVED_KEYS = Object.freeze(["m"]);
   const PLAYER_VIDEO_SELECTOR = ".iqp-player-g.iqp-player.iqp-player-pc > video";
   const AD_VIDEO_SELECTOR = "#adcontainer video";
+  const AD_SKIP_BUTTON_SELECTOR = ".skipad-btn";
   const EDITABLE_TAGS = /^(?:INPUT|TEXTAREA|SELECT)$/i;
 
   const isPlainObject = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
@@ -117,9 +118,18 @@
     return document.querySelector(PLAYER_VIDEO_SELECTOR);
   }
 
+  const isVisible = (node) => node.offsetWidth > 0 && node.offsetHeight > 0;
+
+  /**
+   * 片頭廣告中：#adcontainer 內有可見且尚未 ended 的 video（不論是否暫停），或「VIP跳廣告」按鈕可見。
+   * 不播放的廣告 video 尺寸為 0×0；暫停或兩支廣告交替的空檔仍算廣告中。
+   */
   function isAdPlaying(document) {
     for (const video of document.querySelectorAll(AD_VIDEO_SELECTOR)) {
-      if (!video.paused && !video.ended && video.offsetWidth > 0 && video.offsetHeight > 0) return true;
+      if (!video.ended && isVisible(video)) return true;
+    }
+    for (const button of document.querySelectorAll(AD_SKIP_BUTTON_SELECTOR)) {
+      if (isVisible(button)) return true;
     }
     return false;
   }
