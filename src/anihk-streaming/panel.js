@@ -22,7 +22,7 @@ export function createPanel(host, actions) {
     *{box-sizing:border-box}[hidden]{display:none!important}section{padding:12px 0;border-block:1px solid var(--se-line,#e3e5eb)}
     :host([data-dark]){--se-line:#34343f;color:#eee}h2{font-size:16px;margin:0;font-weight:700}p{margin:6px 0}.bar,.links,.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.bar{justify-content:space-between}.region{display:flex;gap:12px;margin-top:6px;align-items:baseline}.region strong{flex:0 0 4em;font-weight:500;opacity:.7}.links{gap:4px 12px;min-width:0}
     button,a{font:inherit}button{cursor:pointer;border:0;color:inherit;background:transparent;padding:6px;opacity:.65}button:hover{opacity:1}button:disabled{opacity:.4;cursor:wait}a{color:#8860cd;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}button:focus-visible,a:focus-visible{outline:2px solid #a78bfa;outline-offset:2px}
-    .details{border-top:1px solid var(--se-line,#ddd);margin-top:12px;padding-top:10px}.card{margin:10px 0;padding:8px 0;border-bottom:1px solid var(--se-line,#ddd)}.muted,small{opacity:.7}.badge{font-size:12px;margin-left:8px;opacity:.65}.ad{font-size:11px;opacity:.5;margin-top:10px}.status:empty{display:none}
+    .details{border-top:1px solid var(--se-line,#ddd);margin-top:12px;padding-top:10px}.card{margin:10px 0;padding:8px 0;border-bottom:1px solid var(--se-line,#ddd)}.muted,small{opacity:.7}.badge{font-size:12px;margin-left:8px;opacity:.65}.status:empty{display:none}
     @media(max-width:480px){button,.links a{min-height:44px;display:inline-flex;align-items:center}.region{gap:4px}.region strong{flex-basis:3em}}
   `,
     ),
@@ -52,17 +52,15 @@ export function createPanel(host, actions) {
     toggle.setAttribute("aria-expanded", String(!details.hidden));
     toggle.textContent = details.hidden ? "詳細" : "收起";
   };
-  const ad = element("aside", "廣告／贊助預留版位", { class: "ad", "aria-label": "廣告預留版位", hidden: "" });
   controls.append(refresh, toggle);
   header.append(element("h2", "正版觀看"), controls);
-  section.append(header, content, details, ad);
+  section.append(header, content, details);
   root.append(section);
   let current = null;
   let loading = false;
   const render = () => {
     content.replaceChildren();
     detailContent.replaceChildren();
-    ad.hidden = !actions.settings.showAdSlot;
     const streams = current?.streams || [];
     const playable = streams.filter(
       (s) => ["series", "episode", "playlist"].includes(s.urlType) && (s.status === "source_reported" || s.manual),

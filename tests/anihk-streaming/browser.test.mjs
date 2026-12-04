@@ -100,7 +100,7 @@ try {
     globalThis.requestCount = 0;
     globalThis.holdOfficial = true;
     globalThis.officialResponses = [];
-    globalThis.GM_getValue = (_, fallback) => fallback;
+    globalThis.GM_getValue = (_, fallback) => ({ ...fallback, showAdSlot: true });
     globalThis.GM_setValue = () => {};
     globalThis.menus = new Map();
     globalThis.GM_registerMenuCommand = (name, callback, options = {}) => {
@@ -131,6 +131,13 @@ try {
   await page.addScriptTag({ content: await readFile("dist/anihk-streaming-enhancer.user.js", "utf8") });
   const panel = page.locator("#anihk-streaming-enhancer");
   await panel.locator("[data-streams] .region").first().waitFor();
+  assert.equal(await panel.locator("aside").count(), 0);
+  checks++;
+  assert.equal(
+    await page.evaluate(() => [...globalThis.menus.values()].some((menu) => /廣告|贊助/.test(menu.name))),
+    false,
+  );
+  checks++;
   assert.equal(await panel.getByRole("button").count(), 2);
   checks++;
   assert.equal(await panel.getByText("第三方資料庫收錄", { exact: true }).first().isVisible(), false);

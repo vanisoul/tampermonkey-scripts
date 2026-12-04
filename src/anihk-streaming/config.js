@@ -49,7 +49,7 @@ export const YOUTUBE_CHANNELS = [
   { id: "UC0wNSTMWIL3qaorLx0jie6A", name: "Ani-One Asia", platformId: "anione" },
   { id: "UC45ONEZZfMDZCnEhgYmVu-A", name: "Ani-One中文官方動畫頻道", platformId: "anione" },
 ];
-export const DEFAULT_SETTINGS = { acgsecrets: true, library: true, hideCandidates: false, showAdSlot: false };
+export const DEFAULT_SETTINGS = { acgsecrets: true, library: true, hideCandidates: false };
 export function safeUrl(value, hosts) {
   try {
     const url = new URL(value);

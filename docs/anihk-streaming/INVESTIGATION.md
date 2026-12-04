@@ -10,7 +10,7 @@
 - 已觀察的穩定插入點為 `section#basic-info`；季度可由基本資訊文字 `2026年秋季` 讀取。標題使用 JSON-LD，避免頁面內 Google 插入的推薦文字污染名稱。
 - 觀察到 Supabase RPC，例如人氣與論壇預覽。這些不是本功能所需的資料 API，不呼叫、不擷取金鑰或登入內容。
 - [robots.txt](https://anihk.com/robots.txt) 排除 `/api`、帳戶頁等，並對部分 AI／自動化 crawler 明確限制。腳本只讀使用者已開啟的作品 DOM，不以 ANIHK API 建索引或大量抓取。
-- [使用條款](https://anihk.com/policies/terms-of-service) 第 5 節限制使用自動化工具大量存取，第 4 節限制未經書面許可的原創內容商業使用。版位預留不代表已取得 ANIHK 商業合作同意。
+- [使用條款](https://anihk.com/policies/terms-of-service) 第 5 節限制使用自動化工具大量存取，第 4 節限制未經書面許可的原創內容商業使用。
 - 主頁原本已有廣告，腳本不移除、不修改、不替換原站廣告。
 
 ## ACG Secrets.HK
@@ -100,10 +100,6 @@ GET https://anime.kaistarstudio.me/api/anime/summaries?q=%E9%87%8E%E7%94%9F&page
 ### 0.2.0 實站確認
 
 主測試作品實際共六次請求：雙資料庫四次，加 YouTube、Crunchyroll 各一次。巴哈已由資料庫提供，沒有再搜尋。預設只有台灣／香港的動畫瘋連結，詳細模式保持收合。所有補找結果與空結果寫回原作品快取；沒有取得新的可靠播放網址時不湊數。
-
-## Google 廣告調查
-
-已取得 [AdSense Program policies](https://support.google.com/adsense/answer/48182?hl=en) 官方頁，Traffic sources 明列不得由軟體（例如工具列）的動作觸發顯示 Google 廣告，Ad placement 亦限制軟體內整合。因此本版不載入廣告 script、不借用原站 publisher ID，也不提供注入 AdSense 的設定；只做可關閉的靜態預留版位。未來收益方案需另行確認。
 
 ## Fixtures
 

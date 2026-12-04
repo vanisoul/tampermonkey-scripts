@@ -1,5 +1,12 @@
 # 測試結果
 
+## 0.2.1 更新驗證
+
+2026-12-04：28／28 單元測試、42 項 Chromium fixture 檢查全數通過，Biome format／lint、單檔建置及 JavaScript 語法檢查通過。
+
+額外以舊版設定仍含 `showAdSlot: true` 的情境驗證：新版不建立佔位 DOM，Tampermonkey 選單也沒有相關開關；觀看連結、詳細模式、補找與快取回歸測試皆通過。
+
+
 ## 0.2.0 更新驗證
 
 2026-12-03：28／28 單元測試、40 項 Chromium fixture 檢查全數通過，Biome format／lint、單檔建置及 JavaScript 語法檢查通過。以下 0.1.0 結果保留作歷史紀錄。

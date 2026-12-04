@@ -12,7 +12,6 @@ export function registerMenus(settings, actions, register = GM_registerMenuComma
     ["acgsecrets", "啟用 ACG Secrets"],
     ["library", "啟用 Anime Library"],
     ["hideCandidates", "隱藏詳細模式的候選"],
-    ["showAdSlot", "顯示廣告預留版位"],
   ]) {
     let id;
     const update = () => {
