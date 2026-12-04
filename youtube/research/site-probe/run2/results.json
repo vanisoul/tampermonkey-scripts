@@ -1,0 +1,2863 @@
+{
+  "startedAt": "2026-12-04T15:52:13.269Z",
+  "env": {
+    "browser": "153.0.8010.12",
+    "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.0.0 Safari/537.36",
+    "headless": true
+  },
+  "pages": {
+    "discover": {
+      "url": "https://www.youtube.com/results?search_query=lofi+music",
+      "items": [
+        {
+          "href": "/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+          "badges": null,
+          "title": "Best of lofi hip hop 2021 ✨ [beats to relax/study to]"
+        },
+        {
+          "href": "/watch?v=BCxTQq0UiFs&list=RDBCxTQq0UiFs&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+          "badges": null,
+          "title": "Chill Lofi Beats Mix [chill lo-fi hip hop beats/Study & Relax Music] Vol. 32"
+        },
+        {
+          "href": "/watch?v=rFZHOHl-L8A&pp=ygUKbG9maSBtdXNpYw%3D%3D",
+          "badges": [
+            "直播"
+          ],
+          "title": "lofi hip hop radio 📚 beats to relax/study to"
+        },
+        {
+          "href": "/watch?v=kiClDrAsuqE&list=RDkiClDrAsuqE&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+          "badges": null,
+          "title": "3小時宅家Lofi音樂合集｜累了，你只想宅在家裡｜超長版為一個人獨處而生的放鬆音樂，適合发呆或什么都不做"
+        },
+        {
+          "href": "/watch?v=VUQfT3gNT3g&list=RDVUQfT3gNT3g&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+          "badges": null,
+          "title": "𝙻𝚘𝚏𝚒 𝚁𝚘𝚘𝚖 / 𝙶𝚞𝚒𝚝𝚊𝚛 𝙻𝚘𝚏𝚒 / 𝙲𝚊𝚏𝚎 𝙼𝚞𝚜𝚒𝚌 / 𝙴𝚊𝚜𝚢 𝚕𝚒𝚜𝚝𝚎𝚗𝚒𝚗𝚐 / 𝙱𝙶𝙼 / 𝙻𝚘𝚏𝚒 𝙼𝚞𝚜𝚒𝚌 / 𝚅𝚎𝚛.𝟾"
+        },
+        {
+          "href": "/watch?v=0QVYoS4MuIs&list=RD0QVYoS4MuIs&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+          "badges": null,
+          "title": "2hour 🌠Night Lo-fi Playlist - Chill radio beats Music for Cozy Vibes / Relax/Study/Work/Coffee/sleep"
+        },
+        {
+          "href": "/watch?v=edlJaN2Xwhg&list=RDedlJaN2Xwhg&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+          "badges": null,
+          "title": "A Little Lofi Café on a Sunny Street ☕🌿 | Cozy Beats to Study, Relax & Focus"
+        },
+        {
+          "href": "/watch?v=yf5NOyy1SXU&pp=ygUKbG9maSBtdXNpYw%3D%3D",
+          "badges": null,
+          "title": "Soft Lofi Room 🎧 Chill Vibes for Peaceful Study & Relaxation"
+        },
+        {
+          "href": "/watch?v=82ujdQBjpDQ&list=RD82ujdQBjpDQ&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+          "badges": [
+            "直播"
+          ],
+          "title": "Quiet Solitude - Lofi Song ~ Lofi hip hop mix ~ Stress Relief / Relaxing Music / Smoke & Chill"
+        },
+        {
+          "href": "/watch?v=2bEmWCwdCds&list=RD2bEmWCwdCds&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+          "badges": null,
+          "title": "𝒑𝒍𝒂𝒚𝒍𝒊𝒔𝒕 | Vinyl Jazz Hiphop | TOKYO | Nujabes / MF Doom / Madlib / J Dilla | The Ocarina of Time"
+        },
+        {
+          "href": "/watch?v=Q74YUAxqs00&list=RDQ74YUAxqs00&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+          "badges": null,
+          "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 Tokyo Lo-fi Hiphop ☕️ Chill Beats for Study & Relax"
+        },
+        {
+          "href": "/watch?v=UJs6__K7gSY&list=RDUJs6__K7gSY&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+          "badges": null,
+          "title": "Bedtime Lofi 💤  8 hours of relaxing beats to sleep to"
+        }
+      ],
+      "watchHref": "/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+      "liveHref": "/watch?v=rFZHOHl-L8A&pp=ygUKbG9maSBtdXNpYw%3D%3D"
+    },
+    "watch": {
+      "ads": {
+        "sawAd": true,
+        "adSamples": [
+          {
+            "i": 1467,
+            "adClasses": [
+              "ad-created",
+              "ad-showing",
+              "ad-interrupting"
+            ],
+            "videoAdsChildren": 1,
+            "adModuleChildren": 1,
+            "playerOverlayAd": true,
+            "skipButton": true,
+            "duration": 14.921,
+            "currentTime": 0,
+            "apiDuration": 22258,
+            "videoId": "n61ULEU7CO0"
+          },
+          {
+            "i": 1978,
+            "adClasses": [
+              "ad-created",
+              "ad-showing",
+              "ad-interrupting"
+            ],
+            "videoAdsChildren": 1,
+            "adModuleChildren": 1,
+            "playerOverlayAd": true,
+            "skipButton": true,
+            "duration": 14.921,
+            "currentTime": 0.5,
+            "apiDuration": 22258,
+            "videoId": "n61ULEU7CO0"
+          },
+          {
+            "i": 2896,
+            "adClasses": [
+              "ad-created",
+              "ad-showing",
+              "ad-interrupting"
+            ],
+            "videoAdsChildren": 1,
+            "adModuleChildren": 1,
+            "playerOverlayAd": true,
+            "skipButton": true,
+            "duration": 14.921,
+            "currentTime": 1.4,
+            "apiDuration": 22258,
+            "videoId": "n61ULEU7CO0"
+          },
+          {
+            "i": 3428,
+            "adClasses": [
+              "ad-created",
+              "ad-showing",
+              "ad-interrupting"
+            ],
+            "videoAdsChildren": 1,
+            "adModuleChildren": 1,
+            "playerOverlayAd": true,
+            "skipButton": true,
+            "duration": 14.921,
+            "currentTime": 2,
+            "apiDuration": 22258,
+            "videoId": "n61ULEU7CO0"
+          },
+          {
+            "i": 3953,
+            "adClasses": [
+              "ad-created",
+              "ad-showing",
+              "ad-interrupting"
+            ],
+            "videoAdsChildren": 1,
+            "adModuleChildren": 1,
+            "playerOverlayAd": true,
+            "skipButton": true,
+            "duration": 14.921,
+            "currentTime": 2.5,
+            "apiDuration": 22258,
+            "videoId": "n61ULEU7CO0"
+          },
+          {
+            "i": 4455,
+            "adClasses": [
+              "ad-created",
+              "ad-showing",
+              "ad-interrupting"
+            ],
+            "videoAdsChildren": 1,
+            "adModuleChildren": 1,
+            "playerOverlayAd": true,
+            "skipButton": true,
+            "duration": 14.921,
+            "currentTime": 3,
+            "apiDuration": 22258,
+            "videoId": "n61ULEU7CO0"
+          }
+        ],
+        "first": {
+          "i": 1467,
+          "adClasses": [
+            "ad-created",
+            "ad-showing",
+            "ad-interrupting"
+          ],
+          "videoAdsChildren": 1,
+          "adModuleChildren": 1,
+          "playerOverlayAd": true,
+          "skipButton": true,
+          "duration": 14.921,
+          "currentTime": 0,
+          "apiDuration": 22258,
+          "videoId": "n61ULEU7CO0"
+        },
+        "last": {
+          "i": 10204,
+          "adClasses": [
+            "ad-created",
+            "ad-showing",
+            "ad-interrupting"
+          ],
+          "videoAdsChildren": 1,
+          "adModuleChildren": 1,
+          "playerOverlayAd": true,
+          "skipButton": true,
+          "duration": 14.921,
+          "currentTime": 8.7,
+          "apiDuration": 22258,
+          "videoId": "n61ULEU7CO0"
+        },
+        "waitedMs": 44441,
+        "contentReady": true,
+        "sameVideoElementAfterAd": true
+      },
+      "snap": {
+        "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+        "title": "Best of lofi hip hop 2021 ✨ [beats to relax/study to] - YouTube",
+        "movie_player_count": 1,
+        "movie_player_classes": [
+          "html5-video-player",
+          "ytp-transparent",
+          "ytp-exp-bottom-control-flexbox",
+          "ytp-modern-caption",
+          "ytp-exp-ppp-update",
+          "ytp-livebadge-color",
+          "ytp-grid-scrollable",
+          "ytp-delhi-modern",
+          "ytp-delhi-modern-icons",
+          "ytp-delhi-horizontal-volume-controls",
+          "ytp-delhi-modern-compact-controls",
+          "ad-created",
+          "ytp-fit-cover-video",
+          "ytp-fine-scrubbing-exp",
+          "ytp-cards-teaser-dismissible",
+          "ytp-large-width-mode",
+          "ytp-disable-bottom-gradient",
+          "ytp-hide-fullscreen-title",
+          "ytp-fullscreen-metadata-top",
+          "ytp-hide-info-bar",
+          "ytp-shopping-pill-shown",
+          "ytp-autonav-endscreen-cancelled-state",
+          "ytp-branding-shown",
+          "ytp-iv-drawer-enabled",
+          "ytp-heat-map",
+          "playing-mode"
+        ],
+        "ad_classes": [
+          "ytp-livebadge-color",
+          "ad-created",
+          "ytp-disable-bottom-gradient",
+          "ytp-fullscreen-metadata-top"
+        ],
+        "shorts_player": false,
+        "html5_player_ids": [
+          "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+        ],
+        "legacy_selector_matches": true,
+        "legacy_selector_is_first_video": true,
+        "video_count": 1,
+        "videos": [
+          {
+            "desc": "video.video-stream.html5-main-video",
+            "parentChain": [
+              "div.html5-video-container",
+              "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+              "div#container.style-scope.ytd-player"
+            ],
+            "closestPlayer": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "paused": false,
+            "currentTime": 1.625036,
+            "duration": 22257.861,
+            "seekable": [
+              [
+                0,
+                22257.861
+              ]
+            ],
+            "readyState": 4,
+            "srcPrefix": "blob:https://www.youtube.com/5",
+            "visible": true
+          }
+        ],
+        "player_api": {
+          "getCurrentTime": "function",
+          "getDuration": "function",
+          "seekTo": "function",
+          "seekBy": "function",
+          "getVideoData": "function",
+          "getPlayerState": "function",
+          "getMediaReferenceTime": "function",
+          "getProgressState": "function",
+          "isAtLiveHead": "function",
+          "seekToLiveHead": "function"
+        },
+        "player_api_duration": 22257.861,
+        "player_api_currentTime": 1.625036,
+        "videoData": {
+          "keys": [
+            "video_id",
+            "author",
+            "title",
+            "isPlayable",
+            "errorCode",
+            "video_quality",
+            "video_quality_features",
+            "list",
+            "backgroundable",
+            "eventId",
+            "cpn",
+            "isLive",
+            "isWindowedLive",
+            "isManifestless",
+            "allowLiveDvr",
+            "isListed",
+            "isMultiChannelAudio",
+            "hasProgressBarBoundaries",
+            "isPremiere",
+            "itct",
+            "playerResponseCpn",
+            "progressBarStartPositionUtcTimeMillis",
+            "progressBarEndPositionUtcTimeMillis",
+            "ypcOriginalItct",
+            "ypcPreview",
+            "paidContentOverlayText",
+            "paidContentOverlayDurationMs",
+            "transitionEndpointAtEndOfStream",
+            "isSeekable"
+          ],
+          "isLive": false,
+          "video_id": "n61ULEU7CO0",
+          "isListed": true
+        },
+        "progress": {
+          "airingStart": 0,
+          "airingEnd": 0,
+          "allowSeeking": true,
+          "clipEnd": null,
+          "clipStart": 0,
+          "current": 1.625036,
+          "displayedStart": -1,
+          "duration": 22257.861,
+          "ingestionTime": null,
+          "isAtLiveHead": false,
+          "loaded": 20.001,
+          "seekableStart": 0,
+          "seekableEnd": 22257.852283333334,
+          "offset": 0,
+          "viewerLivestreamJoinMediaTime": 0
+        },
+        "activeElement": "yt-tooltip-renderer.style-scope.ytd-popup-container",
+        "shadow_hosts_count": 0,
+        "shadow_hosts_sample": [],
+        "ytd_app": true,
+        "contenteditable_count": 0,
+        "live_badge": true
+      },
+      "listeners": {
+        "window": [
+          {
+            "type": "keydown",
+            "useCapture": true,
+            "passive": false,
+            "script": "4",
+            "line": 16,
+            "col": 24
+          },
+          {
+            "type": "keydown",
+            "useCapture": false,
+            "passive": false,
+            "script": "4",
+            "line": 16,
+            "col": 24
+          },
+          {
+            "type": "keydown",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/_/ytmainappweb/_/js/k=ytmainappweb.base_module_set.en_US.D6_cmR6PDFU.es5.O/am=AAAAAAAgAACAAEgJ/d=1/exm=base/ed=1/br=1/rs=AGKMywGAC4cRfei0xnxEnMYVsq86R3tadw/m=late,app",
+            "line": 35428,
+            "col": 41
+          },
+          {
+            "type": "keyup",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/_/ytmainappweb/_/js/k=ytmainappweb.base_module_set.en_US.D6_cmR6PDFU.es5.O/am=AAAAAAAgAACAAEgJ/d=1/exm=base/ed=1/br=1/rs=AGKMywGAC4cRfei0xnxEnMYVsq86R3tadw/m=late,app",
+            "line": 35428,
+            "col": 41
+          }
+        ],
+        "document": [
+          {
+            "type": "keydown",
+            "useCapture": true,
+            "passive": false,
+            "script": "4",
+            "line": 16,
+            "col": 24
+          },
+          {
+            "type": "keydown",
+            "useCapture": true,
+            "passive": false,
+            "script": "/s/_/ytmainappweb/_/js/k=ytmainappweb.base_module_set.en_US.D6_cmR6PDFU.es5.O/am=AAAAAAAgAACAAEgJ/d=1/exm=base/ed=1/br=1/rs=AGKMywGAC4cRfei0xnxEnMYVsq86R3tadw/m=late,app",
+            "line": 14100,
+            "col": 30
+          },
+          {
+            "type": "keydown",
+            "useCapture": false,
+            "passive": false,
+            "script": "4",
+            "line": 16,
+            "col": 24
+          },
+          {
+            "type": "keydown",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/player/05692067/player_ias.vflset/zh_TW/base.js",
+            "line": 1803,
+            "col": 56
+          },
+          {
+            "type": "keydown",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/player/05692067/player_ias.vflset/zh_TW/base.js",
+            "line": 716,
+            "col": 32
+          },
+          {
+            "type": "keydown",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/_/ytmainappweb/_/js/k=ytmainappweb.base_module_set.en_US.D6_cmR6PDFU.es5.O/am=AAAAAAAgAACAAEgJ/d=1/exm=base/ed=1/br=1/rs=AGKMywGAC4cRfei0xnxEnMYVsq86R3tadw/m=late,app",
+            "line": 6317,
+            "col": 48
+          },
+          {
+            "type": "keyup",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/player/05692067/player_ias.vflset/zh_TW/base.js",
+            "line": 1803,
+            "col": 56
+          },
+          {
+            "type": "keyup",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/_/ytmainappweb/_/js/k=ytmainappweb.base_module_set.en_US.D6_cmR6PDFU.es5.O/am=AAAAAAAgAACAAEgJ/d=1/exm=base/ed=1/br=1/rs=AGKMywGAC4cRfei0xnxEnMYVsq86R3tadw/m=late,app",
+            "line": 6317,
+            "col": 48
+          }
+        ],
+        "html": [],
+        "body": [
+          {
+            "type": "keydown",
+            "useCapture": true,
+            "passive": true,
+            "script": "442",
+            "line": 0,
+            "col": 583
+          },
+          {
+            "type": "keypress",
+            "useCapture": true,
+            "passive": true,
+            "script": "442",
+            "line": 0,
+            "col": 583
+          },
+          {
+            "type": "keyup",
+            "useCapture": true,
+            "passive": true,
+            "script": "442",
+            "line": 0,
+            "col": 583
+          }
+        ],
+        "ytd-app": [],
+        "#movie_player": [
+          {
+            "type": "keydown",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/player/05692067/player_ias.vflset/zh_TW/base.js",
+            "line": 1803,
+            "col": 56
+          },
+          {
+            "type": "keyup",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/player/05692067/player_ias.vflset/zh_TW/base.js",
+            "line": 1803,
+            "col": 56
+          }
+        ],
+        "video": []
+      },
+      "keysBody": [
+        {
+          "key": "h",
+          "focus": "body",
+          "before": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "Shift+H",
+          "focus": "body",
+          "before": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "j",
+          "focus": "body",
+          "before": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 50,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": -10,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "l",
+          "focus": "body",
+          "before": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 70,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 10,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "k",
+          "focus": "body",
+          "before": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 60,
+            "paused": false,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "ArrowLeft",
+          "focus": "body",
+          "before": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 65,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 5,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "ArrowRight",
+          "focus": "body",
+          "before": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 70,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 10,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "ArrowUp",
+          "focus": "body",
+          "before": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "ArrowDown",
+          "focus": "body",
+          "before": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "5",
+          "focus": "body",
+          "before": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "0",
+          "focus": "body",
+          "before": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        }
+      ],
+      "keysPlayer": [
+        {
+          "key": "h",
+          "focus": "player",
+          "before": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+          "path": [
+            "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "div#container.style-scope.ytd-player",
+            "ytd-player#ytd-player.style-scope.ytd-watch-flexy",
+            "div#player-container.style-scope.ytd-watch-flexy",
+            "div#player-container-inner.style-scope.ytd-watch-flexy",
+            "div#player-container-outer.style-scope.ytd-watch-flexy",
+            "div#player.style-scope.ytd-watch-flexy",
+            "div#primary-inner.style-scope.ytd-watch-flexy"
+          ]
+        },
+        {
+          "key": "j",
+          "focus": "player",
+          "before": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble(dp)",
+            "window-bubble(dp)"
+          ],
+          "target": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+          "path": [
+            "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "div#container.style-scope.ytd-player",
+            "ytd-player#ytd-player.style-scope.ytd-watch-flexy",
+            "div#player-container.style-scope.ytd-watch-flexy",
+            "div#player-container-inner.style-scope.ytd-watch-flexy",
+            "div#player-container-outer.style-scope.ytd-watch-flexy",
+            "div#player.style-scope.ytd-watch-flexy",
+            "div#primary-inner.style-scope.ytd-watch-flexy"
+          ]
+        },
+        {
+          "key": "l",
+          "focus": "player",
+          "before": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble(dp)",
+            "window-bubble(dp)"
+          ],
+          "target": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+          "path": [
+            "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "div#container.style-scope.ytd-player",
+            "ytd-player#ytd-player.style-scope.ytd-watch-flexy",
+            "div#player-container.style-scope.ytd-watch-flexy",
+            "div#player-container-inner.style-scope.ytd-watch-flexy",
+            "div#player-container-outer.style-scope.ytd-watch-flexy",
+            "div#player.style-scope.ytd-watch-flexy",
+            "div#primary-inner.style-scope.ytd-watch-flexy"
+          ]
+        },
+        {
+          "key": "ArrowRight",
+          "focus": "player",
+          "before": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble(dp)",
+            "window-bubble(dp)"
+          ],
+          "target": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+          "path": [
+            "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "div#container.style-scope.ytd-player",
+            "ytd-player#ytd-player.style-scope.ytd-watch-flexy",
+            "div#player-container.style-scope.ytd-watch-flexy",
+            "div#player-container-inner.style-scope.ytd-watch-flexy",
+            "div#player-container-outer.style-scope.ytd-watch-flexy",
+            "div#player.style-scope.ytd-watch-flexy",
+            "div#primary-inner.style-scope.ytd-watch-flexy"
+          ]
+        },
+        {
+          "key": "5",
+          "focus": "player",
+          "before": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble(dp)",
+            "window-bubble(dp)"
+          ],
+          "target": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+          "path": [
+            "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "div#container.style-scope.ytd-player",
+            "ytd-player#ytd-player.style-scope.ytd-watch-flexy",
+            "div#player-container.style-scope.ytd-watch-flexy",
+            "div#player-container-inner.style-scope.ytd-watch-flexy",
+            "div#player-container-outer.style-scope.ytd-watch-flexy",
+            "div#player.style-scope.ytd-watch-flexy",
+            "div#primary-inner.style-scope.ytd-watch-flexy"
+          ]
+        }
+      ],
+      "interceptL": [
+        {
+          "key": "l",
+          "focus": "body",
+          "before": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        }
+      ],
+      "preventL": [
+        {
+          "key": "l",
+          "focus": "body",
+          "before": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 0,
+            "paused": true,
+            "volume": 0.97,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture(dp)",
+            "document-bubble(dp)",
+            "window-bubble(dp)"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        }
+      ],
+      "loaded": true,
+      "legacySkip": [
+        {
+          "label": "set currentTime=10",
+          "t": 10,
+          "duration": null,
+          "readyState": 0,
+          "ended": false,
+          "api": 11128.926141666667,
+          "apiDuration": 22257.861,
+          "ad": false,
+          "sameVideo": true
+        },
+        {
+          "label": "currentTime += 90",
+          "t": 100,
+          "duration": null,
+          "readyState": 0,
+          "ended": false,
+          "api": 11128.926141666667,
+          "apiDuration": 22257.861,
+          "ad": false,
+          "sameVideo": true
+        },
+        {
+          "label": "seekTo(10)",
+          "t": 100,
+          "duration": null,
+          "readyState": 0,
+          "ended": false,
+          "api": 10,
+          "apiDuration": 22257.861,
+          "ad": false,
+          "sameVideo": true
+        },
+        {
+          "label": "seekTo(cur+90)",
+          "t": 100,
+          "duration": null,
+          "readyState": 0,
+          "ended": false,
+          "api": 100,
+          "apiDuration": 22257.861,
+          "ad": false,
+          "sameVideo": true
+        },
+        {
+          "label": "duration not finite, skip overflow test",
+          "duration": "NaN"
+        },
+        {
+          "label": "after overflow +1.5s",
+          "t": 100,
+          "duration": null,
+          "readyState": 0,
+          "ended": false,
+          "api": 100,
+          "apiDuration": 22257.861,
+          "ad": false,
+          "sameVideo": true
+        }
+      ],
+      "searchSel": [
+        {
+          "s": "input#search",
+          "found": false
+        },
+        {
+          "s": "input[name=\"search_query\"]",
+          "found": true
+        },
+        {
+          "s": "yt-searchbox input",
+          "found": true
+        },
+        {
+          "s": "ytd-searchbox input",
+          "found": false
+        }
+      ],
+      "searchKeys": {
+        "rows": [
+          {
+            "key": "h",
+            "focus": "keep",
+            "before": {
+              "t": 100,
+              "paused": true,
+              "volume": 0.97,
+              "muted": false,
+              "rate": 1,
+              "active": "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+              "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+              "adShowing": false,
+              "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+            },
+            "after": {
+              "t": 100,
+              "paused": true,
+              "volume": 0.97,
+              "muted": false,
+              "rate": 1,
+              "active": "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+              "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+              "adShowing": false,
+              "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+            },
+            "dt": 0,
+            "reached": [
+              "window-capture",
+              "document-capture"
+            ],
+            "target": "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+            "path": [
+              "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+              "form.ytSearchboxComponentSearchForm",
+              "div.ytSearchboxComponentInputBox.ytSearchboxComponentInputBoxHasFocus",
+              "div.ytSearchboxComponentInputContainer.ytSearchboxComponentInputContainerIsFocused",
+              "div.ytSearchboxComponentInputWrapper",
+              "yt-searchbox.ytSearchboxComponentHost.ytSearchboxComponentDesktop.ytSearchboxComponentHostIsFocused",
+              "div#center.style-scope.ytd-masthead",
+              "div#container.style-scope.ytd-masthead"
+            ]
+          },
+          {
+            "key": "k",
+            "focus": "keep",
+            "before": {
+              "t": 100,
+              "paused": true,
+              "volume": 0.97,
+              "muted": false,
+              "rate": 1,
+              "active": "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+              "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+              "adShowing": false,
+              "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+            },
+            "after": {
+              "t": 100,
+              "paused": true,
+              "volume": 0.97,
+              "muted": false,
+              "rate": 1,
+              "active": "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+              "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+              "adShowing": false,
+              "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+            },
+            "dt": 0,
+            "reached": [
+              "window-capture",
+              "document-capture"
+            ],
+            "target": "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+            "path": [
+              "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+              "form.ytSearchboxComponentSearchForm",
+              "div.ytSearchboxComponentInputBox.ytSearchboxComponentInputBoxHasFocus",
+              "div.ytSearchboxComponentInputContainer.ytSearchboxComponentInputContainerIsFocused",
+              "div.ytSearchboxComponentInputWrapper",
+              "yt-searchbox.ytSearchboxComponentHost.ytSearchboxComponentDesktop.yt-searchbox-filled-query",
+              "div#center.style-scope.ytd-masthead",
+              "div#container.style-scope.ytd-masthead"
+            ]
+          },
+          {
+            "key": "j",
+            "focus": "keep",
+            "before": {
+              "t": 100,
+              "paused": true,
+              "volume": 0.97,
+              "muted": false,
+              "rate": 1,
+              "active": "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+              "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+              "adShowing": false,
+              "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+            },
+            "after": {
+              "t": 100,
+              "paused": true,
+              "volume": 0.97,
+              "muted": false,
+              "rate": 1,
+              "active": "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+              "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+              "adShowing": false,
+              "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+            },
+            "dt": 0,
+            "reached": [
+              "window-capture",
+              "document-capture"
+            ],
+            "target": "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+            "path": [
+              "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+              "form.ytSearchboxComponentSearchForm",
+              "div.ytSearchboxComponentInputBox.ytSearchboxComponentInputBoxHasFocus",
+              "div.ytSearchboxComponentInputContainer.ytSearchboxComponentInputContainerIsFocused",
+              "div.ytSearchboxComponentInputWrapper",
+              "yt-searchbox.ytSearchboxComponentHost.ytSearchboxComponentDesktop.yt-searchbox-filled-query",
+              "div#center.style-scope.ytd-masthead",
+              "div#container.style-scope.ytd-masthead"
+            ]
+          },
+          {
+            "key": "5",
+            "focus": "keep",
+            "before": {
+              "t": 100,
+              "paused": true,
+              "volume": 0.97,
+              "muted": false,
+              "rate": 1,
+              "active": "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+              "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+              "adShowing": false,
+              "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+            },
+            "after": {
+              "t": 100,
+              "paused": true,
+              "volume": 0.97,
+              "muted": false,
+              "rate": 1,
+              "active": "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+              "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+              "adShowing": false,
+              "player": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+            },
+            "dt": 0,
+            "reached": [
+              "window-capture",
+              "document-capture"
+            ],
+            "target": "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+            "path": [
+              "input.ytSearchboxComponentInput.yt-searchbox-input.title",
+              "form.ytSearchboxComponentSearchForm",
+              "div.ytSearchboxComponentInputBox.ytSearchboxComponentInputBoxHasFocus",
+              "div.ytSearchboxComponentInputContainer.ytSearchboxComponentInputContainerIsFocused",
+              "div.ytSearchboxComponentInputWrapper",
+              "yt-searchbox.ytSearchboxComponentHost.ytSearchboxComponentDesktop.yt-searchbox-filled-query",
+              "div#center.style-scope.ytd-masthead",
+              "div#container.style-scope.ytd-masthead"
+            ]
+          }
+        ],
+        "inputValue": "hkj5"
+      },
+      "comments": {
+        "comments": true,
+        "simplebox": true,
+        "contenteditable": []
+      },
+      "spa": {
+        "href": "/watch?v=QEWV6fiYaDU&list=RDn61ULEU7CO0&index=2&pp=8AUB",
+        "contentReady": false,
+        "url": "https://www.youtube.com/watch?v=QEWV6fiYaDU&list=RDn61ULEU7CO0&index=2",
+        "sameVideoElement": true,
+        "samePlayerElement": true,
+        "oldVideoStillConnected": true,
+        "nav": [
+          {
+            "ev": "yt-navigate",
+            "target": "ytd-playlist-panel-video-renderer#playlist-items.style-scope.ytd-playlist-panel-renderer",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "t": 118151,
+            "detailType": "object",
+            "detailKeys": [
+              "endpoint",
+              "actions",
+              "event",
+              "element",
+              "originatingNode"
+            ],
+            "videoSrcPrefix": ""
+          },
+          {
+            "ev": "yt-navigate",
+            "target": "yt-playlist-manager.style-scope.ytd-app",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "t": 118151,
+            "detailType": "object",
+            "detailKeys": [
+              "endpoint",
+              "actions",
+              "event",
+              "element",
+              "originatingNode",
+              "tempData"
+            ],
+            "videoSrcPrefix": ""
+          },
+          {
+            "ev": "yt-navigate-start",
+            "target": "ytd-app",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "t": 118166,
+            "detailType": "object",
+            "detailKeys": [
+              "endpoint",
+              "pageType",
+              "url",
+              "reload",
+              "noProgressBar"
+            ],
+            "videoSrcPrefix": ""
+          },
+          {
+            "ev": "yt-page-data-will-update",
+            "target": "ytd-watch-flexy.style-scope.ytd-page-manager.watch-root-element",
+            "url": "https://www.youtube.com/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1",
+            "t": 118168,
+            "detailType": "object",
+            "detailKeys": [
+              "bubbles"
+            ],
+            "videoSrcPrefix": ""
+          },
+          {
+            "ev": "yt-player-updated",
+            "target": "ytd-player#ytd-player.style-scope.ytd-watch-flexy",
+            "url": "https://www.youtube.com/watch?v=QEWV6fiYaDU&list=RDn61ULEU7CO0&index=2",
+            "t": 118757,
+            "detailType": "null",
+            "detailKeys": null,
+            "videoSrcPrefix": "blob:https://www.youtube.com/5"
+          },
+          {
+            "ev": "yt-page-data-fetched",
+            "target": "ytd-app",
+            "url": "https://www.youtube.com/watch?v=QEWV6fiYaDU&list=RDn61ULEU7CO0&index=2",
+            "t": 118993,
+            "detailType": "object",
+            "detailKeys": [
+              "pageData"
+            ],
+            "videoSrcPrefix": "blob:https://www.youtube.com/5"
+          },
+          {
+            "ev": "yt-navigate-finish",
+            "target": "ytd-app",
+            "url": "https://www.youtube.com/watch?v=QEWV6fiYaDU&list=RDn61ULEU7CO0&index=2",
+            "t": 118994,
+            "detailType": "object",
+            "detailKeys": [
+              "endpoint",
+              "pageType",
+              "fromHistory",
+              "response",
+              "navigationDoneMs"
+            ],
+            "videoSrcPrefix": "blob:https://www.youtube.com/5"
+          },
+          {
+            "ev": "yt-page-data-updated",
+            "target": "ytd-page-manager#page-manager.style-scope.ytd-app",
+            "url": "https://www.youtube.com/watch?v=QEWV6fiYaDU&list=RDn61ULEU7CO0&index=2",
+            "t": 119691,
+            "detailType": "object",
+            "detailKeys": [
+              "pageType"
+            ],
+            "videoSrcPrefix": "blob:https://www.youtube.com/5"
+          }
+        ],
+        "history": [],
+        "video_count": 1
+      }
+    },
+    "shorts": {
+      "loaded": true,
+      "snap": {
+        "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+        "title": "知己知彼，什麼都能賺 #顏撑劇 #搞笑 #抽象 - YouTube",
+        "movie_player_count": 1,
+        "movie_player_classes": [
+          "html5-video-player",
+          "ytp-transparent",
+          "ytp-exp-bottom-control-flexbox",
+          "ytp-modern-caption",
+          "ytp-exp-ppp-update",
+          "ytp-livebadge-color",
+          "ytp-grid-scrollable",
+          "ytp-delhi-modern",
+          "ytp-delhi-modern-icons",
+          "ytp-delhi-horizontal-volume-controls",
+          "ytp-cards-teaser-dismissible",
+          "unstarted-mode",
+          "ytp-hide-controls",
+          "ytp-hide-info-bar",
+          "ytp-xsmall-width-mode",
+          "ytp-tiny-mode",
+          "ytp-disable-bottom-gradient",
+          "ytp-delhi-modern-compact-controls"
+        ],
+        "ad_classes": [
+          "ytp-livebadge-color",
+          "ytp-disable-bottom-gradient"
+        ],
+        "shorts_player": true,
+        "html5_player_ids": [
+          "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox",
+          "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+        ],
+        "legacy_selector_matches": true,
+        "legacy_selector_is_first_video": false,
+        "video_count": 2,
+        "videos": [
+          {
+            "desc": "video.video-stream.html5-main-video",
+            "parentChain": [
+              "div.html5-video-container",
+              "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox",
+              "div#container.style-scope.ytd-player"
+            ],
+            "closestPlayer": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox",
+            "paused": false,
+            "currentTime": 2.897648,
+            "duration": 134.721,
+            "seekable": [
+              [
+                0,
+                134.721
+              ]
+            ],
+            "readyState": 4,
+            "srcPrefix": "blob:https://www.youtube.com/1",
+            "visible": true
+          },
+          {
+            "desc": "video.video-stream.html5-main-video",
+            "parentChain": [
+              "div.html5-video-container",
+              "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+              "div#container.style-scope.ytd-player"
+            ],
+            "closestPlayer": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "paused": true,
+            "currentTime": 0,
+            "duration": null,
+            "seekable": [],
+            "readyState": 0,
+            "srcPrefix": "",
+            "visible": false
+          }
+        ],
+        "player_api": {
+          "getCurrentTime": "function",
+          "getDuration": "function",
+          "seekTo": "function",
+          "seekBy": "function",
+          "getVideoData": "function",
+          "getPlayerState": "function",
+          "getMediaReferenceTime": "function",
+          "getProgressState": "function",
+          "isAtLiveHead": "function",
+          "seekToLiveHead": "function"
+        },
+        "player_api_duration": 0,
+        "player_api_currentTime": 0,
+        "videoData": {
+          "keys": [
+            "video_id",
+            "author",
+            "title",
+            "isPlayable",
+            "errorCode",
+            "backgroundable",
+            "eventId",
+            "cpn",
+            "isLive",
+            "isWindowedLive",
+            "isManifestless",
+            "allowLiveDvr",
+            "isListed",
+            "isMultiChannelAudio",
+            "hasProgressBarBoundaries",
+            "isPremiere",
+            "itct",
+            "playerResponseCpn",
+            "progressBarStartPositionUtcTimeMillis",
+            "progressBarEndPositionUtcTimeMillis",
+            "ypcOriginalItct",
+            "ypcPreview",
+            "paidContentOverlayText",
+            "paidContentOverlayDurationMs",
+            "transitionEndpointAtEndOfStream",
+            "isSeekable"
+          ],
+          "isLive": false,
+          "isListed": false
+        },
+        "progress": {
+          "airingStart": 0,
+          "airingEnd": 0,
+          "allowSeeking": false,
+          "clipEnd": null,
+          "clipStart": 0,
+          "current": 0,
+          "displayedStart": -1,
+          "duration": 0,
+          "ingestionTime": null,
+          "isAtLiveHead": false,
+          "loaded": 0,
+          "seekableStart": 0,
+          "seekableEnd": 0,
+          "offset": 0,
+          "viewerLivestreamJoinMediaTime": 0
+        },
+        "activeElement": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox",
+        "shadow_hosts_count": 0,
+        "shadow_hosts_sample": [],
+        "ytd_app": true,
+        "contenteditable_count": 0,
+        "live_badge": true
+      },
+      "listeners": {
+        "window": [
+          {
+            "type": "keydown",
+            "useCapture": true,
+            "passive": false,
+            "script": "679",
+            "line": 16,
+            "col": 24
+          },
+          {
+            "type": "keydown",
+            "useCapture": false,
+            "passive": false,
+            "script": "679",
+            "line": 16,
+            "col": 24
+          }
+        ],
+        "document": [
+          {
+            "type": "keydown",
+            "useCapture": true,
+            "passive": false,
+            "script": "679",
+            "line": 16,
+            "col": 24
+          },
+          {
+            "type": "keydown",
+            "useCapture": true,
+            "passive": false,
+            "script": "/s/_/ytmainappweb/_/js/k=ytmainappweb.base_module_set.en_US.D6_cmR6PDFU.es5.O/am=AAAAAAAgAACAAEgJ/d=1/exm=base/ed=1/br=1/rs=AGKMywGAC4cRfei0xnxEnMYVsq86R3tadw/m=late,app",
+            "line": 14100,
+            "col": 30
+          },
+          {
+            "type": "keydown",
+            "useCapture": false,
+            "passive": false,
+            "script": "679",
+            "line": 16,
+            "col": 24
+          },
+          {
+            "type": "keydown",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/player/05692067/player_ias.vflset/zh_TW/base.js",
+            "line": 1803,
+            "col": 56
+          },
+          {
+            "type": "keydown",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/_/ytmainappweb/_/js/k=ytmainappweb.base_module_set.en_US.D6_cmR6PDFU.es5.O/am=AAAAAAAgAACAAEgJ/d=1/exm=base/ed=1/br=1/rs=AGKMywGAC4cRfei0xnxEnMYVsq86R3tadw/m=late,app",
+            "line": 6317,
+            "col": 48
+          },
+          {
+            "type": "keydown",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/_/ytmainappweb/_/js/k=ytmainappweb.base_module_set.en_US.D6_cmR6PDFU.es5.O/am=AAAAAAAgAACAAEgJ/d=1/exm=base/ed=1/br=1/rs=AGKMywGAC4cRfei0xnxEnMYVsq86R3tadw/m=late,app",
+            "line": 6317,
+            "col": 48
+          },
+          {
+            "type": "keyup",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/player/05692067/player_ias.vflset/zh_TW/base.js",
+            "line": 1803,
+            "col": 56
+          },
+          {
+            "type": "keyup",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/_/ytmainappweb/_/js/k=ytmainappweb.base_module_set.en_US.D6_cmR6PDFU.es5.O/am=AAAAAAAgAACAAEgJ/d=1/exm=base/ed=1/br=1/rs=AGKMywGAC4cRfei0xnxEnMYVsq86R3tadw/m=late,app",
+            "line": 6317,
+            "col": 48
+          }
+        ],
+        "html": [],
+        "body": [
+          {
+            "type": "keydown",
+            "useCapture": true,
+            "passive": true,
+            "script": "852",
+            "line": 0,
+            "col": 583
+          },
+          {
+            "type": "keypress",
+            "useCapture": true,
+            "passive": true,
+            "script": "852",
+            "line": 0,
+            "col": 583
+          },
+          {
+            "type": "keyup",
+            "useCapture": true,
+            "passive": true,
+            "script": "852",
+            "line": 0,
+            "col": 583
+          }
+        ],
+        "ytd-app": [],
+        "#movie_player": [
+          {
+            "type": "keydown",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/player/05692067/player_ias.vflset/zh_TW/base.js",
+            "line": 1803,
+            "col": 56
+          },
+          {
+            "type": "keyup",
+            "useCapture": false,
+            "passive": false,
+            "script": "/s/player/05692067/player_ias.vflset/zh_TW/base.js",
+            "line": 1803,
+            "col": 56
+          }
+        ],
+        "video": []
+      },
+      "keys": [
+        {
+          "key": "h",
+          "focus": "body",
+          "before": {
+            "t": 3,
+            "paused": true,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 3,
+            "paused": true,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "j",
+          "focus": "body",
+          "before": {
+            "t": 3,
+            "paused": true,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 0,
+            "paused": true,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": -3,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble(dp)"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "l",
+          "focus": "body",
+          "before": {
+            "t": 3,
+            "paused": true,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 13,
+            "paused": true,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 10,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble(dp)"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "k",
+          "focus": "body",
+          "before": {
+            "t": 3,
+            "paused": true,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 3.93,
+            "paused": false,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0.93,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "ArrowLeft",
+          "focus": "body",
+          "before": {
+            "t": 3,
+            "paused": true,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 0,
+            "paused": true,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": -3,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble(dp)"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "ArrowRight",
+          "focus": "body",
+          "before": {
+            "t": 3,
+            "paused": true,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 8,
+            "paused": true,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 5,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble(dp)"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "5",
+          "focus": "body",
+          "before": {
+            "t": 3,
+            "paused": true,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 3,
+            "paused": true,
+            "volume": 1,
+            "muted": false,
+            "rate": 1,
+            "active": "body",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "adShowing": false,
+            "player": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body",
+          "path": [
+            "body",
+            "html",
+            "document",
+            "window"
+          ]
+        }
+      ],
+      "nextShort": {
+        "from": "https://www.youtube.com/shorts/79uvhu1NzpY",
+        "url": "https://www.youtube.com/shorts/2UF62pIay2E",
+        "sameVideoElement": true,
+        "activePlayer": "div#shorts-player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox",
+        "nav": [
+          {
+            "ev": "yt-navigate",
+            "target": "ytd-shorts.style-scope.ytd-page-manager",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "t": 28683,
+            "detailType": "object",
+            "detailKeys": [
+              "createScreenConfig",
+              "element",
+              "endpoint"
+            ],
+            "videoSrcPrefix": "blob:https://www.youtube.com/1"
+          },
+          {
+            "ev": "yt-navigate-start",
+            "target": "ytd-app",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "t": 28696,
+            "detailType": "object",
+            "detailKeys": [
+              "endpoint",
+              "pageType",
+              "url",
+              "reload",
+              "noProgressBar"
+            ],
+            "videoSrcPrefix": "blob:https://www.youtube.com/1"
+          },
+          {
+            "ev": "yt-page-data-will-update",
+            "target": "ytd-shorts.style-scope.ytd-page-manager",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "t": 28697,
+            "detailType": "object",
+            "detailKeys": [
+              "bubbles"
+            ],
+            "videoSrcPrefix": "blob:https://www.youtube.com/1"
+          },
+          {
+            "ev": "yt-player-updated",
+            "target": "ytd-player#player.style-scope.ytd-shorts",
+            "url": "https://www.youtube.com/shorts/79uvhu1NzpY",
+            "t": 28740,
+            "detailType": "null",
+            "detailKeys": null,
+            "videoSrcPrefix": "blob:https://www.youtube.com/9"
+          },
+          {
+            "ev": "yt-page-data-fetched",
+            "target": "ytd-app",
+            "url": "https://www.youtube.com/shorts/2UF62pIay2E",
+            "t": 28745,
+            "detailType": "object",
+            "detailKeys": [
+              "pageData"
+            ],
+            "videoSrcPrefix": "blob:https://www.youtube.com/9"
+          },
+          {
+            "ev": "yt-page-data-updated",
+            "target": "ytd-page-manager#page-manager.style-scope.ytd-app",
+            "url": "https://www.youtube.com/shorts/2UF62pIay2E",
+            "t": 28751,
+            "detailType": "object",
+            "detailKeys": [
+              "pageType"
+            ],
+            "videoSrcPrefix": "blob:https://www.youtube.com/9"
+          },
+          {
+            "ev": "yt-navigate-finish",
+            "target": "ytd-app",
+            "url": "https://www.youtube.com/shorts/2UF62pIay2E",
+            "t": 28752,
+            "detailType": "object",
+            "detailKeys": [
+              "endpoint",
+              "pageType",
+              "fromHistory",
+              "response",
+              "navigationDoneMs"
+            ],
+            "videoSrcPrefix": "blob:https://www.youtube.com/9"
+          }
+        ],
+        "history": [],
+        "video_count": 2,
+        "shorts_player_count": 1
+      }
+    },
+    "live": {
+      "target": "https://www.youtube.com/watch?v=rFZHOHl-L8A&pp=ygUKbG9maSBtdXNpYw%3D%3D",
+      "loaded": true,
+      "snap": {
+        "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+        "title": "lofi hip hop radio 📚 beats to relax/study to - YouTube",
+        "movie_player_count": 1,
+        "movie_player_classes": [
+          "html5-video-player",
+          "ytp-transparent",
+          "ytp-exp-bottom-control-flexbox",
+          "ytp-modern-caption",
+          "ytp-exp-ppp-update",
+          "ytp-livebadge-color",
+          "ytp-grid-scrollable",
+          "ytp-delhi-modern",
+          "ytp-delhi-modern-icons",
+          "ytp-delhi-horizontal-volume-controls",
+          "ytp-delhi-modern-compact-controls",
+          "ad-created",
+          "ad-showing",
+          "ad-interrupting",
+          "ytp-fit-cover-video",
+          "ytp-fine-scrubbing-exp",
+          "ytp-cards-teaser-dismissible",
+          "ytp-hide-info-bar",
+          "ytp-large-width-mode",
+          "ytp-disable-bottom-gradient",
+          "ytp-hide-fullscreen-title",
+          "ytp-fullscreen-metadata-top",
+          "playing-mode",
+          "ytp-autohide"
+        ],
+        "ad_classes": [
+          "ytp-livebadge-color",
+          "ad-created",
+          "ad-showing",
+          "ad-interrupting",
+          "ytp-disable-bottom-gradient",
+          "ytp-fullscreen-metadata-top"
+        ],
+        "shorts_player": false,
+        "html5_player_ids": [
+          "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox"
+        ],
+        "legacy_selector_matches": true,
+        "legacy_selector_is_first_video": true,
+        "video_count": 1,
+        "videos": [
+          {
+            "desc": "video.video-stream.html5-main-video",
+            "parentChain": [
+              "div.html5-video-container",
+              "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+              "div#container.style-scope.ytd-player"
+            ],
+            "closestPlayer": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+            "paused": false,
+            "currentTime": 37.974383,
+            "duration": 38.021,
+            "seekable": [
+              [
+                0,
+                38.021
+              ]
+            ],
+            "readyState": 4,
+            "srcPrefix": "blob:https://www.youtube.com/1",
+            "visible": true
+          }
+        ],
+        "player_api": {
+          "getCurrentTime": "function",
+          "getDuration": "function",
+          "seekTo": "function",
+          "seekBy": "function",
+          "getVideoData": "function",
+          "getPlayerState": "function",
+          "getMediaReferenceTime": "function",
+          "getProgressState": "function",
+          "isAtLiveHead": "function",
+          "seekToLiveHead": "function"
+        },
+        "player_api_duration": 9274006.533,
+        "player_api_currentTime": 9274006.634965986,
+        "videoData": {
+          "keys": [
+            "video_id",
+            "author",
+            "title",
+            "isPlayable",
+            "errorCode",
+            "video_quality",
+            "video_quality_features",
+            "backgroundable",
+            "eventId",
+            "cpn",
+            "isLive",
+            "isWindowedLive",
+            "isManifestless",
+            "allowLiveDvr",
+            "isListed",
+            "isMultiChannelAudio",
+            "hasProgressBarBoundaries",
+            "isPremiere",
+            "itct",
+            "playerResponseCpn",
+            "progressBarStartPositionUtcTimeMillis",
+            "progressBarEndPositionUtcTimeMillis",
+            "ypcOriginalItct",
+            "ypcPreview",
+            "paidContentOverlayText",
+            "paidContentOverlayDurationMs",
+            "transitionEndpointAtEndOfStream",
+            "isSeekable"
+          ],
+          "isLive": true,
+          "video_id": "rFZHOHl-L8A",
+          "isListed": true
+        },
+        "progress": {
+          "airingStart": 0,
+          "airingEnd": 0,
+          "allowSeeking": false,
+          "clipEnd": null,
+          "clipStart": 0,
+          "current": 37.974383,
+          "displayedStart": -1,
+          "duration": 38.021,
+          "ingestionTime": null,
+          "isAtLiveHead": false,
+          "loaded": 38.021,
+          "seekableStart": 0,
+          "seekableEnd": 37.971266666666665,
+          "offset": 0,
+          "viewerLivestreamJoinMediaTime": 0
+        },
+        "activeElement": "div#movie_player.html5-video-player.ytp-transparent.ytp-exp-bottom-control-flexbox",
+        "shadow_hosts_count": 0,
+        "shadow_hosts_sample": [],
+        "ytd_app": true,
+        "contenteditable_count": 0,
+        "live_badge": true
+      },
+      "skip": "skipped: ad-showing",
+      "keys": [
+        {
+          "key": "h",
+          "focus": "body",
+          "skipped": "ad-showing，未操作"
+        },
+        {
+          "key": "j",
+          "focus": "body",
+          "skipped": "ad-showing，未操作"
+        },
+        {
+          "key": "l",
+          "focus": "body",
+          "skipped": "ad-showing，未操作"
+        }
+      ]
+    },
+    "embed": {
+      "id": "n61ULEU7CO0",
+      "direct": {
+        "url": "https://www.youtube.com/embed/n61ULEU7CO0",
+        "title": "Best of lofi hip hop 2021 ✨ [beats to relax/study to] - YouTube",
+        "movie_player_count": 1,
+        "movie_player_classes": [
+          "html5-video-player",
+          "ytp-hide-controls",
+          "ytp-exp-bottom-control-flexbox",
+          "ytp-modern-caption",
+          "ytp-livebadge-color",
+          "unstarted-mode",
+          "ytp-large-width-mode"
+        ],
+        "ad_classes": [
+          "ytp-livebadge-color"
+        ],
+        "shorts_player": false,
+        "html5_player_ids": [
+          "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+        ],
+        "legacy_selector_matches": true,
+        "legacy_selector_is_first_video": true,
+        "video_count": 1,
+        "videos": [
+          {
+            "desc": "video.video-stream.html5-main-video",
+            "parentChain": [
+              "div.html5-video-container",
+              "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox",
+              "div#player"
+            ],
+            "closestPlayer": "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox",
+            "paused": true,
+            "currentTime": 0,
+            "duration": null,
+            "seekable": [],
+            "readyState": 0,
+            "srcPrefix": "",
+            "visible": true
+          }
+        ],
+        "player_api": {
+          "getCurrentTime": "function",
+          "getDuration": "function",
+          "seekTo": "function",
+          "seekBy": "function",
+          "getVideoData": "function",
+          "getPlayerState": "function",
+          "getMediaReferenceTime": "function",
+          "getProgressState": "function",
+          "isAtLiveHead": "function",
+          "seekToLiveHead": "function"
+        },
+        "player_api_duration": 22258,
+        "player_api_currentTime": 0,
+        "videoData": {
+          "keys": [
+            "video_id",
+            "author",
+            "title",
+            "isPlayable",
+            "errorCode",
+            "backgroundable",
+            "eventId",
+            "cpn",
+            "isLive",
+            "isWindowedLive",
+            "isManifestless",
+            "allowLiveDvr",
+            "isListed",
+            "isMultiChannelAudio",
+            "hasProgressBarBoundaries",
+            "isPremiere",
+            "itct",
+            "playerResponseCpn",
+            "progressBarStartPositionUtcTimeMillis",
+            "progressBarEndPositionUtcTimeMillis",
+            "ypcOriginalItct",
+            "ypcPreview",
+            "paidContentOverlayText",
+            "paidContentOverlayDurationMs",
+            "transitionEndpointAtEndOfStream",
+            "isSeekable"
+          ],
+          "isLive": false,
+          "video_id": "n61ULEU7CO0",
+          "isListed": false
+        },
+        "progress": {
+          "airingStart": 0,
+          "airingEnd": 0,
+          "allowSeeking": true,
+          "clipEnd": null,
+          "clipStart": 0,
+          "current": 0,
+          "displayedStart": -1,
+          "duration": 22258,
+          "ingestionTime": null,
+          "isAtLiveHead": false,
+          "loaded": 0,
+          "seekableStart": 0,
+          "seekableEnd": 22258,
+          "offset": 0,
+          "viewerLivestreamJoinMediaTime": 0
+        },
+        "activeElement": "body.date-20261204.zh_TW.ltr",
+        "shadow_hosts_count": 0,
+        "shadow_hosts_sample": [],
+        "ytd_app": false,
+        "contenteditable_count": 0,
+        "live_badge": false
+      },
+      "iframeFrameUrl": "https://www.youtube.com/embed/n61ULEU7CO0?autoplay=1&mute=1",
+      "iframeLoaded": true,
+      "iframeContentReady": true,
+      "iframe": {
+        "url": "https://www.youtube.com/embed/n61ULEU7CO0?autoplay=1&mute=1",
+        "title": "Best of lofi hip hop 2021 ✨ [beats to relax/study to] - YouTube",
+        "movie_player_count": 1,
+        "movie_player_classes": [
+          "html5-video-player",
+          "ytp-hide-controls",
+          "ytp-exp-bottom-control-flexbox",
+          "ytp-modern-caption",
+          "ytp-livebadge-color",
+          "ytp-fit-cover-video",
+          "ytp-large-width-mode",
+          "playing-mode",
+          "ytp-autohide"
+        ],
+        "ad_classes": [
+          "ytp-livebadge-color"
+        ],
+        "shorts_player": false,
+        "html5_player_ids": [
+          "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+        ],
+        "legacy_selector_matches": true,
+        "legacy_selector_is_first_video": true,
+        "video_count": 1,
+        "videos": [
+          {
+            "desc": "video.video-stream.html5-main-video",
+            "parentChain": [
+              "div.html5-video-container",
+              "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox",
+              "div#player"
+            ],
+            "closestPlayer": "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox",
+            "paused": false,
+            "currentTime": 3.822359,
+            "duration": 22257.861,
+            "seekable": [
+              [
+                0,
+                22257.861
+              ]
+            ],
+            "readyState": 4,
+            "srcPrefix": "blob:https://www.youtube.com/3",
+            "visible": true
+          }
+        ],
+        "player_api": {
+          "getCurrentTime": "function",
+          "getDuration": "function",
+          "seekTo": "function",
+          "seekBy": "function",
+          "getVideoData": "function",
+          "getPlayerState": "function",
+          "getMediaReferenceTime": "function",
+          "getProgressState": "function",
+          "isAtLiveHead": "function",
+          "seekToLiveHead": "function"
+        },
+        "player_api_duration": 22258,
+        "player_api_currentTime": 3.822359,
+        "videoData": {
+          "keys": [
+            "video_id",
+            "author",
+            "title",
+            "isPlayable",
+            "errorCode",
+            "video_quality",
+            "video_quality_features",
+            "backgroundable",
+            "eventId",
+            "cpn",
+            "isLive",
+            "isWindowedLive",
+            "isManifestless",
+            "allowLiveDvr",
+            "isListed",
+            "isMultiChannelAudio",
+            "hasProgressBarBoundaries",
+            "isPremiere",
+            "itct",
+            "playerResponseCpn",
+            "progressBarStartPositionUtcTimeMillis",
+            "progressBarEndPositionUtcTimeMillis",
+            "ypcOriginalItct",
+            "ypcPreview",
+            "paidContentOverlayText",
+            "paidContentOverlayDurationMs",
+            "transitionEndpointAtEndOfStream",
+            "isSeekable"
+          ],
+          "isLive": false,
+          "video_id": "n61ULEU7CO0",
+          "isListed": true
+        },
+        "progress": {
+          "airingStart": 0,
+          "airingEnd": 0,
+          "allowSeeking": true,
+          "clipEnd": null,
+          "clipStart": 0,
+          "current": 3.822359,
+          "displayedStart": -1,
+          "duration": 22258,
+          "ingestionTime": null,
+          "isAtLiveHead": false,
+          "loaded": 20.001,
+          "seekableStart": 0,
+          "seekableEnd": 22257.84109109109,
+          "offset": 0,
+          "viewerLivestreamJoinMediaTime": 0
+        },
+        "activeElement": "body.date-20261204.zh_TW.ltr",
+        "shadow_hosts_count": 0,
+        "shadow_hosts_sample": [],
+        "ytd_app": false,
+        "contenteditable_count": 0,
+        "live_badge": false
+      },
+      "iframeKeys": [
+        {
+          "key": "h",
+          "focus": "player",
+          "before": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": true,
+            "rate": 1,
+            "active": "button.icon-button.player-control-play-pause-icon",
+            "url": "https://www.youtube.com/embed/n61ULEU7CO0?autoplay=1&mute=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": true,
+            "rate": 1,
+            "active": "button.icon-button.player-control-play-pause-icon",
+            "url": "https://www.youtube.com/embed/n61ULEU7CO0?autoplay=1&mute=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "button.icon-button.player-control-play-pause-icon",
+          "path": [
+            "button.icon-button.player-control-play-pause-icon",
+            "div",
+            "div.player-controls-middle-core-buttons",
+            "player-middle-controls.ytwPlayerMiddleControlsHost.player-controls-middle.prevent-controls-collision",
+            "div",
+            "div.player-controls-content",
+            "div#player-control-overlay.new-controls.bigbar.medium-modification",
+            "ytm-watch-player-controls.ytmWatchPlayerControlsHost"
+          ]
+        },
+        {
+          "key": "j",
+          "focus": "player",
+          "before": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": true,
+            "rate": 1,
+            "active": "button.icon-button.player-control-play-pause-icon",
+            "url": "https://www.youtube.com/embed/n61ULEU7CO0?autoplay=1&mute=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 50,
+            "paused": true,
+            "volume": 0.97,
+            "muted": true,
+            "rate": 1,
+            "active": "body.date-20261204.zh_TW.ltr",
+            "url": "https://www.youtube.com/embed/n61ULEU7CO0?autoplay=1&mute=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": -10,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "button.icon-button.player-control-play-pause-icon",
+          "path": [
+            "button.icon-button.player-control-play-pause-icon",
+            "div",
+            "div.player-controls-middle-core-buttons",
+            "player-middle-controls.ytwPlayerMiddleControlsHost.player-controls-middle.prevent-controls-collision",
+            "div",
+            "div.player-controls-content",
+            "div#player-control-overlay.new-controls.bigbar.medium-modification",
+            "ytm-watch-player-controls.ytmWatchPlayerControlsHost"
+          ]
+        },
+        {
+          "key": "l",
+          "focus": "player",
+          "before": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": true,
+            "rate": 1,
+            "active": "body.date-20261204.zh_TW.ltr",
+            "url": "https://www.youtube.com/embed/n61ULEU7CO0?autoplay=1&mute=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": true,
+            "rate": 1,
+            "active": "body.date-20261204.zh_TW.ltr",
+            "url": "https://www.youtube.com/embed/n61ULEU7CO0?autoplay=1&mute=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body.date-20261204.zh_TW.ltr",
+          "path": [
+            "body.date-20261204.zh_TW.ltr",
+            "html",
+            "document",
+            "window"
+          ]
+        },
+        {
+          "key": "k",
+          "focus": "player",
+          "before": {
+            "t": 60,
+            "paused": true,
+            "volume": 0.97,
+            "muted": true,
+            "rate": 1,
+            "active": "body.date-20261204.zh_TW.ltr",
+            "url": "https://www.youtube.com/embed/n61ULEU7CO0?autoplay=1&mute=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "after": {
+            "t": 60.97,
+            "paused": false,
+            "volume": 0.97,
+            "muted": true,
+            "rate": 1,
+            "active": "body.date-20261204.zh_TW.ltr",
+            "url": "https://www.youtube.com/embed/n61ULEU7CO0?autoplay=1&mute=1",
+            "adShowing": false,
+            "player": "div#movie_player.html5-video-player.ytp-hide-controls.ytp-exp-bottom-control-flexbox"
+          },
+          "dt": 0.97,
+          "reached": [
+            "window-capture",
+            "document-capture",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "target": "body.date-20261204.zh_TW.ltr",
+          "path": [
+            "body.date-20261204.zh_TW.ltr",
+            "html",
+            "document",
+            "window"
+          ]
+        }
+      ],
+      "topLevelKeyWhileIframeFocused": {
+        "activeElement": "IFRAME"
+      }
+    }
+  },
+  "finishedAt": "2026-12-04T16:00:21.591Z"
+}

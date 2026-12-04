@@ -17,7 +17,7 @@
 | 任務 | 內容 | Pane / agent | 寫入範圍 | 狀態 |
 | --- | --- | --- | --- | --- |
 | T271 | 舊碼行為與發布狀態逐行分析 | w3J:p3 / yt-legacy | youtube/research/2026-12-04-legacy-behavior.md | review（調度者已驗證並提交） |
-| T272 | 公開頁唯讀觀察與原生快捷鍵研究 | w3J:p4 / yt-probe | youtube/research/2026-12-04-site-probe.md、youtube/research/site-probe/** | started |
+| T272 | 公開頁唯讀觀察與原生快捷鍵研究 | w3J:p4 / yt-probe | youtube/research/2026-12-04-site-probe.md、youtube/research/site-probe/** | review（調度者已驗證並提交） |
 | T273 | 評估報告與 SPEC 草案（after T271、T272） | 未建立 | youtube/2026-12-04-youtube-native-assessment.md、youtube/SPEC.md、youtube/README.md | open |
 | T274 | 獨立審查評估與 SPEC 草案（after T273） | 未建立 | 只讀 | open |
 

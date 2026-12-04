@@ -1,0 +1,69 @@
+{
+  "watch": {
+    "url": "https://www.youtube.com/watch?v=n61ULEU7CO0",
+    "nav": [
+      {
+        "ev": "DOMContentLoaded",
+        "t": 21905,
+        "hasPlayer": true
+      },
+      {
+        "ev": "load",
+        "t": 21943,
+        "hasPlayer": true
+      },
+      {
+        "ev": "yt-page-data-fetched",
+        "t": 22757,
+        "hasPlayer": true
+      },
+      {
+        "ev": "yt-navigate-finish",
+        "t": 22759,
+        "hasPlayer": true
+      },
+      {
+        "ev": "yt-page-data-updated",
+        "t": 22770,
+        "hasPlayer": true
+      },
+      {
+        "ev": "yt-player-updated",
+        "t": 23389,
+        "hasPlayer": true
+      }
+    ],
+    "hasNavigationApi": true
+  },
+  "home": {
+    "url": "https://www.youtube.com/",
+    "nav": [
+      {
+        "ev": "DOMContentLoaded",
+        "t": 1283,
+        "hasPlayer": false
+      },
+      {
+        "ev": "load",
+        "t": 1328,
+        "hasPlayer": false
+      },
+      {
+        "ev": "yt-page-data-fetched",
+        "t": 1340,
+        "hasPlayer": false
+      },
+      {
+        "ev": "yt-page-data-updated",
+        "t": 1362,
+        "hasPlayer": false
+      },
+      {
+        "ev": "yt-navigate-finish",
+        "t": 1362,
+        "hasPlayer": false
+      }
+    ],
+    "hasNavigationApi": true
+  }
+}
