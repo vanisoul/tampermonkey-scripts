@@ -21,6 +21,9 @@
 | T290 | 舊碼行為與問題分析 | w3K:p3 / nf-legacy | netflix/research/2026-12-05-legacy-behavior.md | review（調度者已驗證並提交） |
 | T291 | 現行播放器 DOM／選擇器公開資料研究 | w3K:p4 / nf-dom | netflix/research/2026-12-05-player-dom-research.md、netflix/research/dom-evidence/** | review（調度者已驗證並提交） |
 
+| T302 | 撰寫 SPEC／README | w3K:p6 / nf-spec | netflix/SPEC.md、netflix/README.md | review（21b4ef6，三輪審查通過） |
+| T303 | 獨立審查 SPEC | w3K:p7 / nf-spec-review | 只讀 | review（三輪完成，剩餘低風險項寫入 SPEC §12） |
+
 後續：SPEC 撰寫 → SPEC 獨立審查 → 使用者確認 → 實作與自動測試 → 獨立審查 → 實站驗收 → 移除舊程式。
 
 ## 授權與界線
@@ -54,7 +57,7 @@
 
 ## 待決事項
 
-- SPEC 定稿後交使用者確認細部驗收條件。
+- SPEC 第 3 版（21b4ef6）待使用者確認細部驗收條件與實測清單；確認後派實作。
 
 ## Lessons
 
