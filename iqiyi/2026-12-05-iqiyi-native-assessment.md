@@ -1,7 +1,16 @@
 # 愛奇藝影片快轉工具：原生 JS 整合評估（待使用者確認）
 
 > ORCHESTRATION_ID `orch-iqiyi-20261205`，tsk T284。舊程式：`src/iqiyi-tools.tsx`（1.0.2，React＋MUI）、`dist/src/iqiyi-tools.js`（1.0.1，Vue 建置產物）。
-> 實站探查（T288）進行中，結果補在 `research/2026-12-05-site-probe.md`，必要時修訂本文 §2 的選擇器與保留鍵。
+> 實站探查（T288）已完成：`research/2026-12-05-site-probe.md`（台灣 IP、未登入、headless Chromium）。
+
+## 0. 實站探查重點（T288）
+
+- `.iqp-player-g.iqp-player.iqp-player-pc` 與 `#block-header` 仍存在；無 shadow DOM、播放器不在 iframe。
+- 播放器容器內有 3 個 video：主片是直接子元素（blob/MSE）；另 2 個在 `#adcontainer.iqp-google-adcontainer` 內，是 IMA 片頭廣告。舊選擇器目前剛好取到主片，但依賴 DOM 順序。
+- 未登入片頭廣告約 183 秒；廣告期間主片 `paused`、`currentTime=0`，站方快捷鍵也停用。
+- 換集是 Next.js SPA，主片 video 元素沿用、換新 blob，換集後再播廣告。
+- 站方占用：Space、M、↑↓、←→、Esc、Ctrl+Alt+F8／P、鍵序 QIYICOM；listener 在 document 冒泡階段，排除 input/select/textarea。`j` 未被占用。
+- 輸入框：頂端搜尋 `input[type=text]` 與 `input.fix-auto-complete`；留言區未驗證。
 
 ## 1. 現有功能（舊 TS 逐行盤點）
 
@@ -34,10 +43,11 @@
 | # | 建議 | 對應 |
 | --- | --- | --- |
 | S1 | 單檔 `iqiyi/iqiyi-skip.user.js`，無建置；`SPEC.md`、`README.md` 同資料夾 | P8、P9 |
-| S2 | 每次按鍵才找當下的主播放器 `<video>`（舊選擇器優先，找不到時退回頁面上最大／正在播放的 video），不快取 | P1、P3 |
+| S2 | 每次按鍵才找主片：`.iqp-player-g.iqp-player.iqp-player-pc > video`（排除 `#adcontainer` 內的廣告 video），不快取 | P1、P3 |
+| S2b | 片頭廣告播放中（`#adcontainer` 內有播放中的 video）不快轉，吐司「廣告中，無法快轉」 | 探查 §3 |
 | S3 | `window` capture 階段監聽；略過輸入框／contenteditable、IME 組字、Ctrl/Alt/Meta、`repeat` | P2 |
 | S4 | 設定走油猴選單；選單標題顯示目前值（例：「設定快轉鍵（目前：J）」）；輸入用瀏覽器原生 `prompt()`，存檔後吐司提示，設定變更即時重建選單 | P4、P7、原則 5 |
-| S5 | 鍵：單一可列印字元，存小寫；擋掉站方已占用鍵（T288 結果確定清單）。秒數：整數 1–600 | P4、P5 |
+| S5 | 鍵：單一可列印字元（英數），存小寫；擋掉站方已占用鍵：空白、`m`。秒數：整數 1–600 | P4、P5 |
 | S6 | 快轉時顯示吐司「快轉 90 秒」；目標時間超過片長時停在片尾前 1 秒或直接不動作（待確認） | P6 |
 | S7 | 無 `#block-header` 依賴；`@noframes`、`@run-at document-idle`；`@author Vanisoul` | P3、原則 6 |
 
@@ -47,5 +57,5 @@
 2. `@match` 只維持 `www.iq.com`，或加上大陸站 `www.iqiyi.com`？
 3. 設定輸入用原生 `prompt()`（最精簡），或自製小型設定視窗？
 4. 快轉超過片長時：跳到片尾前 1 秒，或不動作並吐司提示？
-5. 範圍外但可選：倒退鍵、廣告期間停用。預設不做。
+5. 範圍外但可選：倒退鍵（站方已有 ← 退 10 秒）。預設不做。廣告期間不快轉（S2b）屬於避免誤動作，預設納入，除非使用者反對。
 6. 刪除範圍：`src/iqiyi-tools.tsx`、`dist/src/iqiyi-tools.js`。共用的 `src/component/prompt`、`src/composable/use-value`、`use-menu`、`src/lib/react-mount-after` 仍被其他腳本使用，不刪。

@@ -17,7 +17,7 @@
 
 | 任務 | 內容 | Pane / agent | 寫入範圍 | 狀態 |
 | --- | --- | --- | --- | --- |
-| T288 | www.iq.com 播放頁唯讀探查 | `w3M:p3` `probe-iqiyi-t288` | `iqiyi/research/2026-12-05-site-probe.md`、`iqiyi/research/site-probe/` | 進行中 |
+| T288 | www.iq.com 播放頁唯讀探查 | `w3M:p3` `probe-iqiyi-t288` | `iqiyi/research/2026-12-05-site-probe.md`、`iqiyi/research/site-probe/` | review（已驗收，commit 3e089fe） |
 
 調度者自己的檔案：`iqiyi/2026-12-05-iqiyi-native-assessment.md`、`iqiyi/HANDOFF.md`、之後的 `iqiyi/SPEC.md`。
 
@@ -34,3 +34,4 @@
 ## Lessons
 
 - `herdr tab create` 後 shell 需數秒初始化，立即 `agent start` 會回 `agent_pane_busy`，稍候重試即可。
+- 主機記憶體吃緊（swap 滿）時，headless 長時間播放會 renderer crash；限制重跑次數，必要時擋圖片／字型（LITE 模式）。
