@@ -1,0 +1,19 @@
+discover /watch?v=BCxTQq0UiFs /watch?v=rFZHOHl-L8A
+start ads 2026-12-04T18:05:40.655Z
+  press h {"t":0.46,"rs":4,"ad":true,"active":"body"}
+  waitContent {"ad":true,"rs":4,"t":5.564725,"dur":6.041,"api":6175,"paused":false,"ready":false}
+  press h {"t":1.86,"rs":4,"ad":false,"active":"body"}
+done ads 
+start live2 2026-12-04T18:06:04.031Z
+  press h {"t":46791,"rs":4,"ad":false,"active":"body"}
+done live2 
+start live2main 2026-12-04T18:06:08.914Z
+  press h {"t":46791.03,"rs":4,"ad":false,"active":"body"}
+done live2main 
+start mini2 2026-12-04T18:06:13.802Z
+  press h {"t":14.94,"rs":4,"ad":false,"active":"body"}
+done mini2 
+start embed 2026-12-04T18:06:25.523Z
+  press h {"t":10.81,"rs":4,"ad":false,"active":"body.date-20261204.zh_TW"}
+done embed 
+all done

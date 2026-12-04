@@ -1,0 +1,44 @@
+discover /watch?v=BCxTQq0UiFs /watch?v=rFZHOHl-L8A
+start menu 2026-12-04T17:58:55.098Z
+  press k {"t":10.81,"rs":4,"ad":false,"active":"body"}
+  waitContent {"ad":false,"rs":1,"t":100.816233,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  waitContent {"ad":false,"rs":1,"t":100.790125,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  press Control+k {"t":10.81,"rs":4,"ad":false,"active":"body"}
+  press h {"t":10.8,"rs":4,"ad":false,"active":"body"}
+  waitContent {"ad":false,"rs":1,"t":100.800632,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  press h {"t":10.8,"rs":4,"ad":false,"active":"body"}
+done menu 
+start end 2026-12-04T18:00:34.307Z
+  press h {"t":22.43,"rs":4,"ad":false,"active":"body"}
+done end 
+start spa 2026-12-04T18:01:07.645Z
+  press h {"t":0.84,"rs":4,"ad":false,"active":"body"}
+done spa 
+start mini 2026-12-04T18:01:15.820Z
+  press h {"t":0,"rs":0,"ad":false,"active":"body"}
+done mini 
+start live 2026-12-04T18:01:27.765Z
+  waitContent {"ad":false,"rs":4,"t":46799.267951,"dur":50390,"api":9284956.533,"paused":false,"ready":false}
+  waitContent {"ad":false,"rs":4,"t":46809.30749,"dur":50390,"api":9284956.533,"paused":false,"ready":false}
+  waitContent {"ad":false,"rs":4,"t":46819.339459,"dur":50390,"api":9284956.533,"paused":false,"ready":false}
+  waitContent {"ad":false,"rs":4,"t":46829.370876,"dur":50390,"api":9284956.533,"paused":false,"ready":false}
+  waitContent {"ad":false,"rs":2,"t":46834.931192,"dur":50390,"api":9284956.533,"paused":false,"ready":false}
+  press h {"t":0,"rs":0,"ad":false,"active":"body"}
+done live 
+start mainmode 2026-12-04T18:02:22.943Z
+  waitContent {"ad":false,"rs":4,"t":46799.187916,"dur":50390.00804308429,"api":9285011.541043084,"paused":false,"ready":false}
+  waitContent {"ad":false,"rs":4,"t":46809.215133,"dur":50390.00804308429,"api":9285011.541043084,"paused":false,"ready":false}
+  waitContent {"ad":false,"rs":4,"t":46819.249669,"dur":50390.00804308429,"api":9285011.541043084,"paused":false,"ready":false}
+  waitContent {"ad":false,"rs":4,"t":46829.283732,"dur":50390.00804308429,"api":9285011.541043084,"paused":false,"ready":false}
+  waitContent {"ad":false,"rs":4,"t":46839.320951,"dur":50390.00804308429,"api":9285011.541043084,"paused":false,"ready":false}
+  press h {"t":0,"rs":0,"ad":false,"active":"body"}
+  press h {"t":10.89,"rs":4,"ad":false,"active":"body"}
+done mainmode 
+start shorts 2026-12-04T18:03:25.431Z
+done shorts 
+start embed 2026-12-04T18:03:35.363Z
+done embed ERROR locator.click: Timeout 30000ms exceeded.
+all done
