@@ -21,16 +21,40 @@
 | T290 | 舊碼行為與問題分析 | w3K:p3 / nf-legacy | netflix/research/2026-12-05-legacy-behavior.md | review（調度者已驗證並提交） |
 | T291 | 現行播放器 DOM／選擇器公開資料研究 | w3K:p4 / nf-dom | netflix/research/2026-12-05-player-dom-research.md、netflix/research/dom-evidence/** | review（調度者已驗證並提交） |
 
-後續（使用者確認範圍後才建立）：SPEC 定稿 → 實作與自動測試 → 獨立審查 → 實站驗收 → 移除舊程式。
+後續：SPEC 撰寫 → SPEC 獨立審查 → 使用者確認 → 實作與自動測試 → 獨立審查 → 實站驗收 → 移除舊程式。
 
 ## 授權與界線
 
 - 已授權：本任務 worker panes 與新 Pi、Pi 目錄信任提示、讀碼、公開網站唯讀觀察、在 netflix/ 寫研究與規格。
 - 未授權：使用者確認前實作正式 .user.js 或移除舊程式；修改其他站點與其他分支；登入或輸入憑證；merge/push/rebase/amend。
 
+## 使用者決定（2026-12-05）
+
+使用者回覆：「速度範圍 0.5 ~ 5x 舊設定可以不繼承 Netflix 沒廣告. 其餘按照建議」。
+
+| # | 決定 |
+| --- | --- |
+| Q1 | 自動下一集維持倒數一出現就點（會跳過片尾）；每集只點一次，修正連跳兩集 |
+| Q2 | 跳過前情提要（player-skip-recap）與預告（player-skip-preplay）納入，與「跳過簡介」共用開關 |
+| Q3 | 速度範圍 0.5x～5x（使用者改定） |
+| Q4 | 選單單一「播放速度」項目，點一下循環到下一段，吐司提示 |
+| Q5 | 同一集手動改速後不覆寫；換集後恢復預設 |
+| Q6 | 不新增快捷鍵 |
+| Q7 | 不繼承舊設定（使用者改定）；新版用新的 GM key，不做遷移 |
+| Q8 | 自動化測試模擬 Netflix DOM＋使用者以登入帳號照清單實測 |
+| Q9 | 新規格完成後刪除 specs/2025-09-05-netflix-enhancer-spec.md |
+| Q10 | 關閉播放速度控制時恢復 1x |
+| Q11 | 每次自動動作跳約 2 秒吐司 |
+| Q12 | 多分頁設定同步（GM_addValueChangeListener） |
+| Q13 | @name 維持「Netflix 增強器」、@match https://www.netflix.com/*、@noframes、版本 2.0.0、檔案 netflix/netflix-enhancer.user.js |
+| Q14 | 使用者的 Netflix 沒有廣告：不處理廣告／含廣告方案情境（從範圍刪除） |
+| Q15 | 優先用 Netflix 播放器 API 調速（需 unsafeWindow），失敗才直接改 video.playbackRate |
+
+注意：Cadmium setPlaybackRate 預設 clamp 2x（T291），5x 需由 SPEC 設計 >2x 的套用方式並列為實測重點；瀏覽器高倍速可能靜音，需實測。
+
 ## 待決事項
 
-- 功能盤點後向使用者確認保留／修正／擴充項目、實站驗收方式（Netflix 需登入付費帳號）。
+- SPEC 定稿後交使用者確認細部驗收條件。
 
 ## Lessons
 
