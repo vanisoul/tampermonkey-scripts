@@ -1,0 +1,390 @@
+{
+  "www-home": {
+    "url": "https://www.gamer.com.tw/",
+    "finalUrl": "https://www.gamer.com.tw/",
+    "status": 200,
+    "err": null,
+    "msToDCL": 2673,
+    "msToLoad": 4509,
+    "consoleErrCount": 0,
+    "title": "巴哈姆特電玩資訊站",
+    "counts": {
+      "a[href=\"https://ani.gamer.com.tw\"]": 2,
+      "a[href^=\"https://ani.gamer.com.tw\"]": 12,
+      ".sidenav-section__row": 15,
+      ".sidenav-section__item": 46,
+      ".sidenav-section__link": 73,
+      ".sidenav-section__title": 40,
+      ".service__icon.icon-ani": 2,
+      ".icon-ani": 2,
+      ".TOP-btn": 0,
+      ".topb5": 0,
+      ".text-tooltip": 4
+    },
+    "samples": {
+      "a[href=\"https://ani.gamer.com.tw\"]": "<a class=\"sidenav-section__link\" href=\"https://ani.gamer.com.tw\" target=\"_blank\" data-gtm-page=\"新首頁\" data-gtm-link-click=\"點擊服務\" data-gtm-area=\"左側欄_服務入口\" data-collapse-tippy=\"動畫瘋\" data-gtm-type=\"動畫瘋\"><div class=\"sidenav__icon service__icon icon-ani\"></div><p class=\"sidenav-section__title\">動畫瘋</p></a>",
+      "a[href^=\"https://ani.gamer.com.tw\"]": "<a class=\"sidenav-section__link\" href=\"https://ani.gamer.com.tw\" target=\"_blank\" data-gtm-page=\"新首頁\" data-gtm-link-click=\"點擊服務\" data-gtm-area=\"左側欄_服務入口\" data-collapse-tippy=\"動畫瘋\" data-gtm-type=\"動畫瘋\"><div class=\"sidenav__icon service__icon icon-ani\"></div><p class=\"sidenav-section__title\">動畫瘋</p></a>",
+      ".sidenav-section__row": "<div class=\"sidenav-section__row sidenav-section__menu-icon\"><button class=\"sidenav-section__item\"><a class=\"main-sidebar__control\" href=\"javascript:;\"><div class=\"service__icon sidenav__icon icon-menu\"></div></a></button></div>",
+      ".sidenav-section__item": "<button class=\"sidenav-section__item\"><a class=\"main-sidebar__control\" href=\"javascript:;\"><div class=\"service__icon sidenav__icon icon-menu\"></div></a></button>",
+      ".sidenav-section__link": "<a class=\"sidenav-section__link is-active\" href=\"https://www.gamer.com.tw\" data-collapse-tippy=\"首頁\" data-gtm-page=\"新首頁\" data-gtm-area=\"左側欄_首頁\" data-gtm-link-click=\"點擊回首頁\"><div class=\"sidenav__icon service__icon icon-home\"></div><p class=\"sidenav-section__title\">首頁</p></a>",
+      ".sidenav-section__title": "<p class=\"sidenav-section__title\">首頁</p>",
+      ".service__icon.icon-ani": "<div class=\"sidenav__icon service__icon icon-ani\"></div>",
+      ".icon-ani": "<div class=\"sidenav__icon service__icon icon-ani\"></div>",
+      ".text-tooltip": "<div class=\"text-tooltip\">通知</div>"
+    },
+    "visible": {
+      "a[href=\"https://ani.gamer.com.tw\"]": {
+        "w": 224,
+        "h": 40,
+        "x": -232,
+        "y": 189,
+        "display": "flex",
+        "visibility": "visible"
+      },
+      "a[href^=\"https://ani.gamer.com.tw\"]": {
+        "w": 224,
+        "h": 40,
+        "x": -232,
+        "y": 189,
+        "display": "flex",
+        "visibility": "visible"
+      },
+      ".sidenav-section__row": {
+        "w": 224,
+        "h": 52,
+        "x": -232,
+        "y": 0,
+        "display": "block",
+        "visibility": "visible"
+      },
+      ".sidenav-section__item": {
+        "w": 224,
+        "h": 40,
+        "x": -232,
+        "y": 8,
+        "display": "inline-block",
+        "visibility": "visible"
+      },
+      ".sidenav-section__link": {
+        "w": 224,
+        "h": 40,
+        "x": -232,
+        "y": 52,
+        "display": "flex",
+        "visibility": "visible"
+      },
+      ".sidenav-section__title": {
+        "w": 17,
+        "h": 16,
+        "x": -184,
+        "y": 64,
+        "display": "block",
+        "visibility": "visible"
+      },
+      ".service__icon.icon-ani": {
+        "w": 24,
+        "h": 24,
+        "x": -220,
+        "y": 197,
+        "display": "flex",
+        "visibility": "visible"
+      },
+      ".icon-ani": {
+        "w": 24,
+        "h": 24,
+        "x": -220,
+        "y": 197,
+        "display": "flex",
+        "visibility": "visible"
+      },
+      ".text-tooltip": {
+        "w": 0,
+        "h": 0,
+        "x": 0,
+        "y": 0,
+        "display": "block",
+        "visibility": "hidden"
+      }
+    },
+    "aniLink": {
+      "href": "https://ani.gamer.com.tw",
+      "text": "動畫瘋",
+      "liClass": "sidenav-section__item",
+      "parentChain": [
+        "a.sidenav-section__link",
+        "li.sidenav-section__item",
+        "ul.sidenav-section__row",
+        "div.sidenav-section__container",
+        "div.sidenav-section",
+        "div.simplebar-content",
+        "div.simplebar-content-wrapper"
+      ],
+      "liOuter": "<li class=\"sidenav-section__item\"><a class=\"sidenav-section__link\" href=\"https://ani.gamer.com.tw\" target=\"_blank\" data-gtm-page=\"新首頁\" data-gtm-link-click=\"點擊服務\" data-gtm-area=\"左側欄_服務入口\" data-collapse-tippy=\"動畫瘋\" data-gtm-type=\"動畫瘋\"><div class=\"sidenav__icon service__icon icon-ani\"></div><p class=\"sidenav-section__title\">動畫瘋</p></a></li>",
+      "allHrefs": [
+        "https://ani.gamer.com.tw",
+        "https://ani.gamer.com.tw",
+        "https://ani.gamer.com.tw/",
+        "https://ani.gamer.com.tw/animeVideo.php?sn=52890",
+        "https://ani.gamer.com.tw/animeVideo.php?sn=52977",
+        "https://ani.gamer.com.tw/animeVideo.php?sn=52974",
+        "https://ani.gamer.com.tw/animeVideo.php?sn=52971",
+        "https://ani.gamer.com.tw/animeVideo.php?sn=52968",
+        "https://ani.gamer.com.tw/animeVideo.php?sn=52964",
+        "https://ani.gamer.com.tw/animeVideo.php?sn=53057",
+        "https://ani.gamer.com.tw/animeVideo.php?sn=53054",
+        "https://ani.gamer.com.tw/animeVideo.php?sn=51779"
+      ]
+    },
+    "sidenavRow": {
+      "tag": "DIV",
+      "childTags": [
+        "BUTTON.sidenav-section__item"
+      ],
+      "count": 1,
+      "rowsTotal": 15
+    },
+    "sidenavRows": [
+      {
+        "tag": "DIV",
+        "n": 1,
+        "firstText": "",
+        "hasAni": false
+      },
+      {
+        "tag": "DIV",
+        "n": 1,
+        "firstText": "首頁追蹤內容",
+        "hasAni": false
+      },
+      {
+        "tag": "DIV",
+        "n": 2,
+        "firstText": "自訂捷徑add_circle新增捷徑",
+        "hasAni": false
+      },
+      {
+        "tag": "UL",
+        "n": 5,
+        "firstText": "GNN新聞哈啦區動畫瘋巴哈商城NOW！電玩瘋創作大廳公會大廳實況大廳勇者造型勇者福利社巴哈電硬館貼圖商店酒館ACG資料庫 Android iOS PC 線上 P",
+        "hasAni": true
+      },
+      {
+        "tag": "UL",
+        "n": 13,
+        "firstText": "NOW！電玩瘋創作大廳公會大廳實況大廳勇者造型勇者福利社巴哈電硬館貼圖商店酒館ACG資料庫 Android iOS PC 線上 PC 單機 Web Game P",
+        "hasAni": false
+      },
+      {
+        "tag": "DIV",
+        "n": 2,
+        "firstText": "最近閱覽 暫無內容，快去探索哈啦板吧",
+        "hasAni": false
+      },
+      {
+        "tag": "DIV",
+        "n": 2,
+        "firstText": "我的哈啦板 暫無內容，快去追蹤哈啦板吧",
+        "hasAni": false
+      },
+      {
+        "tag": "DIV",
+        "n": 1,
+        "firstText": "導航捷徑設定",
+        "hasAni": false
+      }
+    ],
+    "frameworkHints": {
+      "nuxt": false,
+      "next": false,
+      "vueApp": false,
+      "react": false,
+      "jquery": "function"
+    },
+    "rec": {
+      "firstSeen": {
+        "a[href=\"https://ani.gamer.com.tw\"]": 682,
+        "a[href^=\"https://ani.gamer.com.tw\"]": 682,
+        ".sidenav-section__row": 682,
+        ".sidenav-section__item": 682,
+        ".sidenav-section__link": 682,
+        ".sidenav-section__title": 682,
+        ".service__icon.icon-ani": 682,
+        ".icon-ani": 682,
+        ".text-tooltip": 682
+      },
+      "lostAfterSeen": {},
+      "mutations": 115,
+      "removedWatched": 2,
+      "pushState": 0,
+      "replaceState": 0,
+      "popstate": 0
+    },
+    "bodyTextHead": " 註冊 登入 首頁 GNN新聞 哈啦區 動畫瘋 巴哈商城 顯示更多 最近閱覽 暫無內容，快去探索哈啦板吧 by migo PC 《Asterigos：失落迷城》世界觀續作《拂曉之光》首次實機試玩 遊戲總監談創作契機與設計理念 多平台 《柏德之門 3》開發商拉瑞安談新作《神諭》開發細節 揭露龐大抉擇分支、對話規模更勝以往 PC 《艾莉絲的世界》團隊新作《末日後書店》電玩瘋試玩影片 巴哈獨家曝光早期設計稿、創作起源 OLG 《無冕之燼》第二次 Steam 遊戲測試啟動 全新職業「暗夜追蹤者」與團隊副本「禁忌暗礁」登場 多平台 《阿索拉：星之祈願》於韓國 AGF 2026 盛大登場 打造體驗區、放映"
+  },
+  "forum-home": {
+    "url": "https://forum.gamer.com.tw/",
+    "finalUrl": "https://forum.gamer.com.tw/",
+    "status": 200,
+    "err": null,
+    "msToDCL": 1976,
+    "msToLoad": 4442,
+    "consoleErrCount": 3,
+    "title": "哈啦區 - 巴哈姆特",
+    "counts": {
+      "a[href=\"https://ani.gamer.com.tw\"]": 2,
+      "a[href^=\"https://ani.gamer.com.tw\"]": 2,
+      ".sidenav-section__row": 0,
+      ".sidenav-section__item": 0,
+      ".sidenav-section__link": 0,
+      ".sidenav-section__title": 0,
+      ".service__icon.icon-ani": 0,
+      ".icon-ani": 0,
+      ".TOP-btn": 0,
+      ".topb5": 0,
+      ".text-tooltip": 0
+    },
+    "samples": {
+      "a[href=\"https://ani.gamer.com.tw\"]": "<a href=\"https://ani.gamer.com.tw\" class=\"duration-300 ease-out select-none cursor-pointer text-base hover:text-primary focus-visible:text-primary text-secondary-text _navBtn_1mt2g_9\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" class=\"dark-icon h-6 w-6\"><defs><clipPath id=\"_r_o_serviceicon_anime_svg__clippath\"><path d=\"M0 0h23.9v23.9H0z\" style=\"fill: none;\"></path></clipPath></defs><g id=\"_r_o_serviceicon_anime_svg___圖層_1\" style=\"clip-path: url(&quot;#_r_o_serviceicon_anime_svg__clippath&quot;);\"><path d=\"M12.9 7.6c-.2 0-.4-.1-.5-.3L8.9 2c-.2",
+      "a[href^=\"https://ani.gamer.com.tw\"]": "<a href=\"https://ani.gamer.com.tw\" class=\"duration-300 ease-out select-none cursor-pointer text-base hover:text-primary focus-visible:text-primary text-secondary-text _navBtn_1mt2g_9\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" class=\"dark-icon h-6 w-6\"><defs><clipPath id=\"_r_o_serviceicon_anime_svg__clippath\"><path d=\"M0 0h23.9v23.9H0z\" style=\"fill: none;\"></path></clipPath></defs><g id=\"_r_o_serviceicon_anime_svg___圖層_1\" style=\"clip-path: url(&quot;#_r_o_serviceicon_anime_svg__clippath&quot;);\"><path d=\"M12.9 7.6c-.2 0-.4-.1-.5-.3L8.9 2c-.2"
+    },
+    "visible": {
+      "a[href=\"https://ani.gamer.com.tw\"]": {
+        "w": 48,
+        "h": 40,
+        "x": 8,
+        "y": 189,
+        "display": "flex",
+        "visibility": "visible"
+      },
+      "a[href^=\"https://ani.gamer.com.tw\"]": {
+        "w": 48,
+        "h": 40,
+        "x": 8,
+        "y": 189,
+        "display": "flex",
+        "visibility": "visible"
+      }
+    },
+    "aniLink": {
+      "href": "https://ani.gamer.com.tw",
+      "text": "",
+      "liClass": "",
+      "parentChain": [
+        "a.duration-300.ease-out.select-none.cursor-pointer.text-base.hover:text-primary.focus-visible:text-primary.text-secondary-text._navBtn_1mt2g_9",
+        "span#base-ui-_r_n_",
+        "li",
+        "ul",
+        "div.py-2.mx-2.not-last:border-b.not-last:border-primary-border",
+        "div.w-full.h-full.overflow-x-hidden.overflow-y-hidden.pb-[calc(theme(spacing.safe-bottom)+theme(spacing.11))]",
+        "span.relative.overflow-hidden.w-inherit.max-w-inherit.h-inherit.max-h-inherit"
+      ],
+      "liOuter": "<li><span id=\"base-ui-_r_n_\" data-base-ui-tooltip-trigger=\"\"><a href=\"https://ani.gamer.com.tw\" class=\"duration-300 ease-out select-none cursor-pointer text-base hover:text-primary focus-visible:text-primary text-secondary-text _navBtn_1mt2g_9\" tabindex=\"0\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" class=\"dark-icon h-6 w-6\"><defs><clipPath id=\"_r_o_serviceicon_anime_svg__clippath\"><path d=\"M0 0h23.9v23.9H0z\" style=\"fill: none;\"></path></clipPath></defs><g id=\"_r_o_serviceicon_anime_svg___圖層_1\" style=\"clip-path: url(&quot;#_r_o_serviceicon_anime_svg__clippath&quot;);\"><path d=\"M12.9 7.6c-.2 0-.4-.1-.5-.3L8.9 2c-.2-.3-.1-.7.2-.9s.7-.1.9.2l3.5 5.3c.2.3.1.7-.2.9-.1 0-.2.1-.4.1\" style=\"fill: rgb(70, 70, 70);\"></path><path d=\"M12.9 7.6c-.1 0-.3 0-.4-.1-.3-.2-.3-.6-.1-.9l3.3-4.2c.2-.3.6-.3.9-.1s.3.6.1.9l-3.3 4.2c-.1.2-.3.2-.5.2M11.5 15.1c-.4 0-.6-.3-.6-.",
+      "allHrefs": [
+        "https://ani.gamer.com.tw",
+        "https://ani.gamer.com.tw"
+      ]
+    },
+    "frameworkHints": {
+      "nuxt": false,
+      "next": false,
+      "vueApp": false,
+      "react": true,
+      "jquery": "function"
+    },
+    "rec": {
+      "firstSeen": {
+        "a[href=\"https://ani.gamer.com.tw\"]": 425,
+        "a[href^=\"https://ani.gamer.com.tw\"]": 425
+      },
+      "lostAfterSeen": {},
+      "mutations": 283,
+      "removedWatched": 0,
+      "pushState": 0,
+      "replaceState": 3,
+      "popstate": 0
+    },
+    "bodyTextHead": "註冊 登入 首頁 GNN新聞 哈啦區 動畫瘋 巴哈商城 顯示更多 哈啦區 全部 手機 PC TV 掌機 動漫畫 宅生活 站務 我的 看板活動 星布谷地 🎉【星布谷地】進板圖活動正式開始！🎉~ 1 棕色塵埃 2 442,025 165 板主：AmamiDPX4128 【閒聊】背叛之夜斐傑 2 新楓之谷 356,889 178 板主：gary830105 【問題】新職業的心得?嗎? 體驗極差 3 藍色星原：旅謠 184,228 202 板主：love0317only 【情報】特殊奇波掃圖路線 4 MapleStory Worlds 139,906 23 板主：s090076 【討論】砍力消賣洗"
+  },
+  "forum-B-60076": {
+    "url": "https://forum.gamer.com.tw/B.php?bsn=60076",
+    "finalUrl": "https://forum.gamer.com.tw/B.php?bsn=60076",
+    "status": 200,
+    "err": null,
+    "msToDCL": 293,
+    "msToLoad": 691,
+    "consoleErrCount": 0,
+    "title": "兒少保護警示 - 巴哈姆特",
+    "counts": {
+      "a[href=\"https://ani.gamer.com.tw\"]": 0,
+      "a[href^=\"https://ani.gamer.com.tw\"]": 0,
+      ".sidenav-section__row": 0,
+      ".sidenav-section__item": 0,
+      ".sidenav-section__link": 0,
+      ".sidenav-section__title": 0,
+      ".service__icon.icon-ani": 0,
+      ".icon-ani": 0,
+      ".TOP-btn": 0,
+      ".topb5": 1,
+      ".text-tooltip": 0
+    },
+    "samples": {
+      ".topb5": "<div class=\"nav-search-button topb5\" style=\"display: block;\" onclick=\"TopBar.showSearchBar();\"><i class=\"nav-search-icon\"></i></div>"
+    },
+    "visible": {
+      ".topb5": {
+        "w": 0,
+        "h": 0,
+        "x": 0,
+        "y": 0,
+        "display": "block",
+        "visibility": "visible"
+      }
+    },
+    "frameworkHints": {
+      "nuxt": false,
+      "next": false,
+      "vueApp": false,
+      "react": false,
+      "jquery": "function"
+    },
+    "rec": {
+      "firstSeen": {
+        ".topb5": 185
+      },
+      "lostAfterSeen": {},
+      "mutations": 25,
+      "removedWatched": 0,
+      "pushState": 0,
+      "replaceState": 0,
+      "popstate": 0
+    },
+    "bodyTextHead": "我要登入 註冊  兒少保護 您將進入的網頁，有不適合兒少瀏覽的內容 如要閱覽請先登入 放棄閱覽登入"
+  },
+  "_cHref": null,
+  "www-home-800px": {
+    "aniExists": true,
+    "aniRect": {
+      "w": 224,
+      "h": 40
+    },
+    "rowCount": 15
+  },
+  "apiGetQuestion": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "headersKept": {
+      "date": "Fri, 04 Dec 2026 15:39:49 GMT",
+      "content-type": "text/html; charset=UTF-8",
+      "server": "cloudflare",
+      "cf-ray": "(redacted)"
+    },
+    "hadSetCookie": false,
+    "bodyLength": 56,
+    "body": "{\"error\":1,\"nologin\":1,\"msg\":\"\\u8acb\\u5148\\u767b\\u5165\"}"
+  },
+  "apiGetQuestionNoReferer": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "body": "{\"error\":1,\"nologin\":1,\"msg\":\"\\u8acb\\u5148\\u767b\\u5165\"}"
+  }
+}

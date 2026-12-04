@@ -1,0 +1,26 @@
+// T268 第三輪：兩個動畫瘋連結分屬哪個容器（收合 rail vs 展開抽屜），各寬度可見性。唯讀。
+import { chromium } from "/home/ansible/.npm/_npx/a834d668983c9b97/node_modules/playwright/index.mjs";
+import fs from "node:fs";
+const OUT = process.argv[2];
+const browser = await chromium.launch({ headless: true, executablePath: "/home/ansible/.cache/ms-playwright/chromium-1243/chrome-linux64/chrome" });
+const res = {};
+for (const [site, url] of [["www", "https://www.gamer.com.tw/"], ["forum", "https://forum.gamer.com.tw/"]]) {
+  for (const w of [1920, 1440, 1024, 390]) {
+    const ctx = await browser.newContext({ viewport: { width: w, height: 900 }, locale: "zh-TW" });
+    await ctx.route("**/animeAnsQuestion.php*", (r) => r.abort());
+    const p = await ctx.newPage();
+    await p.goto(url, { waitUntil: "load", timeout: 45000 }).catch(() => {});
+    await p.waitForTimeout(3000);
+    res[`${site}-${w}`] = await p.evaluate(() => [...document.querySelectorAll('a[href="https://ani.gamer.com.tw"]')].map((a, i) => {
+      const r = a.getBoundingClientRect();
+      const chain = []; let n = a.parentElement; for (let k = 0; k < 14 && n && n !== document.body; k++, n = n.parentElement) chain.push(n.tagName.toLowerCase() + (n.id ? "#" + n.id : "") + (typeof n.className === "string" && n.className.trim() ? "." + n.className.trim().split(/\s+/).filter((c) => !c.includes("[")).slice(0, 5).join(".") : ""));
+      const top = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2);
+      return { index: i, rect: [Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)], hitTestOk: !!top && (top === a || a.contains(top)), chain };
+    }));
+    if (w === 1440) await p.screenshot({ path: `${OUT}/${site}-1440-rail.png`, clip: { x: 0, y: 0, width: 320, height: 420 } });
+    await ctx.close();
+  }
+}
+fs.writeFileSync(`${OUT}/probe3-result.json`, JSON.stringify(res, null, 2));
+await browser.close();
+console.log("done");
