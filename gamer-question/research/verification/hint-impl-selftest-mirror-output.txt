@@ -1,0 +1,94 @@
+PASS 靜態：@grant 只有 GM_xmlhttpRequest 與 GM_registerMenuCommand — ["GM_xmlhttpRequest","GM_registerMenuCommand"]
+FAIL 靜態：metadata 含 @noframes、@connect、2.0.0、author Vanisoul、無 updateURL
+PASS 靜態：保留舊 @updateHistory 並新增 2.0.0
+PASS 靜態：全檔無 innerHTML / insertAdjacentHTML / outerHTML 寫入
+PASS 靜態：無 console.log，console 呼叫只有 debug
+PASS 靜態：未使用 GM storage / document.cookie / topb5 class
+PASS fixture 主站：兩個側欄各掛 1 個入口 — ["div.main-sidebar__left","div.main-sidebar__brief"]
+PASS fixture 主站：入口 role=button、tabindex=0、aria-label/title、無 href/target/data-gtm
+PASS fixture 主站：插在動畫瘋 li 後，結構 li > a > div.icon-ani + p.title — {"liCls":"sidenav-section__item","prev":"https://ani.gamer.com.tw","inner":["DIV.sidenav__icon service__icon icon-ani","P.sidenav-section__title"]}
+PASS L1 主站入口 cursor:pointer — ["pointer","pointer"]
+PASS 選單：只註冊「開啟動畫瘋答題」一項 — ["開啟動畫瘋答題"]
+PASS 載入時不自動取題、不送答
+PASS 點擊入口：dialog 開啟並顯示題目與 4 個選項 — {"opts":4}
+PASS 選項 aria-label 格式「選項 A：…」 — "選項 A：選項一：非常長的選項文字，用來確認不會被截斷而是自動換行顯示，非常長非常長非常長"
+PASS 取題 GET 帶 nocache 與 timeout 10000 — {"kind":"get","method":"GET","nocache":true,"timeout":10000,"at":1796438228335}
+PASS head 樣式數不變（開啟 dialog 前後） — {"before":1}
+PASS 選項不截斷（white-space normal、長選項換行）且寬螢幕 2 欄 — {"whiteSpace":"normal","h":70,"cols":2}
+PASS 假 token 不出現在 DOM（題目顯示中）
+PASS 送答前 POST 次數 = 0
+PASS X 按鈕關閉，焦點回入口
+PASS 選單 callback 開啟 dialog 並取題
+PASS dialog 已開啟時再次觸發不重新取題
+PASS Esc 關閉
+PASS 點 backdrop 關閉，焦點回入口
+PASS 點 dialog 內容區不會關閉
+PASS 「關閉」按鈕關閉
+PASS 鍵盤 Tab 聚焦入口後 Enter 開啟 — {"tabs":2}
+PASS Space 開啟且頁面不捲動 — {"y0":0,"y1":0}
+PASS 送答：點選前 0 次、點選後 1 次、連點仍 1 次 — {"postsBefore":0,"after":1}
+PASS 送答參數 ans=3 且 token 為取題 token — {"ans":"3"}
+PASS 無回應設定時顯示伺服器 error msg（送答結果） — "送答結果mock：未設定送答回應5 秒後自動關閉"
+PASS L5 結果區無 role=alert、倒數 aria-live=off（main 維持 polite） — {"alerts":0,"cdLive":"off","mainLive":"polite"}
+PASS 送答後不提供重新取題
+PASS 假 token 不出現在 DOM（結果）
+PASS 假 token 與 userid 不出現在 console
+PASS 無 pageerror — []
+PASS 主站：兩處掛上後停止監看（不要求補回）
+PASS 取題 mock：已答過 → 無法取得題目＋原文 msg、不顯示重新取題（L7） — {"main":"無法取得題目今日已經答過題目了，一天僅限一次機會","footer":"關閉"}
+PASS 取題 mock：network error → 載入問題失敗＋重新取題 — {"main":"載入問題失敗，請檢查網路連線網路錯誤","footer":"重新取題關閉"}
+PASS 重新取題只發 GET（第 2 次 GET 成功顯示題目，POST 0）
+PASS 取題 mock：nologin → 請先登入＋登入連結、無重新取題 — {"main":"請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特","footer":"關閉"}
+PASS nologin 登入連結為固定常數
+PASS 取題 mock：非 JSON → 伺服器回應異常（格式異常）＋重新取題（L6） — {"main":"伺服器回應異常伺服器回應格式異常","footer":"重新取題關閉"}
+PASS 取題 mock：timeout → 載入失敗（逾時） — {"main":"載入問題失敗，請檢查網路連線連線逾時","footer":"重新取題關閉"}
+PASS 取題 mock：HTTP 503 → 伺服器回應異常＋重新取題（L6） — {"main":"伺服器回應異常伺服器回應異常（HTTP 503）","footer":"重新取題關閉"}
+PASS 取題 mock：network error → 載入失敗 — {"main":"載入問題失敗，請檢查網路連線網路錯誤","footer":"重新取題關閉"}
+PASS 取題 mock：缺 token/選項 → 題目格式異常 — {"main":"題目格式異常伺服器回傳的題目缺少必要欄位，請稍後再試。","footer":"重新取題關閉"}
+PASS L2 重新取題後：載入中焦點留在 dialog（關閉鈕） — {"doc":"DIV","inDialog":true,"text":"關閉","isOpt":false,"isQ":false}
+PASS R1 題目出現後焦點移到題目文字（非選項） — {"doc":"DIV","inDialog":true,"text":"測試題目：哪一個是正確答案？這是一段很長很長很長很長很長很長很長很長的題目文字","isOpt":false,"isQ":true}
+PASS R1 重新取題後連按 Enter 兩次：送答呼叫仍為 0、題目仍在 — {"posts":0}
+PASS R1 題目 tabindex=-1、選項群組 aria-describedby 指向題目 — {"desc":"gq-q","q":"-1"}
+PASS R3 送答中焦點在狀態文字（非關閉鈕） — {"doc":"DIV","inDialog":true,"text":"送答中…","isOpt":false,"isQ":false}
+PASS R3 結果出現後焦點在結果區（非關閉鈕） — {"doc":"DIV","inDialog":true,"text":"已送出答案焦點測試","isOpt":false,"isQ":false}
+PASS R3 選項上連按 Enter 兩次（延遲回應）：送答 1 次、dialog 仍開著並顯示結果與倒數 — {"posts":1,"open":true}
+PASS L2 鍵盤送答 POST 恰好 1 次、ans=2
+PASS L2 開啟時焦點在 × 鈕，題目載入後不被搶走 — {"doc":"DIV","inDialog":true,"text":"×","isOpt":false,"isQ":false}
+PASS R3 選項上連按 Enter 兩次（立即回應）：送答 1 次、dialog 仍開著並顯示結果與倒數 — {"posts":1,"open":true}
+PASS 取題 mock：seq 過期回應被忽略（關閉後才到） — "無法取得題目第二輪錯誤"
+PASS 送答 mock：成功（ok+gift）→ 已送出答案＋gift 原文＋倒數 5 秒 — {"main":"已送出答案恭喜您得到：300 巴幣5 秒後自動關閉"}
+PASS 倒數每秒更新（約 1 秒後顯示 4 秒） — "0 巴幣4 秒後自動關閉"
+PASS 倒數到 0 自動關閉，焦點回入口
+PASS 假 token 不出現在 console（送答流程）
+PASS 送答 mock：成功（無 ok、有 gift） — {"main":"已送出答案獲得 100 巴幣5 秒後自動關閉"}
+PASS 送答 mock：成功（無 ok、無 gift、有 msg） — {"main":"已送出答案已完成5 秒後自動關閉"}
+PASS 送答 mock：成功（空物件）→ 結果不明提示 — {"main":"已送出答案已送出，結果不明，請至動畫瘋確認5 秒後自動關閉"}
+PASS 送答 mock：error → 送答結果＋msg 原文、仍倒數 — {"main":"送答結果答題錯誤5 秒後自動關閉"}
+PASS 送答 mock：timeout → 送答結果不明、請勿重複作答 — {"main":"送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉"}
+PASS 送答 mock：HTTP 500 → 送答結果不明、請勿重複作答 — {"main":"送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉"}
+PASS 送答 mock：非 JSON → 送答結果不明、請勿重複作答 — {"main":"送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉"}
+PASS 送答 mock：network error → 送答結果不明、請勿重複作答 — {"main":"送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉"}
+PASS 送出中顯示「送答中…」且選項不可再點
+PASS 送出中關閉 → 結果以 toast（aria-live=polite）顯示、dialog 不自行開啟 — "動畫瘋答題｜已送出答案：晚到的獎勵"
+PASS toast 5 秒後自動消失
+PASS toast 後再開啟：狀態已重設為 idle，重新取題
+PASS 送出中關閉後再開啟：顯示「送答中…」且取題呼叫未增加 — "送答中…"
+PASS 再開啟後結果回到 dialog 並倒數
+PASS 倒數中手動關閉後計時器已清除：下次開啟 6 秒後仍開著且顯示題目
+PASS 手機寬度 390：dialog 全螢幕、選項 1 欄 — {"w":390,"h":800,"cols":1}
+PASS M1 先有 p.TOP-btn、側欄晚出現：TOP-btn 掛上後仍繼續監看，側欄兩處也掛上 — {"early":["p.TOP-btn"],"late":["p.TOP-btn","div.main-sidebar__left","div.main-sidebar__brief"]}
+PASS L3 rAF 暫停時：逾時前同步 run() 補掛側欄（逾時前 0、逾時後 2） — {"before":0,"after":2}
+PASS fixture 論壇首頁：兩個 aside 各掛 1 個入口，複製 a className、svg 無 id — ["aside._aside_x._compact_x","aside._aside_x"]
+PASS fixture 論壇首頁：收合列只有圖示（含「答」標記），抽屜有文字 — ["答","答動畫瘋答題"]
+PASS 論壇首頁：手動移除入口後自動補回（第 1 次）
+PASS 論壇首頁：整個替換 aside 後自動補回（第 2 次）
+PASS 論壇首頁：第 3–5 次補回成功
+PASS 論壇首頁：每分鐘超過 5 次後不再補回並停止監看，留 console debug — {"after":1}
+PASS 論壇首頁：選單備援仍可開啟
+PASS 論壇首頁 fixture 無 pageerror — []
+PASS 論壇首頁：補回節流（兩次補回間隔 ≥ 500ms） — [537,1538]
+PASS fixture B/C（有 TOP-btn）：掛 1 個 gq-topbtn，不用 topb5 — [{"where":"p.TOP-btn","cls":"gq-topbtn","rect":[27,16,72,24],"visible":true,"role":"button","tabindex":"0","aria":"動畫瘋答題","title":"動畫瘋答題","href":null,"gtm":false,"target":null}]
+PASS fixture B/C：點擊開啟 dialog
+PASS fixture B/C（無 TOP-btn）：不掛入口、無錯誤
+
+91/92 passed; failed=1

@@ -1,0 +1,456 @@
+{
+ "at": "2026-12-05T02:51:37.450Z",
+ "live": {
+  "list": 0,
+  "article": 0,
+  "other": 0
+ },
+ "ansNetworkAttempts": 0,
+ "pass": 68,
+ "fail": 0,
+ "results": [
+  {
+   "group": "static",
+   "name": "node --check",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "static",
+   "name": "@version 2.1.0",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "static",
+   "name": "@connect 含 home.gamer.com.tw（與 ani、api）",
+   "pass": true,
+   "detail": [
+    "ani.gamer.com.tw",
+    "api.gamer.com.tw",
+    "home.gamer.com.tw"
+   ]
+  },
+  {
+   "group": "static",
+   "name": "@grant 仍只有 GM_xmlhttpRequest、GM_registerMenuCommand",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "static",
+   "name": "@updateHistory 2.1.0 (2026-12-05) 且保留舊紀錄",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "static",
+   "name": "無 innerHTML/outerHTML/insertAdjacentHTML/document.write",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "static",
+   "name": "以 DOMParser 解析來源",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "static",
+   "name": "文章連結只用固定前綴 + 數字 sn",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "static",
+   "name": "POST 只在 submitAnswer（全檔 \"POST\" 一處）",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "static",
+   "name": "建議答案流程不呼叫 submitAnswer/focus",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "static",
+   "name": "無 console.log 等輸出",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "no-click",
+   "name": "題目畫面顯示「查閱建議答案」按鈕",
+   "pass": true,
+   "detail": "查閱建議答案"
+  },
+  {
+   "group": "no-click",
+   "name": "未按按鈕時對 home.gamer.com.tw 與列表的請求為 0",
+   "pass": true,
+   "detail": [
+    "https://ani.gamer.com.tw/ajax/animeGetQuestion.php"
+   ]
+  },
+  {
+   "group": "no-click",
+   "name": "未按按鈕時建議區為空、無選項標示",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "no-click",
+   "name": "結果畫面沒有建議按鈕，且送答後仍未查詢來源",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "no-click",
+   "name": "無頁面錯誤",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "mock-match",
+   "name": "今天的文章優先：列表後第一個文章請求是今天的 sn",
+   "pass": true,
+   "detail": [
+    "https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10",
+    "https://home.gamer.com.tw/artwork.php?sn=100"
+   ]
+  },
+  {
+   "group": "mock-match",
+   "name": "非數字 sn 被略過，不產生請求",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "mock-match",
+   "name": "比對成功後不再抓其他文章",
+   "pass": true,
+   "detail": [
+    "https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10",
+    "https://home.gamer.com.tw/artwork.php?sn=100"
+   ]
+  },
+  {
+   "group": "mock-match",
+   "name": "選項打亂後依文字對應：建議 C. 狗派",
+   "pass": true,
+   "detail": "建議答案：C. 狗派（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+  },
+  {
+   "group": "mock-match",
+   "name": "對應選項加上視覺標示（index 2）",
+   "pass": true,
+   "detail": [
+    2
+   ]
+  },
+  {
+   "group": "mock-match",
+   "name": "來源連結為固定前綴 + 數字 sn",
+   "pass": true,
+   "detail": "https://home.gamer.com.tw/artwork.php?sn=100"
+  },
+  {
+   "group": "mock-match",
+   "name": "來源請求皆為 GET 且 anonymous（不帶 cookie）",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "mock-match",
+   "name": "顯示建議後送答呼叫 0 次",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "mock-match",
+   "name": "焦點不在選項上（仍在建議按鈕）",
+   "pass": true,
+   "detail": "shadow:BUTTON.btn"
+  },
+  {
+   "group": "mock-match",
+   "name": "選項仍可操作（未被停用）",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "mock-match",
+   "name": "文章內 script 未執行",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "mock-match",
+   "name": "建議選項 aria-label 註明（建議答案）",
+   "pass": true,
+   "detail": "選項 C：狗派（建議答案）"
+  },
+  {
+   "group": "mock-match",
+   "name": "再次查詢：文章使用快取，只多 1 次列表請求",
+   "pass": true,
+   "detail": [
+    "https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10",
+    "https://home.gamer.com.tw/artwork.php?sn=100",
+    "https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10"
+   ]
+  },
+  {
+   "group": "mock-match",
+   "name": "再次查詢結果相同",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "mock-match",
+   "name": "使用者點選後才送出 1 次",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "mock-match",
+   "name": "token 不在 console",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "mock-match",
+   "name": "無頁面錯誤",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "mismatch",
+   "name": "題目不同：顯示「找不到相符題目」",
+   "pass": true,
+   "detail": "找不到相符題目"
+  },
+  {
+   "group": "mismatch",
+   "name": "往回比對列表內全部文章（2 篇）",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "mismatch",
+   "name": "無選項標示、送答 0 次、選項可用",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "mismatch",
+   "name": "按鈕改為可重試",
+   "pass": true,
+   "detail": "重新查閱建議答案"
+  },
+  {
+   "group": "mismatch",
+   "name": "題目相同但找不到對應選項：視為比對失敗",
+   "pass": true,
+   "detail": "找不到相符題目"
+  },
+  {
+   "group": "normalize",
+   "name": "全形／半形、大小寫、空白正規化後比對成功（C. RIN）",
+   "pass": true,
+   "detail": "建議答案：C. RIN（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+  },
+  {
+   "group": "errors",
+   "name": "列表 HTTP 500：顯示錯誤、題目與選項不受影響",
+   "pass": true,
+   "detail": "查閱建議答案失敗：伺服器回應異常（HTTP 500）"
+  },
+  {
+   "group": "errors",
+   "name": "查詢失敗後仍可正常手動送答（POST 1 次）",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "errors",
+   "name": "列表非 JSON：顯示錯誤、題目與選項不受影響",
+   "pass": true,
+   "detail": "來源格式無法解析"
+  },
+  {
+   "group": "errors",
+   "name": "列表 JSON 結構不符：顯示錯誤、題目與選項不受影響",
+   "pass": true,
+   "detail": "來源格式無法解析"
+  },
+  {
+   "group": "errors",
+   "name": "列表沒有動漫通文章：顯示錯誤、題目與選項不受影響",
+   "pass": true,
+   "detail": "來源格式無法解析"
+  },
+  {
+   "group": "errors",
+   "name": "列表 timeout：顯示錯誤、題目與選項不受影響",
+   "pass": true,
+   "detail": "查閱建議答案失敗：連線逾時"
+  },
+  {
+   "group": "errors",
+   "name": "列表網路錯誤：顯示錯誤、題目與選項不受影響",
+   "pass": true,
+   "detail": "查閱建議答案失敗：網路錯誤"
+  },
+  {
+   "group": "errors",
+   "name": "文章 HTTP 404：顯示錯誤、題目與選項不受影響",
+   "pass": true,
+   "detail": "查閱建議答案失敗：伺服器回應異常（HTTP 404）"
+  },
+  {
+   "group": "errors",
+   "name": "文章 timeout：顯示錯誤、題目與選項不受影響",
+   "pass": true,
+   "detail": "查閱建議答案失敗：連線逾時"
+  },
+  {
+   "group": "errors",
+   "name": "文章非預期 HTML（無 #article_content）：顯示錯誤、題目與選項不受影響",
+   "pass": true,
+   "detail": "來源格式無法解析"
+  },
+  {
+   "group": "errors",
+   "name": "文章缺答案行：顯示錯誤、題目與選項不受影響",
+   "pass": true,
+   "detail": "來源格式無法解析"
+  },
+  {
+   "group": "errors",
+   "name": "失敗後再按一次可重試成功",
+   "pass": true,
+   "detail": "建議答案：B. 狗派（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+  },
+  {
+   "group": "errors",
+   "name": "M1 第一次文章非預期 HTML：來源格式無法解析",
+   "pass": true,
+   "detail": "來源格式無法解析"
+  },
+  {
+   "group": "errors",
+   "name": "M1 重試：文章被重抓（共 2 次）且比對成功",
+   "pass": true,
+   "detail": {
+    "hint": "建議答案：B. 狗派（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。",
+    "articleFetches": 2
+   }
+  },
+  {
+   "group": "errors",
+   "name": "M1 解析成功後才快取：第三次不再抓文章",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "xss",
+   "name": "來源內的 script／onerror／iframe 都未執行",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "xss",
+   "name": "來源文字以文字顯示（含原樣的 <img …>）",
+   "pass": true,
+   "detail": "建議答案：A. <img src=x onerror=window.__pwn=1>（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+  },
+  {
+   "group": "xss",
+   "name": "無頁面錯誤",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "late",
+   "name": "查詢中顯示「查詢中…」",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "late",
+   "name": "查詢中再按不重複請求",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "late",
+   "name": "關閉 dialog 時 abort 進行中的來源請求",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "late",
+   "name": "關閉後晚到：不抓文章",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "late",
+   "name": "重新開啟後建議區為初始狀態",
+   "pass": true,
+   "detail": {
+    "hint": "",
+    "btn": "查閱建議答案"
+   }
+  },
+  {
+   "group": "late",
+   "name": "重新取題後舊文章回應晚到：不寫入建議、不標示選項",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "late",
+   "name": "晚到的舊回應未寫入快取（再查重新抓文章並成功）",
+   "pass": true,
+   "detail": 2
+  },
+  {
+   "group": "late",
+   "name": "查詢中送答：送答 1 次、結果正常顯示",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "late",
+   "name": "送答後列表晚到：不抓文章、不改畫面",
+   "pass": true,
+   "detail": null
+  },
+  {
+   "group": "live",
+   "name": "略過（--no-live）",
+   "pass": null,
+   "observation": true,
+   "detail": null
+  },
+  {
+   "group": "safety",
+   "name": "送答 URL 網路層嘗試 0 次",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "group": "safety",
+   "name": "代發只限建議答案來源（其他 URL 0 次）",
+   "pass": true,
+   "detail": {
+    "list": 0,
+    "article": 0,
+    "other": 0
+   }
+  }
+ ]
+}

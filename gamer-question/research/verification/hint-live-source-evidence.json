@@ -1,0 +1,101 @@
+{
+ "fetchedAt": "2026-12-05T02:25Z（台北 10:25），未登入、curl 不帶 cookie",
+ "creationPhp": {
+  "request": "GET https://home.gamer.com.tw/creation.php?owner=blackxblue",
+  "status": 302,
+  "location": "profile/index_creation.php?&owner=blackxblue&type=kind1&kind1=0&page=",
+  "finalHtmlBytes": 60544,
+  "artworkLinks": 0,
+  "dongmantongTitles": 0,
+  "listScript": [
+   "window.creation = new ProfileCreation('#creation-list', 'blackxblue', );",
+   "creation.fetchList('kind1', 0, viewType, '', '');"
+  ],
+  "jsFetch": "home_profile.js: fetch(`https://api.gamer.com.tw/home/v2/creation_list.php?${owner,page,row}`,{credentials:'include'})"
+ },
+ "creationListApi": {
+  "request": "GET https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10",
+  "status": 200,
+  "contentType": "application/json; charset=utf-8",
+  "total": 3608,
+  "totalPage": 361,
+  "list": [
+   {
+    "csn": "6442957",
+    "title": "[動畫瘋]12/05 動漫通",
+    "ctime": "10 小時前",
+    "nick": "X洨妹",
+    "content": "[12/05 動漫通]\n關聯：可愛過頭大危機\n問題：可愛過頭大危機動畫第01話，矢薙華澄是什麼派?"
+   },
+   {
+    "csn": "6442338",
+    "title": "[動畫瘋]12/04 動漫通",
+    "ctime": "昨天 00:08",
+    "nick": "X洨妹",
+    "content": "[12/04 動漫通]\n關聯：鐵旅！meet with 鐵道少女\n問題：《鐵旅！meet with 鐵道少女》裡，美咲雖然是為了存旅費而打工，但她還是拿一部分薪"
+   },
+   {
+    "csn": "6441726",
+    "title": "[動畫瘋]12/03 動漫通",
+    "ctime": "前天 00:05",
+    "nick": "X洨妹",
+    "content": "[12/03 動漫通]\n關聯：冰菓\n問題：動畫《冰菓》第一話提到 折木奉太郎 就讀的高中為?"
+   },
+   {
+    "csn": "6441177",
+    "title": "[動畫瘋]12/02 動漫通",
+    "ctime": "12-02 00:05",
+    "nick": "X洨妹",
+    "content": "[12/02 動漫通]\n關聯：炎炎消防隊\n問題：動畫《炎炎消防隊》第一季第一話提到 第8特殊消防隊 的修女為?"
+   },
+   {
+    "csn": "6440579",
+    "title": "[動畫瘋]12/01 動漫通",
+    "ctime": "12-01 00:01",
+    "nick": "X洨妹",
+    "content": "[12/01 動漫通]\n關聯：異獸魔都\n問題：《異獸魔都 第二季》中，能井和心前往老大俱樂部找煙老大，然後他們才剛到門口，就看見惠比壽扮演著艾拉比絲的樣子在工作"
+   },
+   {
+    "csn": "6440054",
+    "title": "[動畫瘋]11/30 動漫通",
+    "ctime": "11-30 00:17",
+    "nick": "X洨妹",
+    "content": "[11/30 動漫通]\n關聯：櫻花莊的寵物女孩\n問題：櫻花莊的寵物女孩裡,椎名真白的房號是多少?"
+   },
+   {
+    "csn": "6439436",
+    "title": "[動畫瘋]11/29 動漫通",
+    "ctime": "11-29 00:05",
+    "nick": "X洨妹",
+    "content": "[11/29 動漫通]\n關聯：泛而不精的我被逐出了勇者隊伍\n問題：動畫《泛而不精的我被逐出了勇者隊伍》第一話提到 被逐出勇者隊伍的歐倫 在迷宮救了的夜空銀兔成員"
+   },
+   {
+    "csn": "6438904",
+    "title": "[動畫瘋]11/28 動漫通",
+    "ctime": "11-28 00:08",
+    "nick": "X洨妹",
+    "content": "[11/28 動漫通]\n關聯：獵人 Hunter x Hunter\n問題：小傑在鯨魚島上的阿姨叫什麼名字?"
+   },
+   {
+    "csn": "6438389",
+    "title": "[動畫瘋]11/27 動漫通",
+    "ctime": "11-27 00:08",
+    "nick": "X洨妹",
+    "content": "[11/27 動漫通]\n關聯：MAGI 魔奇少年\n問題：雅姆萊哈的魔法是哪一種？"
+   },
+   {
+    "csn": "6437808",
+    "title": "[動畫瘋]11/26 動漫通",
+    "ctime": "11-26 00:01",
+    "nick": "X洨妹",
+    "content": "[11/26 動漫通]\n關聯：K-ON！！輕音部\n問題：作品《K-ON！！輕音部》裡，小律想讓小澪上台唸作文的時候不要那麼緊張，試著用爸爸以前教她過的觀眾變成馬"
+   }
+  ]
+ },
+ "artwork": {
+  "request": "GET https://home.gamer.com.tw/artwork.php?sn=6442957",
+  "status": 200,
+  "h1": "<h1 class=\"article-title\">[動畫瘋]12/05 動漫通</h1>",
+  "articleContentHtml": "<div id=\"article_content\" class=\"text-paragraph article_container\"><div bgcolor=#252728>[12/05 動漫通]</div><div bgcolor=#252728>關聯：可愛過頭大危機</div><div bgcolor=#252728>問題：可愛過頭大危機動畫第01話，矢薙華澄是什麼派?</div><div bgcolor=#252728>1.貓派</div><div bgcolor=#252728>2.狗派</div><div bgcolor=#252728>3.鳥派</div><div bgcolor=#252728>4.魚派</div><div bgcolor=#252728><br></div><div bgcolor=#252728>A:2</div><script>…（文章內嵌 script，略）"
+ }
+}
