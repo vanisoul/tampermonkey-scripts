@@ -11,6 +11,8 @@
 
 ## 安裝
 
+[Greasy Fork 安裝頁](https://greasyfork.org/zh-TW/scripts/609167)（0.3.0，MIT）。
+
 1. 安裝 Tampermonkey，並依瀏覽器要求允許使用者腳本執行。
 2. 開啟本資料夾的 [`anihk-streaming-enhancer.user.js`](./anihk-streaming-enhancer.user.js)，使用 GitHub Raw 原始檔網址開啟並安裝；也可將完整內容貼到 Tampermonkey 的新腳本編輯器。
 3. 前往 <https://anihk.com/anime/a-wild-last-boss-appeared-season-2>。

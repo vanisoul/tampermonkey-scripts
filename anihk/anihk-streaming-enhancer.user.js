@@ -1,6 +1,7 @@
 // ==UserScript==
 // @name         ANIHK 正版平台查詢
 // @author       Vanisoul
+// @license      MIT
 // @namespace    https://github.com/vanisoul/tampermonkey-scripts
 // @version      0.3.0
 // @description  整合正版觀看平台與地區資料，永久本地快取並支援手動重抓

@@ -8,6 +8,7 @@
 
 | Greasy Fork 專案 | 版本 | 同步來源（repo 相對路徑） |
 | --- | --- | --- |
+| [609167 — ANIHK 正版平台查詢](https://greasyfork.org/zh-TW/scripts/609167) | 0.3.0 | `anihk/anihk-streaming-enhancer.user.js` |
 | [394445 — Bilibili 播放增強](https://greasyfork.org/zh-TW/scripts/394445) | 4.0.0 | `bilibili/bilibili-enhancer.user.js` |
 | [476482 — 動畫瘋播放增強](https://greasyfork.org/zh-TW/scripts/476482) | 2.1.0 | `ani-gamer/ani-gamer-player.user.js` |
 | [483632 — 愛奇藝快轉](https://greasyfork.org/zh-TW/scripts/483632) | 2.1.0 | `iqiyi/iqiyi-skip.user.js` |
@@ -41,7 +42,9 @@ GitHub「Webhooks → Recent deliveries」可檢查傳遞結果；Greasy Fork �
 
 ## 其他尚未發佈的腳本
 
-Netflix、YouTube、LINE TV、ANIHK、Anime1、Bilibili 漫畫、優酷未出現在原先公開清單，本次未擅自建立新專案；需確認後再新增。
+ANIHK 已於 2026-12-05 透過 `greasyfork-mcp@0.1.3` 建立為 609167，MCP 讀回狀態為 `verified`，原始碼 SHA-256 與本機一致；說明僅包含摘要與原始碼連結。補上與專案一致的 `@license MIT`，不略過缺少授權的警告。
+
+Netflix、YouTube、LINE TV、Anime1、Bilibili 漫畫、優酷未出現在原先公開清單，未擅自建立新專案；需確認後再新增。
 
 ## 官方資料
 
