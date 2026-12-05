@@ -21,6 +21,10 @@
 | T293 | 實站唯讀探查播放器緩衝設定 | w3N:p4 / yk-probe | youku/research/2026-12-05-site-probe.md、youku/research/site-probe/** | review（調度者已驗證並提交；實站被滑塊驗證擋，僅靜態分析） |
 | T294 | 評估與功能盤點提案、SPEC 草案（after T292、T293） | w3N:p5（未取得 herdr 名稱，以 pane ID 指定） | youku/2026-12-05-youku-native-assessment.md、youku/SPEC.md | review（三輪修正，T295 兩輪審查通過，已提交） |
 | T295 | 獨立審查評估與 SPEC 草案（after T294） | w3N:p6 / yk-review | youku/research/2026-12-05-spec-review.md | review（兩輪，已提交） |
+| T322 | SPEC 2.0.0 定稿與使用者決定紀錄 | w3N:p5 | youku/SPEC.md、youku/2026-12-05-youku-native-assessment.md | review（已提交） |
+| T323 | 實作 2.0.0 腳本、測試、README | w3N:p8 / yk-impl（tab w3N:t3） | youku/youku-buffer.user.js、youku/tests/**、youku/README.md | started |
+| T324 | 獨立審查 2.0.0 腳本與測試 | 未建立 | 只讀 | open |
+| T325 | 移除舊程式（2 檔） | 調度者 | src/youku-buffer-time-change.tsx、dist/src/youku-buffer-time-change.js | open（需實站驗收通過或使用者接受只模擬） |
 
 本檔只由調度者維護。
 
@@ -32,8 +36,7 @@
 
 ## 待決事項
 
-- 等待使用者確認 youku/2026-12-05-youku-native-assessment.md 第 4 節 D1–D17 與第 5 節移除範圍。
-- 是否請使用者在自己的瀏覽器執行 site-probe/devtools-readonly-check.js（唯讀），以及是否授權 R4 改值實測。
+- 使用者 2026-12-05 確認 D1–D17 全部照推薦（含 D7 移除範圍、D10 由使用者瀏覽器實站驗收）。
 
 ## Lessons
 
