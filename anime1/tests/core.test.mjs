@@ -5,7 +5,10 @@ import { describe, test } from "node:test";
 import { loadUserscript, readUserscript, SPEC_PATH } from "./support.mjs";
 
 const core = loadUserscript();
-const { DEFAULT_SETTINGS, validateSettings, normalizeSettings, shortcutAction, seekTarget, pickTargetVideo, findNextLink } = core;
+const {
+  DEFAULT_SETTINGS, validateSettings, normalizeSettings, shortcutAction, seekTarget, pickTargetVideo, findNextLink,
+  parseFormNumber,
+} = core;
 const plain = (value) => JSON.parse(JSON.stringify(value));
 const settingsWith = (patch) => plain(normalizeSettings({ ...DEFAULT_SETTINGS, ...patch }));
 
@@ -24,6 +27,7 @@ describe("檔案與 Metadata", () => {
   test("原生 IIFE、use strict、Symbol 旗標，沒有外部依賴", () => {
     assert.match(source, /^\(function \(\) \{\n"use strict";/m);
     assert.match(source, /Symbol\.for\("anime1-player:v1:instance"\)/);
+    assert.match(source, /const DOM_MARKER = "data-anime1-player";/);
     assert.doesNotMatch(source, /@require|\bReact\b|@mui|\bimport\s|\brequire\(/);
     assert.equal(core.SETTINGS_KEY, "anime1-player:v1:settings");
   });
@@ -78,6 +82,24 @@ describe("設定逐欄驗證", () => {
       assert.equal(settings.skipKey, "j");
       assert.equal(settings.rewindKey, "h");
       if (raw.rewindKey) assert.equal(errors.rewindKey, "不可與快轉鍵相同");
+    }
+  });
+});
+
+describe("表單數字格式", () => {
+  test("整數欄只接受純數字", () => {
+    assert.equal(parseFormNumber("30", "int"), 30);
+    assert.equal(parseFormNumber("0", "int"), 0);
+    for (const text of ["0x10", "1e1", " 30", "30 ", "-1", "+5", "1.5", "", "abc", "３０"]) {
+      assert.ok(Number.isNaN(parseFormNumber(text, "int")), JSON.stringify(text));
+    }
+  });
+
+  test("速度欄允許小數", () => {
+    assert.equal(parseFormNumber("1.25", "decimal"), 1.25);
+    assert.equal(parseFormNumber("2", "decimal"), 2);
+    for (const text of ["1e0", ".5", "1.", "0x1", " 1", ""]) {
+      assert.ok(Number.isNaN(parseFormNumber(text, "decimal")), JSON.stringify(text));
     }
   });
 });

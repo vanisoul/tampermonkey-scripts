@@ -56,7 +56,7 @@ async function openSite(path, { settings, config = {} } = {}) {
     await page.evaluate(([key, value]) => localStorage.setItem("__gm_store", JSON.stringify({ [key]: value })), [SETTINGS_KEY, settings]);
   }
   await page.goto(`https://anime1.me${path}`);
-  await page.waitForFunction(() => window.__menus && window.__menus.size > 0);
+  if (!config.marked) await page.waitForFunction(() => window.__menus && window.__menus.size > 0);
   return { page, errors, close: () => context.close() };
 }
 
@@ -77,8 +77,8 @@ const seek = (page, vid, time) => page.$eval(videoSelector(vid), (v, t) => new P
   v.currentTime = t;
 }), time);
 const toastText = (page) => page.evaluate(() => {
-  const toast = document.querySelector("[data-anime1-player-ui]").shadowRoot.querySelector(".toast");
-  return toast.hidden ? null : toast.textContent;
+  const toast = document.querySelector("[data-anime1-player-ui]")?.shadowRoot.querySelector(".toast");
+  return !toast || toast.hidden ? null : toast.textContent;
 });
 const waitToast = (page, text, timeout = 5000) => page.waitForFunction((t) => {
   const toast = document.querySelector("[data-anime1-player-ui]")?.shadowRoot.querySelector(".toast");
@@ -112,6 +112,9 @@ describe("瀏覽器（模擬頁面）", () => {
       // 換來源後重新套用
       await page.$eval(videoSelector("a"), (v) => { v.src = window.__wav(60); return v.play(); });
       await page.waitForFunction((s) => document.querySelector(s).playbackRate === 1.5, videoSelector("a"));
+      // 同網址重新載入（loadstart）也視為新來源，重新套用
+      await page.$eval(videoSelector("a"), (v) => { v.playbackRate = 1.25; v.load(); return v.play(); });
+      await page.waitForFunction((s) => document.querySelector(s).playbackRate === 1.5, videoSelector("a"));
       // 其他分頁改設定（remote = true）：立即套用新速度、選單同步
       await page.evaluate((key) => {
         const next = { defaultSpeed: 2, autoStart: false };
@@ -126,11 +129,37 @@ describe("瀏覽器（模擬頁面）", () => {
     } finally { await close(); }
   });
 
-  it("自動播放被擋時提示", async () => {
-    const { page, errors, close } = await openSite("/?p=101", { config: { block: true } });
+  it("自動開始：有來源但被擋約 4 秒提示；仍在載入時延後，最多約 12 秒；載入慢但會播放時不提示", async () => {
+    const TEXT = "尚未開始播放，若被瀏覽器擋下請手動點擊播放";
+    const [blocked, noSource, slow] = await Promise.all([
+      openSite("/?p=101", { config: { blockPlay: true } }),
+      openSite("/?p=101", { config: { block: true } }),
+      openSite("/?p=101", { config: { playDelay: 6000 } }),
+    ]);
     try {
-      await waitToast(page, "瀏覽器擋下自動播放，請手動點擊播放", 7000);
-      assert.equal(await page.evaluate(() => window.__bigPlayClicks), 1);
+      const sinceClick = (page) => page.evaluate(() => performance.now() - window.__bigPlayClickedAt);
+      await waitToast(blocked.page, TEXT, 7000);
+      const blockedAfter = await sinceClick(blocked.page);
+      assert.ok(blockedAfter >= 3900 && blockedAfter < 6000, `有來源但被擋：約 4 秒提示（${blockedAfter} ms）`);
+      assert.equal(await noSource.page.evaluate(() => window.__bigPlayClicks), 1);
+      assert.equal(await toastText(noSource.page), null, "尚未取得來源，延後檢查");
+      await waitPlaying(slow.page, "a");
+      await waitToast(noSource.page, TEXT, 9000);
+      const noSourceAfter = await sinceClick(noSource.page);
+      assert.ok(noSourceAfter >= 11900 && noSourceAfter < 14000, `尚未取得來源：約 12 秒才放棄（${noSourceAfter} ms）`);
+      assert.notEqual(await toastText(slow.page), TEXT, "最後有播放就不提示");
+      for (const site of [blocked, noSource, slow]) assert.deepEqual(site.errors, []);
+    } finally { await Promise.all([blocked, noSource, slow].map((site) => site.close())); }
+  });
+
+  it("自動開始等待播放器期間關閉設定就不再點擊", async () => {
+    const { page, errors, close } = await openSite("/?p=101", { config: { initDelay: 1200 } });
+    try {
+      await clickMenu(page, "自動開始：✓");
+      await page.waitForSelector("#vjs-a .vjs-big-play-button");
+      await sleep(800);
+      assert.equal(await page.evaluate(() => window.__bigPlayClicks), 0);
+      assert.equal(await media(page, "a", "v.paused"), true);
       assert.deepEqual(errors, []);
     } finally { await close(); }
   });
@@ -214,18 +243,34 @@ describe("瀏覽器（模擬頁面）", () => {
   });
 
   it("下一集倒數：取消按鈕、Esc、拖回區間外重新啟用與自動取消，倒數結束跳轉；最新集提示沒有下一集", async () => {
-    const { page, errors, close } = await openSite("/?p=101", { settings: { endOffset: 5, nextCountdown: 2 } });
+    const { page, errors, close } = await openSite("/?p=101", { settings: { endOffset: 5, nextCountdown: 3 } });
     try {
       await waitPlaying(page, "a");
-      await seek(page, "a", 56);
+      const cancel = ui(page).getByRole("button", { name: "取消" });
+      await seek(page, "a", 55);
+      await waitToast(page, "3 秒後播放下一集");
+      // 按下與放開跨過換秒，仍可取消（按鈕不重建）
+      const box = await cancel.boundingBox();
+      await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+      await page.mouse.down();
       await waitToast(page, "2 秒後播放下一集");
-      await ui(page).getByRole("button", { name: "取消" }).click();
+      await page.mouse.up();
       await waitToast(page, "已取消自動下一集");
-      await sleep(2500);
+      await sleep(3000);
       assert.equal(page.url(), "https://anime1.me/?p=101", "取消後不跳轉，也不在區間內重新觸發");
 
       await seek(page, "a", 10); // 拖回區間外重新啟用
-      await seek(page, "a", 56);
+      await seek(page, "a", 55);
+      await waitToast(page, "3 秒後播放下一集");
+      // 鍵盤聚焦「取消」跨秒仍保留，Enter 可取消
+      await cancel.focus();
+      await waitToast(page, "2 秒後播放下一集");
+      assert.equal(await ui(page).evaluate((host) => host.shadowRoot.activeElement?.textContent), "取消");
+      await page.keyboard.press("Enter");
+      await waitToast(page, "已取消自動下一集");
+
+      await seek(page, "a", 10);
+      await seek(page, "a", 55);
       await waitToast(page, "秒後播放下一集");
       await page.keyboard.press("Escape");
       await waitToast(page, "已取消自動下一集");
@@ -239,7 +284,7 @@ describe("瀏覽器（模擬頁面）", () => {
       assert.equal(page.url(), "https://anime1.me/?p=101");
 
       await seek(page, "a", 55);
-      await waitToast(page, "2 秒後播放下一集");
+      await waitToast(page, "3 秒後播放下一集");
       await page.waitForURL("https://anime1.me/?p=102", { timeout: 6000 });
       await waitPlaying(page, "b"); // 新頁面自動開始
       await page.goto("https://anime1.me/?p=103");
@@ -308,6 +353,39 @@ describe("瀏覽器（模擬頁面）", () => {
       assert.equal(await page.evaluate(() => document.activeElement.id), "focus", "關閉後焦點還原");
       assert.deepEqual(await stored(page), { autoStart: false }, "Esc 不儲存");
 
+      // Tab／Shift+Tab 在視窗內循環
+      await open();
+      const focusedInDialog = () => ui(page).evaluate((host) => {
+        const active = host.shadowRoot.activeElement;
+        return active && active.closest(".overlay") ? (active.name || active.textContent) : null;
+      });
+      await page.keyboard.press("Shift+Tab");
+      assert.equal(await focusedInDialog(), "儲存");
+      await page.keyboard.press("Tab");
+      assert.equal(await focusedInDialog(), "skipKey");
+      for (let i = 0; i < 15; i += 1) await page.keyboard.press("Tab");
+      assert.ok(await focusedInDialog(), "焦點不離開視窗");
+      // 在輸入框按下、拖到背景放開（選字）不關閉
+      const box = await field("skipSeconds").boundingBox();
+      await page.mouse.move(box.x + 5, box.y + box.height / 2);
+      await page.mouse.down();
+      await page.mouse.move(5, 5, { steps: 5 });
+      await page.mouse.up();
+      assert.equal(await dialog.count(), 1, "拖曳放開在背景不關閉");
+      // 數字格式：0x10、1e1、前後空白不合法，速度可小數
+      await field("skipSeconds").fill("0x10");
+      await field("endOffset").fill("1e1");
+      await field("rewindSeconds").fill(" 30");
+      await field("defaultSpeed").fill("1.5");
+      await ui(page).getByRole("button", { name: "儲存" }).click();
+      for (const name of ["skipSeconds", "endOffset", "rewindSeconds"]) {
+        assert.equal(await ui(page).locator(`#a1-error-${name}`).isVisible(), true, name);
+      }
+      assert.equal(await ui(page).locator("#a1-error-defaultSpeed").isHidden(), true);
+      assert.deepEqual(await stored(page), { autoStart: false });
+      await page.keyboard.press("Escape");
+      await dialog.waitFor({ state: "detached" });
+
       await open();
       await field("skipSeconds").fill("abc");
       await field("defaultSpeed").fill("1.3");
@@ -359,6 +437,18 @@ describe("瀏覽器（模擬頁面）", () => {
     } finally { await close(); }
   });
 
+  it("共享 DOM 標記已存在（其他沙箱已啟動）時不啟動", async () => {
+    const { page, errors, close } = await openSite("/?p=101", { config: { marked: true } });
+    try {
+      await sleep(800);
+      assert.equal(await page.evaluate(() => window.__menus.size), 0);
+      assert.equal(await page.evaluate(() => window.__bigPlayClicks), 0, "自動開始也不執行");
+      await page.keyboard.press("j");
+      assert.equal(await page.locator("[data-anime1-player-ui]").count(), 0);
+      assert.deepEqual(errors, []);
+    } finally { await close(); }
+  });
+
   it("重複執行防護與全螢幕吐司", async () => {
     const { page, errors, close } = await openSite("/?p=101", { settings: { autoStart: false }, config: { duration: 300 } });
     try {
@@ -372,6 +462,7 @@ describe("瀏覽器（模擬頁面）", () => {
       await page.keyboard.press("j");
       assert.equal(await media(page, "a", "v.currentTime"), 90, "只快轉一次");
       assert.equal(await page.locator("[data-anime1-player-ui]").count(), 1, "只有一個 UI host");
+      assert.equal(await page.evaluate(() => document.documentElement.getAttribute("data-anime1-player")), "1.0.0");
 
       await page.click("#fullscreen");
       await page.waitForFunction(() => document.fullscreenElement);

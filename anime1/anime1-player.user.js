@@ -24,6 +24,9 @@ const INSTANCE_FLAG = Symbol.for("anime1-player:v1:instance");
 const TOAST_MS = 1500;
 const AUTO_START_TIMEOUT_MS = 15000;
 const AUTO_START_CHECK_MS = 4000;
+const AUTO_START_RECHECK_MS = 2000;
+const AUTO_START_GIVE_UP_MS = 12000;
+const DOM_MARKER = "data-anime1-player";
 const DEFAULT_SETTINGS = Object.freeze({
   skipKey: "j",
   skipSeconds: 90,
@@ -154,15 +157,18 @@ h2 { margin: 0 0 12px; font-size: 17px; }
 `;
 const FORM_FIELDS = Object.freeze([
   ["skipKey", "快轉鍵", "key"],
-  ["skipSeconds", "快轉秒數", "number"],
+  ["skipSeconds", "快轉秒數", "int"],
   ["rewindKey", "快退鍵", "key"],
-  ["rewindSeconds", "快退秒數", "number"],
+  ["rewindSeconds", "快退秒數", "int"],
   ["autoNext", "自動下一集", "bool"],
-  ["endOffset", "片尾前幾秒跳下一集（0＝播完）", "number"],
-  ["nextCountdown", "下一集倒數秒數（0＝立即）", "number"],
+  ["endOffset", "片尾前幾秒跳下一集（0＝播完）", "int"],
+  ["nextCountdown", "下一集倒數秒數（0＝立即）", "int"],
   ["autoStart", "自動開始", "bool"],
-  ["defaultSpeed", "預設播放速度（0.25–4）", "number"],
+  ["defaultSpeed", "預設播放速度（0.25–4）", "decimal"],
 ]);
+// 表單數字格式：整數欄只收數字，速度欄可有小數；其他寫法（0x10、1e1、空白）一律不合法。
+const NUMBER_FORMATS = Object.freeze({ int: /^\d+$/, decimal: /^\d+(?:\.\d+)?$/ });
+const parseFormNumber = (text, type) => (NUMBER_FORMATS[type].test(text) ? Number(text) : NaN);
 
 function createUI(doc) {
   const host = doc.createElement("div");
@@ -180,9 +186,13 @@ function createUI(doc) {
     if (host.parentNode !== parent) parent.appendChild(host);
   }
 
+  let generation = 0;
+
+  // 回傳 handle：吐司仍是這一則時可只更新文字（倒數用，不重建按鈕）。
   function toast(text, { persist = false, action = null } = {}) {
     mount();
     clearTimeout(hideTimer);
+    const current = ++generation;
     const label = doc.createElement("span");
     label.textContent = text;
     toastEl.replaceChildren(label);
@@ -195,10 +205,18 @@ function createUI(doc) {
     }
     toastEl.hidden = false;
     if (!persist) hideTimer = setTimeout(hideToast, TOAST_MS);
+    const isCurrent = () => current === generation && !toastEl.hidden;
+    return {
+      isCurrent,
+      setText(next) {
+        if (isCurrent()) label.textContent = next;
+      },
+    };
   }
 
   function hideToast() {
     clearTimeout(hideTimer);
+    generation += 1;
     toastEl.hidden = true;
     toastEl.replaceChildren();
   }
@@ -224,7 +242,7 @@ function createSettingsDialog({ doc, ui, readSettings, saveSettings }) {
     for (const [name, type, input] of fieldsOf()) {
       if (type === "bool") values[name] = input.checked;
       else if (type === "key") values[name] = input.value;
-      else values[name] = input.value.trim() === "" ? NaN : Number(input.value);
+      else values[name] = parseFormNumber(input.value, type);
     }
     return values;
   }
@@ -252,19 +270,26 @@ function createSettingsDialog({ doc, ui, readSettings, saveSettings }) {
     restoreFocus = active;
     overlay = doc.createElement("div");
     overlay.className = "overlay";
-    overlay.innerHTML = `<form class="dialog" role="dialog" aria-modal="true" aria-labelledby="a1-title" novalidate>
+    overlay.innerHTML = `<form class="dialog" role="dialog" aria-modal="true" aria-labelledby="a1-title" tabindex="-1" novalidate>
       <h2 id="a1-title">Anime1 播放增強設定</h2>
       ${FORM_FIELDS.map(([name, label, type]) => `<label class="row"><span>${label}</span>${type === "bool"
         ? `<input type="checkbox" name="${name}">`
-        : `<input type="text" name="${name}" autocomplete="off" aria-describedby="a1-error-${name}"${type === "number" ? ' inputmode="decimal"' : ""}>`}</label>
+        : `<input type="text" name="${name}" autocomplete="off" aria-describedby="a1-error-${name}"${type === "int" ? ' inputmode="numeric"' : type === "decimal" ? ' inputmode="decimal"' : ""}>`}</label>
       <p class="error" id="a1-error-${name}" hidden></p>`).join("")}
       <div class="actions"><button type="button" data-action="reset">還原預設</button><span class="spacer"></span>
         <button type="button" data-action="cancel">取消</button><button type="submit">儲存</button></div>
     </form>`;
     fill(readSettings());
+    // 只有按下與放開都在背景上才算點背景（拖曳選字放開在背景不關閉）。
+    let pressedOnBackdrop = false;
+    overlay.addEventListener("pointerdown", (event) => {
+      pressedOnBackdrop = event.target === overlay;
+    });
     overlay.addEventListener("click", (event) => {
       const action = event.target.closest && event.target.closest("[data-action]");
-      if (event.target === overlay || (action && action.dataset.action === "cancel")) close();
+      const backdrop = event.target === overlay && pressedOnBackdrop;
+      pressedOnBackdrop = false;
+      if (backdrop || (action && action.dataset.action === "cancel")) close();
       else if (action && action.dataset.action === "reset") fill(DEFAULT_SETTINGS);
     });
     overlay.querySelector("form").addEventListener("submit", (event) => {
@@ -275,15 +300,29 @@ function createSettingsDialog({ doc, ui, readSettings, saveSettings }) {
     for (const type of ["keydown", "keyup", "keypress"]) {
       overlay.addEventListener(type, (event) => {
         event.stopPropagation();
-        if (type === "keydown" && event.key === "Escape") {
+        if (type !== "keydown") return;
+        if (event.key === "Escape") {
           event.preventDefault();
           close();
-        }
+        } else if (event.key === "Tab") trapTab(event);
       });
     }
     ui.mount();
     ui.root.append(overlay);
     overlay.querySelector("input").focus();
+  }
+
+  // Tab／Shift+Tab 在視窗內循環。
+  function trapTab(event) {
+    const items = Array.from(overlay.querySelectorAll("input, button"));
+    const first = items[0];
+    const last = items[items.length - 1];
+    const active = ui.root.activeElement;
+    const inside = items.includes(active);
+    if (event.shiftKey && (!inside || active === first)) last.focus();
+    else if (!event.shiftKey && (!inside || active === last)) first.focus();
+    else return;
+    event.preventDefault();
   }
 
   function close() {
@@ -312,15 +351,18 @@ function defaultGm() {
 function bootstrap(env = {}) {
   const win = env.window || window;
   const doc = env.document || win.document;
-  if (win[INSTANCE_FLAG]) return null;
+  // window 旗標防同一世界重複執行；DOM 標記跨 Tampermonkey 沙箱共享。
+  const root = doc.documentElement;
+  if (win[INSTANCE_FLAG] || root.hasAttribute(DOM_MARKER)) return null;
   Object.defineProperty(win, INSTANCE_FLAG, { value: true });
+  root.setAttribute(DOM_MARKER, "1.0.0");
   const gm = env.gm || defaultGm();
   const navigate = env.navigate || ((href) => win.location.assign(href));
 
   const readSettings = () => normalizeSettings(gm.getValue(SETTINGS_KEY));
   const ui = createUI(doc);
   const dialog = createSettingsDialog({ doc, ui, readSettings, saveSettings });
-  const records = new WeakMap(); // video → { src, fired, speedApplied }
+  const records = new WeakMap(); // video → { fired, speedApplied }；loadstart 時重設
   const activity = { startedAt: new WeakMap(), last: null };
   let playSequence = 0;
   let countdown = null; // { video, timer }
@@ -329,16 +371,17 @@ function bootstrap(env = {}) {
   const isVideo = (node) => Boolean(node) && node.tagName === "VIDEO";
   const currentVideo = () => pickTargetVideo(doc.querySelectorAll("video"), activity);
 
-  // 每個 video＋來源一份狀態；換來源就重設，並取消屬於它的倒數。
+  // 每個 video＋來源一份狀態。
   function recordFor(video) {
-    const src = video.currentSrc || video.src || "";
-    let record = records.get(video);
-    if (!record || record.src !== src) {
-      record = { src, fired: false, speedApplied: false };
-      records.set(video, record);
-      if (countdown && countdown.video === video) cancelCountdown(false);
-    }
-    return record;
+    if (!records.has(video)) records.set(video, { fired: false, speedApplied: false });
+    return records.get(video);
+  }
+
+  // loadstart 視為新來源（含同網址重新載入）：重設紀錄並取消屬於它的倒數。
+  function onLoadStart(event) {
+    if (!isVideo(event.target)) return;
+    records.delete(event.target);
+    if (countdown && countdown.video === event.target) cancelCountdown(false);
   }
 
   function saveSettings(next) {
@@ -430,10 +473,13 @@ function bootstrap(env = {}) {
   function startCountdown(video, href, seconds) {
     cancelCountdown(false);
     let left = seconds;
-    const render = () => ui.toast(`${left} 秒後播放下一集`, {
-      persist: true,
-      action: { label: "取消", onClick: () => cancelCountdown(true) },
-    });
+    let handle = null;
+    const text = () => `${left} 秒後播放下一集`;
+    // 「取消」按鈕只建立一次，每秒只更新文字；被其他吐司取代時才重建。
+    const render = () => {
+      if (handle && handle.isCurrent()) return handle.setText(text());
+      handle = ui.toast(text(), { persist: true, action: { label: "取消", onClick: () => cancelCountdown(true) } });
+    };
     const timer = setInterval(() => {
       left -= 1;
       if (left > 0) return render();
@@ -489,16 +535,24 @@ function bootstrap(env = {}) {
     const visible = (el) => el.getClientRects().length > 0 && win.getComputedStyle(el).visibility !== "hidden";
     const attempt = () => {
       if (done) return;
-      if (playSequence > 0) return finish(); // 使用者已自行播放
+      if (!readSettings().autoStart || playSequence > 0) return finish(); // 已關閉或使用者已自行播放
       const button = doc.querySelector(".vjs-big-play-button");
       if (!button || !visible(button)) return;
       finish();
       const player = button.closest(".video-js");
       const video = (player && (isVideo(player) ? player : player.querySelector("video"))) || doc.querySelector("video");
       button.click();
-      setTimeout(() => {
-        if (!video || video.paused) ui.toast("瀏覽器擋下自動播放，請手動點擊播放");
-      }, AUTO_START_CHECK_MS);
+      const clickedAt = Date.now();
+      // 仍在載入（或尚未取得來源）且沒有錯誤時延後再查，最多到點擊後約 12 秒。
+      const check = () => {
+        if (video && !video.paused) return;
+        const loading = video && !video.error && (video.networkState === 2 || !video.currentSrc);
+        if (loading && Date.now() - clickedAt < AUTO_START_GIVE_UP_MS - AUTO_START_RECHECK_MS / 2) {
+          return setTimeout(check, AUTO_START_RECHECK_MS);
+        }
+        ui.toast("尚未開始播放，若被瀏覽器擋下請手動點擊播放");
+      };
+      setTimeout(check, AUTO_START_CHECK_MS);
     };
     attempt();
     if (done) return;
@@ -513,6 +567,7 @@ function bootstrap(env = {}) {
   doc.addEventListener("pointerdown", onPointerDown, true);
   doc.addEventListener("play", onPlay, true);
   doc.addEventListener("playing", onPlaying, true);
+  doc.addEventListener("loadstart", onLoadStart, true);
   for (const type of ["timeupdate", "ended", "seeked"]) doc.addEventListener(type, onProgress, true);
   if (gm.onChange) {
     gm.onChange(SETTINGS_KEY, (name, oldValue, newValue, remote) => {

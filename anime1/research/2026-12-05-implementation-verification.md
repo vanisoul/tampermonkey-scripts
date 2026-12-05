@@ -34,4 +34,20 @@
 ## 界線
 
 - GM API、video.js 大播放鍵與影片來源（本機產生的 WAV）都是模擬；Chromium 以 `--autoplay-policy=no-user-gesture-required` 啟動。未在 Tampermonkey 實機與 anime1.me 實站驗收，待實站項目列在 [README](../README.md#待實站驗證)。
-- 實作上的詮釋：頁面完全沒有 `<video>` 時（例如首頁）按快轉不提示「請先播放一集」，避免在無影片頁面打擾；有影片但無法決定目標時才提示。
+- 頁面完全沒有 `<video>` 時（例如首頁）按快轉不提示「請先播放一集」；SPEC 4.1 已於 0ca4d76 補上此例外。
+
+## 審查修正（依 [code-review](2026-12-05-code-review.md) R1–R9，基準 HEAD 0ca4d76）
+
+| 項目 | 修改 | 測試 |
+| --- | --- | --- |
+| R1 倒數按鈕每秒重建 | `ui.toast()` 回傳 handle（`isCurrent`／`setText`）；`startCountdown()` 只建立一次按鈕，每秒只更新文字，被其他吐司取代時才重建 | browser「下一集倒數」：按下與放開跨換秒仍取消；聚焦「取消」跨秒保留後按 Enter 取消。暫時還原舊邏輯時此測試失敗（TimeoutError），確認測試有效 |
+| R2 同網址重新載入 | document capture `loadstart` → `onLoadStart()` 刪除該 video 紀錄並取消其倒數；`recordFor()` 不再比對 `currentSrc` | browser「自動開始…預設速度」：`load()` 同網址後速度重新套用 |
+| R3 等待期間關閉自動開始 | `attempt()` 開頭重讀 `autoStart`，關閉就 `finish()` | browser「自動開始等待播放器期間關閉設定就不再點擊」 |
+| R4 拖曳選字放開在背景 | overlay 記錄 `pointerdown` 是否落在背景，`click` 也落在背景才關閉 | browser「設定視窗」 |
+| R5 焦點限制 | overlay `keydown` 的 Tab／Shift+Tab 在第一個與最後一個 input／button 間循環；form 加 `tabindex="-1"` | browser「設定視窗」：Shift+Tab 到「儲存」、Tab 回第一欄、連按 15 次仍在視窗內 |
+| R6 數字格式 | `NUMBER_FORMATS`（整數 `^\d+$`、速度 `^\d+(?:\.\d+)?$`）＋`parseFormNumber()` | core「表單數字格式」；browser「設定視窗」（`0x10`、`1e1`、` 30` 顯示錯誤） |
+| R7 自動開始誤報 | 4 秒檢查時若 `networkState === LOADING` 或尚無 `currentSrc` 且無 `error`，每 2 秒再查，最多約 12 秒；文字改為「尚未開始播放，若被瀏覽器擋下請手動點擊播放」 | browser「自動開始：有來源但被擋…」：有來源被擋約 4 秒提示；無來源約 12 秒提示；來源 6 秒後才到但會播放時不提示 |
+| R8 跨沙箱重複執行 | 啟動時檢查並設定 `document.documentElement[data-anime1-player]` | core 檢查常數；browser「共享 DOM 標記已存在時不啟動」及重複執行測試檢查標記；README 待實站驗證加「Tampermonkey 實機重複安裝」 |
+| R9 README 措辭 | 「video.js 播放器全螢幕時也看得到」，註明全螢幕時第一次 Esc 先離開全螢幕；待實站驗證加 Esc 一項 | — |
+
+修正後結果：`node --check` 通過；`node --test anime1/tests/` 連續 3 次 tests 31／pass 31／fail 0／skipped 0（約 41 秒）。

@@ -11,7 +11,7 @@ export const TEST_MARKER = "/* TEST_EXPORTS */";
 export const TEST_GLOBAL = "ANIME1_TEST_EXPORTS";
 export const CORE_EXPORTS = Object.freeze([
   "SETTINGS_KEY", "DEFAULT_SETTINGS", "validateSettings", "normalizeSettings", "isEditable",
-  "shortcutAction", "seekTarget", "pickTargetVideo", "findNextLink",
+  "shortcutAction", "seekTarget", "pickTargetVideo", "findNextLink", "parseFormNumber",
 ]);
 
 export const readUserscript = () => readFileSync(USERSCRIPT_PATH, "utf8");
@@ -103,12 +103,17 @@ const siteScript = (config) => `(() => {
     wrap.append(video, button);
     button.addEventListener("click", () => {
       window.__bigPlayClicks += 1;
+      window.__bigPlayClickedAt = performance.now();
       wrap.classList.add("vjs-has-started");
-      if (CONFIG.block) return;
-      if (!video.src) video.src = window.__wav(CONFIG.duration);
-      video.play().catch(() => {});
+      if (CONFIG.block) return; // 模擬：沒有取得來源
+      const start = () => {
+        if (!video.src) video.src = window.__wav(CONFIG.duration);
+        if (!CONFIG.blockPlay) video.play().catch(() => {}); // blockPlay：有來源但播放被擋
+      };
+      if (CONFIG.playDelay) setTimeout(start, CONFIG.playDelay); else start(); // playDelay：模擬 API 回應慢
     });
   });
+  if (CONFIG.marked) document.documentElement.setAttribute("data-anime1-player", "other-sandbox");
   if (CONFIG.initDelay) setTimeout(init, CONFIG.initDelay); else init();
 })();`;
 
