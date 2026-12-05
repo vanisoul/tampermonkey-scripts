@@ -1,0 +1,4311 @@
+{
+  "scenarios": {
+    "pages": {
+      "startedAt": "2026-12-04T18:12:34.121Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "rows": [
+        {
+          "url": "https://www.youtube.com/",
+          "injected": true,
+          "videoBefore": {
+            "t": 0,
+            "dur": null
+          },
+          "videoAfter": {
+            "t": 0,
+            "dur": null
+          },
+          "toasts": [],
+          "reached": [
+            "window-capture(observer,先於腳本)"
+          ],
+          "scriptConsole": [],
+          "tmErrors": [],
+          "pageErrorsTotal": 0
+        },
+        {
+          "url": "https://www.youtube.com/results?search_query=lofi+music",
+          "injected": true,
+          "videoBefore": {
+            "t": 0,
+            "dur": null
+          },
+          "videoAfter": {
+            "t": 0,
+            "dur": null
+          },
+          "toasts": [],
+          "reached": [
+            "window-capture(observer,先於腳本)"
+          ],
+          "scriptConsole": [],
+          "tmErrors": [],
+          "pageErrorsTotal": 0
+        },
+        {
+          "url": "https://www.youtube.com/@LofiGirl",
+          "injected": true,
+          "videoBefore": {
+            "t": 0,
+            "dur": null
+          },
+          "videoAfter": {
+            "t": 0,
+            "dur": null
+          },
+          "toasts": [],
+          "reached": [
+            "window-capture(observer,先於腳本)"
+          ],
+          "scriptConsole": [],
+          "tmErrors": [],
+          "pageErrorsTotal": 0
+        }
+      ],
+      "finishedAt": "2026-12-04T18:12:55.053Z"
+    },
+    "watch": {
+      "startedAt": "2026-12-04T17:46:13.765Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "injection": {
+        "mode": "isolated",
+        "injectedAt": 1936,
+        "dclAt": 1936,
+        "bridgeCalls": 0,
+        "registerCalls": 2,
+        "errors": [],
+        "store": {},
+        "menu": [
+          {
+            "id": 1,
+            "name": "設定觸發鍵（目前 h）"
+          },
+          {
+            "id": 2,
+            "name": "設定快轉秒數（目前 90 秒）"
+          }
+        ],
+        "isolatedProbe": null
+      },
+      "early": {
+        "msSinceGoto": 635,
+        "state": {
+          "t": 0.49,
+          "api": 0.49,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "scrollY": 0
+        },
+        "press": {
+          "key": "h",
+          "before": {
+            "t": 0.53,
+            "api": 0.53,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "after": {
+            "t": 90.54,
+            "api": 90.54,
+            "paused": false,
+            "seeking": true,
+            "readyState": 1,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "+90 秒",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "later": {
+            "t": 90.54,
+            "api": 90.54,
+            "paused": false,
+            "seeking": true,
+            "readyState": 1,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "div#movie_player.html5-video-player.ytp-transparent",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "dt": 90.01,
+          "elapsed": 561,
+          "dtLater": 0,
+          "laterElapsed": 2061,
+          "toasts": [
+            {
+              "text": "+90 秒",
+              "parent": "body",
+              "parentIsFullscreen": false,
+              "tabindex": null,
+              "ariaLive": "polite",
+              "pointerEvents": "none",
+              "t": 2621
+            }
+          ],
+          "reached": [
+            "window-capture(observer,先於腳本)"
+          ],
+          "activeSame": true
+        }
+      },
+      "adPresses": [],
+      "waitContent": {
+        "ok": false,
+        "broken": true,
+        "waitedMs": 20368,
+        "sawAd": false
+      },
+      "afterAdState": {
+        "t": 0,
+        "api": 90.54,
+        "paused": true,
+        "seeking": false,
+        "readyState": 0,
+        "muted": false,
+        "volume": 1,
+        "ad": false,
+        "adCreated": true,
+        "active": "div#movie_player.html5-video-player.ytp-transparent",
+        "fullscreen": null,
+        "toastNow": null,
+        "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+        "scrollY": 0
+      },
+      "isolatedProbe": {
+        "mode": "isolated",
+        "exists": true,
+        "typeofGetVideoData": "undefined",
+        "windowIsMain": false
+      },
+      "s1_h": {
+        "key": "h",
+        "before": {
+          "t": 10.77,
+          "api": 10.77,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "scrollY": 0
+        },
+        "after": {
+          "t": 100.79,
+          "api": 100.79,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": {
+            "text": "+90 秒",
+            "parent": "body"
+          },
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "scrollY": 0
+        },
+        "later": {
+          "t": 100.79,
+          "api": 100.79,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "scrollY": 0
+        },
+        "dt": 90.02,
+        "elapsed": 446,
+        "dtLater": 0,
+        "laterElapsed": 3010,
+        "toasts": [
+          {
+            "text": "+90 秒",
+            "parent": "body",
+            "parentIsFullscreen": false,
+            "tabindex": null,
+            "ariaLive": "polite",
+            "pointerEvents": "none",
+            "t": 18646
+          }
+        ],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": true
+      },
+      "s2_shiftH": {
+        "key": "Shift+H",
+        "before": {
+          "t": 10.8,
+          "api": 10.8,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "scrollY": 0
+        },
+        "after": {
+          "t": 100.81,
+          "api": 100.81,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": {
+            "text": "+90 秒",
+            "parent": "body"
+          },
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "scrollY": 0
+        },
+        "later": {
+          "t": 100.81,
+          "api": 100.81,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "scrollY": 0
+        },
+        "dt": 90.01,
+        "elapsed": 432,
+        "dtLater": 0,
+        "laterElapsed": 3011,
+        "toasts": [
+          {
+            "text": "+90 秒",
+            "parent": "body",
+            "parentIsFullscreen": false,
+            "tabindex": null,
+            "ariaLive": "polite",
+            "pointerEvents": "none",
+            "t": 5907
+          }
+        ],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": true
+      },
+      "s3": [
+        {
+          "key": "Control+h",
+          "before": {
+            "t": 10.88,
+            "api": 10.88,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "after": {
+            "t": 11.29,
+            "api": 11.29,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "later": {
+            "t": 11.8,
+            "api": 11.8,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "dt": 0.41,
+          "elapsed": 413,
+          "dtLater": 0.51,
+          "laterElapsed": 507,
+          "toasts": [],
+          "reached": [
+            "window-capture(observer,先於腳本)",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "activeSame": true
+        },
+        {
+          "key": "Alt+h",
+          "before": {
+            "t": 10.8,
+            "api": 10.8,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "after": {
+            "t": 11.22,
+            "api": 11.22,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "later": {
+            "t": 11.74,
+            "api": 11.74,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "dt": 0.42,
+          "elapsed": 425,
+          "dtLater": 0.52,
+          "laterElapsed": 525,
+          "toasts": [],
+          "reached": [
+            "window-capture(observer,先於腳本)",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "activeSame": true
+        },
+        {
+          "key": "Meta+h",
+          "before": {
+            "t": 10.79,
+            "api": 10.79,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "after": {
+            "t": 11.2,
+            "api": 11.2,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "later": {
+            "t": 11.71,
+            "api": 11.71,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "dt": 0.41,
+          "elapsed": 409,
+          "dtLater": 0.51,
+          "laterElapsed": 507,
+          "toasts": [],
+          "reached": [
+            "window-capture(observer,先於腳本)",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "activeSame": true
+        }
+      ],
+      "s4_longpress": {
+        "before": {
+          "t": 10.8,
+          "api": 10.8,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "scrollY": 0
+        },
+        "after": {
+          "t": 100.8,
+          "api": 100.8,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": {
+            "text": "+90 秒",
+            "parent": "body"
+          },
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "scrollY": 0
+        },
+        "dt": 90,
+        "elapsed": 1429,
+        "keydowns": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "toasts": [
+          {
+            "text": "+90 秒",
+            "parent": "body",
+            "parentIsFullscreen": false,
+            "tabindex": null,
+            "ariaLive": "polite",
+            "pointerEvents": "none",
+            "t": 11872
+          }
+        ]
+      },
+      "s19_player": {
+        "key": "h",
+        "before": {
+          "t": 10.8,
+          "api": 10.8,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "div#movie_player.html5-video-player.ytp-transparent",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "scrollY": 0
+        },
+        "after": {
+          "t": 100.81,
+          "api": 100.81,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "div#movie_player.html5-video-player.ytp-transparent",
+          "fullscreen": null,
+          "toastNow": {
+            "text": "+90 秒",
+            "parent": "body"
+          },
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "scrollY": 0
+        },
+        "later": {
+          "t": 100.81,
+          "api": 100.81,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "div#movie_player.html5-video-player.ytp-transparent",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "scrollY": 0
+        },
+        "dt": 90.01,
+        "elapsed": 420,
+        "dtLater": 0,
+        "laterElapsed": 3004,
+        "toasts": [
+          {
+            "text": "+90 秒",
+            "parent": "body",
+            "parentIsFullscreen": false,
+            "tabindex": null,
+            "ariaLive": "polite",
+            "pointerEvents": "none",
+            "t": 5208
+          }
+        ],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": true
+      },
+      "s21": {
+        "body": {
+          "before": "body",
+          "after": "body",
+          "same": true,
+          "toast": [
+            {
+              "text": "+90 秒",
+              "parent": "body",
+              "parentIsFullscreen": false,
+              "tabindex": null,
+              "ariaLive": "polite",
+              "pointerEvents": "none",
+              "t": 5011
+            }
+          ],
+          "afterTab": {
+            "active": "button.branding-img-container.ytp-button",
+            "activeIsToast": false,
+            "toastStillThere": true
+          }
+        },
+        "player": {
+          "before": "div#movie_player.html5-video-player.ytp-transparent",
+          "after": "div#movie_player.html5-video-player.ytp-transparent",
+          "same": true,
+          "toast": [
+            {
+              "text": "+90 秒",
+              "parent": "body",
+              "parentIsFullscreen": false,
+              "tabindex": null,
+              "ariaLive": "polite",
+              "pointerEvents": "none",
+              "t": 4985
+            }
+          ],
+          "afterTab": {
+            "active": "button.branding-img-container.ytp-button",
+            "activeIsToast": false,
+            "toastStillThere": true
+          }
+        }
+      },
+      "s20": {
+        "body": [
+          {
+            "key": "j",
+            "dt": -9.66,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.8,
+            "tAfter": 1.14,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble",
+              "window-bubble"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "l",
+            "dt": 10.32,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.8,
+            "tAfter": 21.12,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble",
+              "window-bubble"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "k",
+            "dt": 0.01,
+            "pausedBefore": false,
+            "pausedAfter": true,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.79,
+            "tAfter": 10.8,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble",
+              "window-bubble"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "ArrowLeft",
+            "dt": -4.67,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.81,
+            "tAfter": 6.14,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble",
+              "window-bubble"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "ArrowRight",
+            "dt": 5.33,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.8,
+            "tAfter": 16.13,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble",
+              "window-bubble"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "5",
+            "dt": 3076.42,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.81,
+            "tAfter": 3087.23,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble",
+              "window-bubble"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "0",
+            "dt": -10.44,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.8,
+            "tAfter": 0.36,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble",
+              "window-bubble"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "m",
+            "dt": 0.46,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": true,
+            "tBefore": 10.81,
+            "tAfter": 11.27,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble",
+              "window-bubble"
+            ],
+            "toasts": [],
+            "activeSame": true
+          }
+        ],
+        "player": [
+          {
+            "key": "j",
+            "dt": -9.68,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.81,
+            "tAfter": 1.13,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "l",
+            "dt": 10.31,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.8,
+            "tAfter": 21.11,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "k",
+            "dt": 0.02,
+            "pausedBefore": false,
+            "pausedAfter": true,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.82,
+            "tAfter": 10.84,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "ArrowLeft",
+            "dt": -4.68,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.81,
+            "tAfter": 6.13,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "ArrowRight",
+            "dt": 5.32,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.79,
+            "tAfter": 16.11,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "5",
+            "dt": 3076.43,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.8,
+            "tAfter": 3087.23,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "0",
+            "dt": -10.48,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": false,
+            "tBefore": 10.81,
+            "tAfter": 0.33,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ],
+            "toasts": [],
+            "activeSame": true
+          },
+          {
+            "key": "m",
+            "dt": 0.47,
+            "pausedBefore": false,
+            "pausedAfter": false,
+            "mutedBefore": false,
+            "mutedAfter": true,
+            "tBefore": 10.8,
+            "tAfter": 11.27,
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ],
+            "toasts": [],
+            "activeSame": true
+          }
+        ]
+      },
+      "s22": {
+        "baseline": [
+          {
+            "key": "k",
+            "dt": 0.01,
+            "paused": [
+              false,
+              true
+            ],
+            "volume": [
+              1,
+              1
+            ],
+            "active": [
+              "div#movie_player.html5-video-player.ytp-transparent",
+              "div#movie_player.html5-video-player.ytp-transparent"
+            ],
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ]
+          },
+          {
+            "key": "ArrowLeft",
+            "dt": -5,
+            "paused": [
+              true,
+              true
+            ],
+            "volume": [
+              1,
+              1
+            ],
+            "active": [
+              "div#movie_player.html5-video-player.ytp-transparent",
+              "div#movie_player.html5-video-player.ytp-transparent"
+            ],
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ]
+          },
+          {
+            "key": "ArrowUp",
+            "dt": 0,
+            "paused": [
+              true,
+              true
+            ],
+            "volume": [
+              1,
+              1
+            ],
+            "active": [
+              "div#movie_player.html5-video-player.ytp-transparent",
+              "div#movie_player.html5-video-player.ytp-transparent"
+            ],
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ]
+          }
+        ],
+        "withH": [
+          {
+            "key": "h",
+            "dt": 90.01,
+            "toasts": [
+              "+90 秒"
+            ],
+            "active": [
+              "div#movie_player.html5-video-player.ytp-transparent",
+              "div#movie_player.html5-video-player.ytp-transparent"
+            ]
+          },
+          {
+            "key": "k",
+            "dt": 0,
+            "paused": [
+              false,
+              true
+            ],
+            "volume": [
+              1,
+              1
+            ],
+            "active": [
+              "div#movie_player.html5-video-player.ytp-transparent",
+              "div#movie_player.html5-video-player.ytp-transparent"
+            ],
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ]
+          },
+          {
+            "key": "ArrowLeft",
+            "dt": -5,
+            "paused": [
+              true,
+              true
+            ],
+            "volume": [
+              1,
+              1
+            ],
+            "active": [
+              "div#movie_player.html5-video-player.ytp-transparent",
+              "div#movie_player.html5-video-player.ytp-transparent"
+            ],
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ]
+          },
+          {
+            "key": "ArrowUp",
+            "dt": 0,
+            "paused": [
+              true,
+              true
+            ],
+            "volume": [
+              1,
+              1
+            ],
+            "active": [
+              "div#movie_player.html5-video-player.ytp-transparent",
+              "div#movie_player.html5-video-player.ytp-transparent"
+            ],
+            "reached": [
+              "window-capture(observer,先於腳本)",
+              "document-bubble(dp)",
+              "window-bubble(dp)"
+            ]
+          }
+        ]
+      },
+      "s6_search": {
+        "dt": 0.43,
+        "toasts": [],
+        "value": "h",
+        "active": "input.ytSearchboxComponentInput.yt-searchbox-input",
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ]
+      },
+      "s43": {
+        "fullscreenAfterF": "html",
+        "press": {
+          "dt": 90.01,
+          "toasts": [
+            {
+              "text": "+90 秒",
+              "parent": "html",
+              "parentIsFullscreen": true,
+              "tabindex": null,
+              "ariaLive": "polite",
+              "pointerEvents": "none",
+              "t": 9180
+            }
+          ],
+          "fullscreenAfter": "html",
+          "toastNow": {
+            "text": "+90 秒",
+            "parent": "html"
+          }
+        },
+        "toastBox": {
+          "x": 1280.625,
+          "y": 744.40625,
+          "w": 61.375,
+          "h": 35.59375,
+          "vw": 1366,
+          "vh": 860,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "inFullscreen": true
+        },
+        "screenshot": "watch-fullscreen-toast.png",
+        "exitFullscreen": null
+      },
+      "menu": {
+        "initial": [
+          {
+            "id": 1,
+            "name": "設定觸發鍵（目前 h）"
+          },
+          {
+            "id": 2,
+            "name": "設定快轉秒數（目前 90 秒）"
+          }
+        ],
+        "s23": {
+          "answer": "k",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "h"
+          },
+          "toasts": [
+            "觸發鍵已設為 k（YouTube 也使用此鍵，將由本腳本優先）"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "k"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 k）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 6
+        },
+        "s24": {
+          "key": "k",
+          "before": {
+            "t": 10.82,
+            "api": 10.82,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "觸發鍵已設為 k（YouTube 也使用此鍵，將由本腳本優先）",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "after": {
+            "t": 100.82,
+            "api": 100.82,
+            "paused": false,
+            "seeking": true,
+            "readyState": 1,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "+90 秒",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "later": {
+            "t": 100.82,
+            "api": 100.82,
+            "paused": false,
+            "seeking": true,
+            "readyState": 1,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "dt": 90,
+          "elapsed": 436,
+          "dtLater": 0,
+          "laterElapsed": 3006,
+          "toasts": [
+            {
+              "text": "+90 秒",
+              "parent": "body",
+              "parentIsFullscreen": false,
+              "tabindex": null,
+              "ariaLive": "polite",
+              "pointerEvents": "none",
+              "t": 6604
+            }
+          ],
+          "reached": [
+            "window-capture(observer,先於腳本)"
+          ],
+          "activeSame": true
+        },
+        "s25": {
+          "dt": 0.56,
+          "elapsed": 1530,
+          "pausedDuring": [
+            false,
+            true,
+            false,
+            true,
+            false,
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "pausedAfter": true,
+          "toasts": []
+        },
+        "s27": {
+          "key": "Control+k",
+          "before": {
+            "t": 10.81,
+            "api": 10.81,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "after": {
+            "t": 11.22,
+            "api": 11.22,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "later": {
+            "t": 11.52,
+            "api": 11.52,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "dt": 0.41,
+          "elapsed": 409,
+          "dtLater": 0.3,
+          "laterElapsed": 307,
+          "toasts": [],
+          "reached": [
+            "window-capture(observer,先於腳本)",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "activeSame": true
+        },
+        "s28": {
+          "answer": "H",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "h"
+          },
+          "toasts": [
+            "觸發鍵已設為 h"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 6
+        },
+        "s28_press": {
+          "key": "h",
+          "before": {
+            "t": 10.81,
+            "api": 10.81,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "觸發鍵已設為 h",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "after": {
+            "t": 100.84,
+            "api": 100.84,
+            "paused": false,
+            "seeking": true,
+            "readyState": 1,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "+90 秒",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "later": {
+            "t": 100.84,
+            "api": 100.84,
+            "paused": false,
+            "seeking": true,
+            "readyState": 1,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "+90 秒",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "dt": 90.03,
+          "elapsed": 481,
+          "dtLater": 0,
+          "laterElapsed": 305,
+          "toasts": [
+            {
+              "text": "+90 秒",
+              "parent": "body",
+              "parentIsFullscreen": false,
+              "tabindex": null,
+              "ariaLive": "polite",
+              "pointerEvents": "none",
+              "t": 10020
+            }
+          ],
+          "reached": [
+            "window-capture(observer,先於腳本)"
+          ],
+          "activeSame": true
+        },
+        "s29": {
+          "answer": " h ",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "h"
+          },
+          "toasts": [
+            "觸發鍵已設為 h"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 10
+        },
+        "s30": {
+          "answer": " ",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "h"
+          },
+          "toasts": [],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 10
+        },
+        "s31a": {
+          "answer": "hh",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "h"
+          },
+          "toasts": [
+            "觸發鍵只能是 1 個字元"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 10
+        },
+        "s31b": {
+          "answer": "👍🏽",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "h"
+          },
+          "toasts": [
+            "觸發鍵只能是 1 個字元"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 10
+        },
+        "s32": {
+          "answer": "😀",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "h"
+          },
+          "toasts": [
+            "觸發鍵已設為 😀"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "😀"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 😀）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 14
+        },
+        "s32_restore": {
+          "answer": "h",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "😀"
+          },
+          "toasts": [
+            "觸發鍵已設為 h"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 18
+        },
+        "s34": {
+          "answer": " 15 ",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入快轉秒數（1～3600 的整數）",
+            "def": "90"
+          },
+          "toasts": [
+            "快轉秒數已設為 15 秒"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h",
+            "youtubeEnhancer.skipSeconds": 15
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 15 秒）"
+            }
+          ],
+          "registerCalls": 22
+        },
+        "s34_press": {
+          "key": "h",
+          "before": {
+            "t": 10.81,
+            "api": 10.81,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "after": {
+            "t": 100.84,
+            "api": 100.84,
+            "paused": false,
+            "seeking": true,
+            "readyState": 1,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "+90 秒",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "later": {
+            "t": 100.84,
+            "api": 100.84,
+            "paused": false,
+            "seeking": true,
+            "readyState": 1,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "+90 秒",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "scrollY": 0
+          },
+          "dt": 90.03,
+          "elapsed": 449,
+          "dtLater": 0,
+          "laterElapsed": 311,
+          "toasts": [
+            {
+              "text": "+90 秒",
+              "parent": "body",
+              "parentIsFullscreen": false,
+              "tabindex": null,
+              "ariaLive": "polite",
+              "pointerEvents": "none",
+              "t": 104130
+            }
+          ],
+          "reached": [
+            "window-capture(observer,先於腳本)"
+          ],
+          "activeSame": true
+        },
+        "s35": {
+          "answer": "９０",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入快轉秒數（1～3600 的整數）",
+            "def": "90"
+          },
+          "toasts": [
+            "快轉秒數已設為 90 秒"
+          ],
+          "store": {
+            "youtubeEnhancer.skipSeconds": 90
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 6
+        },
+        "s36": [
+          {
+            "answer": "90abc",
+            "dialog": {
+              "type": "prompt",
+              "message": "請輸入快轉秒數（1～3600 的整數）",
+              "def": "90"
+            },
+            "toasts": [
+              "快轉秒數須為 1～3600 的整數"
+            ],
+            "store": {
+              "youtubeEnhancer.skipSeconds": 90
+            },
+            "menu": [
+              {
+                "id": 1,
+                "name": "設定觸發鍵（目前 h）"
+              },
+              {
+                "id": 2,
+                "name": "設定快轉秒數（目前 90 秒）"
+              }
+            ],
+            "registerCalls": 6
+          },
+          {
+            "answer": "-30",
+            "dialog": {
+              "type": "prompt",
+              "message": "請輸入快轉秒數（1～3600 的整數）",
+              "def": "90"
+            },
+            "toasts": [
+              "快轉秒數須為 1～3600 的整數"
+            ],
+            "store": {
+              "youtubeEnhancer.skipSeconds": 90
+            },
+            "menu": [
+              {
+                "id": 1,
+                "name": "設定觸發鍵（目前 h）"
+              },
+              {
+                "id": 2,
+                "name": "設定快轉秒數（目前 90 秒）"
+              }
+            ],
+            "registerCalls": 6
+          },
+          {
+            "answer": "0",
+            "dialog": {
+              "type": "prompt",
+              "message": "請輸入快轉秒數（1～3600 的整數）",
+              "def": "90"
+            },
+            "toasts": [
+              "快轉秒數須為 1～3600 的整數"
+            ],
+            "store": {
+              "youtubeEnhancer.skipSeconds": 90
+            },
+            "menu": [
+              {
+                "id": 1,
+                "name": "設定觸發鍵（目前 h）"
+              },
+              {
+                "id": 2,
+                "name": "設定快轉秒數（目前 90 秒）"
+              }
+            ],
+            "registerCalls": 6
+          },
+          {
+            "answer": "1.5",
+            "dialog": {
+              "type": "prompt",
+              "message": "請輸入快轉秒數（1～3600 的整數）",
+              "def": "90"
+            },
+            "toasts": [
+              "快轉秒數須為 1～3600 的整數"
+            ],
+            "store": {
+              "youtubeEnhancer.skipSeconds": 90
+            },
+            "menu": [
+              {
+                "id": 1,
+                "name": "設定觸發鍵（目前 h）"
+              },
+              {
+                "id": 2,
+                "name": "設定快轉秒數（目前 90 秒）"
+              }
+            ],
+            "registerCalls": 6
+          },
+          {
+            "answer": "1e3",
+            "dialog": {
+              "type": "prompt",
+              "message": "請輸入快轉秒數（1～3600 的整數）",
+              "def": "90"
+            },
+            "toasts": [
+              "快轉秒數須為 1～3600 的整數"
+            ],
+            "store": {
+              "youtubeEnhancer.skipSeconds": 90
+            },
+            "menu": [
+              {
+                "id": 1,
+                "name": "設定觸發鍵（目前 h）"
+              },
+              {
+                "id": 2,
+                "name": "設定快轉秒數（目前 90 秒）"
+              }
+            ],
+            "registerCalls": 6
+          },
+          {
+            "answer": "3601",
+            "dialog": {
+              "type": "prompt",
+              "message": "請輸入快轉秒數（1～3600 的整數）",
+              "def": "90"
+            },
+            "toasts": [
+              "快轉秒數須為 1～3600 的整數"
+            ],
+            "store": {
+              "youtubeEnhancer.skipSeconds": 90
+            },
+            "menu": [
+              {
+                "id": 1,
+                "name": "設定觸發鍵（目前 h）"
+              },
+              {
+                "id": 2,
+                "name": "設定快轉秒數（目前 90 秒）"
+              }
+            ],
+            "registerCalls": 6
+          }
+        ],
+        "s37a": {
+          "answer": null,
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入快轉秒數（1～3600 的整數）",
+            "def": "90"
+          },
+          "toasts": [],
+          "store": {
+            "youtubeEnhancer.skipSeconds": 90
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 6
+        },
+        "s37b": {
+          "answer": "",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入快轉秒數（1～3600 的整數）",
+            "def": "90"
+          },
+          "toasts": [],
+          "store": {
+            "youtubeEnhancer.skipSeconds": 90
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 6
+        },
+        "final": {
+          "mode": "isolated",
+          "injectedAt": 943,
+          "dclAt": 943,
+          "bridgeCalls": 2,
+          "registerCalls": 6,
+          "errors": [],
+          "store": {
+            "youtubeEnhancer.skipSeconds": 90
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "isolatedProbe": null
+        }
+      },
+      "s11Candidates": [
+        {
+          "id": "6llz5BfTT9E",
+          "dur": 105.961
+        },
+        {
+          "id": "Oext_ftRgBM",
+          "dur": 172.8
+        },
+        {
+          "id": "EE70PtiEsZY",
+          "dur": 153.521
+        },
+        {
+          "id": "UGBfZ9CXLcY",
+          "dur": 163.561
+        }
+      ],
+      "s11": "找不到片長 < 85 秒的短片",
+      "pageReloads": 13,
+      "console": [],
+      "pageErrors": [],
+      "pageErrorsAll": 0,
+      "finishedAt": "2026-12-04T17:55:42.676Z"
+    },
+    "menu": {
+      "startedAt": "2026-12-04T17:58:55.099Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "wait": {
+        "ok": true,
+        "waitedMs": 1023,
+        "sawAd": false
+      },
+      "menu": {
+        "initial": [
+          {
+            "id": 1,
+            "name": "設定觸發鍵（目前 h）"
+          },
+          {
+            "id": 2,
+            "name": "設定快轉秒數（目前 90 秒）"
+          }
+        ],
+        "s23": {
+          "answer": "k",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "h"
+          },
+          "toasts": [
+            "觸發鍵已設為 k（YouTube 也使用此鍵，將由本腳本優先）"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "k"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 k）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 6
+        },
+        "s24": {
+          "key": "k",
+          "before": {
+            "t": 10.81,
+            "api": 10.81,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "觸發鍵已設為 k（YouTube 也使用此鍵，將由本腳本優先）",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "store": {
+              "youtubeEnhancer.triggerKey": "k"
+            },
+            "scrollY": 0
+          },
+          "after": {
+            "t": 100.82,
+            "api": 100.82,
+            "paused": false,
+            "seeking": true,
+            "readyState": 1,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "+90 秒",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "store": {
+              "youtubeEnhancer.triggerKey": "k"
+            },
+            "scrollY": 0
+          },
+          "later": {
+            "t": 100.82,
+            "api": 100.82,
+            "paused": false,
+            "seeking": true,
+            "readyState": 1,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "store": {
+              "youtubeEnhancer.triggerKey": "k"
+            },
+            "scrollY": 0
+          },
+          "dt": 90.01,
+          "elapsed": 418,
+          "dtLater": 0,
+          "laterElapsed": 3010,
+          "toasts": [
+            {
+              "text": "+90 秒",
+              "parent": "body",
+              "parentIsFullscreen": false,
+              "tabindex": null,
+              "ariaLive": "polite",
+              "pointerEvents": "none",
+              "t": 5968
+            }
+          ],
+          "reached": [
+            "window-capture(observer,先於腳本)"
+          ],
+          "activeSame": true
+        },
+        "s25": {
+          "dt": 90,
+          "elapsed": 1469,
+          "pausedDuring": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "pausedAfter": false,
+          "toasts": [
+            "+90 秒"
+          ]
+        },
+        "s27": {
+          "key": "Control+k",
+          "before": {
+            "t": 10.81,
+            "api": 10.81,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "store": {
+              "youtubeEnhancer.triggerKey": "k"
+            },
+            "scrollY": 0
+          },
+          "after": {
+            "t": 11.23,
+            "api": 11.23,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "store": {
+              "youtubeEnhancer.triggerKey": "k"
+            },
+            "scrollY": 0
+          },
+          "later": {
+            "t": 11.54,
+            "api": 11.54,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "store": {
+              "youtubeEnhancer.triggerKey": "k"
+            },
+            "scrollY": 0
+          },
+          "dt": 0.42,
+          "elapsed": 419,
+          "dtLater": 0.31,
+          "laterElapsed": 311,
+          "toasts": [],
+          "reached": [
+            "window-capture(observer,先於腳本)",
+            "document-bubble",
+            "window-bubble"
+          ],
+          "activeSame": true
+        },
+        "s28": {
+          "answer": "H",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "k"
+          },
+          "toasts": [
+            "觸發鍵已設為 h"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 6
+        },
+        "s28_press": {
+          "key": "h",
+          "before": {
+            "t": 10.8,
+            "api": 10.8,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "觸發鍵已設為 h",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "store": {
+              "youtubeEnhancer.triggerKey": "h"
+            },
+            "scrollY": 0
+          },
+          "after": {
+            "t": 100.8,
+            "api": 100.8,
+            "paused": false,
+            "seeking": true,
+            "readyState": 1,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "+90 秒",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "store": {
+              "youtubeEnhancer.triggerKey": "h"
+            },
+            "scrollY": 0
+          },
+          "later": {
+            "t": 100.8,
+            "api": 100.8,
+            "paused": false,
+            "seeking": true,
+            "readyState": 1,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "+90 秒",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "store": {
+              "youtubeEnhancer.triggerKey": "h"
+            },
+            "scrollY": 0
+          },
+          "dt": 90,
+          "elapsed": 414,
+          "dtLater": 0,
+          "laterElapsed": 305,
+          "toasts": [
+            {
+              "text": "+90 秒",
+              "parent": "body",
+              "parentIsFullscreen": false,
+              "tabindex": null,
+              "ariaLive": "polite",
+              "pointerEvents": "none",
+              "t": 8262
+            }
+          ],
+          "reached": [
+            "window-capture(observer,先於腳本)"
+          ],
+          "activeSame": true
+        },
+        "s29": {
+          "answer": " h ",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "h"
+          },
+          "toasts": [
+            "觸發鍵已設為 h"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 10
+        },
+        "s30": {
+          "answer": " ",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "h"
+          },
+          "toasts": [],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 10
+        },
+        "s31a": {
+          "answer": "hh",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "h"
+          },
+          "toasts": [
+            "觸發鍵只能是 1 個字元"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 10
+        },
+        "s31b": {
+          "answer": "👍🏽",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "h"
+          },
+          "toasts": [
+            "觸發鍵只能是 1 個字元"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 10
+        },
+        "s32": {
+          "answer": "😀",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "h"
+          },
+          "toasts": [
+            "觸發鍵已設為 😀"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "😀"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 😀）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 14
+        },
+        "s32_restore": {
+          "answer": "h",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入觸發鍵（1 個字元）",
+            "def": "😀"
+          },
+          "toasts": [
+            "觸發鍵已設為 h"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h"
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 18
+        },
+        "s34": {
+          "answer": " 15 ",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入快轉秒數（1～3600 的整數）",
+            "def": "90"
+          },
+          "toasts": [
+            "快轉秒數已設為 15 秒"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h",
+            "youtubeEnhancer.skipSeconds": 15
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 15 秒）"
+            }
+          ],
+          "registerCalls": 22
+        },
+        "s34_press": {
+          "key": "h",
+          "before": {
+            "t": 10.8,
+            "api": 10.8,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "store": {
+              "youtubeEnhancer.triggerKey": "h",
+              "youtubeEnhancer.skipSeconds": 15
+            },
+            "scrollY": 0
+          },
+          "after": {
+            "t": 26.14,
+            "api": 26.14,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "+15 秒",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "store": {
+              "youtubeEnhancer.triggerKey": "h",
+              "youtubeEnhancer.skipSeconds": 15
+            },
+            "scrollY": 0
+          },
+          "later": {
+            "t": 26.44,
+            "api": 26.44,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": {
+              "text": "+15 秒",
+              "parent": "body"
+            },
+            "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+            "store": {
+              "youtubeEnhancer.triggerKey": "h",
+              "youtubeEnhancer.skipSeconds": 15
+            },
+            "scrollY": 0
+          },
+          "dt": 15.34,
+          "elapsed": 431,
+          "dtLater": 0.3,
+          "laterElapsed": 307,
+          "toasts": [
+            {
+              "text": "+15 秒",
+              "parent": "body",
+              "parentIsFullscreen": false,
+              "tabindex": null,
+              "ariaLive": "polite",
+              "pointerEvents": "none",
+              "t": 9036
+            }
+          ],
+          "reached": [
+            "window-capture(observer,先於腳本)"
+          ],
+          "activeSame": true
+        },
+        "s35": {
+          "answer": "９０",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入快轉秒數（1～3600 的整數）",
+            "def": "15"
+          },
+          "toasts": [
+            "快轉秒數已設為 90 秒"
+          ],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h",
+            "youtubeEnhancer.skipSeconds": 90
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 6
+        },
+        "s36": [
+          {
+            "answer": "90abc",
+            "dialog": {
+              "type": "prompt",
+              "message": "請輸入快轉秒數（1～3600 的整數）",
+              "def": "90"
+            },
+            "toasts": [
+              "快轉秒數須為 1～3600 的整數"
+            ],
+            "store": {
+              "youtubeEnhancer.triggerKey": "h",
+              "youtubeEnhancer.skipSeconds": 90
+            },
+            "menu": [
+              {
+                "id": 1,
+                "name": "設定觸發鍵（目前 h）"
+              },
+              {
+                "id": 2,
+                "name": "設定快轉秒數（目前 90 秒）"
+              }
+            ],
+            "registerCalls": 6
+          },
+          {
+            "answer": "-30",
+            "dialog": {
+              "type": "prompt",
+              "message": "請輸入快轉秒數（1～3600 的整數）",
+              "def": "90"
+            },
+            "toasts": [
+              "快轉秒數須為 1～3600 的整數"
+            ],
+            "store": {
+              "youtubeEnhancer.triggerKey": "h",
+              "youtubeEnhancer.skipSeconds": 90
+            },
+            "menu": [
+              {
+                "id": 1,
+                "name": "設定觸發鍵（目前 h）"
+              },
+              {
+                "id": 2,
+                "name": "設定快轉秒數（目前 90 秒）"
+              }
+            ],
+            "registerCalls": 6
+          },
+          {
+            "answer": "0",
+            "dialog": {
+              "type": "prompt",
+              "message": "請輸入快轉秒數（1～3600 的整數）",
+              "def": "90"
+            },
+            "toasts": [
+              "快轉秒數須為 1～3600 的整數"
+            ],
+            "store": {
+              "youtubeEnhancer.triggerKey": "h",
+              "youtubeEnhancer.skipSeconds": 90
+            },
+            "menu": [
+              {
+                "id": 1,
+                "name": "設定觸發鍵（目前 h）"
+              },
+              {
+                "id": 2,
+                "name": "設定快轉秒數（目前 90 秒）"
+              }
+            ],
+            "registerCalls": 6
+          },
+          {
+            "answer": "1.5",
+            "dialog": {
+              "type": "prompt",
+              "message": "請輸入快轉秒數（1～3600 的整數）",
+              "def": "90"
+            },
+            "toasts": [
+              "快轉秒數須為 1～3600 的整數"
+            ],
+            "store": {
+              "youtubeEnhancer.triggerKey": "h",
+              "youtubeEnhancer.skipSeconds": 90
+            },
+            "menu": [
+              {
+                "id": 1,
+                "name": "設定觸發鍵（目前 h）"
+              },
+              {
+                "id": 2,
+                "name": "設定快轉秒數（目前 90 秒）"
+              }
+            ],
+            "registerCalls": 6
+          },
+          {
+            "answer": "1e3",
+            "dialog": {
+              "type": "prompt",
+              "message": "請輸入快轉秒數（1～3600 的整數）",
+              "def": "90"
+            },
+            "toasts": [
+              "快轉秒數須為 1～3600 的整數"
+            ],
+            "store": {
+              "youtubeEnhancer.triggerKey": "h",
+              "youtubeEnhancer.skipSeconds": 90
+            },
+            "menu": [
+              {
+                "id": 1,
+                "name": "設定觸發鍵（目前 h）"
+              },
+              {
+                "id": 2,
+                "name": "設定快轉秒數（目前 90 秒）"
+              }
+            ],
+            "registerCalls": 6
+          },
+          {
+            "answer": "3601",
+            "dialog": {
+              "type": "prompt",
+              "message": "請輸入快轉秒數（1～3600 的整數）",
+              "def": "90"
+            },
+            "toasts": [
+              "快轉秒數須為 1～3600 的整數"
+            ],
+            "store": {
+              "youtubeEnhancer.triggerKey": "h",
+              "youtubeEnhancer.skipSeconds": 90
+            },
+            "menu": [
+              {
+                "id": 1,
+                "name": "設定觸發鍵（目前 h）"
+              },
+              {
+                "id": 2,
+                "name": "設定快轉秒數（目前 90 秒）"
+              }
+            ],
+            "registerCalls": 6
+          }
+        ],
+        "s37a": {
+          "answer": null,
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入快轉秒數（1～3600 的整數）",
+            "def": "90"
+          },
+          "toasts": [],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h",
+            "youtubeEnhancer.skipSeconds": 90
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 6
+        },
+        "s37b": {
+          "answer": "",
+          "dialog": {
+            "type": "prompt",
+            "message": "請輸入快轉秒數（1～3600 的整數）",
+            "def": "90"
+          },
+          "toasts": [],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h",
+            "youtubeEnhancer.skipSeconds": 90
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "registerCalls": 6
+        },
+        "final": {
+          "mode": "isolated",
+          "injectedAt": 4302,
+          "dclAt": 4302,
+          "bridgeCalls": 2,
+          "registerCalls": 6,
+          "errors": [],
+          "store": {
+            "youtubeEnhancer.triggerKey": "h",
+            "youtubeEnhancer.skipSeconds": 90
+          },
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "isolatedProbe": null
+        }
+      },
+      "pageReloads": 3,
+      "finishedAt": "2026-12-04T18:00:34.300Z"
+    },
+    "end": {
+      "startedAt": "2026-12-04T18:00:34.307Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "s11Candidates": [
+        {
+          "id": "BPu_QQL0C_8",
+          "dur": 51.701
+        }
+      ],
+      "bufferedBefore": [
+        [
+          0,
+          51.701
+        ]
+      ],
+      "s11": {
+        "shortId": "BPu_QQL0C_8",
+        "duration": 51.701,
+        "key": "h",
+        "before": {
+          "t": 22.43,
+          "api": 22.43,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": false,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BPu_QQL0C_8",
+          "store": {},
+          "scrollY": 0
+        },
+        "after": {
+          "t": 51.7,
+          "api": 51.7,
+          "paused": true,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": false,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": {
+            "text": "+90 秒",
+            "parent": "body"
+          },
+          "url": "https://www.youtube.com/watch?v=BPu_QQL0C_8",
+          "store": {},
+          "scrollY": 0
+        },
+        "later": {
+          "t": 51.7,
+          "api": 51.7,
+          "paused": true,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": false,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BPu_QQL0C_8",
+          "store": {},
+          "scrollY": 0
+        },
+        "dt": 29.27,
+        "elapsed": 415,
+        "dtLater": 0,
+        "laterElapsed": 2512,
+        "toasts": [
+          {
+            "text": "+90 秒",
+            "parent": "body",
+            "parentIsFullscreen": false,
+            "tabindex": null,
+            "ariaLive": "polite",
+            "pointerEvents": "none",
+            "t": 22803
+          }
+        ],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": true,
+        "endedAfter": {
+          "t": 51.7,
+          "api": 51.7,
+          "paused": true,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": false,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BPu_QQL0C_8",
+          "store": {},
+          "scrollY": 0
+        }
+      },
+      "finishedAt": "2026-12-04T18:01:07.642Z"
+    },
+    "spa": {
+      "startedAt": "2026-12-04T18:01:07.645Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "wait1": {
+        "ok": true,
+        "waitedMs": 1395,
+        "sawAd": false
+      },
+      "clickedHref": "/watch?v=7-rL_MGWctQ&list=RD7-rL_MGWctQ&start_radio=1&pp=oAcB",
+      "wait2": {
+        "ok": true,
+        "waitedMs": 7,
+        "sawAd": false
+      },
+      "sameVideoElement": true,
+      "tmAfterSpa": {
+        "mode": "isolated",
+        "injectedAt": 1316,
+        "dclAt": 1315,
+        "bridgeCalls": 0,
+        "registerCalls": 2,
+        "errors": [],
+        "store": {},
+        "menu": [
+          {
+            "id": 1,
+            "name": "設定觸發鍵（目前 h）"
+          },
+          {
+            "id": 2,
+            "name": "設定快轉秒數（目前 90 秒）"
+          }
+        ],
+        "isolatedProbe": null
+      },
+      "s10": {
+        "key": "h",
+        "before": {
+          "t": 0.84,
+          "api": 0.84,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=7-rL_MGWctQ&list=RD7-rL_MGWctQ&start_radio=1",
+          "store": {},
+          "scrollY": 0
+        },
+        "after": {
+          "t": 90.84,
+          "api": 90.84,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": {
+            "text": "+90 秒",
+            "parent": "body"
+          },
+          "url": "https://www.youtube.com/watch?v=7-rL_MGWctQ&list=RD7-rL_MGWctQ&start_radio=1",
+          "store": {},
+          "scrollY": 0
+        },
+        "later": {
+          "t": 90.84,
+          "api": 90.84,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=7-rL_MGWctQ&list=RD7-rL_MGWctQ&start_radio=1",
+          "store": {},
+          "scrollY": 0
+        },
+        "dt": 90,
+        "elapsed": 412,
+        "dtLater": 0,
+        "laterElapsed": 3011,
+        "toasts": [
+          {
+            "text": "+90 秒",
+            "parent": "body",
+            "parentIsFullscreen": false,
+            "tabindex": null,
+            "ariaLive": "polite",
+            "pointerEvents": "none",
+            "t": 4435
+          }
+        ],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": true
+      },
+      "finishedAt": "2026-12-04T18:01:15.818Z"
+    },
+    "mini": {
+      "startedAt": "2026-12-04T18:01:15.820Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "wait": {
+        "ok": true,
+        "waitedMs": 1023,
+        "sawAd": false
+      },
+      "afterHome": {
+        "url": "https://www.youtube.com/",
+        "miniplayerActive": false,
+        "miniplayerExists": true,
+        "playerInMini": false,
+        "playerRect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "videos": 1
+      },
+      "s16": {
+        "key": "h",
+        "before": {
+          "t": 0,
+          "api": 0,
+          "paused": true,
+          "seeking": false,
+          "readyState": 0,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": false,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/",
+          "store": {},
+          "scrollY": 0
+        },
+        "after": {
+          "t": 0,
+          "api": 0,
+          "paused": true,
+          "seeking": false,
+          "readyState": 0,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": false,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/",
+          "store": {},
+          "scrollY": 0
+        },
+        "later": {
+          "t": 0,
+          "api": 0,
+          "paused": true,
+          "seeking": false,
+          "readyState": 0,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": false,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/",
+          "store": {},
+          "scrollY": 0
+        },
+        "dt": 0,
+        "elapsed": 430,
+        "dtLater": 0,
+        "laterElapsed": 3005,
+        "toasts": [],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": true
+      },
+      "finishedAt": "2026-12-04T18:01:27.764Z"
+    },
+    "live": {
+      "startedAt": "2026-12-04T18:01:27.765Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+      "wait": {
+        "ok": false,
+        "broken": true,
+        "waitedMs": 50534,
+        "sawAd": false
+      },
+      "s14": {
+        "key": "h",
+        "before": {
+          "t": 0,
+          "api": 9281401.46,
+          "paused": true,
+          "seeking": false,
+          "readyState": 0,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+          "store": {},
+          "scrollY": 0
+        },
+        "after": {
+          "t": 0,
+          "api": 9281401.46,
+          "paused": true,
+          "seeking": false,
+          "readyState": 0,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+          "store": {},
+          "scrollY": 0
+        },
+        "later": {
+          "t": 0,
+          "api": 9281401.46,
+          "paused": true,
+          "seeking": false,
+          "readyState": 0,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+          "store": {},
+          "scrollY": 0
+        },
+        "dt": 0,
+        "elapsed": 415,
+        "dtLater": 0,
+        "laterElapsed": 1010,
+        "toasts": [],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": true
+      },
+      "bridgeCallsDelta": 0,
+      "videoData": {
+        "id": "rFZHOHl-L8A",
+        "isLive": true
+      },
+      "tm": {
+        "mode": "isolated",
+        "injectedAt": 976,
+        "dclAt": 976,
+        "bridgeCalls": 0,
+        "registerCalls": 2,
+        "errors": [],
+        "store": {},
+        "menu": [
+          {
+            "id": 1,
+            "name": "設定觸發鍵（目前 h）"
+          },
+          {
+            "id": 2,
+            "name": "設定快轉秒數（目前 90 秒）"
+          }
+        ],
+        "isolatedProbe": {
+          "mode": "isolated",
+          "exists": true,
+          "typeofGetVideoData": "undefined",
+          "windowIsMain": false
+        }
+      },
+      "scriptConsole": [],
+      "finishedAt": "2026-12-04T18:02:22.937Z"
+    },
+    "mainmode": {
+      "startedAt": "2026-12-04T18:02:22.943Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "live": {
+        "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+        "wait": {
+          "ok": false,
+          "broken": true,
+          "waitedMs": 50441,
+          "sawAd": false
+        },
+        "s14": {
+          "key": "h",
+          "before": {
+            "t": 0,
+            "api": 9281461.3,
+            "paused": true,
+            "seeking": false,
+            "readyState": 0,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+            "store": {},
+            "scrollY": 0
+          },
+          "after": {
+            "t": 0,
+            "api": 9281461.3,
+            "paused": true,
+            "seeking": false,
+            "readyState": 0,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+            "store": {},
+            "scrollY": 0
+          },
+          "later": {
+            "t": 0,
+            "api": 9281461.3,
+            "paused": true,
+            "seeking": false,
+            "readyState": 0,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "body",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+            "store": {},
+            "scrollY": 0
+          },
+          "dt": 0,
+          "elapsed": 425,
+          "dtLater": 0,
+          "laterElapsed": 1008,
+          "toasts": [],
+          "reached": [
+            "window-capture(observer,先於腳本)"
+          ],
+          "activeSame": true
+        },
+        "bridgeCallsDelta": 0,
+        "videoData": {
+          "id": "rFZHOHl-L8A",
+          "isLive": true
+        },
+        "tm": {
+          "mode": "main",
+          "injectedAt": 980,
+          "dclAt": 980,
+          "bridgeCalls": 0,
+          "registerCalls": 2,
+          "errors": [],
+          "store": {},
+          "menu": [
+            {
+              "id": 1,
+              "name": "設定觸發鍵（目前 h）"
+            },
+            {
+              "id": 2,
+              "name": "設定快轉秒數（目前 90 秒）"
+            }
+          ],
+          "isolatedProbe": {
+            "mode": "main",
+            "exists": true,
+            "typeofGetVideoData": "function",
+            "windowIsMain": true
+          }
+        },
+        "scriptConsole": []
+      },
+      "watchWait": {
+        "ok": true,
+        "waitedMs": 1127,
+        "sawAd": false
+      },
+      "watch_h": {
+        "key": "h",
+        "before": {
+          "t": 10.89,
+          "api": 10.89,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "store": {},
+          "scrollY": 0
+        },
+        "after": {
+          "t": 100.91,
+          "api": 100.91,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": {
+            "text": "+90 秒",
+            "parent": "body"
+          },
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "store": {},
+          "scrollY": 0
+        },
+        "later": {
+          "t": 100.91,
+          "api": 100.91,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "store": {},
+          "scrollY": 0
+        },
+        "dt": 90.02,
+        "elapsed": 486,
+        "dtLater": 0,
+        "laterElapsed": 3004,
+        "toasts": [
+          {
+            "text": "+90 秒",
+            "parent": "body",
+            "parentIsFullscreen": false,
+            "tabindex": null,
+            "ariaLive": "polite",
+            "pointerEvents": "none",
+            "t": 3443
+          }
+        ],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": true
+      },
+      "finishedAt": "2026-12-04T18:03:25.430Z"
+    },
+    "shorts": {
+      "startedAt": "2026-12-04T18:03:25.431Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "s15": {
+        "url": "https://www.youtube.com/shorts/dLNCTy_stZs",
+        "adShorts": false,
+        "before": {
+          "t": 5.83,
+          "dur": 60.801,
+          "paused": false
+        },
+        "after": {
+          "t": 6.34,
+          "dur": 60.801,
+          "paused": false
+        },
+        "elapsedMs": 507,
+        "toasts": [],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "movieVideo": {
+          "t": 0,
+          "dur": null
+        },
+        "tmErrors": []
+      },
+      "scriptConsole": [],
+      "finishedAt": "2026-12-04T18:03:35.361Z"
+    },
+    "embed": {
+      "startedAt": "2026-12-04T18:06:25.523Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "beforeClick": {
+        "t": 0,
+        "api": 0,
+        "paused": true,
+        "seeking": false,
+        "readyState": 0,
+        "muted": false,
+        "volume": 1,
+        "ad": false,
+        "adCreated": false,
+        "active": "body.date-20261204.zh_TW",
+        "fullscreen": null,
+        "toastNow": null,
+        "url": "https://www.youtube.com/embed/BCxTQq0UiFs",
+        "store": {},
+        "scrollY": 0
+      },
+      "injected": true,
+      "prePlay": {
+        "toasts": [],
+        "state": {
+          "t": 0,
+          "api": 0,
+          "paused": true,
+          "seeking": false,
+          "readyState": 0,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": false,
+          "active": "body.date-20261204.zh_TW",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/embed/BCxTQq0UiFs",
+          "store": {},
+          "scrollY": 0
+        }
+      },
+      "afterClick": {
+        "t": 2.75,
+        "api": 2.75,
+        "paused": false,
+        "seeking": false,
+        "readyState": 4,
+        "muted": false,
+        "volume": 1,
+        "ad": false,
+        "adCreated": true,
+        "active": "body.date-20261204.zh_TW",
+        "fullscreen": null,
+        "toastNow": null,
+        "url": "https://www.youtube.com/embed/BCxTQq0UiFs",
+        "store": {},
+        "scrollY": 0
+      },
+      "wait": {
+        "ok": true,
+        "waitedMs": 2,
+        "sawAd": false
+      },
+      "s18": {
+        "key": "h",
+        "before": {
+          "t": 10.81,
+          "api": 10.81,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body.date-20261204.zh_TW",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/embed/BCxTQq0UiFs",
+          "store": {},
+          "scrollY": 0
+        },
+        "after": {
+          "t": 100.84,
+          "api": 100.84,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body.date-20261204.zh_TW",
+          "fullscreen": null,
+          "toastNow": {
+            "text": "+90 秒",
+            "parent": "body.date-20261204.zh_TW"
+          },
+          "url": "https://www.youtube.com/embed/BCxTQq0UiFs",
+          "store": {},
+          "scrollY": 0
+        },
+        "later": {
+          "t": 100.84,
+          "api": 100.84,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body.date-20261204.zh_TW",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/embed/BCxTQq0UiFs",
+          "store": {},
+          "scrollY": 0
+        },
+        "dt": 90.03,
+        "elapsed": 428,
+        "dtLater": 0,
+        "laterElapsed": 3005,
+        "toasts": [
+          {
+            "text": "+90 秒",
+            "parent": "body.date-20261204.zh_TW",
+            "parentIsFullscreen": false,
+            "tabindex": null,
+            "ariaLive": "polite",
+            "pointerEvents": "none",
+            "t": 8349
+          }
+        ],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": true
+      },
+      "finishedAt": "2026-12-04T18:06:37.739Z"
+    },
+    "ads": {
+      "startedAt": "2026-12-04T18:05:40.655Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "tries": [
+        {
+          "i": 0,
+          "adSeen": false
+        },
+        {
+          "i": 1,
+          "adSeen": true
+        }
+      ],
+      "s12": {
+        "key": "h",
+        "before": {
+          "t": 0.46,
+          "api": 0,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 0.4482290499966204,
+          "ad": true,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "store": {},
+          "scrollY": 0
+        },
+        "after": {
+          "t": 1.05,
+          "api": 0,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 0.4482290499966204,
+          "ad": true,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": {
+            "text": "廣告中，略過",
+            "parent": "body"
+          },
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "store": {},
+          "scrollY": 0
+        },
+        "later": {
+          "t": 2.58,
+          "api": 0,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 0.4482290499966204,
+          "ad": true,
+          "adCreated": true,
+          "active": "div#movie_player.html5-video-player.ytp-transparent",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "store": {},
+          "scrollY": 0
+        },
+        "dt": 0.59,
+        "elapsed": 585,
+        "dtLater": 1.53,
+        "laterElapsed": 1540,
+        "toasts": [
+          {
+            "text": "廣告中，略過",
+            "parent": "body",
+            "parentIsFullscreen": false,
+            "tabindex": null,
+            "ariaLive": "polite",
+            "pointerEvents": "none",
+            "t": 1624
+          }
+        ],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": true
+      },
+      "s12_adVideo": {
+        "classes": [
+          "ad-created",
+          "ad-showing",
+          "ad-interrupting"
+        ],
+        "videoDuration": 6.041,
+        "apiDuration": 6175
+      },
+      "waitAfterAd": {
+        "ok": true,
+        "waitedMs": 10038,
+        "sawAd": true
+      },
+      "s13_state": {
+        "t": 1.86,
+        "api": 1.86,
+        "paused": false,
+        "seeking": false,
+        "readyState": 4,
+        "muted": false,
+        "volume": 1,
+        "ad": false,
+        "adCreated": true,
+        "active": "div#movie_player.html5-video-player.ytp-transparent",
+        "fullscreen": null,
+        "toastNow": null,
+        "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+        "store": {},
+        "scrollY": 0
+      },
+      "s13_adCreated": true,
+      "s13": {
+        "key": "h",
+        "before": {
+          "t": 1.86,
+          "api": 1.86,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "store": {},
+          "scrollY": 0
+        },
+        "after": {
+          "t": 91.86,
+          "api": 91.86,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": {
+            "text": "+90 秒",
+            "parent": "body"
+          },
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "store": {},
+          "scrollY": 0
+        },
+        "later": {
+          "t": 91.86,
+          "api": 91.86,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=BCxTQq0UiFs",
+          "store": {},
+          "scrollY": 0
+        },
+        "dt": 90,
+        "elapsed": 408,
+        "dtLater": 0,
+        "laterElapsed": 3009,
+        "toasts": [
+          {
+            "text": "+90 秒",
+            "parent": "body",
+            "parentIsFullscreen": false,
+            "tabindex": null,
+            "ariaLive": "polite",
+            "pointerEvents": "none",
+            "t": 15431
+          }
+        ],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": true
+      },
+      "finishedAt": "2026-12-04T18:06:04.029Z"
+    },
+    "live2": {
+      "startedAt": "2026-12-04T18:06:04.031Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "tries": [
+        {
+          "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+          "playable": true,
+          "state": {
+            "t": 46790.92,
+            "api": 9281632.46,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "div#movie_player.html5-video-player.ytp-transparent",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+            "store": {},
+            "scrollY": 0
+          },
+          "videoData": {
+            "id": "rFZHOHl-L8A",
+            "isLive": true
+          }
+        }
+      ],
+      "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+      "s14": {
+        "key": "h",
+        "before": {
+          "t": 46791,
+          "api": 9281632.53,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+          "store": {},
+          "scrollY": 0
+        },
+        "after": {
+          "t": 46791.44,
+          "api": 9281632.97,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+          "store": {},
+          "scrollY": 0
+        },
+        "later": {
+          "t": 46792.95,
+          "api": 9281634.48,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+          "store": {},
+          "scrollY": 0
+        },
+        "dt": 0.44,
+        "elapsed": 440,
+        "dtLater": 1.51,
+        "laterElapsed": 1508,
+        "toasts": [],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": true
+      },
+      "bridgeCallsDelta": 2,
+      "videoData": {
+        "id": "rFZHOHl-L8A",
+        "isLive": true
+      },
+      "isolatedProbe": {
+        "mode": "isolated",
+        "exists": true,
+        "typeofGetVideoData": "undefined",
+        "windowIsMain": false
+      },
+      "scriptConsole": [],
+      "tmErrors": [],
+      "finishedAt": "2026-12-04T18:06:08.912Z"
+    },
+    "live2main": {
+      "startedAt": "2026-12-04T18:06:08.914Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "tries": [
+        {
+          "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+          "playable": true,
+          "state": {
+            "t": 46790.97,
+            "api": 9281637.5,
+            "paused": false,
+            "seeking": false,
+            "readyState": 4,
+            "muted": false,
+            "volume": 1,
+            "ad": false,
+            "adCreated": true,
+            "active": "div#movie_player.html5-video-player.ytp-transparent",
+            "fullscreen": null,
+            "toastNow": null,
+            "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+            "store": {},
+            "scrollY": 0
+          },
+          "videoData": {
+            "id": "rFZHOHl-L8A",
+            "isLive": true
+          }
+        }
+      ],
+      "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+      "s14": {
+        "key": "h",
+        "before": {
+          "t": 46791.03,
+          "api": 9281637.56,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+          "store": {},
+          "scrollY": 0
+        },
+        "after": {
+          "t": 46791.43,
+          "api": 9281637.96,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "yt-tooltip-renderer.style-scope.ytd-popup-container",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+          "store": {},
+          "scrollY": 0
+        },
+        "later": {
+          "t": 46792.94,
+          "api": 9281639.47,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "yt-tooltip-renderer.style-scope.ytd-popup-container",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/watch?v=rFZHOHl-L8A",
+          "store": {},
+          "scrollY": 0
+        },
+        "dt": 0.4,
+        "elapsed": 405,
+        "dtLater": 1.51,
+        "laterElapsed": 1509,
+        "toasts": [],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": false
+      },
+      "bridgeCallsDelta": 0,
+      "videoData": {
+        "id": "rFZHOHl-L8A",
+        "isLive": true
+      },
+      "isolatedProbe": {
+        "mode": "main",
+        "exists": true,
+        "typeofGetVideoData": "function",
+        "windowIsMain": true
+      },
+      "scriptConsole": [],
+      "tmErrors": [],
+      "finishedAt": "2026-12-04T18:06:13.801Z"
+    },
+    "mini2": {
+      "startedAt": "2026-12-04T18:06:13.802Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "wait": {
+        "ok": true,
+        "waitedMs": 1043,
+        "sawAd": false
+      },
+      "afterI": {
+        "url": "https://www.youtube.com/",
+        "miniplayerActive": false,
+        "miniAttrs": [
+          "class",
+          "style"
+        ],
+        "playerInMini": true,
+        "playerRect": {
+          "x": 950,
+          "y": 543,
+          "w": 400,
+          "h": 225
+        }
+      },
+      "stateAfterI": {
+        "t": 14.92,
+        "api": 14.92,
+        "paused": false,
+        "seeking": false,
+        "readyState": 4,
+        "muted": false,
+        "volume": 1,
+        "ad": false,
+        "adCreated": true,
+        "active": "div#movie_player.html5-video-player.ytp-transparent",
+        "fullscreen": null,
+        "toastNow": null,
+        "url": "https://www.youtube.com/",
+        "store": {},
+        "scrollY": 0
+      },
+      "s16": {
+        "key": "h",
+        "before": {
+          "t": 14.94,
+          "api": 14.94,
+          "paused": false,
+          "seeking": false,
+          "readyState": 4,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/",
+          "store": {},
+          "scrollY": 0
+        },
+        "after": {
+          "t": 104.95,
+          "api": 104.95,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": {
+            "text": "+90 秒",
+            "parent": "body"
+          },
+          "url": "https://www.youtube.com/",
+          "store": {},
+          "scrollY": 0
+        },
+        "later": {
+          "t": 104.95,
+          "api": 104.95,
+          "paused": false,
+          "seeking": true,
+          "readyState": 1,
+          "muted": false,
+          "volume": 1,
+          "ad": false,
+          "adCreated": true,
+          "active": "body",
+          "fullscreen": null,
+          "toastNow": null,
+          "url": "https://www.youtube.com/",
+          "store": {},
+          "scrollY": 0
+        },
+        "dt": 90.01,
+        "elapsed": 423,
+        "dtLater": 0,
+        "laterElapsed": 3014,
+        "toasts": [
+          {
+            "text": "+90 秒",
+            "parent": "body",
+            "parentIsFullscreen": false,
+            "tabindex": null,
+            "ariaLive": "polite",
+            "pointerEvents": "none",
+            "t": 7873
+          }
+        ],
+        "reached": [
+          "window-capture(observer,先於腳本)"
+        ],
+        "activeSame": true
+      },
+      "finishedAt": "2026-12-04T18:06:25.517Z"
+    }
+  },
+  "env": {
+    "browser": "153.0.8010.12",
+    "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.0.0 Safari/537.36",
+    "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef"
+  },
+  "discover": {
+    "watchHref": "/watch?v=BCxTQq0UiFs",
+    "liveHref": "/watch?v=rFZHOHl-L8A",
+    "vod": [
+      {
+        "href": "/watch?v=BCxTQq0UiFs&list=RDBCxTQq0UiFs&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+        "live": false,
+        "badges": null,
+        "title": "Chill Lofi Beats Mix [chill lo-fi hip hop beats/Study & Relax Music] Vol. 32"
+      },
+      {
+        "href": "/watch?v=n61ULEU7CO0&list=RDn61ULEU7CO0&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+        "live": false,
+        "badges": null,
+        "title": "Best of lofi hip hop 2021 ✨ [beats to relax/study to]"
+      },
+      {
+        "href": "/watch?v=rFZHOHl-L8A&pp=ygUKbG9maSBtdXNpY9IHCQmoCAGHKiGM7w%3D%3D",
+        "live": true,
+        "badges": [
+          "正在觀看",
+          "直播"
+        ],
+        "title": "lofi hip hop radio 📚 beats to relax/study to"
+      },
+      {
+        "href": "/watch?v=kiClDrAsuqE&list=RDkiClDrAsuqE&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+        "live": false,
+        "badges": null,
+        "title": "3小時宅家Lofi音樂合集｜累了，你只想宅在家裡｜超長版為一個人獨處而生的放鬆音樂，適合发呆或什么都不做"
+      },
+      {
+        "href": "/watch?v=VUQfT3gNT3g&list=RDVUQfT3gNT3g&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+        "live": false,
+        "badges": null,
+        "title": "𝙻𝚘𝚏𝚒 𝚁𝚘𝚘𝚖 / 𝙶𝚞𝚒𝚝𝚊𝚛 𝙻𝚘𝚏𝚒 / 𝙲𝚊𝚏𝚎 𝙼𝚞𝚜𝚒𝚌 / 𝙴𝚊𝚜𝚢 𝚕𝚒𝚜𝚝𝚎𝚗𝚒𝚗𝚐 / 𝙱𝙶𝙼 / 𝙻𝚘𝚏𝚒 𝙼𝚞𝚜𝚒𝚌 / 𝚅𝚎𝚛.𝟾"
+      },
+      {
+        "href": "/watch?v=0QVYoS4MuIs&list=RD0QVYoS4MuIs&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+        "live": false,
+        "badges": null,
+        "title": "2hour 🌠Night Lo-fi Playlist - Chill radio beats Music for Cozy Vibes / Relax/Study/Work/Coffee/sleep"
+      },
+      {
+        "href": "/watch?v=yf5NOyy1SXU&pp=ygUKbG9maSBtdXNpYw%3D%3D",
+        "live": false,
+        "badges": null,
+        "title": "Soft Lofi Room 🎧 Chill Vibes for Peaceful Study & Relaxation"
+      },
+      {
+        "href": "/watch?v=82ujdQBjpDQ&list=RD82ujdQBjpDQ&start_radio=1&pp=ygUKbG9maSBtdXNpY6AHAQ%3D%3D",
+        "live": true,
+        "badges": [
+          "直播"
+        ],
+        "title": "Quiet Solitude - Lofi Song ~ Lofi hip hop mix ~ Stress Relief / Relaxing Music / Smoke & Chill"
+      }
+    ],
+    "live": [
+      {
+        "href": "/watch?v=rFZHOHl-L8A&pp=ygUXbG9maSBoaXAgaG9wIHJhZGlvIGxpdmU%3D",
+        "live": true,
+        "badges": [
+          "正在觀看",
+          "直播"
+        ],
+        "title": "lofi hip hop radio 📚 beats to relax/study to"
+      },
+      {
+        "href": "/watch?v=JD-kMIpDfnY&pp=ygUXbG9maSBoaXAgaG9wIHJhZGlvIGxpdmU%3D",
+        "live": true,
+        "badges": [
+          "正在觀看",
+          "直播"
+        ],
+        "title": "lofi hip hop radio 💤 beats to sleep/chill to"
+      },
+      {
+        "href": "/watch?v=uWzSqdcfPZw&pp=ygUXbG9maSBoaXAgaG9wIHJhZGlvIGxpdmU%3D",
+        "live": true,
+        "badges": [
+          "正在觀看",
+          "直播"
+        ],
+        "title": "lofi hip hop radio – beats to sleep/study/relax to ☕"
+      },
+      {
+        "href": "/watch?v=yf5NOyy1SXU&pp=ygUXbG9maSBoaXAgaG9wIHJhZGlvIGxpdmU%3D",
+        "live": false,
+        "badges": null,
+        "title": "Soft Lofi Room 🎧 Chill Vibes for Peaceful Study & Relaxation"
+      },
+      {
+        "href": "/watch?v=blAFxjhg62k&pp=ygUXbG9maSBoaXAgaG9wIHJhZGlvIGxpdmU%3D",
+        "live": true,
+        "badges": [
+          "正在觀看",
+          "直播"
+        ],
+        "title": "Coffee Shop Radio  - 24/7 Chill Lo-Fi & Jazzy Beats"
+      },
+      {
+        "href": "/watch?v=4t4AQ15yj1M&pp=ygUXbG9maSBoaXAgaG9wIHJhZGlvIGxpdmU%3D",
+        "live": true,
+        "badges": [
+          "正在觀看",
+          "直播"
+        ],
+        "title": "christmas lofi radio 🎄 cozy ambience to relax to"
+      },
+      {
+        "href": "/watch?v=Oblb4xGO6k4&pp=ygUXbG9maSBoaXAgaG9wIHJhZGlvIGxpdmU%3D",
+        "live": true,
+        "badges": [
+          "正在觀看",
+          "直播"
+        ],
+        "title": "Boom Bap Hip Hop Instrumental Radio 24/7 | Beats to Work & Chill 🎧"
+      },
+      {
+        "href": "/watch?v=6Jsnem7i848&pp=ygUXbG9maSBoaXAgaG9wIHJhZGlvIGxpdmU%3D",
+        "live": true,
+        "badges": [
+          "正在觀看",
+          "直播"
+        ],
+        "title": "24/7 Beats Only Instrumental Hip-Hop - Jazzhop, Lo-Fi Jazz, Chillhop, Boom Bap"
+      }
+    ]
+  },
+  "finishedAt": "2026-12-04T18:12:55.054Z"
+}

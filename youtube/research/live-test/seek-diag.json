@@ -1,0 +1,2400 @@
+{
+  "startedAt": "2026-12-04T18:10:00.353Z",
+  "runs": {
+    "script-h-90": {
+      "at": "2026-12-04T18:10:00.593Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "waitMs": 8296,
+      "ready": {
+        "ms": 10194,
+        "t": 8.2,
+        "api": 8.2,
+        "rs": 4,
+        "ns": 2,
+        "paused": false,
+        "seeking": false,
+        "dur": 6174.501,
+        "buffered": [
+          [
+            0,
+            33
+          ]
+        ],
+        "err": null,
+        "srcPrefix": "blob:https://www.you",
+        "playerState": 1,
+        "ad": false,
+        "errorOverlay": null,
+        "spinner": false,
+        "toast": null
+      },
+      "samples": [
+        {
+          "ms": 10222,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": "+90 秒"
+        },
+        {
+          "ms": 10526,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": "+90 秒"
+        },
+        {
+          "ms": 10830,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": "+90 秒"
+        },
+        {
+          "ms": 11135,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": "+90 秒"
+        },
+        {
+          "ms": 11439,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": "+90 秒"
+        },
+        {
+          "ms": 11743,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": "+90 秒"
+        },
+        {
+          "ms": 12748,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 13754,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 14764,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 15770,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 16775,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 17793,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 18820,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 19864,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 20881,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 21897,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 22933,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 24003,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 25115,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 26135,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 27154,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 28180,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 29218,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 30346,
+          "t": 98.2,
+          "api": 98.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 31428,
+          "t": 0,
+          "api": 98.2,
+          "rs": 0,
+          "ns": 0,
+          "paused": true,
+          "seeking": false,
+          "dur": null,
+          "buffered": [],
+          "err": null,
+          "srcPrefix": "",
+          "playerState": -1,
+          "ad": false,
+          "errorOverlay": "發生錯誤，請重新整理或稍後再試。\n瞭解詳情",
+          "spinner": false,
+          "toast": null
+        }
+      ]
+    },
+    "api-seekTo-90": {
+      "at": "2026-12-04T18:10:33.636Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "waitMs": 8083,
+      "ready": {
+        "ms": 9551,
+        "t": 8,
+        "api": 8,
+        "rs": 4,
+        "ns": 2,
+        "paused": false,
+        "seeking": false,
+        "dur": 6174.501,
+        "buffered": [
+          [
+            0,
+            33
+          ]
+        ],
+        "err": null,
+        "srcPrefix": "blob:https://www.you",
+        "playerState": 1,
+        "ad": false,
+        "errorOverlay": null,
+        "spinner": false,
+        "toast": null
+      },
+      "samples": [
+        {
+          "ms": 9571,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 9876,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 10186,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 10500,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 10810,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 11113,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 12119,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 13125,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 14133,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 15139,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 16143,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 17148,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 18155,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 19160,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 20170,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 21176,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 22182,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 23186,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 24191,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 25196,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 26202,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 27207,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 28212,
+          "t": 98,
+          "api": 98,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 29216,
+          "t": 0,
+          "api": 98,
+          "rs": 0,
+          "ns": 0,
+          "paused": true,
+          "seeking": false,
+          "dur": null,
+          "buffered": [],
+          "err": null,
+          "srcPrefix": "",
+          "playerState": -1,
+          "ad": false,
+          "errorOverlay": "發生錯誤，請重新整理或稍後再試。\n瞭解詳情",
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 30223,
+          "t": 0,
+          "api": 98,
+          "rs": 0,
+          "ns": 0,
+          "paused": true,
+          "seeking": false,
+          "dur": null,
+          "buffered": [],
+          "err": null,
+          "srcPrefix": "",
+          "playerState": -1,
+          "ad": false,
+          "errorOverlay": "發生錯誤，請重新整理或稍後再試。\n瞭解詳情",
+          "spinner": false,
+          "toast": null
+        }
+      ]
+    },
+    "native-5-key": {
+      "at": "2026-12-04T18:11:05.136Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "waitMs": 8090,
+      "ready": {
+        "ms": 9718,
+        "t": 8,
+        "api": 8,
+        "rs": 4,
+        "ns": 2,
+        "paused": false,
+        "seeking": false,
+        "dur": 6174.501,
+        "buffered": [
+          [
+            0,
+            33
+          ]
+        ],
+        "err": null,
+        "srcPrefix": "blob:https://www.you",
+        "playerState": 1,
+        "ad": false,
+        "errorOverlay": null,
+        "spinner": false,
+        "toast": null
+      },
+      "samples": [
+        {
+          "ms": 9749,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 10053,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 10357,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 10662,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 10965,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 11268,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 12275,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 13281,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 14290,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 15304,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 16308,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 17312,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 18319,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 19324,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 20334,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 21340,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 22353,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 23365,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 24369,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 25381,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 26394,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 27398,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 28402,
+          "t": 3087.2,
+          "api": 3087.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": true,
+          "toast": null
+        },
+        {
+          "ms": 29408,
+          "t": 0,
+          "api": 3087.2,
+          "rs": 0,
+          "ns": 0,
+          "paused": true,
+          "seeking": false,
+          "dur": null,
+          "buffered": [],
+          "err": null,
+          "srcPrefix": "",
+          "playerState": -1,
+          "ad": false,
+          "errorOverlay": "發生錯誤，請重新整理或稍後再試。\n瞭解詳情",
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 30413,
+          "t": 0,
+          "api": 3087.2,
+          "rs": 0,
+          "ns": 0,
+          "paused": true,
+          "seeking": false,
+          "dur": null,
+          "buffered": [],
+          "err": null,
+          "srcPrefix": "",
+          "playerState": -1,
+          "ad": false,
+          "errorOverlay": "發生錯誤，請重新整理或稍後再試。\n瞭解詳情",
+          "spinner": false,
+          "toast": null
+        }
+      ]
+    },
+    "script-h-5s-in-buffer": {
+      "at": "2026-12-04T18:11:36.908Z",
+      "scriptSha256": "beef68ab8c3a370c1587107903e8e02fa0a83f14aa5de85bf57b912289acd9ef",
+      "waitMs": 8273,
+      "ready": {
+        "ms": 9250,
+        "t": 8.2,
+        "api": 8.2,
+        "rs": 4,
+        "ns": 2,
+        "paused": false,
+        "seeking": false,
+        "dur": 6174.501,
+        "buffered": [
+          [
+            0,
+            33
+          ]
+        ],
+        "err": null,
+        "srcPrefix": "blob:https://www.you",
+        "playerState": 1,
+        "ad": false,
+        "errorOverlay": null,
+        "spinner": false,
+        "toast": null
+      },
+      "samples": [
+        {
+          "ms": 9307,
+          "t": 13.2,
+          "api": 13.2,
+          "rs": 1,
+          "ns": 2,
+          "paused": false,
+          "seeking": true,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 3,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": "+5 秒"
+        },
+        {
+          "ms": 9623,
+          "t": 13.5,
+          "api": 13.5,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": "+5 秒"
+        },
+        {
+          "ms": 9933,
+          "t": 13.8,
+          "api": 13.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": "+5 秒"
+        },
+        {
+          "ms": 10238,
+          "t": 14.1,
+          "api": 14.1,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": "+5 秒"
+        },
+        {
+          "ms": 10543,
+          "t": 14.4,
+          "api": 14.4,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": "+5 秒"
+        },
+        {
+          "ms": 10851,
+          "t": 14.7,
+          "api": 14.7,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": "+5 秒"
+        },
+        {
+          "ms": 11856,
+          "t": 15.7,
+          "api": 15.7,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 12864,
+          "t": 16.7,
+          "api": 16.7,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              33
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 13877,
+          "t": 17.7,
+          "api": 17.7,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              40
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 14891,
+          "t": 18.7,
+          "api": 18.7,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              40
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 15900,
+          "t": 19.7,
+          "api": 19.7,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              40
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 16907,
+          "t": 20.7,
+          "api": 20.7,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              40
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 17913,
+          "t": 21.8,
+          "api": 21.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              47
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 18917,
+          "t": 22.8,
+          "api": 22.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              47
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 19921,
+          "t": 23.8,
+          "api": 23.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              47
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 20924,
+          "t": 24.8,
+          "api": 24.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              54
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 21929,
+          "t": 25.8,
+          "api": 25.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              54
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 22932,
+          "t": 26.8,
+          "api": 26.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              54
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 23936,
+          "t": 27.8,
+          "api": 27.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              54
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 24942,
+          "t": 28.8,
+          "api": 28.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              60
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 25951,
+          "t": 29.8,
+          "api": 29.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              60
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 26958,
+          "t": 30.8,
+          "api": 30.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              60
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 27962,
+          "t": 31.8,
+          "api": 31.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              60
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 28967,
+          "t": 32.8,
+          "api": 32.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              60
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        },
+        {
+          "ms": 30004,
+          "t": 33.8,
+          "api": 33.8,
+          "rs": 4,
+          "ns": 2,
+          "paused": false,
+          "seeking": false,
+          "dur": 6174.501,
+          "buffered": [
+            [
+              0,
+              60
+            ]
+          ],
+          "err": null,
+          "srcPrefix": "blob:https://www.you",
+          "playerState": 1,
+          "ad": false,
+          "errorOverlay": null,
+          "spinner": false,
+          "toast": null
+        }
+      ]
+    }
+  }
+}

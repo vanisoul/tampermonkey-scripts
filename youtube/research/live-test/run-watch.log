@@ -1,0 +1,85 @@
+discover /watch?v=BCxTQq0UiFs /watch?v=rFZHOHl-L8A
+start watch 2026-12-04T17:46:13.751Z
+  press h {"t":0.53,"rs":4,"ad":false,"active":"body"}
+  waitContent {"ad":false,"rs":1,"t":90.537713,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  waitContent {"ad":true,"rs":4,"t":3.59254,"dur":6.041,"api":6175,"paused":false,"ready":false}
+  press h {"t":10.77,"rs":4,"ad":false,"active":"body"}
+  waitContent {"ad":false,"rs":1,"t":100.787722,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  press Shift+H {"t":10.8,"rs":4,"ad":false,"active":"body"}
+  waitContent {"ad":false,"rs":1,"t":100.813644,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  press Control+h {"t":10.88,"rs":4,"ad":false,"active":"body"}
+  press Alt+h {"t":10.8,"rs":4,"ad":false,"active":"body"}
+  press Meta+h {"t":10.79,"rs":4,"ad":false,"active":"body"}
+  waitContent {"ad":false,"rs":1,"t":100.800905,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  press h {"t":10.8,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  waitContent {"ad":false,"rs":1,"t":100.806723,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  press h {"t":10.79,"rs":4,"ad":false,"active":"body"}
+  waitContent {"ad":false,"rs":1,"t":100.79925,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  press h {"t":10.81,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  waitContent {"ad":false,"rs":1,"t":100.814858,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  waitContent {"ad":false,"broken":true,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  press j {"t":10.8,"rs":4,"ad":false,"active":"body"}
+  press l {"t":10.8,"rs":4,"ad":false,"active":"body"}
+  press k {"t":10.79,"rs":4,"ad":false,"active":"body"}
+  press ArrowLeft {"t":10.81,"rs":4,"ad":false,"active":"body"}
+  press ArrowRight {"t":10.8,"rs":4,"ad":false,"active":"body"}
+  press 5 {"t":10.81,"rs":4,"ad":false,"active":"body"}
+  waitContent {"ad":false,"rs":1,"t":3087.233333,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  waitContent {"ad":true,"rs":4,"t":9.433523,"dur":20.101,"api":6175,"paused":false,"ready":false}
+  waitContent {"ad":true,"rs":4,"t":19.64724,"dur":20.101,"api":6175,"paused":false,"ready":false}
+  waitContent {"ad":true,"rs":4,"t":8.867393,"dur":30.061,"api":6175,"paused":false,"ready":false}
+  waitContent {"ad":true,"rs":4,"t":19.628961,"dur":30.061,"api":6175,"paused":false,"ready":false}
+  waitContent {"ad":true,"rs":4,"t":29.708465,"dur":30.061,"api":6175,"paused":false,"ready":false}
+  press 0 {"t":10.8,"rs":4,"ad":false,"active":"body"}
+  press m {"t":10.81,"rs":4,"ad":false,"active":"body"}
+  press j {"t":10.81,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  press l {"t":10.8,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  press k {"t":10.82,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  press ArrowLeft {"t":10.81,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  press ArrowRight {"t":10.79,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  press 5 {"t":10.8,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  waitContent {"ad":false,"rs":1,"t":3087.233333,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  waitContent {"ad":false,"broken":true,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  press 0 {"t":10.81,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  press m {"t":10.8,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  press k {"t":10.81,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  press ArrowLeft {"t":10.82,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  press ArrowUp {"t":5.82,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  press h {"t":10.81,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  press k {"t":100.82,"rs":1,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  press ArrowLeft {"t":100.82,"rs":1,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  press ArrowUp {"t":95.82,"rs":1,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  waitContent {"ad":false,"rs":1,"t":95.815483,"dur":6174.501,"api":6174.501,"paused":true,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  press h {"t":11.12,"rs":4,"ad":false,"active":"input.ytSearchboxComponentInput.yt-searchbox-input"}
+  press h {"t":12.44,"rs":4,"ad":false,"active":"div#movie_player.html5-video-player.ytp-transparent"}
+  waitContent {"ad":false,"rs":1,"t":102.454219,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  press k {"t":10.82,"rs":4,"ad":false,"active":"body"}
+  waitContent {"ad":false,"rs":1,"t":100.823725,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  press Control+k {"t":10.81,"rs":4,"ad":false,"active":"body"}
+  press h {"t":10.81,"rs":4,"ad":false,"active":"body"}
+  waitContent {"ad":false,"rs":1,"t":100.835694,"dur":6174.501,"api":6174.501,"paused":false,"ready":false}
+  reload (player broken/not ready) https://www.youtube.com/watch?v=BCxTQq0UiFs
+  waitContent {"ad":true,"rs":4,"t":8.996472,"dur":15.041,"api":6175,"paused":false,"ready":false}
+  waitContent {"ad":true,"rs":4,"t":3.787377,"dur":81.941,"api":6175,"paused":false,"ready":false}
+  waitContent {"ad":true,"rs":4,"t":13.828097,"dur":81.941,"api":6175,"paused":false,"ready":false}
+  waitContent {"ad":true,"rs":4,"t":24.022566,"dur":81.941,"api":6175,"paused":false,"ready":false}
+  waitContent {"ad":true,"rs":4,"t":34.113618,"dur":81.941,"api":6175,"paused":false,"ready":false}
+  waitContent {"ad":true,"rs":4,"t":44.175012,"dur":81.941,"api":6175,"paused":false,"ready":false}
+  waitContent {"ad":true,"rs":4,"t":54.225737,"dur":81.941,"api":6175,"paused":false,"ready":false}
+  waitContent {"ad":true,"rs":4,"t":64.282021,"dur":81.941,"api":6175,"paused":false,"ready":false}
+  waitContent {"ad":true,"rs":4,"t":74.320193,"dur":81.941,"api":6175,"paused":false,"ready":false}
+  press h {"t":10.81,"rs":4,"ad":false,"active":"body"}
+done watch 
+all done

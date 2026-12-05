@@ -1,0 +1,489 @@
+{
+  "startedAt": "2026-12-04T16:12:26.013Z",
+  "video": "n61ULEU7CO0",
+  "contentReady": true,
+  "shortcutsDialog": [
+    {
+      "tag": "tp-yt-paper-dialog",
+      "cls": "style-scope ytd-popup-container",
+      "text": "鍵盤快速鍵\n播放\n切換播放/暫停\nk\n向後倒轉 10 秒\nj\n向前快轉 10 秒\nl\n上一部影片\nP (SHIFT+p)\n下一部影片\nN (SHIFT+n)\n跳至前一個影格 (影片暫停時)\n,\n跳至下一個影格 (影片暫停時)\n.\n調慢播放速度\n< (SHIFT+,)\n調快播放速度\n> (SHIFT+.)\n跳轉到影片的特定時間點 (例如，按下 7 鍵就會跳轉到影片播放進度的 70% 處)\n0..9\n跳轉至前一個章節\nCONTROL + ←\n跳轉至下一個章節\nCONTROL + →\n一般\n開啟或關閉全螢幕模式\nf\n切換劇院模式\nt\n切換迷你播放器\ni\n關閉迷你播放器或目前的對話方塊\nESCAPE 鍵\n切換靜音\nm\n字幕\n啟用/關閉字幕 (如果影片支援字幕功能)\nc\n輪流切換字型大小 (放大)\n+\n輪流切換字型大小 (縮小)\n-\n全景影片\n向上平移\nw\n向左平移\na\n向下平移\ns\n向右平移\nd\n放大\n數字鍵盤上的 + 或 ]\n縮小\n數字鍵盤上的 - 或 [\n關閉"
+    }
+  ],
+  "playingKeys": [
+    {
+      "key": "h",
+      "before": {
+        "vt": 300,
+        "api": 300,
+        "paused": false,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "after": {
+        "vt": 300,
+        "api": 300,
+        "paused": false,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "elapsed": 1.537,
+      "netApi": -1.5
+    },
+    {
+      "key": "l",
+      "before": {
+        "vt": 300,
+        "api": 300,
+        "paused": false,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "after": {
+        "vt": 310,
+        "api": 310,
+        "paused": false,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "elapsed": 1.576,
+      "netApi": 8.4
+    },
+    {
+      "key": "j",
+      "before": {
+        "vt": 310,
+        "api": 310,
+        "paused": false,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "after": {
+        "vt": 300,
+        "api": 300,
+        "paused": false,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "elapsed": 1.551,
+      "netApi": -11.6
+    },
+    {
+      "key": "ArrowRight",
+      "before": {
+        "vt": 300,
+        "api": 300,
+        "paused": false,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "after": {
+        "vt": 305,
+        "api": 305,
+        "paused": false,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "elapsed": 1.549,
+      "netApi": 3.5
+    },
+    {
+      "key": "ArrowLeft",
+      "before": {
+        "vt": 305,
+        "api": 305,
+        "paused": false,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "after": {
+        "vt": 300,
+        "api": 300,
+        "paused": false,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "elapsed": 1.559,
+      "netApi": -6.6
+    }
+  ],
+  "kToggle": [
+    {
+      "before": {
+        "vt": 300,
+        "api": 300,
+        "paused": false,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "after": {
+        "vt": 300,
+        "api": 300,
+        "paused": true,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      }
+    },
+    {
+      "before": {
+        "vt": 300,
+        "api": 300,
+        "paused": true,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "after": {
+        "vt": 300,
+        "api": 300,
+        "paused": false,
+        "state": 3,
+        "rs": 1,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      }
+    }
+  ],
+  "volume": [
+    {
+      "focus": "body",
+      "key": "ArrowDown",
+      "before": 100,
+      "after": 100,
+      "scrollYBefore": 0,
+      "scrollYAfter": 40,
+      "active": "BODY"
+    },
+    {
+      "focus": "body",
+      "key": "ArrowUp",
+      "before": 100,
+      "after": 100,
+      "scrollYBefore": 0,
+      "scrollYAfter": 0,
+      "active": "BODY"
+    },
+    {
+      "focus": "player",
+      "key": "ArrowDown",
+      "before": 100,
+      "after": 95,
+      "scrollYBefore": 0,
+      "scrollYAfter": 0,
+      "active": "movie_player"
+    },
+    {
+      "focus": "player",
+      "key": "ArrowUp",
+      "before": 95,
+      "after": 100,
+      "scrollYBefore": 0,
+      "scrollYAfter": 0,
+      "active": "movie_player"
+    }
+  ],
+  "contentReady2": true,
+  "buffered": [
+    [
+      0,
+      30.430399
+    ]
+  ],
+  "legacy": [
+    {
+      "label": "video.currentTime += 8",
+      "before": {
+        "vt": 6.4,
+        "api": 6.4,
+        "paused": true,
+        "state": 2,
+        "rs": 4,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "samples": [
+        {
+          "vt": 14.4,
+          "api": 14.4,
+          "paused": true,
+          "state": 2,
+          "rs": 4,
+          "vol": 100,
+          "muted": false,
+          "ad": false,
+          "active": "BODY"
+        },
+        {
+          "vt": 14.4,
+          "api": 14.4,
+          "paused": true,
+          "state": 2,
+          "rs": 4,
+          "vol": 100,
+          "muted": false,
+          "ad": false,
+          "active": "BODY"
+        },
+        {
+          "vt": 14.4,
+          "api": 14.4,
+          "paused": true,
+          "state": 2,
+          "rs": 4,
+          "vol": 100,
+          "muted": false,
+          "ad": false,
+          "active": "BODY"
+        },
+        {
+          "vt": 14.4,
+          "api": 14.4,
+          "paused": true,
+          "state": 2,
+          "rs": 4,
+          "vol": 100,
+          "muted": false,
+          "ad": false,
+          "active": "BODY"
+        }
+      ],
+      "dApi": 8,
+      "dVideo": 8
+    },
+    {
+      "label": "player.seekBy(-5)",
+      "before": {
+        "vt": 14.4,
+        "api": 14.4,
+        "paused": true,
+        "state": 2,
+        "rs": 4,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "samples": [
+        {
+          "vt": 9.4,
+          "api": 9.4,
+          "paused": true,
+          "state": 2,
+          "rs": 4,
+          "vol": 100,
+          "muted": false,
+          "ad": false,
+          "active": "BODY"
+        },
+        {
+          "vt": 9.4,
+          "api": 9.4,
+          "paused": true,
+          "state": 2,
+          "rs": 4,
+          "vol": 100,
+          "muted": false,
+          "ad": false,
+          "active": "BODY"
+        },
+        {
+          "vt": 9.4,
+          "api": 9.4,
+          "paused": true,
+          "state": 2,
+          "rs": 4,
+          "vol": 100,
+          "muted": false,
+          "ad": false,
+          "active": "BODY"
+        },
+        {
+          "vt": 9.4,
+          "api": 9.4,
+          "paused": true,
+          "state": 2,
+          "rs": 4,
+          "vol": 100,
+          "muted": false,
+          "ad": false,
+          "active": "BODY"
+        }
+      ],
+      "dApi": -5,
+      "dVideo": -5
+    },
+    {
+      "label": "player.seekTo(getCurrentTime()+5, true)",
+      "before": {
+        "vt": 9.4,
+        "api": 9.4,
+        "paused": true,
+        "state": 2,
+        "rs": 4,
+        "vol": 100,
+        "muted": false,
+        "ad": false,
+        "active": "BODY"
+      },
+      "samples": [
+        {
+          "vt": 14.4,
+          "api": 14.4,
+          "paused": true,
+          "state": 2,
+          "rs": 4,
+          "vol": 100,
+          "muted": false,
+          "ad": false,
+          "active": "BODY"
+        },
+        {
+          "vt": 14.4,
+          "api": 14.4,
+          "paused": true,
+          "state": 2,
+          "rs": 4,
+          "vol": 100,
+          "muted": false,
+          "ad": false,
+          "active": "BODY"
+        },
+        {
+          "vt": 14.4,
+          "api": 14.4,
+          "paused": true,
+          "state": 2,
+          "rs": 4,
+          "vol": 100,
+          "muted": false,
+          "ad": false,
+          "active": "BODY"
+        },
+        {
+          "vt": 14.4,
+          "api": 14.4,
+          "paused": true,
+          "state": 2,
+          "rs": 4,
+          "vol": 100,
+          "muted": false,
+          "ad": false,
+          "active": "BODY"
+        }
+      ],
+      "dApi": 5,
+      "dVideo": 5
+    }
+  ],
+  "directWriteThenArrow": {
+    "before": {
+      "vt": 4,
+      "api": 4,
+      "paused": true,
+      "state": 2,
+      "rs": 4,
+      "vol": 100,
+      "muted": false,
+      "ad": false,
+      "active": "BODY"
+    },
+    "after": {
+      "vt": 9,
+      "api": 9,
+      "paused": true,
+      "state": 2,
+      "rs": 4,
+      "vol": 100,
+      "muted": false,
+      "ad": false,
+      "active": "BODY"
+    }
+  },
+  "intercept": [
+    {
+      "mode": "none",
+      "before": 4,
+      "after": 9,
+      "d": 5
+    },
+    {
+      "mode": "stopPropagation",
+      "before": 4,
+      "after": 4,
+      "d": 0
+    },
+    {
+      "mode": "preventDefault",
+      "before": 4,
+      "after": 4,
+      "d": 0
+    },
+    {
+      "mode": "stopImmediatePropagation",
+      "before": 4,
+      "after": 4,
+      "d": 0
+    },
+    {
+      "mode": "document-capture-stopPropagation",
+      "before": 4,
+      "after": 4,
+      "d": 0
+    }
+  ],
+  "finishedAt": "2026-12-04T16:13:50.574Z"
+}
