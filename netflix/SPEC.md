@@ -204,7 +204,7 @@ Netflix 每集換新的 `<video>`，並以 Navigation API `replace` 改 URL；�
 ### 7.1 吐司（Q11；〔舊碼〕D14）
 
 - 掛在 `document.documentElement` 下的 shadow host（closed 或 open 皆可，樣式全部寫在 shadow root 內），不受 Netflix CSS 影響，也不影響 Netflix。
-- 顯示於右下角，每則約 2 秒後消失；同時最多 3 則，超過時移除最舊的一則。host 與吐司 `pointer-events: none`，不攔截點擊與鍵盤，不改變焦點；容器設 `aria-live="polite"`。
+- 顯示於右下角，每則約 2 秒後消失；同時最多 3 則，超過時移除最舊的一則。host 與吐司 `pointer-events: none`，不攔截點擊與鍵盤，不改變焦點；容器設 `aria-live="polite"` 與 `role="status"`。
 - 全螢幕時，若 `document.fullscreenElement` 存在且不是 `documentElement`，把 host 移進 `fullscreenElement`；離開全螢幕後移回 `documentElement`（監聽 `fullscreenchange`）。
 - 會顯示吐司的自動動作：跳過（§5）、下一集（§6）、每個 video＋watch id 首次自動套用速度「播放速度 1.5x」（§4.2、§4.4）、放棄調整（§4.5）。速度本來就等於目標時不算動作，不提示。
 - 降噪（不顯示吐司）：退避重套（§4.5）、其他分頁同步引起的套用或恢復（§3.2）、使用者手動改速。
@@ -228,7 +228,7 @@ Netflix 每集換新的 `<video>`，並以 Navigation API `replace` 改 URL；�
 
 - 一個 `MutationObserver` 監看 `document.body`：`childList`、`subtree`，以及 `attributes` 但 `attributeFilter` 僅 `["disabled", "hidden", "aria-hidden"]`。按鈕若只靠 class 或 style 切換顯示，由下一個觸發（通常是 `timeupdate`）補掃。
 - 其他掃描觸發：主影片 `timeupdate`（背景分頁也會觸發）、主影片 `emptied`、§4.2 的 3 秒過渡逾時、`window.navigation` 存在時的 `currententrychange`、`popstate`。
-- 所有觸發只設定一個「待掃描」旗標並合併為一次掃描：頁面可見時用 `requestAnimationFrame`；`document.hidden` 時改用 `setTimeout(…, 0)`（背景分頁 rAF 暫停）。同一時間最多一個待執行掃描。
+- 所有觸發只設定一個「待掃描」旗標並合併為一次掃描：頁面可見時用 `requestAnimationFrame`；`document.hidden` 時改用 `setTimeout(…, 0)`（背景分頁 rAF 暫停）。同一時間最多一個待執行掃描；`visibilitychange` 時若已有待執行的 rAF 掃描，改排 `setTimeout` 以免背景分頁卡住。
 - 掃描流程：解析路徑 → 非 `/watch/` 立即返回並清除情境 → 找主影片並依 §4.2 更新情境 → 速度（§4.4）→ 跳過（§5）→ 下一集（§6）。
 - 不使用 `setInterval` 輪詢；不在主控台輸出例行 log（只在未預期的例外時輸出 `console.warn`）。
 
