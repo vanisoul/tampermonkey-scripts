@@ -3,7 +3,7 @@
 - 正式腳本：`linetv/linetv-enhancer.user.js`（原生 JS、免建置、單一檔案）
 - 依據：[`2026-12-04-linetv-native-assessment.md`](2026-12-04-linetv-native-assessment.md)。使用者已於 2026-12-04 確認 Q1–Q9 全部照建議。
 - 2.1.0 變更（使用者 2026-12-04 決定）：**移除所有廣告相關功能**（隱藏暫停廣告、廣告開關），本腳本只保留快捷鍵快轉。
-- 取代：`src/line-tv-tools.tsx`（1.0.0）與 `src/live-ad-skip.tsx`（0.0.1）。舊檔目前保留不刪（Q6）。
+- 取代：`src/line-tv-tools.tsx`（1.0.0）與 `src/live-ad-skip.tsx`（0.0.1）。舊檔已於 2026-12-05 移除。
 
 ## 安裝與使用
 

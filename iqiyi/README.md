@@ -55,7 +55,7 @@
 
 ## 驗證
 
-測試檔都在 [`tests/`](./tests/)，不修改根目錄 `package.json`。瀏覽器測試需要 `playwright-core` 與 Chromium，裝在 `/tmp`：
+測試檔都在 [`tests/`](./tests/)。瀏覽器測試需要 `playwright-core` 與 Chromium，裝在 `/tmp`：
 
 ```bash
 # 一次性準備（已有 /tmp/iqprobe 可略過）

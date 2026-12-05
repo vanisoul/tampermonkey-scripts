@@ -1,53 +1,48 @@
-# Tampermonkey TypeScript Project
+# Vanisoul 的 Tampermonkey 腳本
 
-這個專案是使用 TypeScript 開發 Tampermonkey 用戶腳本的範例。
-它允許你使用 ES6 語法來 `import` 各種庫，並通過 `yarn build` 命令來構建最終的用戶腳本。
+自用的 Tampermonkey 使用者腳本合集。每支腳本都是**原生 JavaScript 單一檔案，不需建置**，一站一個資料夾，裡面有安裝檔、規格與使用說明。
 
-## ANIHK Streaming Enhancer
+## 腳本清單
 
-- [安裝與使用說明](docs/anihk-streaming/README.md)
-- [可直接安裝的腳本](dist/anihk-streaming-enhancer.user.js)
-- 建置：`node scripts/build-anihk.mjs`（需要 Bun）；不影響原有 TypeScript 建置流程。
+| 站點 | 腳本 | 版本 | 功能 | 說明 |
+| --- | --- | --- | --- | --- |
+| Netflix | [netflix-enhancer.user.js](netflix/netflix-enhancer.user.js) | 2.0.0 | 自動跳過簡介、前情提要與預告，自動下一集，預設播放速度 | [README](netflix/README.md)／[規格](netflix/SPEC.md) |
+| YouTube | [youtube-enhancer.user.js](youtube/youtube-enhancer.user.js) | 1.0.0 | 觸發鍵（預設 `h`）往後跳指定秒數 | [README](youtube/README.md)／[規格](youtube/SPEC.md) |
+| Bilibili | [bilibili-enhancer.user.js](bilibili/bilibili-enhancer.user.js) | 1.0.0 | 快轉、緩衝、畫質與保守 CDN 選路，預設全部停用 | [README](bilibili/README.md)／[規格](bilibili/SPEC.md) |
+| Bilibili 漫畫 | [bilibili-manga-timeout-fix.user.js](bilibili-manga/bilibili-manga-timeout-fix.user.js) | 2.0.0 | 延長漫畫閱讀器 XHR timeout，減少慢網路載入失敗 | [README](bilibili-manga/README.md)／[規格](bilibili-manga/SPEC.md) |
+| 動畫瘋 | [ani-gamer-player.user.js](ani-gamer/ani-gamer-player.user.js) | 2.0.0 | `J` 鍵快轉、預設播放速度、可選的自動同意分級提示 | [README](ani-gamer/README.md)／[規格](ani-gamer/SPEC.md) |
+| 巴哈姆特 | [gamer-question.user.js](gamer-question/gamer-question.user.js) | 2.1.0 | 主站與論壇加入動畫瘋答題入口，手動作答 | [README](gamer-question/README.md)／[規格](gamer-question/SPEC.md) |
+| ANIHK | [anihk-streaming-enhancer.user.js](anihk/anihk-streaming-enhancer.user.js) | 0.2.2 | 動畫詳細頁加入正版觀看平台與地區面板 | [README](anihk/README.md)／[規格](anihk/SPEC.md) |
+| Anime1 | [anime1-player.user.js](anime1/anime1-player.user.js) | 1.0.0 | 快轉／快退、自動下一集（含倒數）、自動開始、預設播放速度 | [README](anime1/README.md)／[規格](anime1/SPEC.md) |
+| LINE TV | [linetv-enhancer.user.js](linetv/linetv-enhancer.user.js) | 2.1.0 | 快捷鍵快轉 | [規格與使用](linetv/SPEC.md) |
+| 愛奇藝 | [iqiyi-skip.user.js](iqiyi/iqiyi-skip.user.js) | 2.0.0 | 快捷鍵快轉（預設 `J` 鍵 90 秒） | [README](iqiyi/README.md)／[規格](iqiyi/SPEC.md) |
+| 優酷 | [youku-buffer.user.js](youku/youku-buffer.user.js) | 2.0.0 | 調整播放器緩衝時間（預設 250 秒） | [README](youku/README.md)／[規格](youku/SPEC.md) |
 
-## Bilibili Native Enhancer
+部分腳本只通過本機模擬測試，尚未實站驗證（例如 Netflix、優酷、Anime1），詳見各自 README 的驗證界線。
 
-- [安裝、使用與驗證說明](bilibili/README.md)／[規格](bilibili/SPEC.md)
-- [可直接安裝的單一主檔](bilibili/bilibili-enhancer.user.js)：原生 JavaScript，不需建置。
-- 四功能預設全關、CDN 候選全未勾。取代原本四支 Bilibili 影片腳本（快轉、緩衝、畫質、CDN），舊版原始碼與 dist 已移除；曾安裝舊版者請在 Tampermonkey 停用，避免同時執行。漫畫 timeout 腳本不在本次範圍，維持原狀。
-- `npm run test:bilibili` 執行測試；實際 Tampermonkey／Firefox 支援狀態請以使用說明的驗證界線為準。
+## 安裝
 
-## 功能
+1. 安裝 [Tampermonkey](https://www.tampermonkey.net/)。
+2. 在 GitHub 開啟想要的 `.user.js`，按 **Raw**，Tampermonkey 會跳出安裝畫面；也可以在 Tampermonkey 新增腳本後貼上整份內容。
+3. 設定一律在 Tampermonkey 選單調整，提示以吐司顯示。
 
-- 使用 TypeScript 編寫 Tampermonkey 腳本
-- 支持 ES6 `import` 語法來引入外部庫
-- 使用 Yarn 來管理依賴和構建腳本
+若曾安裝舊版（舊的 TS 建置產物，或 `dist/` 裡的檔案），請在 Tampermonkey 停用或刪除，避免和新版同時執行。
 
-## 開始使用
+## 測試
 
-要開始使用這個專案，請先確保你已經安裝了 [Node.js](https://nodejs.org/) 和 [Yarn](https://yarnpkg.com/)。
+只需要 Node.js 20+，不需安裝任何套件：
 
-1. 安裝依賴：
-
-```bash
-yarn install
+```sh
+node --check netflix/netflix-enhancer.user.js
+node --test netflix/tests/*.test.mjs
 ```
 
-2. 開始開發你的用戶腳本：
+瀏覽器測試使用本機既有的 Playwright／Chromium，各站的執行方式見其 README。
 
-編輯 `src` 目錄下的 `.ts` 檔案。
+## 開發規範
 
-3. 構建你的用戶腳本：
+新增或修改腳本前請先閱讀 [CLAUDE.md](CLAUDE.md)（給人與 AI 共用的專案規範）。
 
-```bash
-yarn build
-```
+## 授權
 
-構建後的腳本將在 `dist` 目錄下生成。
-
-
-### 規定
-
-1. 只會 build 無 export 的 ts 檔案
-2. 發布位置在 dist 資料夾
-3. ts 檔案, 自我管理其 `UserScript` 區段, lib 使用的 `grant UserScript` 也是自我管理
-4. 本專案自行維護的腳本，`UserScript` metadata 統一填寫 `@author Vanisoul`；原始碼與發布產物保持一致。第三方程式碼的授權與原作者聲明另行保留。
+[LICENSE](LICENSE)

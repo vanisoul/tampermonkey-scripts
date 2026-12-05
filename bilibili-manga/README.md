@@ -49,7 +49,7 @@
 
 ## 驗證
 
-在 repo 根目錄執行（不需要改根目錄的 `package.json`）：
+在 repo 根目錄執行：
 
 ```sh
 node --check bilibili-manga/bilibili-manga-timeout-fix.user.js

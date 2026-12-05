@@ -1,118 +1,57 @@
 # CLAUDE.md
 
-使用英語思考，但是始終最終用繁體中文表達。
-如果是規劃模式建立 specs 時檔案名稱需要 YYYY-MM-DD-<計劃主題>.md
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+給 AI 協作者的專案規範。使用英語思考，但一律以台灣繁體中文（zh-TW）回覆使用者與撰寫文件。
 
-## 🎯 Project Overview
+## 專案現況
 
-This is a TypeScript-based Tampermonkey userscript development environment that enables modern JavaScript/TypeScript development with full ES6+ support, React integration, and automated bundling for browser userscripts.
+本專案收集 Vanisoul 自用的 Tampermonkey 使用者腳本。**所有腳本都是原生 JavaScript 單一檔案，不需建置**；沒有 `package.json`、Yarn、Rollup、TypeScript、React、MUI 或 Tailwind。舊的 TS 建置流程與 `src/`、`dist/` 已於 2026-12-05 全部移除，不要再加回來。
 
-## ⚙️ Development Commands
+各站腳本清單見根目錄 [README.md](README.md)。
 
-### Build Commands
+## 目錄結構
 
-- `yarn build` - Build all TypeScript files without exports in src/ to userscripts
-- `yarn build [file]` - Build specific TypeScript file to userscript
-- `yarn tailwind` - Generate Tailwind CSS output from config
-
-### Code Quality
-
-- Use Biome for formatting and linting: `npx biome format .` and `npx biome lint .`
-- Biome config: 120 character line width, space indentation, double quotes for JS
-
-### Project Structure
+一站一個資料夾，彼此獨立，避免各任務合併衝突：
 
 ```
-src/
-├── *.ts, *.tsx          # Main userscript files (no exports = will be built)
-├── composable/          # Reusable hooks and utilities
-├── component/          # React components
-├── lib/                # Utility libraries
-├── service/            # API and data services
-├── types/              # TypeScript type definitions
-└── css/                # Stylesheets including Tailwind config
-dist/                   # Built userscripts output
+<site>/
+├── <site>-*.user.js   # 唯一的正式腳本，也是安裝檔
+├── SPEC.md            # 行為規格與驗收條件
+├── README.md          # 安裝、使用、驗證方式與已知限制
+├── HANDOFF.md         # （選用）多代理調度的交接紀錄
+├── CHANGELOG.md       # （選用）版本紀錄
+├── research/          # （選用）舊碼分析、實站探查、評估文件
+└── tests/             # （選用）自動測試
 ```
 
-## 🏗️ Architecture Patterns
+根目錄只放專案規範與文件：`CLAUDE.md`、`README.md`、`LICENSE`、`biome.json`、`.gitignore`。新增站點時建立新資料夾，並在根目錄 README 的腳本清單補上一列。
 
-### Userscript Structure
+## 腳本撰寫規範
 
-- Files without `export` statements in src/ are automatically built as userscripts
-- Each userscript manages its own UserScript metadata block with @grant directives
-- Custom Rollup plugin preserves UserScript metadata during build process
+1. **原生 JS 單一檔案**：整支包在 IIFE 內並啟用 `"use strict"`；不 `import`、不打包、不引入外部 UI 框架。必要時可用 `@require`，但優先自己寫。
+2. **Metadata**：`@author Vanisoul`；`@version` 依語意化版本號，行為或安裝位置改變就升版；`@grant` 只列實際用到的 GM API；`@match` 盡量收窄，需要跨頁 SPA 導覽時才放寬並在 README 說明。
+3. **使用體驗盡量無感**：
+   - 設定走 Tampermonkey 選單（`GM_registerMenuCommand`），選單標題顯示目前值，切換後原地更新不累積項目。
+   - 提示用吐司（toast），不使用 `alert`／頁內大面板，除非是確認破壞性操作。
+   - 快捷鍵不得干擾輸入：在 `input`／`textarea`／`contenteditable`、輸入法組字（`isComposing`）、帶修飾鍵、長按連發（`repeat`）時都不觸發。
+4. **穩健性**：每次操作時才找當下的 `video`／播放器，換集或 SPA 換頁後仍可運作；不要依賴單一可能被改版拿掉的 DOM 元素；設定值要正規化與驗證範圍。
+5. **儲存**：設定用 `GM_getValue`／`GM_setValue`，key 帶腳本名稱與版本前綴（例如 `netflix-enhancer:v2:settings`）；升級時盡量沿用舊設定。
+6. **測試標記**：需要單元測試的腳本在 IIFE 內放唯一的 `/* TEST_EXPORTS */` 註解，並在其後以獨立一行 `bootstrap();` 啟動。測試以 `tests/load-userscript.mjs` 讀取正式檔，只在記憶體中替換標記、停用 `bootstrap();`，正式腳本不暴露測試 API。
 
-### React Integration
+## 測試與驗證
 
-- React components mount using `appendComponentToElement()` from `@/lib/react-mount-after`
-- Material UI (MUI) for UI components with scoped CSS to avoid conflicts
-- Tailwind CSS with `.tailwind` prefix to prevent style conflicts with host sites
+- 只需 Node.js 20+，不需安裝套件：`node --check <site>/<file>.user.js`、`node --test <site>/tests/*.test.mjs`。
+- 瀏覽器測試使用本機既有的 Playwright／Chromium（以 `PLAYWRIGHT_MODULE`、`PLAYWRIGHT_CORE`、`CHROMIUM_PATH` 等環境變數指定），不自動下載瀏覽器、不新增 npm 相依；以 fixture 或本機假頁面模擬，不重複打擾來源網站。
+- 格式與 lint 依 [biome.json](biome.json)（120 字寬、空白縮排、雙引號），需要時以 `npx @biomejs/biome format|lint <path>` 執行。
+- 文件要誠實標示驗證界線：只通過模擬測試、尚未實站或未登入帳號驗證者，要寫在 README 與 SPEC。
 
-### Composable Patterns
+## 改寫或新增腳本的流程
 
-- `useGmValue()` - Tampermonkey GM_getValue/GM_setValue wrapper with React state
-- `useGmMenu()` - Tampermonkey GM_registerMenuCommand integration
-- `useFetch()` - HTTP request utilities for userscripts
+1. 先讀懂舊程式與規格，整理現有功能、問題與建議。
+2. 讓使用者確認後才實作；不擅自刪功能或擴充範圍。
+3. 實作、測試，並由獨立審查者審查。
+4. 完成後移除被取代的舊程式，並更新根目錄 README。
 
-### Cross-Site Compatibility
+## Git 與文件
 
-- Scripts detect different site environments (e.g., www.gamer.com.tw vs forum.gamer.com.tw)
-- Dynamic DOM mounting strategies based on site structure
-- CSS scoping prevents conflicts with host site styles
-
-## 📦 Build System Details
-
-### Custom Rollup Configuration
-
-- Only processes TypeScript files without exports in src/
-- Preserves and formats UserScript metadata blocks
-- Bundles dependencies with proper IIFE format for userscripts
-- CSS processing with PostCSS and automatic injection
-- SVG processing with @svgr/rollup
-- Development-friendly output (beautified, no mangling)
-
-### Key Build Features
-
-- Automatic UserScript metadata preservation and formatting
-- CSS scoping with postcss-prefix-selector
-- React JSX/TSX processing via Babel
-- Third-party library bundling from node_modules
-- Environment variable replacement (process.env.NODE_ENV)
-
-## 🎨 Styling Strategy
-
-### Tailwind CSS Setup
-
-- Source: `src/css/tailwind.config.css`
-- Output: `src/css/tailwind.css`
-- Scoped with `.tailwind` prefix to avoid host site conflicts
-- Build command: `yarn tailwind` (runs automatically with `yarn build`)
-
-### Material UI Integration
-
-- Used for complex UI components (dialogs, forms, etc.)
-- Emotion-based styling system
-- Scoped to prevent conflicts with host site styles
-
-## 📋 Common Development Patterns
-
-### Userscript Development
-
-1. Create .ts/.tsx file in src/ without exports
-2. Add UserScript metadata block at top of file
-3. Import required composables and components
-4. Use React for complex UI or vanilla JS for simple scripts
-5. Build with `yarn build` and install in Tampermonkey
-
-### Cross-Site Scripting
-
-- Detect site using `window.location.hostname`
-- Use different DOM selectors and mounting strategies per site
-- Implement fallback mechanisms for different site versions
-
-### Video Enhancement Scripts
-
-- Common pattern: DOM observation for video players
-- Integration with video.js, HLS.js, and other media libraries
-- Custom overlay and control injection techniques
+- 依 `git-flow` 在 `feat/*` 分支工作，每個完成且驗證過的邏輯單元一個 commit，commit 訊息為 Conventional Commits 繁體中文。
+- 規劃或評估文件檔名使用 `YYYY-MM-DD-<主題>.md`，放在對應站點資料夾（或其 `research/`）內，不放根目錄。
