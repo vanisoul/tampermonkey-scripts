@@ -38,6 +38,10 @@
 - Q16 改 B（每次快轉顯示吐司「+N 秒」）；其餘全照建議。SPEC 已定案 c505c8d，授權實作。
 - T273 自訂的吐司文案、選單名稱與 GM key（youtubeEnhancer.triggerKey／skipSeconds）屬細節，交付時向使用者列出供調整。
 
+## 收尾
+
+- 使用者手測通過；首次合併 main e68b39a。之後移除舊 src/youtube-video-skip.tsx 與 dist/src/youtube-video-skip.js，再次合併，並關閉本次 worktree 與 Worker panes。
+
 ## 限制
 
 - 待使用者手測：真正 Tampermonkey 中 +90 後續播、直播 unsafeWindow 判斷、選單名稱更新、登入後留言框、Firefox（README「待手測」）。
