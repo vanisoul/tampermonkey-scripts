@@ -18,7 +18,7 @@
 | 任務 | 內容 | Pane / agent | 寫入範圍 | 狀態 |
 | --- | --- | --- | --- | --- |
 | T286 | 舊碼行為分析與實站唯讀探查 | `w3P:p3` `anime1-research-t286` | `anime1/research/` | review（已提交 4caae0f） |
-| T319 | 1.0.0 實作與測試 | `w3P:p4` `anime1-impl-t319` | `anime1/anime1-player.user.js`、`anime1/README.md`、`anime1/tests/` | 進行中 |
+| T319 | 1.0.0 實作與測試 | `w3P:p5` `anime1-impl-t319` | `anime1/anime1-player.user.js`、`anime1/README.md`、`anime1/tests/` | 進行中 |
 | T320 | 獨立審查（T319 之後） | 待開 | `anime1/research/2026-12-05-code-review.md` | 等待 |
 | T321 | 移除舊程式（T320 之後，調度者執行） | — | `src/anime-video.ts`、`dist/src/anime-video.js` | 等待 |
 
