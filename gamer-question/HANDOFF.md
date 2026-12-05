@@ -28,6 +28,8 @@
 | T262 | 主任務 | w3H:p1 / orch-gamer-question | gamer-question/ | started：SPEC r3 已確認；等使用者登入實測（Q10） |
 | T280 | 實作原生 JS 單檔 | w3H:p7 / gq-impl（tab w3H:t3） | gamer-question.user.js、README.md、research/verification/impl-* | review：修正 3 回合 |
 | T281 | 審查與獨立實測 | w3H:p8 / gq-verify（tab w3H:t3） | research/verification/review-* | review：3 輪通過，157/157（含未登入實站） |
+| T326 | 查閱建議答案實作（2.1.0） | w3H:p9 / gq-hint（tab Workers:巴哈答題建議答案） | user.js、README、research/verification/hint-* | review |
+| T327 | 查閱建議答案審查 | w3H:pA / gq-hint-review | research/verification/review-hint-* | review：無高風險，M1 已修 |
 | T282 | 移除舊 TS 專用檔（Q9） | 調度者 | 舊 src/dist/docs 專用檔 | review：已刪除 7 檔（0508cb6） |
 | T267 | 舊碼行為與依賴分析 | w3H:p3 / gq-legacy（tab w3H:t2） | research/2026-12-04-legacy-behavior-analysis.md | review：已核對，commit 5b5720c |
 | T268 | 主站／論壇唯讀探查 | w3H:p4 / gq-probe（tab w3H:t2） | research/2026-12-04-live-site-probe.md、research/evidence/2026-12-04-probe/ | review：已核對，commit 5b5720c |
@@ -47,3 +49,5 @@
 - 驗收用的 GM stub 不經過頁面網路，`page.route` 攔不到；要斷言「不送答」，必須以 stub 的呼叫紀錄判斷。
 - 有副作用的 POST（例如送答）不可因 timeout 或關閉 UI 而 abort 後當作失敗；應呈現「結果不明」並禁止重試。
 - 不要在原地用不同參數重跑別人的驗收腳本：它會覆寫結果檔。需要重跑時，先複製到 /tmp，或改用相同的完整參數。
+- 有 Worker 正在寫入時，調度者提交一律明確列出檔案路徑（`git add <path>`），不要用 `git commit -a`，以免把進行中的變更帶進去（2026-12-05 誤提交，已用 98db4a9 撤回）。
+- 實站驗收會被 home.gamer.com.tw 限流（HTTP 429）；短時間內不要重複跑會抓文章的實站測試。
