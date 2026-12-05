@@ -545,7 +545,8 @@ function bootstrap(env = {}) {
       const clickedAt = Date.now();
       // 仍在載入（或尚未取得來源）且沒有錯誤時延後再查，最多到點擊後約 12 秒。
       const check = () => {
-        if (video && !video.paused) return;
+        // 已觸發過 play／playing（例如使用者開播後很快暫停）就不提示。
+        if (video && (!video.paused || activity.startedAt.has(video))) return;
         const loading = video && !video.error && (video.networkState === 2 || !video.currentSrc);
         if (loading && Date.now() - clickedAt < AUTO_START_GIVE_UP_MS - AUTO_START_RECHECK_MS / 2) {
           return setTimeout(check, AUTO_START_RECHECK_MS);

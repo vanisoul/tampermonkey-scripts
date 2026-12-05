@@ -51,3 +51,9 @@
 | R9 README 措辭 | 「video.js 播放器全螢幕時也看得到」，註明全螢幕時第一次 Esc 先離開全螢幕；待實站驗證加 Esc 一項 | — |
 
 修正後結果：`node --check` 通過；`node --test anime1/tests/` 連續 3 次 tests 31／pass 31／fail 0／skipped 0（約 41 秒）。
+
+## 第 2 輪 N1 修正（基準 HEAD 9d3d4b0）
+
+- 修改：自動開始的 `check()` 中，若該 video 已觸發過 `play`（`activity.startedAt.has(video)`；`playing` 一定在 `play` 之後）就不提示，使用者開播後 4 秒內暫停不再誤報。
+- 測試：browser 新增「自動開始：開播後 4 秒內使用者暫停，不提示「尚未開始播放」」。暫時移除修正時此測試失敗（實際吐司為提示文字），恢復後通過。
+- 結果：`node --check` 通過；`node --test anime1/tests/` 連續 3 次 tests 32／pass 32／fail 0／skipped 0（約 45 秒）。

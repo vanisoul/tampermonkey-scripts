@@ -152,6 +152,19 @@ describe("瀏覽器（模擬頁面）", () => {
     } finally { await Promise.all([blocked, noSource, slow].map((site) => site.close())); }
   });
 
+  it("自動開始：開播後 4 秒內使用者暫停，不提示「尚未開始播放」", async () => {
+    const { page, errors, close } = await openSite("/?p=101");
+    try {
+      await waitPlaying(page, "a");
+      await pause(page, "a");
+      // 4 秒檢查之後、一般吐司 1.5 秒消失之前觀察
+      await page.waitForFunction(() => performance.now() - window.__bigPlayClickedAt >= 4500, null, { timeout: 7000 });
+      assert.equal(await media(page, "a", "v.paused"), true);
+      assert.equal(await toastText(page), null, "已觸發 play／playing 就不提示");
+      assert.deepEqual(errors, []);
+    } finally { await close(); }
+  });
+
   it("自動開始等待播放器期間關閉設定就不再點擊", async () => {
     const { page, errors, close } = await openSite("/?p=101", { config: { initDelay: 1200 } });
     try {
