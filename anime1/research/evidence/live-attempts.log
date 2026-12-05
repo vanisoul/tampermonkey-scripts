@@ -1,0 +1,11 @@
+# T286 實站連線紀錄（UTC）。指令：curl -sS -m 60 -o /dev/null -w '%{http_code} ttfb=%{time_starttransfer}' -A 'Mozilla/5.0' https://anime1.me/
+## 首次（含標頭）2026-12-04T16:23:20Z：HTTP/2 522, server: cloudflare, cf-ray: a64c26bc8b4c4a5e-TPE, body: 'error code: 522', TTFB 38.95s
+## Playwright Chromium page.goto https://anime1.me/ waitUntil=domcontentloaded：Timeout 45000ms exceeded
+## 其他：anime1.pw 522 (ttfb 20.2s)；v.anime1.me 522 (ttfb 20.1s)；www.cloudflare.com 200；web.archive.org CDX：Temporarily Offline
+## 重試序列：
+2026-12-04T16:25:41Z 522 ttfb=39.591912
+2026-12-04T16:27:52Z 522 ttfb=39.543019
+2026-12-04T16:30:07Z 522 ttfb=40.292139
+2026-12-04T16:32:42Z 522 ttfb=39.922972
+2026-12-04T16:35:04Z 522 ttfb=40.154077
+2026-12-04T16:37:19Z 522 ttfb=31.617254
