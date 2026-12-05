@@ -16,7 +16,7 @@
 | `@name` | `youku BufferTime Change`（不變） | S:2；D3 |
 | `@namespace` | `https://greasyfork.org/users/429936`（不變） | S:8；D3 |
 | `@version` | `2.0.0` | D8 |
-| `@description` | `調整優酷播放器緩衝時間（預設 250 秒）` | L P8；D1 |
+| `@description` | `調整優酷播放器緩衝時間（預設 250 秒）；尚未實站測試，待訂閱後驗證` | L P8；D1；使用者 2026-12-05 決定先以未實站測試狀態合併 |
 | `@author` | `Vanisoul` | 共同原則 |
 | `@match` | `https://v.youku.com/*` | S:6；D6 |
 | `@run-at` | `document-idle`（明確寫出，行為跟舊版預設相同） | L §1 |
@@ -138,6 +138,7 @@
 4. 原始碼沒有 `alert`，沒有包裝或呼叫 `onPlaying`，沒有 React／MUI／打包產物。
 5. 實站驗收（D10）：由使用者在自己的瀏覽器完成「測試策略」中實站驗收的四個步驟。
    - **備案**：只有在使用者事後明確接受時，才能改成只做模擬測試，以第 1、2 點的結果驗收；README 與交付報告都要註明「未經實站驗證」，R1、R2、R4、R5 也仍屬推論。
+   - **實際採用（2026-12-05）**：使用者明確接受備案，先以「尚未實站測試，待訂閱後驗證」狀態合併；實站驗收延後到訂閱後。
 6. 經過獨立審查，且符合第 5 點之後，才移除舊程式：只刪除 `src/youku-buffer-time-change.tsx`、`dist/src/youku-buffer-time-change.js`；共用模組 `src/composable/use-value.ts`、`src/composable/use-menu.ts`、`src/lib/react-mount-after.tsx` 保留（D7）。
 
 ## 已知限制

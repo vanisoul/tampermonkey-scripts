@@ -30,7 +30,7 @@ describe("靜態檢查與 metadata（驗收 1、4）", () => {
     assert.deepEqual(field("name"), ["youku BufferTime Change"]);
     assert.deepEqual(field("namespace"), ["https://greasyfork.org/users/429936"]);
     assert.deepEqual(field("version"), ["2.0.0"]);
-    assert.deepEqual(field("description"), ["調整優酷播放器緩衝時間（預設 250 秒）"]);
+    assert.deepEqual(field("description"), ["調整優酷播放器緩衝時間（預設 250 秒）；尚未實站測試，待訂閱後驗證"]);
     assert.deepEqual(field("author"), ["Vanisoul"]);
     assert.deepEqual(field("match"), ["https://v.youku.com/*"]);
     assert.deepEqual(field("run-at"), ["document-idle"]);

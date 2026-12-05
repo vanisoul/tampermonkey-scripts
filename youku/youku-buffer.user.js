@@ -2,7 +2,7 @@
 // @name         youku BufferTime Change
 // @namespace    https://greasyfork.org/users/429936
 // @version      2.0.0
-// @description  調整優酷播放器緩衝時間（預設 250 秒）
+// @description  調整優酷播放器緩衝時間（預設 250 秒）；尚未實站測試，待訂閱後驗證
 // @author       Vanisoul
 // @match        https://v.youku.com/*
 // @run-at       document-idle
@@ -14,7 +14,7 @@
 // @grant        GM_registerMenuCommand
 // @grant        GM_unregisterMenuCommand
 // @updateHistory    1.0.0 (2024-02-14) 建立 youku BufferTime Change
-// @updateHistory    2.0.0 (2026-12-05) 改寫為原生 JS：不再掛勾播放事件、每秒補回緩衝設定、提示改用吐司、驗證選單輸入、快捷鍵不干擾輸入
+// @updateHistory    2.0.0 (2026-12-05) 改寫為原生 JS：不再掛勾播放事件、每秒補回緩衝設定、提示改用吐司、驗證選單輸入、快捷鍵不干擾輸入（尚未實站測試，待訂閱後驗證）
 // ==/UserScript==
 
 (function () {
