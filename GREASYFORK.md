@@ -17,8 +17,8 @@
 | [472477 — 舊 CDN 導流版](https://greasyfork.org/zh-TW/scripts/472477) | 1.1.6 | `bilibili/migration/472477.retired.user.js` |
 | [472929 — 舊畫質導流版](https://greasyfork.org/zh-TW/scripts/472929) | 1.1.1 | `bilibili/migration/472929.retired.user.js` |
 
-- 七個專案都已設定 GitHub Raw 自動同步，來源前綴為 `https://raw.githubusercontent.com/vanisoul/tampermonkey-scripts/main/`，並從管理頁讀回確認。
-- 七個專案的公開安裝 metadata 已核對名稱及版本；說明依使用者要求只保留「腳本摘要＋原始碼連結」。導流版摘要包含聚合新版連結。
+- 八個專案都已設定 GitHub Raw 自動同步，來源前綴為 `https://raw.githubusercontent.com/vanisoul/tampermonkey-scripts/main/`，並從管理頁讀回確認。
+- 八個專案的公開安裝 metadata 已核對名稱及版本；說明依使用者要求只保留「腳本摘要＋原始碼連結」。導流版摘要包含聚合新版連結。
 - Bilibili 以累計安裝最多的 394445（查詢時 718 次）承接。其餘三個原頁保留並發佈無播放器掛勾的導流版，另設網站「推薦的腳本」為 394445，不直接刪除。
 - [483633 — rotate-screen](https://greasyfork.org/zh-TW/scripts/483633) 與 [483634 — auto-qidian-login](https://greasyfork.org/zh-TW/scripts/483634) 已刪除並移出公開列表。採可復原、保留舊程式碼的刪除方式，未請求永久刪除，也未強制發布空白程式碼。
 - GitHub webhook 已建立並啟用：事件 `push`、Content-Type `application/json`、設定簽章 secret、保留 TLS 驗證。Greasy Fork 回應 ping 為 HTTP 200。Secret 不寫入 repo 或操作紀錄。
@@ -42,7 +42,7 @@ GitHub「Webhooks → Recent deliveries」可檢查傳遞結果；Greasy Fork �
 
 ## 其他尚未發佈的腳本
 
-ANIHK 已於 2026-12-05 透過 `greasyfork-mcp@0.1.3` 建立為 609167，MCP 讀回狀態為 `verified`，原始碼 SHA-256 與本機一致；說明僅包含摘要與原始碼連結。補上與專案一致的 `@license MIT`，不略過缺少授權的警告。
+ANIHK 已於 2026-12-05 透過 `greasyfork-mcp@0.1.3` 建立為 609167，MCP 讀回狀態為 `verified`，提交原始碼 SHA-256 與本機一致；說明僅包含摘要與原始碼連結。補上與專案一致的 `@license MIT`，不略過缺少授權的警告。已設定自動同步並立即同步；管理頁顯示當日成功同步。公開安裝檔只多了 Greasy Fork 注入的 `@downloadURL`／`@updateURL`，移除這兩行後與本機正式檔逐字一致。
 
 Netflix、YouTube、LINE TV、Anime1、Bilibili 漫畫、優酷未出現在原先公開清單，未擅自建立新專案；需確認後再新增。
 
