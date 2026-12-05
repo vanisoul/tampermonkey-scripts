@@ -63,7 +63,8 @@
 @match        https://www.gamer.com.tw/*
 @match        https://forum.gamer.com.tw/*
 @connect      ani.gamer.com.tw
-@connect      home.gamer.com.tw         ← §4.8 查閱建議答案
+@connect      api.gamer.com.tw          ← §4.8 列表
+@connect      home.gamer.com.tw         ← §4.8 文章
 @grant        GM_xmlhttpRequest
 @grant        GM_registerMenuCommand    ← 只在採用 Q8 選單時加入
 @noframes
@@ -169,15 +170,16 @@
 來源：巴哈小屋 X洨妹（`blackxblue`）每天約 00:05 發表的「[動畫瘋]MM/DD 動漫通」創作。2026-12-05 未登入實測可讀取。
 
 - **觸發**：題目畫面（`question`）在題目下方顯示「查閱建議答案」按鈕。**預設不查詢、不顯示**；只有使用者按下按鈕才發出請求（Q16）。其他畫面不顯示這個按鈕。
-- **請求**：以 `GM_xmlhttpRequest` GET（只讀、不帶任何參數以外的資料）：
-  1. 列表：`https://home.gamer.com.tw/creation.php?owner=blackxblue`（第 1 頁，約 10 篇；Q17 只看這一頁）。
+- **請求**：以 `GM_xmlhttpRequest` GET，一律 `anonymous: true`（不帶 cookie），只讀：
+  1. 列表：`https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10`（JSON，`data.list[].csn`、`title`；Q17 只看第 1 頁）。
+     - 原本規劃的 `creation.php` 實測會 302 到前端渲染的頁面，伺服器回傳的 HTML 不含文章清單，因此改用這個 API（T326 實測，調度者 2026-12-05 獨立驗證）。
   2. 文章：`https://home.gamer.com.tw/artwork.php?sn=<sn>`。
 - **找文章**：
-  - 從列表找標題符合 `[動畫瘋]MM/DD 動漫通` 的連結，取得 `sn`。
+  - 從列表找 `title` 符合 `[動畫瘋]MM/DD 動漫通` 的項目；`csn` 必須是純數字，才能用來組文章網址。
   - 先取日期等於今天（Asia/Taipei）的那一篇；比對失敗時，依列表順序逐篇比對其餘文章，最多 10 篇。
   - 已抓過的文章在本次頁面生命週期內快取，不重複請求。
 - **解析文章**：
-  - 以 `DOMParser` 解析回應 HTML，不插入頁面，也不執行其中的 script。
+  - 以 `DOMParser` 解析回應 HTML，不插入頁面，也不執行其中的 script；取文字前排除 `<script>`、`<style>`。
   - 從 `#article_content` 逐行取文字（`innerText`／`textContent` 依 `<div>`、`<br>` 分行），解析這些欄位：
     - `問題：…`
     - `1.…`～`4.…`

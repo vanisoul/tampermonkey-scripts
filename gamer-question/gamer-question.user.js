@@ -1,12 +1,14 @@
 // ==UserScript==
 // @name           ani-gamer-question
 // @namespace      https://greasyfork.org/users/429936
-// @version        2.0.0
+// @version        2.1.0
 // @description    巴哈主站與論壇新增動畫瘋答題入口，手動作答
 // @author         Vanisoul
 // @match          https://www.gamer.com.tw/*
 // @match          https://forum.gamer.com.tw/*
 // @connect        ani.gamer.com.tw
+// @connect        api.gamer.com.tw
+// @connect        home.gamer.com.tw
 // @grant          GM_xmlhttpRequest
 // @grant          GM_registerMenuCommand
 // @noframes
@@ -18,6 +20,7 @@
 // @updateHistory  1.2.1 (2025-05-30) 優化 UX
 // @updateHistory  1.3.0 (2025-05-30) 多網站適配：支援主站和論壇站不同的掛載方式
 // @updateHistory  2.0.0 (2026-12-04) 改為原生 JS 單檔：主站兩側欄與論壇首頁入口、送答防重複、結果倒數自動關閉、Shadow DOM 樣式隔離
+// @updateHistory  2.1.0 (2026-12-05) 題目畫面新增「查閱建議答案」：按下才查詢 X洨妹 動漫通創作並比對題目與選項，只顯示建議、不自動送出
 // ==/UserScript==
 
 (() => {
@@ -34,6 +37,12 @@
   const REMOUNT_LIMIT = 5;
   const REMOUNT_WINDOW = 60000;
   const MSG_UNKNOWN = "送答結果不明，請勿重複作答，請至動畫瘋確認";
+  // 查閱建議答案（SPEC §4.8）：固定來源，只 GET、不帶 cookie
+  const HINT_LIST_URL = "https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10";
+  const HINT_ARTICLE_PREFIX = "https://home.gamer.com.tw/artwork.php?sn=";
+  const HINT_SOURCE = "X洨妹";
+  const HINT_MAX_ARTICLES = 10;
+  const LETTERS = ["A", "B", "C", "D"];
 
   if (window.top !== window.self) return;
 
@@ -41,6 +50,15 @@
 
   // 回傳 { promise, abort }；任何失敗都 reject { kind, status }，絕不 log 回應內容
   function gmJson(method, url, data, extra) {
+    return gmRequest(method, url, data, extra, true);
+  }
+
+  // 只讀 GET 取文字（建議答案的來源 HTML）；不帶 cookie
+  function gmText(url) {
+    return gmRequest("GET", url, null, { anonymous: true }, false);
+  }
+
+  function gmRequest(method, url, data, extra, asJson) {
     let settled = false;
     let handle = null;
     let rejectFn = null;
@@ -59,6 +77,7 @@
         onload: (res) => {
           const status = Number(res?.status) || 0;
           if (status < 200 || status >= 300) return fail("http", status);
+          if (!asJson) return done(resolve, typeof res.responseText === "string" ? res.responseText : "");
           let parsed;
           try {
             parsed = JSON.parse(res.responseText);
@@ -130,6 +149,11 @@
   let token = null;
   let countdownTimer = 0;
   let lastTrigger = null;
+  // 建議答案：只影響題目畫面的建議區，絕不碰 token 與 phase
+  // status：idle | loading | ok | error
+  const hint = { seq: 0, status: "idle", match: null, message: "", reqs: [] };
+  // 已抓過的文章（sn → 解析結果或 null），只在本次頁面生命週期內有效
+  const articleCache = new Map();
 
   // ---------- UI ----------
 
@@ -175,6 +199,14 @@ footer { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 16px;
 .box p { margin: 0; white-space: pre-wrap; word-break: break-word; }
 .box a { color: var(--accent); }
 .cd { margin: 12px 0 0; color: var(--muted); font-size: 13px; }
+.opt.hinted { border-color: var(--ok); box-shadow: inset 0 0 0 1px var(--ok); }
+.opt .tag { flex: none; margin-left: auto; padding: 0 6px; border-radius: 4px; background: var(--ok); color: var(--bg);
+  font-size: 12px; line-height: 20px; }
+.hint { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-top: 16px; }
+.hint-out:empty { display: none; }
+.hint-out { width: 100%; }
+.hint-out p { margin: 0; white-space: pre-wrap; word-break: break-word; }
+.hint-out a { color: var(--accent); }
 .toast { position: fixed; right: 16px; bottom: 16px; z-index: 2147483647; display: flex; flex-direction: column; gap: 8px;
   max-width: min(420px, calc(100vw - 32px)); pointer-events: none; }
 .toast div { padding: 10px 14px; border-radius: 8px; background: #24292f; color: #fff; box-shadow: 0 6px 20px rgba(0, 0, 0, .3);
@@ -256,21 +288,27 @@ footer { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 16px;
         const q = state.question;
         if (q.game) main.push(el("p", { class: "game", text: q.game }));
         main.push(el("p", { class: "q", id: "gq-q", tabindex: "-1", text: q.question }));
-        const letters = ["A", "B", "C", "D"];
         const opts = q.options.map((text, idx) =>
           el(
             "button",
             {
               type: "button",
               class: "opt",
-              "aria-label": `選項 ${letters[idx]}：${text}`,
+              "data-gq-opt": String(idx),
+              "aria-label": `選項 ${LETTERS[idx]}：${text}`,
               onclick: () => submitAnswer(idx),
             },
-            [el("b", { text: `${letters[idx]}.` }), el("span", { text })],
+            [el("b", { text: `${LETTERS[idx]}.` }), el("span", { text })],
           ),
         );
         main.push(
           el("div", { class: "opts", role: "group", "aria-label": "答案選項", "aria-describedby": "gq-q" }, opts),
+        );
+        main.push(
+          el("div", { class: "hint" }, [
+            el("button", { type: "button", class: "btn", "data-gq-hint-btn": "", onclick: lookupHint }),
+            el("div", { class: "hint-out", "data-gq-hint": "", "aria-live": "polite" }),
+          ]),
         );
         break;
       }
@@ -321,6 +359,7 @@ footer { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 16px;
     const hadFocus = !!active && ui.dialog.contains(active);
     body.replaceChildren(...main);
     footer.replaceChildren(...actions);
+    if (state.phase === "question") renderHint();
     // 原本有焦點的節點被替換時，把焦點留在 dialog 內的合理位置
     if (hadFocus && !(ui.root.activeElement && ui.dialog.contains(ui.root.activeElement))) {
       const target =
@@ -332,6 +371,215 @@ footer { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 16px;
         closeBtn;
       target.focus();
     }
+  }
+
+  // 只更新建議區與選項標示，不重建題目畫面，也不移動焦點
+  function renderHint() {
+    if (!ui || state.phase !== "question") return;
+    const btn = ui.body.querySelector("[data-gq-hint-btn]");
+    const out = ui.body.querySelector("[data-gq-hint]");
+    if (!btn || !out) return;
+    const loading = hint.status === "loading";
+    btn.textContent = loading ? "查詢中…" : hint.status === "idle" ? "查閱建議答案" : "重新查閱建議答案";
+    btn.setAttribute("aria-busy", loading ? "true" : "false");
+    const q = state.question;
+    for (const opt of ui.body.querySelectorAll("button.opt")) {
+      const idx = Number(opt.getAttribute("data-gq-opt"));
+      const on = hint.status === "ok" && hint.match?.index === idx;
+      opt.classList.toggle("hinted", on);
+      opt.querySelector(".tag")?.remove();
+      if (on) opt.append(el("span", { class: "tag", "aria-hidden": "true", text: "建議" }));
+      const label = `選項 ${LETTERS[idx]}：${q.options[idx]}`;
+      opt.setAttribute("aria-label", on ? `${label}（建議答案）` : label);
+    }
+    const nodes = [];
+    if (loading) {
+      nodes.push(el("p", { class: "status", text: "正在查詢建議答案…" }));
+    } else if (hint.status === "ok") {
+      const m = hint.match;
+      nodes.push(
+        el("div", { class: "box ok" }, [
+          el("p", {
+            text: `建議答案：${LETTERS[m.index]}. ${q.options[m.index]}（來源：${HINT_SOURCE} ${m.date}）`,
+          }),
+          el("p", null, [
+            el("a", {
+              href: `${HINT_ARTICLE_PREFIX}${m.sn}`,
+              target: "_blank",
+              rel: "noopener noreferrer",
+              text: "查看來源文章",
+            }),
+          ]),
+          el("p", { class: "status", text: "僅供參考，請自行點選選項作答。" }),
+        ]),
+      );
+    } else if (hint.status === "error") {
+      nodes.push(el("div", { class: "box warn" }, [el("p", { text: hint.message })]));
+    }
+    out.replaceChildren(...nodes);
+  }
+
+  function resetHint() {
+    hint.seq += 1;
+    for (const req of hint.reqs.splice(0)) req.abort();
+    hint.status = "idle";
+    hint.match = null;
+    hint.message = "";
+  }
+
+  // 正規化：全形／半形視為相同、大小寫不分、去除空白
+  const normalize = (s) =>
+    String(s ?? "")
+      .normalize("NFKC")
+      .toLowerCase()
+      .replace(/\s+/g, "");
+
+  function taipeiMonthDay(date) {
+    const parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: "Asia/Taipei",
+      month: "2-digit",
+      day: "2-digit",
+    }).formatToParts(date);
+    const get = (type) => parts.find((p) => p.type === type)?.value ?? "";
+    return `${get("month")}/${get("day")}`;
+  }
+
+  // 列表 JSON → [{ sn, date }]；sn 只接受純數字，標題需符合「[動畫瘋]MM/DD 動漫通」
+  function parseHintList(data) {
+    const list = data?.data?.list;
+    if (!Array.isArray(list)) return null;
+    const items = [];
+    for (const item of list.slice(0, HINT_MAX_ARTICLES)) {
+      const sn = String(item?.csn ?? "");
+      const title = String(item?.title ?? "").normalize("NFKC");
+      const m = title.match(/^\s*\[動畫瘋\]\s*(\d{1,2})\/(\d{1,2})\s*動漫通\s*$/);
+      if (!/^\d{1,12}$/.test(sn) || !m) continue;
+      items.push({ sn, date: `${m[1].padStart(2, "0")}/${m[2].padStart(2, "0")}` });
+    }
+    return items;
+  }
+
+  // 文章 HTML → { question, options[4], answer }；無法解析回傳 null。
+  // 以 DOMParser 解析，節點不插入頁面、script 不執行；只讀 text node。
+  function parseArticle(html) {
+    let doc;
+    try {
+      doc = new DOMParser().parseFromString(html, "text/html");
+    } catch {
+      return null;
+    }
+    const root = doc.getElementById("article_content");
+    if (!root) return null;
+    const chunks = [];
+    const BLOCK = /^(DIV|P|LI|UL|OL|H[1-6]|TR|TABLE|BLOCKQUOTE|SECTION|ARTICLE)$/;
+    const walk = (node) => {
+      for (const child of node.childNodes) {
+        if (child.nodeType === 3) chunks.push(child.nodeValue);
+        else if (child.nodeType === 1) {
+          const tag = child.tagName.toUpperCase();
+          if (tag === "SCRIPT" || tag === "STYLE" || tag === "NOSCRIPT" || tag === "TEMPLATE") continue;
+          if (tag === "BR") {
+            chunks.push("\n");
+            continue;
+          }
+          const block = BLOCK.test(tag);
+          if (block) chunks.push("\n");
+          walk(child);
+          if (block) chunks.push("\n");
+        }
+      }
+    };
+    walk(root);
+    const lines = chunks
+      .join("")
+      .split("\n")
+      .map((line) => line.normalize("NFKC").trim())
+      .filter(Boolean);
+    let question = null;
+    let answer = null;
+    const options = [];
+    for (const line of lines) {
+      let m = line.match(/^問題\s*:\s*(.+)$/);
+      if (m && question == null) {
+        question = m[1];
+        continue;
+      }
+      m = line.match(/^([1-4])\s*[.、]\s*(.+)$/);
+      if (m && question != null && options[m[1] - 1] == null) {
+        options[m[1] - 1] = m[2];
+        continue;
+      }
+      m = line.match(/^a\s*:\s*([1-4])$/i);
+      if (m && question != null) answer = Number(m[1]);
+    }
+    if (!question || answer == null || options.length !== 4 || !options.every((o) => o)) return null;
+    return { question, options, answer };
+  }
+
+  // 題目完全相等，且文章第 n 個選項的文字對應到目前題目唯一一個選項；不直接使用編號
+  function matchArticle(article, q) {
+    if (normalize(article.question) !== normalize(q.question)) return -1;
+    const want = normalize(article.options[article.answer - 1]);
+    const hits = q.options.map((o, i) => (normalize(o) === want ? i : -1)).filter((i) => i >= 0);
+    return hits.length === 1 ? hits[0] : -1;
+  }
+
+  async function lookupHint() {
+    if (state.phase !== "question" || hint.status === "loading") return;
+    resetHint();
+    const mySeq = hint.seq;
+    const q = state.question;
+    const alive = () => mySeq === hint.seq && state.phase === "question" && state.question === q && !!ui?.dialog.open;
+    const track = (req) => {
+      hint.reqs.push(req);
+      return req.promise.finally(() => {
+        const i = hint.reqs.indexOf(req);
+        if (i >= 0) hint.reqs.splice(i, 1);
+      });
+    };
+    hint.status = "loading";
+    renderHint();
+    let outcome;
+    try {
+      const items = parseHintList(await track(gmJson("GET", HINT_LIST_URL, null, { anonymous: true, nocache: true })));
+      if (!alive()) return;
+      if (!items?.length) throw { kind: "format" };
+      const today = taipeiMonthDay(new Date());
+      const ordered = [...items.filter((it) => it.date === today), ...items.filter((it) => it.date !== today)];
+      let parsedAny = false;
+      for (const item of ordered) {
+        let article = articleCache.get(item.sn);
+        if (article === undefined) {
+          const html = await track(gmText(`${HINT_ARTICLE_PREFIX}${item.sn}`));
+          if (!alive()) return;
+          article = parseArticle(html);
+          articleCache.set(item.sn, article);
+        }
+        if (!article) continue;
+        parsedAny = true;
+        const index = matchArticle(article, q);
+        if (index >= 0) {
+          outcome = { status: "ok", match: { index, sn: item.sn, date: item.date } };
+          break;
+        }
+      }
+      if (!outcome) {
+        outcome = parsedAny
+          ? { status: "error", message: "找不到相符題目" }
+          : { status: "error", message: "來源格式無法解析" };
+      }
+    } catch (err) {
+      if (!alive()) return;
+      outcome =
+        err?.kind === "format" || err?.kind === "parse"
+          ? { status: "error", message: "來源格式無法解析" }
+          : { status: "error", message: `查閱建議答案失敗：${describeLoadFailure(err)}` };
+    }
+    if (!alive()) return;
+    hint.status = outcome.status;
+    hint.match = outcome.match ?? null;
+    hint.message = outcome.message ?? "";
+    renderHint();
   }
 
   function clearCountdown() {
@@ -373,6 +621,7 @@ footer { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 16px;
 
   function onDialogClosed() {
     clearCountdown();
+    resetHint();
     if (state.phase !== "submitting") {
       state.seq += 1;
       state.getReq?.abort();
@@ -400,6 +649,7 @@ footer { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 16px;
     state.seq += 1;
     const mySeq = state.seq;
     token = null;
+    resetHint();
     state.phase = "loading";
     state.question = null;
     state.error = null;
@@ -441,6 +691,7 @@ footer { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 16px;
         state.error = { title: "題目格式異常", text: "伺服器回傳的題目缺少必要欄位，請稍後再試。", retry: true };
       } else {
         token = data.token;
+        resetHint();
         state.phase = "question";
         state.question = { game: textOr(data.game), question: textOr(data.question), options };
       }
@@ -453,6 +704,7 @@ footer { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 16px;
     if (state.phase !== "question" || !token) return;
     const sendToken = token;
     token = null;
+    resetHint();
     state.phase = "submitting";
     for (const btn of ui.body.querySelectorAll("button.opt")) btn.disabled = true;
     render();
