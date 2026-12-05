@@ -4,7 +4,9 @@
 
 ## 安裝
 
-安裝 Tampermonkey，開啟 [`crunchyroll-enhancer.user.js`](crunchyroll-enhancer.user.js) 的 Raw 安裝；或新增腳本並貼入完整內容。首次安裝後重新整理已開啟的 Crunchyroll 頁面。
+安裝 Tampermonkey，前往 [Greasy Fork 安裝頁（609243）](https://greasyfork.org/zh-TW/scripts/609243) 點選「安裝腳本」。也可開啟 [`crunchyroll-enhancer.user.js`](crunchyroll-enhancer.user.js) 的 Raw 安裝，或新增腳本並貼入完整內容。首次安裝後重新整理已開啟的 Crunchyroll 頁面。
+
+Greasy Fork 已設定從本儲存庫 `main` 的正式腳本自動同步。1.0.0 公開安裝檔已核對：移除站方加入的 `@downloadURL`／`@updateURL` 後，與本機及 GitHub Raw 一致。
 
 匹配整個 `www.crunchyroll.com` 是為支援從首頁／作品頁的 SPA 導覽；只有觀看頁會操作影片。需要正常的訂閱與觀看權限，本腳本不處理 DRM、地區限制或影片黑畫面。
 
