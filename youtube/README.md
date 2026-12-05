@@ -3,9 +3,9 @@
 ## 現況
 
 - **規格已確認（2026-12-05）；`youtube-enhancer.user.js` 已實作，通過 89 項自動測試、兩輪獨立程式審查，以及 Playwright 在公開 YouTube 頁的注入驗收（30 條 pass、0 fail）。**
-- 尚未在真正的 Tampermonkey 或 Firefox 上驗收，請依下方「待手測」項目確認。
+- 使用者已在真正的 Tampermonkey 手測通過（2026-12-05）。
 - 新版是單檔原生 JS：`youtube/youtube-enhancer.user.js`（`@name YouTube Enhancer`、1.0.0、author Vanisoul）。
-- 舊版是 `src/youtube-video-skip.tsx`（TypeScript＋React，Tampermonkey 名稱 `youtube Video Skip`），新版不會覆蓋它，也不會讀取它的設定。
+- 舊版 `src/youtube-video-skip.tsx` 與 `dist/src/youtube-video-skip.js`（TypeScript＋React，Tampermonkey 名稱 `youtube Video Skip`）已在使用者手測通過後移除；原始碼可從 git 歷史 `efe7695` 取得。文件中引用的「舊碼 `src/youtube-video-skip.tsx:行號`」都指該版本。新版不讀取舊版設定。
 - 功能摘要：
   - 按 `h` 讓影片往後跳 90 秒，觸發鍵與秒數都能在 Tampermonkey 選單修改，跳轉成功時顯示「+90 秒」小提示。
   - 廣告中不動作並提示；直播與 Shorts 不動作。
