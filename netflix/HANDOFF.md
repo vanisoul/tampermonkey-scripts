@@ -23,7 +23,9 @@
 
 | T302 | 撰寫 SPEC／README | w3K:p6 / nf-spec | netflix/SPEC.md、netflix/README.md | review（21b4ef6，三輪審查通過） |
 | T303 | 獨立審查 SPEC | w3K:p7 / nf-spec-review | 只讀 | review（三輪完成，剩餘低風險項寫入 SPEC §12） |
-| T315 | 實作 .user.js 與自動化測試 | w3K:p8 / nf-impl | netflix/netflix-enhancer.user.js、tests/netflix-native/**、package.json（僅新增兩個 test scripts）、README.md（必要時） | started |
+| T315 | 實作 .user.js 與自動化測試 | w3K:p8 / nf-impl | netflix/netflix-enhancer.user.js、tests/netflix-native/**、package.json（僅新增兩個 test scripts）、README.md（必要時） | review（389ac15、6685db4；core 11/11、browser 36/36×3） |
+| T316 | 程式獨立審查 | w3K:p9 / nf-code-review | 只讀 | review（兩輪，無中高剩餘；R1 playwright 未列 devDependency 不處理） |
+| T317 | 使用者登入實測 SPEC §10.3 | 使用者 | — | 等待使用者 |
 
 後續：SPEC 撰寫 → SPEC 獨立審查 → 使用者確認 → 實作與自動測試 → 獨立審查 → 實站驗收 → 移除舊程式。
 
