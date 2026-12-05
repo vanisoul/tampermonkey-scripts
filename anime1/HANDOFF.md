@@ -17,7 +17,10 @@
 
 | 任務 | 內容 | Pane / agent | 寫入範圍 | 狀態 |
 | --- | --- | --- | --- | --- |
-| T286 | 舊碼行為分析與實站唯讀探查 | `w3P:p3` `anime1-research-t286` | `anime1/research/` | 進行中 |
+| T286 | 舊碼行為分析與實站唯讀探查 | `w3P:p3` `anime1-research-t286` | `anime1/research/` | review（已提交 4caae0f） |
+| T319 | 1.0.0 實作與測試 | `w3P:p4` `anime1-impl-t319` | `anime1/anime1-player.user.js`、`anime1/README.md`、`anime1/tests/` | 進行中 |
+| T320 | 獨立審查（T319 之後） | 待開 | `anime1/research/2026-12-05-code-review.md` | 等待 |
+| T321 | 移除舊程式（T320 之後，調度者執行） | — | `src/anime-video.ts`、`dist/src/anime-video.js` | 等待 |
 
 調度者自己的檔案：`anime1/HANDOFF.md`、之後的評估稿與 `anime1/SPEC.md`。
 
@@ -25,14 +28,16 @@
 
 - 只處理 Anime1；舊程式 `src/anime-video.ts`、`dist/src/anime-video.js`。
 - 成果放 `anime1/`：一個主要 `.user.js` 加規格／使用文件；`@author Vanisoul`；原生 JS，無 React/MUI/打包。
-- 評估階段：功能盤點經使用者確認前不寫正式 JS、不刪舊檔。
+- 功能盤點已經使用者確認（2026-12-05），決定記於 `SPEC.md` 第 1 節。
 - 移除舊程式的實際範圍須先列給使用者確認。
 - Git：調度者聚焦提交；未經允許不 merge、rebase、push、amend。
 
 ## 待決事項
 
-- 功能盤點與改寫建議待使用者確認。
+- 已確認：分類頁跳下一集連結（a）；新增吐司、倒數、快退、預設速度，不做自動全螢幕；新名稱新 key、不遷移、不提醒；根目錄 README 不改。
+- 數值設定採小型設定視窗（調度者選定，使用者未反對前照此實作）。
+- anime1.me 目前回 522，實站驗收待站台恢復。
 
 ## Lessons
 
-- （待補）
+- 新 Pi 收到 prompt 後畫面可能持續顯示 `↳` 佇列行，但實際已開始執行；以 Worker 回報與活動判斷，不重送。
