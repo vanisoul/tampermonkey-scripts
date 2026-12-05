@@ -1,0 +1,14 @@
+PASS  廣告暫停後：廣告 video 仍可見、跳廣告鈕可見（新條件成立、舊條件不成立）  {"method":"video.pause()","ads":[{"paused":true,"ended":false,"w":880,"h":495,"ct":0.14},{"paused":true,"ended":false,"w":0,"h":0,"ct":0}],"skipVisible":true}
+[2026-12-04T18:06:22.251Z] phase 廣告暫停後：廣告 video 仍可見、跳廣告鈕可見（新條件成立、舊條件不成立）
+PASS  廣告暫停中按 J：主片不動作且吐司  {"delta":0,"toast":"廣告播放中，無法快轉","main":{"ct":0,"paused":true,"duration":3379.84}}
+[2026-12-04T18:06:25.902Z] phase 廣告暫停中按 J：主片不動作且吐司
+PASS  廣告期間（主片暫停於 0 秒）的取樣：新條件都判為廣告  {"total":436,"oldRuleFalse":0,"newRuleFalse":0}
+[2026-12-04T18:08:41.440Z] phase 廣告期間（主片暫停於 0 秒）的取樣：新條件都判為廣告
+PASS  廣告結束後：新條件不成立（廣告 video 0×0、跳廣告鈕不可見）  {"ads":[{"paused":true,"ended":false,"w":0,"h":0,"ct":0},{"paused":true,"ended":false,"w":0,"h":0,"ct":0}],"skipVisible":false}
+[2026-12-04T18:08:41.440Z] phase 廣告結束後：新條件不成立（廣告 video 0×0、跳廣告鈕不可見）
+PASS  廣告結束後按 J：currentTime 約 +90 秒  {"delta":90.43,"toast":"快轉 90 秒"}
+[2026-12-04T18:08:42.055Z] phase 廣告結束後按 J：currentTime 約 +90 秒
+[2026-12-04T18:08:42.056Z] phase finished
+[2026-12-04T18:08:42.056Z] phase finished
+
+5/5 通過

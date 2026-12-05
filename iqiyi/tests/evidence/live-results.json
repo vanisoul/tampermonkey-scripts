@@ -1,0 +1,954 @@
+{
+  "input": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC1%E9%9B%86-2d9r925j7po",
+  "lite": true,
+  "startedAt": "2026-12-04T17:43:46.979Z",
+  "steps": [
+    {
+      "label": "等待片頭廣告開始",
+      "waitedSec": 3,
+      "samples": [
+        {
+          "t": 1796406230679,
+          "ct": 0,
+          "paused": true,
+          "ad": false
+        },
+        {
+          "t": 1796406233682,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        }
+      ]
+    },
+    {
+      "label": "廣告中按 J",
+      "key": "j",
+      "before": {
+        "t": 1796406233695,
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC1%E9%9B%86-2d9r925j7po",
+        "main": {
+          "ct": 0,
+          "duration": 3379.84,
+          "paused": true,
+          "readyState": 4,
+          "src": "blob:https://www.iq.com/f450e998-4fb4-40"
+        },
+        "adPlaying": true,
+        "adVideos": 2,
+        "skipBtnVisible": true,
+        "toast": null,
+        "active": "BODY.",
+        "guard": true,
+        "sameInstance": true,
+        "menus": ["開啟愛奇藝快轉設定"],
+        "lastKey": null
+      },
+      "after": {
+        "t": 1796406234317,
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC1%E9%9B%86-2d9r925j7po",
+        "main": {
+          "ct": 0,
+          "duration": 3379.84,
+          "paused": true,
+          "readyState": 4,
+          "src": "blob:https://www.iq.com/f450e998-4fb4-40"
+        },
+        "adPlaying": true,
+        "adVideos": 2,
+        "skipBtnVisible": true,
+        "toast": "廣告播放中，無法快轉",
+        "active": "BODY.",
+        "guard": true,
+        "sameInstance": true,
+        "menus": ["開啟愛奇藝快轉設定"],
+        "lastKey": {
+          "key": "j",
+          "defaultPrevented": false
+        }
+      },
+      "delta": 0
+    },
+    {
+      "label": "等待 ep1 廣告結束",
+      "waitedSec": 187,
+      "samples": [
+        {
+          "t": 1796406234395,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406237397,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406240757,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406243768,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406246773,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406249776,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406252780,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406255785,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406258790,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406261800,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406264836,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406267862,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406270874,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406273883,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406276892,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406279896,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406282899,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406285905,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406288908,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406291913,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406294920,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406297923,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406300925,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406303930,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406306967,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406309975,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406312979,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406315983,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406318986,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406321995,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406325022,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406328028,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406331035,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406334068,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406337072,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406340079,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406343081,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406346085,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406349091,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406352095,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        }
+      ]
+    },
+    {
+      "label": "搜尋框打 j",
+      "before": {
+        "t": 1796406421358,
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC1%E9%9B%86-2d9r925j7po",
+        "main": {
+          "ct": 5.52,
+          "duration": 3379.84,
+          "paused": false,
+          "readyState": 4,
+          "src": "blob:https://www.iq.com/f450e998-4fb4-40"
+        },
+        "adPlaying": false,
+        "adVideos": 2,
+        "skipBtnVisible": false,
+        "toast": "",
+        "active": "BODY.",
+        "guard": true,
+        "sameInstance": true,
+        "menus": ["開啟愛奇藝快轉設定"],
+        "lastKey": null
+      },
+      "after": {
+        "t": 1796406422399,
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC1%E9%9B%86-2d9r925j7po",
+        "main": {
+          "ct": 6.57,
+          "duration": 3379.84,
+          "paused": false,
+          "readyState": 4,
+          "src": "blob:https://www.iq.com/f450e998-4fb4-40"
+        },
+        "adPlaying": false,
+        "adVideos": 2,
+        "skipBtnVisible": false,
+        "toast": "",
+        "active": "INPUT.",
+        "guard": true,
+        "sameInstance": true,
+        "menus": ["開啟愛奇藝快轉設定"],
+        "lastKey": {
+          "key": "j",
+          "defaultPrevented": false
+        }
+      },
+      "searchValue": "j",
+      "delta": 1.05
+    },
+    {
+      "label": "ep1 廣告後按 J",
+      "key": "j",
+      "before": {
+        "t": 1796406422450,
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC1%E9%9B%86-2d9r925j7po",
+        "main": {
+          "ct": 6.62,
+          "duration": 3379.84,
+          "paused": false,
+          "readyState": 4,
+          "src": "blob:https://www.iq.com/f450e998-4fb4-40"
+        },
+        "adPlaying": false,
+        "adVideos": 2,
+        "skipBtnVisible": false,
+        "toast": "",
+        "active": "BODY.",
+        "guard": true,
+        "sameInstance": true,
+        "menus": ["開啟愛奇藝快轉設定"],
+        "lastKey": null
+      },
+      "after": {
+        "t": 1796406423058,
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC1%E9%9B%86-2d9r925j7po",
+        "main": {
+          "ct": 96.62,
+          "duration": 3379.84,
+          "paused": false,
+          "readyState": 1,
+          "src": "blob:https://www.iq.com/f450e998-4fb4-40"
+        },
+        "adPlaying": false,
+        "adVideos": 2,
+        "skipBtnVisible": false,
+        "toast": "快轉 90 秒",
+        "active": "BODY.",
+        "guard": true,
+        "sameInstance": true,
+        "menus": ["開啟愛奇藝快轉設定"],
+        "lastKey": {
+          "key": "j",
+          "defaultPrevented": true
+        }
+      },
+      "delta": 90
+    },
+    {
+      "label": "ep1 片尾按 J（600 秒）",
+      "key": "j",
+      "before": {
+        "t": 1796406426218,
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC1%E9%9B%86-2d9r925j7po",
+        "main": {
+          "ct": 3079.84,
+          "duration": 3379.84,
+          "paused": true,
+          "readyState": 4,
+          "src": "blob:https://www.iq.com/f450e998-4fb4-40"
+        },
+        "adPlaying": false,
+        "adVideos": 2,
+        "skipBtnVisible": false,
+        "toast": "",
+        "active": "BODY.",
+        "guard": true,
+        "sameInstance": true,
+        "menus": ["開啟愛奇藝快轉設定"],
+        "lastKey": null
+      },
+      "after": {
+        "t": 1796406426974,
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC1%E9%9B%86-2d9r925j7po",
+        "main": {
+          "ct": 3378.84,
+          "duration": 3379.84,
+          "paused": true,
+          "readyState": 1,
+          "src": "blob:https://www.iq.com/f450e998-4fb4-40"
+        },
+        "adPlaying": false,
+        "adVideos": 2,
+        "skipBtnVisible": false,
+        "toast": "已跳到片尾前 1 秒",
+        "active": "BODY.",
+        "guard": true,
+        "sameInstance": true,
+        "menus": ["開啟愛奇藝快轉設定"],
+        "lastKey": {
+          "key": "j",
+          "defaultPrevented": true
+        }
+      },
+      "delta": 299
+    },
+    {
+      "label": "等待 ep2 片頭廣告",
+      "waitedSec": 0,
+      "samples": [
+        {
+          "t": 1796406434746,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        }
+      ]
+    },
+    {
+      "label": "ep2 廣告中按 J",
+      "key": "j",
+      "before": {
+        "t": 1796406434755,
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC2%E9%9B%86-199a222l7wo?lang=zh_tw",
+        "main": {
+          "ct": 0,
+          "duration": 3703.84,
+          "paused": true,
+          "readyState": 4,
+          "src": "blob:https://www.iq.com/100fea24-7d94-41"
+        },
+        "adPlaying": true,
+        "adVideos": 2,
+        "skipBtnVisible": true,
+        "toast": "",
+        "active": "BODY.",
+        "guard": true,
+        "sameInstance": true,
+        "menus": ["開啟愛奇藝快轉設定"],
+        "lastKey": null
+      },
+      "after": {
+        "t": 1796406435362,
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC2%E9%9B%86-199a222l7wo?lang=zh_tw",
+        "main": {
+          "ct": 0,
+          "duration": 3703.84,
+          "paused": true,
+          "readyState": 4,
+          "src": "blob:https://www.iq.com/100fea24-7d94-41"
+        },
+        "adPlaying": true,
+        "adVideos": 2,
+        "skipBtnVisible": true,
+        "toast": "廣告播放中，無法快轉",
+        "active": "BODY.",
+        "guard": true,
+        "sameInstance": true,
+        "menus": ["開啟愛奇藝快轉設定"],
+        "lastKey": {
+          "key": "j",
+          "defaultPrevented": false
+        }
+      },
+      "delta": 0
+    },
+    {
+      "label": "等待 ep2 廣告結束",
+      "waitedSec": 147,
+      "samples": [
+        {
+          "t": 1796406435364,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406438367,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406441371,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406444375,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406447380,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406450383,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406453387,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406456468,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406459476,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406462484,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406465489,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406468494,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406471497,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406474499,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406477502,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406480505,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406483510,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406486517,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406489522,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406492529,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406495533,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406498537,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406501552,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406504557,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406507562,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406510565,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406513568,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406516572,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406519579,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406522583,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406525586,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406528590,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406531594,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406534600,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406537606,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406540610,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406543614,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406546616,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406549619,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        },
+        {
+          "t": 1796406552622,
+          "ct": 0,
+          "paused": true,
+          "ad": true
+        }
+      ]
+    },
+    {
+      "label": "ep2 廣告後按 J",
+      "key": "j",
+      "before": {
+        "t": 1796406582676,
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC2%E9%9B%86-199a222l7wo?lang=zh_tw",
+        "main": {
+          "ct": 4.33,
+          "duration": 3703.84,
+          "paused": false,
+          "readyState": 4,
+          "src": "blob:https://www.iq.com/100fea24-7d94-41"
+        },
+        "adPlaying": false,
+        "adVideos": 2,
+        "skipBtnVisible": false,
+        "toast": "",
+        "active": "BODY.",
+        "guard": true,
+        "sameInstance": true,
+        "menus": ["開啟愛奇藝快轉設定"],
+        "lastKey": null
+      },
+      "after": {
+        "t": 1796406583297,
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC2%E9%9B%86-199a222l7wo?lang=zh_tw",
+        "main": {
+          "ct": 94.83,
+          "duration": 3703.84,
+          "paused": false,
+          "readyState": 4,
+          "src": "blob:https://www.iq.com/100fea24-7d94-41"
+        },
+        "adPlaying": false,
+        "adVideos": 2,
+        "skipBtnVisible": false,
+        "toast": "快轉 90 秒",
+        "active": "BODY.",
+        "guard": true,
+        "sameInstance": true,
+        "menus": ["開啟愛奇藝快轉設定"],
+        "lastKey": {
+          "key": "j",
+          "defaultPrevented": true
+        }
+      },
+      "delta": 90.5
+    }
+  ],
+  "checks": [
+    {
+      "name": "腳本啟動：guard 存在、選單 1 項",
+      "pass": true,
+      "detail": {
+        "menus": ["開啟愛奇藝快轉設定"]
+      }
+    },
+    {
+      "name": "ep1 廣告中按 J：主片不動作且吐司",
+      "pass": true,
+      "detail": {
+        "delta": 0,
+        "toast": "廣告播放中，無法快轉",
+        "adPlaying": true,
+        "main": {
+          "ct": 0,
+          "duration": 3379.84,
+          "paused": true,
+          "readyState": 4,
+          "src": "blob:https://www.iq.com/f450e998-4fb4-40"
+        },
+        "lastKey": {
+          "key": "j",
+          "defaultPrevented": false
+        }
+      }
+    },
+    {
+      "name": "聚焦搜尋框打 j：不觸發（只有自然播放）",
+      "pass": true,
+      "detail": {
+        "delta": 1.05,
+        "searchValue": "j",
+        "toast": "",
+        "active": "INPUT."
+      }
+    },
+    {
+      "name": "ep1 廣告後按 J：currentTime 約 +90 秒",
+      "pass": true,
+      "detail": {
+        "delta": 90,
+        "toast": "快轉 90 秒",
+        "main": {
+          "ct": 96.62,
+          "duration": 3379.84,
+          "paused": false,
+          "readyState": 1,
+          "src": "blob:https://www.iq.com/f450e998-4fb4-40"
+        },
+        "lastKey": {
+          "key": "j",
+          "defaultPrevented": true
+        }
+      }
+    },
+    {
+      "name": "ep1 吐司「快轉 90 秒」",
+      "pass": true,
+      "detail": "快轉 90 秒"
+    },
+    {
+      "name": "片尾：跳到 duration-1 並吐司",
+      "pass": true,
+      "detail": {
+        "ct": 3378.84,
+        "duration": 3379.84,
+        "toast": "已跳到片尾前 1 秒"
+      }
+    },
+    {
+      "name": "SPA 換集：URL 改變、同一個腳本實例、選單仍 1 項",
+      "pass": true,
+      "detail": {
+        "target": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC2%E9%9B%86-199a222l7wo?lang=zh_tw",
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC2%E9%9B%86-199a222l7wo?lang=zh_tw",
+        "sameInstance": true,
+        "menus": ["開啟愛奇藝快轉設定"]
+      }
+    },
+    {
+      "name": "ep2 廣告中按 J：主片不動作且吐司",
+      "pass": true,
+      "detail": {
+        "delta": 0,
+        "toast": "廣告播放中，無法快轉",
+        "main": {
+          "ct": 0,
+          "duration": 3703.84,
+          "paused": true,
+          "readyState": 4,
+          "src": "blob:https://www.iq.com/100fea24-7d94-41"
+        }
+      }
+    },
+    {
+      "name": "SPA 換集後 ep2 按 J：currentTime 約 +90 秒",
+      "pass": true,
+      "detail": {
+        "delta": 90.5,
+        "toast": "快轉 90 秒",
+        "main": {
+          "ct": 94.83,
+          "duration": 3703.84,
+          "paused": false,
+          "readyState": 4,
+          "src": "blob:https://www.iq.com/100fea24-7d94-41"
+        },
+        "url": "https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC2%E9%9B%86-199a222l7wo?lang=zh_tw"
+      }
+    }
+  ],
+  "console": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED"
+  ],
+  "phase": "finished",
+  "endedAt": "2026-12-04T17:49:43.466Z"
+}

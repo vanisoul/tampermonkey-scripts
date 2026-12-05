@@ -1,0 +1,24 @@
+PASS  腳本啟動：guard 存在、選單 1 項  {"menus":["開啟愛奇藝快轉設定"]}
+[2026-12-04T17:43:50.676Z] phase 腳本啟動：guard 存在、選單 1 項
+[2026-12-04T17:43:50.677Z] phase injected
+PASS  ep1 廣告中按 J：主片不動作且吐司  {"delta":0,"toast":"廣告播放中，無法快轉","adPlaying":true,"main":{"ct":0,"duration":3379.84,"paused":true,"readyState":4,"src":"blob:https://www.iq.com/f450e998-4fb4-40"},"lastKey":{"key":"j","defaultPrevented":false}}
+[2026-12-04T17:43:54.319Z] phase ep1 廣告中按 J：主片不動作且吐司
+[2026-12-04T17:47:01.341Z] phase ep1-postad
+PASS  聚焦搜尋框打 j：不觸發（只有自然播放）  {"delta":1.05,"searchValue":"j","toast":"","active":"INPUT."}
+[2026-12-04T17:47:02.411Z] phase 聚焦搜尋框打 j：不觸發（只有自然播放）
+PASS  ep1 廣告後按 J：currentTime 約 +90 秒  {"delta":90,"toast":"快轉 90 秒","main":{"ct":96.62,"duration":3379.84,"paused":false,"readyState":1,"src":"blob:https://www.iq.com/f450e998-4fb4-40"},"lastKey":{"key":"j","defaultPrevented":true}}
+[2026-12-04T17:47:03.060Z] phase ep1 廣告後按 J：currentTime 約 +90 秒
+PASS  ep1 吐司「快轉 90 秒」  "快轉 90 秒"
+[2026-12-04T17:47:03.061Z] phase ep1 吐司「快轉 90 秒」
+PASS  片尾：跳到 duration-1 並吐司  {"ct":3378.84,"duration":3379.84,"toast":"已跳到片尾前 1 秒"}
+[2026-12-04T17:47:07.015Z] phase 片尾：跳到 duration-1 並吐司
+PASS  SPA 換集：URL 改變、同一個腳本實例、選單仍 1 項  {"target":"https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC2%E9%9B%86-199a222l7wo?lang=zh_tw","url":"https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC2%E9%9B%86-199a222l7wo?lang=zh_tw","sameInstance":true,"menus":["開啟愛奇藝快轉設定"]}
+[2026-12-04T17:47:14.745Z] phase SPA 換集：URL 改變、同一個腳本實例、選單仍 1 項
+PASS  ep2 廣告中按 J：主片不動作且吐司  {"delta":0,"toast":"廣告播放中，無法快轉","main":{"ct":0,"duration":3703.84,"paused":true,"readyState":4,"src":"blob:https://www.iq.com/100fea24-7d94-41"}}
+[2026-12-04T17:47:15.363Z] phase ep2 廣告中按 J：主片不動作且吐司
+PASS  SPA 換集後 ep2 按 J：currentTime 約 +90 秒  {"delta":90.5,"toast":"快轉 90 秒","main":{"ct":94.83,"duration":3703.84,"paused":false,"readyState":4,"src":"blob:https://www.iq.com/100fea24-7d94-41"},"url":"https://www.iq.com/play/%E9%9B%B2%E4%B9%8B%E7%BE%BD-%E7%AC%AC2%E9%9B%86-199a222l7wo?lang=zh_tw"}
+[2026-12-04T17:49:43.324Z] phase SPA 換集後 ep2 按 J：currentTime 約 +90 秒
+[2026-12-04T17:49:43.466Z] phase finished
+[2026-12-04T17:49:43.467Z] phase finished
+
+9/9 通過

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="utf-8" />
+    <title>iqiyi-skip fixture</title>
+    <style>
+      body { margin: 0; font: 14px sans-serif; }
+      #block-header { padding: 8px; background: #222; }
+      .iqp-player-g { position: relative; width: 640px; height: 360px; background: #000; }
+      .iqp-player-g > video { width: 100%; height: 100%; }
+      #adcontainer { position: absolute; inset: 0; }
+      #adcontainer video { width: 0; height: 0; }
+      #adcontainer.playing #ad,
+      #adcontainer #ad2.shown { width: 640px; height: 360px; }
+      .skipad-btn { position: absolute; right: 8px; bottom: 8px; }
+    </style>
+  </head>
+  <body>
+    <!-- 結構仿 www.iq.com（iqiyi/research/2026-12-05-site-probe.md §1–§3、§7） -->
+    <div id="block-header">
+      <input type="text" placeholder="兩京十五日" />
+      <input type="text" class="fix-auto-complete" />
+    </div>
+    <div class="intl-play-area">
+      <div class="intl-video-area">
+        <div id="flashbox">
+          <div class="iqp-player-g iqp-player iqp-player-pc" tabindex="-1">
+            <video id="main" src="/main.webm" preload="auto" muted></video>
+            <div id="adcontainer" class="iqp-google-adcontainer">
+              <div><div><video id="ad" src="/main.webm" preload="auto" muted loop></video></div></div>
+              <div><div><video id="ad2" src="/main.webm" preload="auto" muted></video></div></div>
+            </div>
+            <div class="skipad-btn" hidden>VIP跳廣告</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="comment" contenteditable="true">留言</div>
+    <script>
+      // 仿站方 hotkeys：document 冒泡階段、只排除 event.target 是 input/select/textarea（不看 Shadow DOM 內部）。
+      window.__site = { muted: 0, escPrevented: 0 };
+      document.addEventListener("keydown", (event) => {
+        if (/^(input|select|textarea)$/i.test(event.target.tagName)) return;
+        if (event.keyCode === 77) {
+          window.__site.muted++;
+          event.preventDefault();
+        }
+        if (event.key === "Escape") {
+          window.__site.escPrevented++;
+          event.preventDefault();
+        }
+      });
+      // 記錄冒泡到 window 時事件是否被 preventDefault
+      window.__lastKey = null;
+      window.addEventListener("keydown", (event) => {
+        window.__lastKey = { key: event.key, defaultPrevented: event.defaultPrevented };
+      });
+    </script>
+  </body>
+</html>

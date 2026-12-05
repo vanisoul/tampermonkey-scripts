@@ -1,0 +1,10 @@
+phase timeline 2026-12-04T16:51:32.475Z
+phase crash 2026-12-04T16:53:45.150Z
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+page.evaluate: Target crashed 
+  log: [],
+  name: 'Error'
+}
+Node.js v26.13.0
