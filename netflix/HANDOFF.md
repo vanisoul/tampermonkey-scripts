@@ -25,7 +25,8 @@
 | T303 | 獨立審查 SPEC | w3K:p7 / nf-spec-review | 只讀 | review（三輪完成，剩餘低風險項寫入 SPEC §12） |
 | T315 | 實作 .user.js 與自動化測試 | w3K:p8 / nf-impl | netflix/netflix-enhancer.user.js、tests/netflix-native/**、package.json（僅新增兩個 test scripts）、README.md（必要時） | review（389ac15、6685db4；core 11/11、browser 36/36×3） |
 | T316 | 程式獨立審查 | w3K:p9 / nf-code-review | 只讀 | review（兩輪，無中高剩餘；R1 playwright 未列 devDependency 不處理） |
-| T317 | 使用者登入實測 SPEC §10.3 | 使用者 | — | 等待使用者 |
+| T317 | 使用者登入實測 SPEC §10.3 | 使用者 | — | 延後：使用者目前沒有訂閱帳號，決定先合併，之後再測（已在腳本註解、README、SPEC 註明尚未實測） |
+| T318 | 移除舊程式 | 調度者 | src/netflix-enhancer.tsx、dist/src/netflix-enhancer.js、specs/2025-09-05-netflix-enhancer-spec.md | review（8adcf0e；A23 a/b/c 通過） |
 
 後續：SPEC 撰寫 → SPEC 獨立審查 → 使用者確認 → 實作與自動測試 → 獨立審查 → 實站驗收 → 移除舊程式。
 
@@ -61,6 +62,12 @@
 ## 待決事項
 
 - 2026-12-05 使用者已「確認」SPEC 第 3 版（21b4ef6）。實作 T315 → 程式審查 T316 → 使用者實測 T317 → 移除舊程式 T318。
+
+## 合併準備
+
+- 使用者 2026-12-05 指示「直接合併，但說明註解尚未測試，等之後有訂閱帳號再測試」。
+- 合併前檢查：`git merge-tree main feat/netflix-native` 只有 package.json 衝突（main 已新增 test:bilibili 兩個 scripts，本分支新增 test:netflix 兩個），解法為兩邊 scripts 都保留。
+- 合併與清理依 multi-agent-orchestrator-for-pi-finalize，需使用者明確呼叫。
 
 ## Lessons
 
