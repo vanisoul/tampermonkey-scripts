@@ -1,0 +1,27 @@
+PASS [static] node --check
+PASS [static] @grant 只有 GM_xmlhttpRequest、GM_registerMenuCommand — ["GM_xmlhttpRequest","GM_registerMenuCommand"]
+PASS [static] @connect 只有 ani.gamer.com.tw
+PASS [static] @noframes 存在
+PASS [static] @author Vanisoul
+PASS [static] @version 2.0.0
+PASS [static] @name/@namespace 沿用
+PASS [static] 無 @updateURL/@downloadURL
+PASS [static] @match 只有 www/forum
+PASS [static] @run-at document-idle、@license MIT
+PASS [static] 保留舊 updateHistory 1.0.1–1.3.0 並新增 2.0.0
+PASS [static] 無 innerHTML/outerHTML/insertAdjacentHTML/document.write
+PASS [static] 無 console.log/info/warn/error（只允許 console.debug） — ["console.debug"]
+PASS [static] 不讀 cookie、不用 storage
+PASS [static] 程式碼不引用 userid
+PASS [static] ANS_URL 只在定義與 submitAnswer 各出現一次
+PASS [static] 無 head 樣式注入（document.head 未出現）
+OBS  [env] 暖機：rAF 開始觸發所需時間（ms） — {"ok":true,"ms":1992}
+OBS  [r2-retry-focus] 取題失敗後焦點 — "shadow:BUTTON.x"
+OBS  [r2-retry-focus] 重新取題、題目到達後焦點 — "shadow:P.q"
+PASS [r2-retry-focus] 重新取題後再按一次 Enter 不應直接送出答案 — {"posts":0,"main":"審查作品審查題目：哪一個正確？這是一段很"}
+OBS  [r2-retry-focus] 選項上 Enter 連按 2 次：POST 次數與 dialog 狀態 — {"posts":1,"open":false}
+PASS [r2-retry-focus] Enter 連按仍只送 1 次
+PASS [safety] 送答 URL 網路層嘗試 0 次（route 攔截計數） — 0
+OBS  [safety] 實站代發 GET 次數（未登入、不帶 cookie） — 0
+
+20/20 passed; failed=0; observations=5

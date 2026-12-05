@@ -1,0 +1,378 @@
+{
+  "www-1920": [
+    {
+      "index": 0,
+      "rect": [
+        8,
+        189,
+        224,
+        40
+      ],
+      "hitTestOk": false,
+      "chain": [
+        "li.sidenav-section__item",
+        "ul.sidenav-section__row",
+        "div.sidenav-section__container",
+        "div.sidenav-section",
+        "div.simplebar-content",
+        "div.simplebar-content-wrapper",
+        "div.simplebar-offset",
+        "div.simplebar-mask",
+        "div.simplebar-wrapper",
+        "div.main-sidebar__left",
+        "div.main-container",
+        "div.global-container"
+      ]
+    },
+    {
+      "index": 1,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hitTestOk": false,
+      "chain": [
+        "li.sidenav-section__item",
+        "ul.sidenav-section__row",
+        "div.sidenav-section__container",
+        "div.sidenav-section",
+        "div.simplebar-content",
+        "div.simplebar-content-wrapper",
+        "div.simplebar-offset",
+        "div.simplebar-mask",
+        "div.simplebar-wrapper",
+        "div.main-sidebar__brief",
+        "div.main-container",
+        "div.global-container"
+      ]
+    }
+  ],
+  "www-1440": [
+    {
+      "index": 0,
+      "rect": [
+        -232,
+        189,
+        224,
+        40
+      ],
+      "hitTestOk": false,
+      "chain": [
+        "li.sidenav-section__item",
+        "ul.sidenav-section__row",
+        "div.sidenav-section__container",
+        "div.sidenav-section",
+        "div.simplebar-content",
+        "div.simplebar-content-wrapper",
+        "div.simplebar-offset",
+        "div.simplebar-mask",
+        "div.simplebar-wrapper",
+        "div.main-sidebar__left",
+        "div.main-container",
+        "div.global-container"
+      ]
+    },
+    {
+      "index": 1,
+      "rect": [
+        8,
+        189,
+        47,
+        40
+      ],
+      "hitTestOk": false,
+      "chain": [
+        "li.sidenav-section__item",
+        "ul.sidenav-section__row",
+        "div.sidenav-section__container",
+        "div.sidenav-section",
+        "div.simplebar-content",
+        "div.simplebar-content-wrapper",
+        "div.simplebar-offset",
+        "div.simplebar-mask",
+        "div.simplebar-wrapper",
+        "div.main-sidebar__brief",
+        "div.main-container",
+        "div.global-container"
+      ]
+    }
+  ],
+  "www-1024": [
+    {
+      "index": 0,
+      "rect": [
+        -232,
+        189,
+        224,
+        40
+      ],
+      "hitTestOk": false,
+      "chain": [
+        "li.sidenav-section__item",
+        "ul.sidenav-section__row",
+        "div.sidenav-section__container",
+        "div.sidenav-section",
+        "div.simplebar-content",
+        "div.simplebar-content-wrapper",
+        "div.simplebar-offset",
+        "div.simplebar-mask",
+        "div.simplebar-wrapper",
+        "div.main-sidebar__left",
+        "div.main-container",
+        "div.global-container"
+      ]
+    },
+    {
+      "index": 1,
+      "rect": [
+        8,
+        189,
+        47,
+        40
+      ],
+      "hitTestOk": false,
+      "chain": [
+        "li.sidenav-section__item",
+        "ul.sidenav-section__row",
+        "div.sidenav-section__container",
+        "div.sidenav-section",
+        "div.simplebar-content",
+        "div.simplebar-content-wrapper",
+        "div.simplebar-offset",
+        "div.simplebar-mask",
+        "div.simplebar-wrapper",
+        "div.main-sidebar__brief",
+        "div.main-container",
+        "div.global-container"
+      ]
+    }
+  ],
+  "www-390": [
+    {
+      "index": 0,
+      "rect": [
+        -232,
+        189,
+        224,
+        40
+      ],
+      "hitTestOk": false,
+      "chain": [
+        "li.sidenav-section__item",
+        "ul.sidenav-section__row",
+        "div.sidenav-section__container",
+        "div.sidenav-section",
+        "div.simplebar-content",
+        "div.simplebar-content-wrapper",
+        "div.simplebar-offset",
+        "div.simplebar-mask",
+        "div.simplebar-wrapper",
+        "div.main-sidebar__left",
+        "div.main-container",
+        "div.global-container"
+      ]
+    },
+    {
+      "index": 1,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hitTestOk": false,
+      "chain": [
+        "li.sidenav-section__item",
+        "ul.sidenav-section__row",
+        "div.sidenav-section__container",
+        "div.sidenav-section",
+        "div.simplebar-content",
+        "div.simplebar-content-wrapper",
+        "div.simplebar-offset",
+        "div.simplebar-mask",
+        "div.simplebar-wrapper",
+        "div.main-sidebar__brief",
+        "div.main-container",
+        "div.global-container"
+      ]
+    }
+  ],
+  "forum-1920": [
+    {
+      "index": 0,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hitTestOk": false,
+      "chain": [
+        "span#base-ui-_r_n_",
+        "li",
+        "ul",
+        "div.py-2.mx-2.not-last:border-b.not-last:border-primary-border",
+        "div.w-full.h-full.overflow-x-hidden.overflow-y-hidden",
+        "span.relative.overflow-hidden.w-inherit.max-w-inherit.h-inherit",
+        "aside._aside_1mt2g_1.shadow-soft.h-full._compact_1mt2g_5",
+        "div.sticky.z-30.md-max:hidden.big-screen:hidden.left-0",
+        "div.relative.flex.mt-nav"
+      ]
+    },
+    {
+      "index": 1,
+      "rect": [
+        8,
+        189,
+        224,
+        40
+      ],
+      "hitTestOk": true,
+      "chain": [
+        "span#base-ui-_r_2f_",
+        "li",
+        "ul",
+        "div.py-2.mx-2",
+        "div.h-full.overflow-x-hidden.overflow-y-hidden",
+        "span.relative.overflow-hidden.w-inherit.max-w-inherit.h-inherit",
+        "aside._aside_1mt2g_1.shadow-soft.h-full",
+        "div.h-full.fixed.z-50.top-0.left-0",
+        "div.relative.flex.mt-nav"
+      ]
+    }
+  ],
+  "forum-1440": [
+    {
+      "index": 0,
+      "rect": [
+        8,
+        189,
+        48,
+        40
+      ],
+      "hitTestOk": true,
+      "chain": [
+        "span#base-ui-_R_1lm6bd5_",
+        "li",
+        "ul",
+        "div.py-2.mx-2.not-last:border-b.not-last:border-primary-border",
+        "div.w-full.h-full.overflow-x-hidden.overflow-y-hidden",
+        "span.relative.overflow-hidden.w-inherit.max-w-inherit.h-inherit",
+        "aside._aside_1mt2g_1.shadow-soft.h-full._compact_1mt2g_5",
+        "div.sticky.z-30.md-max:hidden.big-screen:hidden.left-0",
+        "div.relative.flex.mt-nav"
+      ]
+    },
+    {
+      "index": 1,
+      "rect": [
+        -256,
+        189,
+        224,
+        40
+      ],
+      "hitTestOk": false,
+      "chain": [
+        "span#base-ui-_R_1lm7bd5_",
+        "li",
+        "ul",
+        "div.py-2.mx-2",
+        "div.h-full.overflow-x-hidden.overflow-y-hidden",
+        "span.relative.overflow-hidden.w-inherit.max-w-inherit.h-inherit",
+        "aside._aside_1mt2g_1.shadow-soft.h-full",
+        "div.h-full.fixed.z-50.top-0.left-0",
+        "div.relative.flex.mt-nav"
+      ]
+    }
+  ],
+  "forum-1024": [
+    {
+      "index": 0,
+      "rect": [
+        8,
+        189,
+        48,
+        40
+      ],
+      "hitTestOk": true,
+      "chain": [
+        "span#base-ui-_r_n_",
+        "li",
+        "ul",
+        "div.py-2.mx-2.not-last:border-b.not-last:border-primary-border",
+        "div.w-full.h-full.overflow-x-hidden.overflow-y-hidden",
+        "span.relative.overflow-hidden.w-inherit.max-w-inherit.h-inherit",
+        "aside._aside_1mt2g_1.shadow-soft.h-full._compact_1mt2g_5",
+        "div.sticky.z-30.md-max:hidden.big-screen:hidden.left-0",
+        "div.relative.flex.mt-nav"
+      ]
+    },
+    {
+      "index": 1,
+      "rect": [
+        -256,
+        189,
+        224,
+        40
+      ],
+      "hitTestOk": false,
+      "chain": [
+        "span#base-ui-_r_2f_",
+        "li",
+        "ul",
+        "div.py-2.mx-2",
+        "div.h-full.overflow-x-hidden.overflow-y-hidden",
+        "span.relative.overflow-hidden.w-inherit.max-w-inherit.h-inherit",
+        "aside._aside_1mt2g_1.shadow-soft.h-full",
+        "div.h-full.fixed.z-50.top-0.left-0",
+        "div.relative.flex.mt-nav"
+      ]
+    }
+  ],
+  "forum-390": [
+    {
+      "index": 0,
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hitTestOk": false,
+      "chain": [
+        "span#base-ui-_R_1lm6bd5_",
+        "li",
+        "ul",
+        "div.py-2.mx-2.not-last:border-b.not-last:border-primary-border",
+        "div.w-full.h-full.overflow-x-hidden.overflow-y-hidden",
+        "span.relative.overflow-hidden.w-inherit.max-w-inherit.h-inherit",
+        "aside._aside_1mt2g_1.shadow-soft.h-full._compact_1mt2g_5",
+        "div.sticky.z-30.md-max:hidden.big-screen:hidden.left-0",
+        "div.relative.flex.mt-nav"
+      ]
+    },
+    {
+      "index": 1,
+      "rect": [
+        -256,
+        189,
+        224,
+        40
+      ],
+      "hitTestOk": false,
+      "chain": [
+        "span#base-ui-_R_1lm7bd5_",
+        "li",
+        "ul",
+        "div.py-2.mx-2",
+        "div.h-full.overflow-x-hidden.overflow-y-hidden",
+        "span.relative.overflow-hidden.w-inherit.max-w-inherit.h-inherit",
+        "aside._aside_1mt2g_1.shadow-soft.h-full",
+        "div.h-full.fixed.z-50.top-0.left-0",
+        "div.relative.flex.mt-nav"
+      ]
+    }
+  ]
+}

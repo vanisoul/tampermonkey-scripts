@@ -1,0 +1,76 @@
+// T268 第二輪：B/C 頁（非限制級看板）、兩個動畫瘋連結的差異、插入節點是否被重繪移除。唯讀，不登入不 POST。
+import { chromium } from "/home/ansible/.npm/_npx/a834d668983c9b97/node_modules/playwright/index.mjs";
+import fs from "node:fs";
+const OUT = process.argv[2];
+const browser = await chromium.launch({ headless: true, executablePath: "/home/ansible/.cache/ms-playwright/chromium-1243/chrome-linux64/chrome" });
+const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, locale: "zh-TW" });
+await ctx.route("**/animeAnsQuestion.php*", (r) => r.abort());
+const res = {};
+
+const dumpFn = () => {
+  const clean = (s) => s.replace(/<svg[\s\S]*?<\/svg>/g, "<svg…/>").replace(/\s+/g, " ");
+  const out = { title: document.title, url: location.href };
+  out.aniLinks = [...document.querySelectorAll('a[href="https://ani.gamer.com.tw"], a[href="https://ani.gamer.com.tw/"]')].map((a) => {
+    const r = a.getBoundingClientRect();
+    const chain = []; let n = a; for (let i = 0; i < 9 && n; i++, n = n.parentElement) chain.push(n.tagName.toLowerCase() + (n.id ? "#" + n.id : "") + (typeof n.className === "string" && n.className.trim() ? "." + n.className.trim().split(/\s+/).slice(0, 4).join(".") : ""));
+    return { href: a.getAttribute("href"), rect: [Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)], visibleInViewport: r.width > 0 && r.x >= 0 && r.x < innerWidth, chain, outer: clean(a.outerHTML).slice(0, 500) };
+  });
+  out.counts = Object.fromEntries([".TOP-btn", ".topb5", ".topb1", ".topb2", ".topb3", ".topb4", ".TOP-bh", "#BH-top-data", ".BH-menu", ".sidenav-section__row", "header", "nav", "#__next", "#root", "#app", "[data-base-ui-tooltip-trigger]"].map((s) => [s, document.querySelectorAll(s).length]));
+  const top = document.querySelector(".TOP-btn");
+  out.topBtn = top ? { outer: clean(top.outerHTML).slice(0, 2500), children: [...top.children].map((c) => c.tagName.toLowerCase() + "." + c.className + (c.dataset.tooltiptext ? `[tip=${c.dataset.tooltiptext}]` : "")) } : null;
+  const hdr = document.querySelector("header") || document.querySelector("#BH-top-data") || document.querySelector(".TOP-bh");
+  out.headerSnippet = hdr ? clean(hdr.outerHTML).slice(0, 2500) : null;
+  out.bodyClass = document.body.className;
+  out.scriptsHints = [...document.scripts].map((s) => s.src).filter(Boolean).map((u) => u.replace(/\?.*$/, "")).slice(0, 25);
+  out.bodyTextHead = document.body.innerText.replace(/\s+/g, " ").slice(0, 160);
+  return out;
+};
+
+// 測試插入節點的存活（只在本機 headless DOM 內）
+const persistFn = async ({ anchorSel, mode }) => {
+  const anchor = document.querySelector(anchorSel);
+  if (!anchor) return { anchorFound: false };
+  const mark = document.createElement(mode === "li" ? "li" : "span");
+  mark.id = "t268-marker"; mark.textContent = "T268";
+  const target = mode === "li" ? anchor.closest("li") : anchor;
+  if (mode === "li") target.after(mark); else target.appendChild(mark);
+  const t = performance.now(); let removedAt = null;
+  const mo = new MutationObserver(() => { if (!document.getElementById("t268-marker") && removedAt === null) removedAt = Math.round(performance.now() - t); });
+  mo.observe(document.documentElement, { childList: true, subtree: true });
+  await new Promise((r) => setTimeout(r, 6000));
+  mo.disconnect();
+  return { anchorFound: true, stillAttachedAfter6s: !!document.getElementById("t268-marker"), removedAt };
+};
+
+async function go(name, url, persist) {
+  const p = await ctx.newPage();
+  const t = Date.now();
+  let status = null, err = null;
+  try { status = (await p.goto(url, { waitUntil: "load", timeout: 45000 }))?.status(); } catch (e) { err = String(e).slice(0, 200); }
+  const loadMs = Date.now() - t;
+  await p.waitForTimeout(4000);
+  const d = await p.evaluate(dumpFn);
+  d.status = status; d.err = err; d.msToLoad = loadMs;
+  if (persist) {
+    d.persist = await p.evaluate(persistFn, persist);
+    // 再模擬一次互動：點擊漢堡選單（只切換 UI，無送出）後檢查
+    const burger = await p.$(".main-sidebar__control, button[aria-label*='選單'], header button");
+    if (burger && (await burger.isVisible())) { await burger.click().catch(() => {}); await p.waitForTimeout(1500); d.persistAfterMenuToggle = await p.evaluate(() => !!document.getElementById("t268-marker")); await p.screenshot({ path: `${OUT}/${name}-menu-open.png` }); }
+  }
+  await p.screenshot({ path: `${OUT}/${name}.png` });
+  res[name] = d;
+  return p;
+}
+
+let p = await go("www-home-2", "https://www.gamer.com.tw/", { anchorSel: 'a[href="https://ani.gamer.com.tw"]', mode: "li" }); await p.close();
+p = await go("forum-home-2", "https://forum.gamer.com.tw/", { anchorSel: 'a[href="https://ani.gamer.com.tw"]', mode: "li" }); await p.close();
+for (const bsn of [7650, 60030]) {
+  p = await go(`forum-B-${bsn}`, `https://forum.gamer.com.tw/B.php?bsn=${bsn}`, null);
+  const c = await p.evaluate(() => [...document.querySelectorAll('a[href*="C.php?bsn="]')].map((a) => a.href).find((h) => /snA=\d+/.test(h)));
+  await p.close();
+  res[`forum-B-${bsn}`].firstCHref = c ?? null;
+  if (c) { p = await go(`forum-C-${bsn}`, c, { anchorSel: 'a[href="https://ani.gamer.com.tw"]', mode: "li" }); await p.close(); }
+}
+fs.writeFileSync(`${OUT}/probe2-result.json`, JSON.stringify(res, null, 2));
+await browser.close();
+console.log("done");

@@ -1,0 +1,2002 @@
+{
+  "at": "2026-12-04T17:58:27.075Z",
+  "live": true,
+  "pass": 157,
+  "fail": 0,
+  "results": [
+    {
+      "group": "static",
+      "name": "node --check",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "@grant 只有 GM_xmlhttpRequest、GM_registerMenuCommand",
+      "pass": true,
+      "detail": [
+        "GM_xmlhttpRequest",
+        "GM_registerMenuCommand"
+      ]
+    },
+    {
+      "group": "static",
+      "name": "@connect 只有 ani.gamer.com.tw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "@noframes 存在",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "@author Vanisoul",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "@version 2.0.0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "@name/@namespace 沿用",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "無 @updateURL/@downloadURL",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "@match 只有 www/forum",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "@run-at document-idle、@license MIT",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "保留舊 updateHistory 1.0.1–1.3.0 並新增 2.0.0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "無 innerHTML/outerHTML/insertAdjacentHTML/document.write",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "無 console.log/info/warn/error（只允許 console.debug）",
+      "pass": true,
+      "detail": [
+        "console.debug"
+      ]
+    },
+    {
+      "group": "static",
+      "name": "不讀 cookie、不用 storage",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "程式碼不引用 userid",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "ANS_URL 只在定義與 submitAnswer 各出現一次",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "static",
+      "name": "無 head 樣式注入（document.head 未出現）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "env",
+      "name": "暖機：rAF 開始觸發所需時間（ms）",
+      "pass": null,
+      "observation": true,
+      "detail": {
+        "ok": true,
+        "ms": 1888
+      }
+    },
+    {
+      "group": "zz-raf-probe",
+      "name": "https://forum.gamer.com.tw/__rv_home",
+      "pass": null,
+      "observation": true,
+      "detail": "raf-ok"
+    },
+    {
+      "group": "zz-raf-probe",
+      "name": "https://www.gamer.com.tw/__rv_main",
+      "pass": null,
+      "observation": true,
+      "detail": "raf-ok"
+    },
+    {
+      "group": "zz-raf-probe",
+      "name": "https://www.gamer.com.tw/__rv_main_late?d=2000",
+      "pass": null,
+      "observation": true,
+      "detail": "raf-ok"
+    },
+    {
+      "group": "zz-raf-probe",
+      "name": "https://www.gamer.com.tw/__rv_main",
+      "pass": null,
+      "observation": true,
+      "detail": "raf-ok"
+    },
+    {
+      "group": "mount-main",
+      "name": "兩個側欄各 1 個入口，插在動畫瘋 li 後",
+      "pass": true,
+      "detail": [
+        {
+          "container": "left",
+          "prevIsAni": "https://ani.gamer.com.tw",
+          "tag": "A",
+          "cls": "sidenav-section__link",
+          "href": null,
+          "target": null,
+          "gtm": false,
+          "role": "button",
+          "tabindex": "0",
+          "aria": "動畫瘋答題",
+          "title": "動畫瘋答題",
+          "icon": true,
+          "liCls": "sidenav-section__item",
+          "cursor": "pointer"
+        },
+        {
+          "container": "brief",
+          "prevIsAni": "https://ani.gamer.com.tw",
+          "tag": "A",
+          "cls": "sidenav-section__link",
+          "href": null,
+          "target": null,
+          "gtm": false,
+          "role": "button",
+          "tabindex": "0",
+          "aria": "動畫瘋答題",
+          "title": "動畫瘋答題",
+          "icon": true,
+          "liCls": "sidenav-section__item",
+          "cursor": "pointer"
+        }
+      ]
+    },
+    {
+      "group": "mount-main",
+      "name": "入口無 href/target/data-gtm，role=button tabindex=0 aria-label/title",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "mount-main",
+      "name": "未掛在漢堡列 #burger",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "mount-main",
+      "name": "入口 cursor（fixture 無官方 CSS，僅供參考）",
+      "pass": null,
+      "observation": true,
+      "detail": [
+        "pointer",
+        "pointer"
+      ]
+    },
+    {
+      "group": "mount-main",
+      "name": "DOM 變動後不重複掛載",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "mount-main",
+      "name": "無 pageerror",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "group": "mount-main-late",
+      "name": "側欄 2 秒後才出現仍會掛上 2 個",
+      "pass": true,
+      "detail": {
+        "entries": 2,
+        "containers": 2,
+        "ani": 2
+      }
+    },
+    {
+      "group": "mount-main-late",
+      "name": "超過 30 秒才出現則不掛（監看已停止）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "mount-main-hidden-tab",
+      "name": "（模擬）rAF 暫停超過 30 秒後切回前景的入口數",
+      "pass": null,
+      "observation": true,
+      "detail": 2
+    },
+    {
+      "group": "mount-main-hidden-tab",
+      "name": "背景分頁晚於 30 秒切回仍應掛上側欄入口",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "group": "mount-main-topbtn-first",
+      "name": "（假想）同頁先有 p.TOP-btn、側欄稍後出現時的掛載結果",
+      "pass": null,
+      "observation": true,
+      "detail": {
+        "top": 1,
+        "side": 2
+      }
+    },
+    {
+      "group": "mount-main-topbtn-first",
+      "name": "側欄晚到時仍應掛上側欄入口",
+      "pass": true,
+      "detail": {
+        "top": 1,
+        "side": 2
+      }
+    },
+    {
+      "group": "iframe-guard",
+      "name": "iframe 內不掛入口、不註冊選單（程式內 top 檢查）",
+      "pass": true,
+      "detail": {
+        "n": 0,
+        "menu": 0
+      }
+    },
+    {
+      "group": "get-success",
+      "name": "顯示作品名、題目",
+      "pass": true,
+      "detail": "審查作品審查題目：哪一個正確？這是一段很長很長很長很長很長很長很長很長很長很長很長很長的題目A.選項一：非常長的選項文字"
+    },
+    {
+      "group": "get-success",
+      "name": "4 個選項 aria-label「選項 X：…」",
+      "pass": true,
+      "detail": [
+        "選項 A：選項一：非常長",
+        "選項 B：選項二",
+        "選項 C：選項三",
+        "選項 D：選項四"
+      ]
+    },
+    {
+      "group": "get-success",
+      "name": "長選項不截斷（無水平溢出、文字換成多行）",
+      "pass": true,
+      "detail": {
+        "opts": [
+          {
+            "aria": "選項 A：選項一：非常長的選項文字用來確認不會被截斷而會自動換行，非常長非常長非常長非常長非常長非常長",
+            "overflow": 0,
+            "h": 68
+          },
+          {
+            "aria": "選項 B：選項二",
+            "overflow": 0,
+            "h": 68
+          },
+          {
+            "aria": "選項 C：選項三",
+            "overflow": 0,
+            "h": 46
+          },
+          {
+            "aria": "選項 D：選項四",
+            "overflow": 0,
+            "h": 46
+          }
+        ],
+        "spanH": [
+          48,
+          24,
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "group": "get-success",
+      "name": "1440 寬選項 2 欄",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "group": "get-success",
+      "name": "GET 帶 nocache、timeout=10000；POST 0 次",
+      "pass": true,
+      "detail": [
+        {
+          "id": 0,
+          "method": "GET",
+          "url": "https://ani.gamer.com.tw/ajax/animeGetQuestion.php",
+          "data": null,
+          "timeout": 10000,
+          "nocache": true,
+          "headers": null,
+          "aborted": false,
+          "delivered": 1
+        }
+      ]
+    },
+    {
+      "group": "get-success",
+      "name": "token 不在 DOM（含 shadow）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "get-success",
+      "name": "document.head 樣式數不變",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "get-success",
+      "name": "dialog 有 aria-labelledby 指向標題",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "get-success",
+      "name": "console 無 token",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "group": "get-success",
+      "name": "取題完成後不倒數、不自動關閉",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "get-variants",
+      "name": "nologin：顯示正確訊息與按鈕",
+      "pass": true,
+      "detail": {
+        "main": "請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "get-variants",
+      "name": "nologin 登入連結為固定常數、新分頁、noopener",
+      "pass": true,
+      "detail": {
+        "href": "https://user.gamer.com.tw/login.php",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "group": "get-variants",
+      "name": "已答過 error+msg：顯示正確訊息與按鈕",
+      "pass": true,
+      "detail": {
+        "main": "無法取得題目今日已經答過題目了，一天僅限一次機會",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "get-variants",
+      "name": "非 JSON（HTML）：顯示正確訊息與按鈕",
+      "pass": true,
+      "detail": {
+        "main": "伺服器回應異常伺服器回應格式異常",
+        "footer": [
+          "重新取題",
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "get-variants",
+      "name": "JSON 陣列：顯示正確訊息與按鈕",
+      "pass": true,
+      "detail": {
+        "main": "伺服器回應異常伺服器回應格式異常",
+        "footer": [
+          "重新取題",
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "get-variants",
+      "name": "HTTP 500：顯示正確訊息與按鈕",
+      "pass": true,
+      "detail": {
+        "main": "伺服器回應異常伺服器回應異常（HTTP 500）",
+        "footer": [
+          "重新取題",
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "get-variants",
+      "name": "timeout：顯示正確訊息與按鈕",
+      "pass": true,
+      "detail": {
+        "main": "載入問題失敗，請檢查網路連線連線逾時",
+        "footer": [
+          "重新取題",
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "get-variants",
+      "name": "network error：顯示正確訊息與按鈕",
+      "pass": true,
+      "detail": {
+        "main": "載入問題失敗，請檢查網路連線網路錯誤",
+        "footer": [
+          "重新取題",
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "get-variants",
+      "name": "缺 token：顯示正確訊息與按鈕",
+      "pass": true,
+      "detail": {
+        "main": "題目格式異常伺服器回傳的題目缺少必要欄位，請稍後再試。",
+        "footer": [
+          "重新取題",
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "get-variants",
+      "name": "a3 空白：顯示正確訊息與按鈕",
+      "pass": true,
+      "detail": {
+        "main": "題目格式異常伺服器回傳的題目缺少必要欄位，請稍後再試。",
+        "footer": [
+          "重新取題",
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "get-variants",
+      "name": "a2 為數字：顯示正確訊息與按鈕",
+      "pass": true,
+      "detail": {
+        "main": "題目格式異常伺服器回傳的題目缺少必要欄位，請稍後再試。",
+        "footer": [
+          "重新取題",
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "get-variants",
+      "name": "重新取題：GET +1、POST 0、顯示題目",
+      "pass": true,
+      "detail": {
+        "before": 11,
+        "after": 12
+      }
+    },
+    {
+      "group": "get-variants",
+      "name": "重新取題後焦點位置（按鈕被移除）",
+      "pass": null,
+      "observation": true,
+      "detail": "shadow:P.q"
+    },
+    {
+      "group": "xss",
+      "name": "伺服器字串以純文字輸出，未產生元素或執行",
+      "pass": true,
+      "detail": {
+        "xss": null,
+        "img": 0
+      }
+    },
+    {
+      "group": "stale-get",
+      "name": "取題中關閉：舊 GET 被 abort；再開發出新 GET",
+      "pass": true,
+      "detail": [
+        {
+          "id": 0,
+          "aborted": true
+        },
+        {
+          "id": 1,
+          "aborted": false
+        }
+      ]
+    },
+    {
+      "group": "stale-get",
+      "name": "舊回應晚到被忽略（仍在載入中）",
+      "pass": true,
+      "detail": "載入題目中…"
+    },
+    {
+      "group": "stale-get",
+      "name": "新回應正常顯示",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "stale-get",
+      "name": "題目顯示後舊回應再到也不覆蓋",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "stale-get",
+      "name": "關閉後才到的取題回應不會重新開啟 dialog",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "stale-get",
+      "name": "重新取題按鈕同一節點連點兩下的 GET 呼叫",
+      "pass": null,
+      "observation": true,
+      "detail": [
+        {
+          "id": 3,
+          "aborted": false
+        },
+        {
+          "id": 4,
+          "aborted": true
+        },
+        {
+          "id": 5,
+          "aborted": false
+        }
+      ]
+    },
+    {
+      "group": "submit-once",
+      "name": "點選前 POST 0 次",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "submit-once",
+      "name": "雙擊後 POST 恰 1 次、ans=2、token 正確、form content-type",
+      "pass": true,
+      "detail": [
+        {
+          "id": 1,
+          "method": "POST",
+          "url": "https://ani.gamer.com.tw/ajax/animeAnsQuestion.php",
+          "data": "token=RVFAKETOKEN_7c2e91d4&ans=2",
+          "timeout": 10000,
+          "nocache": false,
+          "headers": {
+            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"
+          },
+          "aborted": false
+        }
+      ]
+    },
+    {
+      "group": "submit-once",
+      "name": "送答中顯示「送答中…」且無重新取題",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "submit-once",
+      "name": "送答後 token 不在 DOM、console",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "submit-once",
+      "name": "成功顯示 gift 與「5 秒後自動關閉」",
+      "pass": true,
+      "detail": {
+        "open": true,
+        "main": "已送出答案恭喜獲得 巴幣 x105 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ],
+        "toast": "",
+        "countdown": "5 秒後自動關閉",
+        "gets": 1,
+        "posts": 1,
+        "active": "shadow:DIV.box ok"
+      }
+    },
+    {
+      "group": "submit-once",
+      "name": "倒數每秒更新",
+      "pass": true,
+      "detail": "3 秒後自動關閉"
+    },
+    {
+      "group": "submit-once",
+      "name": "倒數到 0 自動關閉，焦點回入口",
+      "pass": true,
+      "detail": {
+        "open": false,
+        "main": "已送出答案恭喜獲得 巴幣 x101 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ],
+        "toast": "",
+        "countdown": "1 秒後自動關閉",
+        "gets": 1,
+        "posts": 1,
+        "active": "A[entry]"
+      }
+    },
+    {
+      "group": "submit-once",
+      "name": "POST 全程 1 次",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "submit-enter",
+      "name": "Enter 連按 4 次＋Space：POST 恰 1 次、ans=1",
+      "pass": true,
+      "detail": {
+        "open": true,
+        "main": "送答中…",
+        "footer": [
+          "關閉"
+        ],
+        "toast": "",
+        "countdown": null,
+        "gets": 1,
+        "posts": 1,
+        "active": "shadow:P.status"
+      }
+    },
+    {
+      "group": "submit-enter",
+      "name": "送出後焦點位置（選項被移除）",
+      "pass": null,
+      "observation": true,
+      "detail": "shadow:P.status"
+    },
+    {
+      "group": "submit-enter",
+      "name": "送出後焦點遺失時 Esc 仍可關閉",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "submit-variants",
+      "name": "成功有 gift 無 ok：標題「已送出答案」、內容含「巴幣 x5」、有倒數、無重新取題",
+      "pass": true,
+      "detail": {
+        "main": "已送出答案巴幣 x55 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "submit-variants",
+      "name": "成功無 gift 有 msg：標題「已送出答案」、內容含「答對了」、有倒數、無重新取題",
+      "pass": true,
+      "detail": {
+        "main": "已送出答案答對了5 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "submit-variants",
+      "name": "成功空物件：標題「已送出答案」、內容含「已送出，結果不明，請至動畫瘋確認」、有倒數、無重新取題",
+      "pass": true,
+      "detail": {
+        "main": "已送出答案已送出，結果不明，請至動畫瘋確認5 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "submit-variants",
+      "name": "error 有 msg：標題「送答結果」、內容含「答錯囉」、有倒數、無重新取題",
+      "pass": true,
+      "detail": {
+        "main": "送答結果答錯囉5 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "submit-variants",
+      "name": "error 無 msg：標題「送答結果」、內容含「伺服器未提供訊息」、有倒數、無重新取題",
+      "pass": true,
+      "detail": {
+        "main": "送答結果伺服器未提供訊息5 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "submit-variants",
+      "name": "nologin：標題「送答結果」、內容含「請先登入」、有倒數、無重新取題",
+      "pass": true,
+      "detail": {
+        "main": "送答結果請先登入5 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "submit-variants",
+      "name": "timeout：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題",
+      "pass": true,
+      "detail": {
+        "main": "送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "submit-variants",
+      "name": "network error：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題",
+      "pass": true,
+      "detail": {
+        "main": "送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "submit-variants",
+      "name": "abort 事件：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題",
+      "pass": true,
+      "detail": {
+        "main": "送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "submit-variants",
+      "name": "HTTP 500：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題",
+      "pass": true,
+      "detail": {
+        "main": "送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "submit-variants",
+      "name": "HTTP 302→0：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題",
+      "pass": true,
+      "detail": {
+        "main": "送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "submit-variants",
+      "name": "非 JSON：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題",
+      "pass": true,
+      "detail": {
+        "main": "送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "submit-variants",
+      "name": "JSON null：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題",
+      "pass": true,
+      "detail": {
+        "main": "送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ]
+      }
+    },
+    {
+      "group": "submit-close-toast",
+      "name": "送答中可關閉",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "submit-close-toast",
+      "name": "關閉後 POST 未被 abort",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "submit-close-toast",
+      "name": "送答中重開：顯示「送答中…」、GET 仍 1 次",
+      "pass": true,
+      "detail": {
+        "open": true,
+        "main": "送答中…",
+        "footer": [
+          "關閉"
+        ],
+        "toast": "",
+        "countdown": null,
+        "gets": 1,
+        "posts": 1,
+        "active": "shadow:BUTTON.x"
+      }
+    },
+    {
+      "group": "submit-close-toast",
+      "name": "dialog 開啟中再點入口/選單：不重新取題",
+      "pass": true,
+      "detail": {
+        "open": true,
+        "main": "送答中…",
+        "footer": [
+          "關閉"
+        ],
+        "toast": "",
+        "countdown": null,
+        "gets": 1,
+        "posts": 1,
+        "active": "shadow:BUTTON.x"
+      }
+    },
+    {
+      "group": "submit-close-toast",
+      "name": "dialog 關閉時結果以 toast 顯示且不重開 dialog",
+      "pass": true,
+      "detail": "動畫瘋答題｜已送出答案：晚到的禮物"
+    },
+    {
+      "group": "submit-close-toast",
+      "name": "toast aria-live=polite",
+      "pass": true,
+      "detail": {
+        "live": "polite",
+        "role": "status"
+      }
+    },
+    {
+      "group": "submit-close-toast",
+      "name": "toast 約 5 秒後消失",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "group": "submit-close-toast",
+      "name": "結果處理後狀態回 idle：再開會重新取題",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "submit-reopen-result",
+      "name": "重開後結果寫回 dialog 並倒數、無 toast",
+      "pass": true,
+      "detail": {
+        "open": true,
+        "main": "送答結果已作答5 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ],
+        "toast": "",
+        "countdown": "5 秒後自動關閉",
+        "gets": 1,
+        "posts": 1,
+        "active": "shadow:BUTTON.x"
+      }
+    },
+    {
+      "group": "submit-reopen-result",
+      "name": "倒數結束關閉，焦點回第二個入口",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "countdown-leak",
+      "name": "倒數中再點入口/選單：不重新取題、不重置結果",
+      "pass": true,
+      "detail": {
+        "open": true,
+        "main": "已送出答案x4 秒後自動關閉",
+        "footer": [
+          "關閉"
+        ],
+        "toast": "",
+        "countdown": "4 秒後自動關閉",
+        "gets": 1,
+        "posts": 1,
+        "active": "shadow:BUTTON.x"
+      }
+    },
+    {
+      "group": "countdown-leak",
+      "name": "提早關閉後再開：舊倒數已清除，5 秒後仍開著題目",
+      "pass": true,
+      "detail": {
+        "open": true,
+        "main": "審查作品審查題目：哪一個正確？這是一段很長很長很長很長很長很長很長很長很長很長很長很長的題目A.選項一：非常長的選項文字用來確認不會被截斷而會自動換行，非常長非常長非常長非常長非常長非常長B.選項二C.選項三D.選項四",
+        "footer": [
+          "關閉"
+        ],
+        "toast": "",
+        "countdown": null,
+        "gets": 2,
+        "posts": 1,
+        "active": "shadow:BUTTON.x"
+      }
+    },
+    {
+      "group": "a11y-close",
+      "name": "Tab 可聚焦入口",
+      "pass": true,
+      "detail": {
+        "tabs": 1
+      }
+    },
+    {
+      "group": "a11y-close",
+      "name": "Enter 開啟且保持開啟、不捲動頁面",
+      "pass": true,
+      "detail": {
+        "open": true,
+        "main": "請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特",
+        "footer": [
+          "關閉"
+        ],
+        "toast": "",
+        "countdown": null,
+        "gets": 1,
+        "posts": 0,
+        "active": "shadow:BUTTON.x"
+      }
+    },
+    {
+      "group": "a11y-close",
+      "name": "Enter 開啟後 Esc 關閉、焦點回入口",
+      "pass": true,
+      "detail": "A[entry]"
+    },
+    {
+      "group": "a11y-close",
+      "name": "Space 開啟且保持開啟、不捲動頁面",
+      "pass": true,
+      "detail": {
+        "open": true,
+        "main": "請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特",
+        "footer": [
+          "關閉"
+        ],
+        "toast": "",
+        "countdown": null,
+        "gets": 2,
+        "posts": 0,
+        "active": "shadow:BUTTON.x"
+      }
+    },
+    {
+      "group": "a11y-close",
+      "name": "Space 開啟後 Esc 關閉、焦點回入口",
+      "pass": true,
+      "detail": "A[entry]"
+    },
+    {
+      "group": "a11y-close",
+      "name": "x 關閉、焦點回被點的入口",
+      "pass": true,
+      "detail": "A[entry]"
+    },
+    {
+      "group": "a11y-close",
+      "name": "backdrop 關閉、焦點回被點的入口",
+      "pass": true,
+      "detail": "A[entry]"
+    },
+    {
+      "group": "a11y-close",
+      "name": "button 關閉、焦點回被點的入口",
+      "pass": true,
+      "detail": "A[entry]"
+    },
+    {
+      "group": "a11y-close",
+      "name": "點 dialog 內部不關閉",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "a11y-close",
+      "name": "開啟 dialog 時初始焦點",
+      "pass": null,
+      "observation": true,
+      "detail": "shadow:DIALOG."
+    },
+    {
+      "group": "menu",
+      "name": "只註冊 1 個選單「開啟動畫瘋答題」",
+      "pass": true,
+      "detail": [
+        "開啟動畫瘋答題"
+      ]
+    },
+    {
+      "group": "menu",
+      "name": "選單 callback 開啟 dialog 並取題",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "menu",
+      "name": "選單開啟後關閉的焦點位置",
+      "pass": null,
+      "observation": true,
+      "detail": "shadow:BUTTON.x"
+    },
+    {
+      "group": "layout",
+      "name": "390 寬全螢幕、選項 1 欄、不溢出",
+      "pass": true,
+      "detail": {
+        "w": 390,
+        "h": 844,
+        "cols": 1,
+        "bg": "rgb(28, 33, 40)",
+        "overflow": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "group": "layout",
+      "name": "prefers-color-scheme: dark 時 dialog 為暗色",
+      "pass": true,
+      "detail": "rgb(28, 33, 40)"
+    },
+    {
+      "group": "r2-focus",
+      "name": "滑鼠開啟、題目到達時焦點不被移到選項",
+      "pass": true,
+      "detail": "shadow:BUTTON.x"
+    },
+    {
+      "group": "r2-focus",
+      "name": "L2（第 3 輪預期）：點選項送出後焦點在 dialog 內的狀態文字",
+      "pass": true,
+      "detail": "shadow:P.status"
+    },
+    {
+      "group": "r2-focus",
+      "name": "L2：dialog 關閉時結果到達不搶焦點",
+      "pass": true,
+      "detail": {
+        "ae": "first",
+        "open": false
+      }
+    },
+    {
+      "group": "r2-focus",
+      "name": "第 3 輪：結果畫面焦點在結果區（非「關閉」）",
+      "pass": true,
+      "detail": "shadow:DIV.box ok"
+    },
+    {
+      "group": "r2-focus",
+      "name": "L5：結果無 role=alert、倒數 aria-live=off",
+      "pass": true,
+      "detail": {
+        "alerts": 0,
+        "cdLive": "off"
+      }
+    },
+    {
+      "group": "r2-retry-focus",
+      "name": "取題失敗後焦點",
+      "pass": null,
+      "observation": true,
+      "detail": "shadow:BUTTON.x"
+    },
+    {
+      "group": "r2-retry-focus",
+      "name": "R1：重新取題、題目到達後焦點在題目文字（非選項）",
+      "pass": true,
+      "detail": "shadow:P.q"
+    },
+    {
+      "group": "r2-retry-focus",
+      "name": "重新取題後再按一次 Enter 不應直接送出答案",
+      "pass": true,
+      "detail": {
+        "posts": 0,
+        "main": "審查作品審查題目：哪一個正確？這是一段很"
+      }
+    },
+    {
+      "group": "r2-retry-focus",
+      "name": "第 3 輪：選項上 Enter 連按 2 次不會誤關 dialog",
+      "pass": true,
+      "detail": {
+        "posts": 1,
+        "open": true,
+        "active": "shadow:P.status"
+      }
+    },
+    {
+      "group": "r2-retry-focus",
+      "name": "Enter 連按仍只送 1 次",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "r2-bc-30s",
+      "name": "M1：B/C 頁 30 秒內 TOP-btn 重繪會補回、30 秒後停止監看",
+      "pass": true,
+      "detail": {
+        "n0": 1,
+        "n1": 1,
+        "n2": 0
+      }
+    },
+    {
+      "group": "forum-home",
+      "name": "收合列與抽屜各 1 個、沿用 class、自有圖示、不複製 clipPath",
+      "pass": true,
+      "detail": [
+        {
+          "where": "rail",
+          "cls": "_navBtn_rv text-base",
+          "text": "答",
+          "svgRect": true,
+          "clip": false,
+          "prevAni": "https://ani.gamer.com.tw"
+        },
+        {
+          "where": "drawer",
+          "cls": "_navBtn_rv text-base",
+          "text": "答動畫瘋答題",
+          "svgRect": true,
+          "clip": false,
+          "prevAni": "https://ani.gamer.com.tw"
+        }
+      ]
+    },
+    {
+      "group": "forum-home",
+      "name": "收合列無文字、抽屜有文字",
+      "pass": true,
+      "detail": [
+        "答",
+        "答動畫瘋答題"
+      ]
+    },
+    {
+      "group": "forum-home",
+      "name": "移除入口 li 後補回（第 1 次）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "forum-home",
+      "name": "只移除 a 時仍補回（第 2 次）",
+      "pass": true,
+      "detail": {
+        "n2": 2,
+        "emptyLi": 1
+      }
+    },
+    {
+      "group": "forum-home",
+      "name": "aside 被整個替換後補回（第 3 次）",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "forum-home",
+      "name": "第 4–7 次替換後入口數",
+      "pass": null,
+      "observation": true,
+      "detail": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "group": "forum-home",
+      "name": "每分鐘補回上限 5 次後停止，且 debug 只印 1 次",
+      "pass": true,
+      "detail": {
+        "history": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "dbg": [
+          "debug: [gamer-question] 論壇首頁入口補回次數已達上限，停止監看；可改用選單開啟"
+        ]
+      }
+    },
+    {
+      "group": "forum-home",
+      "name": "debug 訊息類型為 console.debug",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "forum-home",
+      "name": "停止監看後選單仍可開啟",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "forum-home",
+      "name": "無 pageerror",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "group": "forum-home-toggle",
+      "name": "兩個 aside 同時重繪 4 次後的入口數（每次耗 2 額度）",
+      "pass": null,
+      "observation": true,
+      "detail": [
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "group": "forum-bc",
+      "name": "TOP-btn 延遲出現後 append gq-topbtn（非 topb5）",
+      "pass": true,
+      "detail": {
+        "cls": "gq-topbtn",
+        "last": true,
+        "topb5": 1,
+        "role": "button",
+        "tabindex": "0",
+        "aria": "動畫瘋答題",
+        "official": 2
+      }
+    },
+    {
+      "group": "forum-bc",
+      "name": "點 TOP-btn 入口開 dialog",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "group": "forum-bc",
+      "name": "無 pageerror",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "group": "forum-bc",
+      "name": "未登入（無 TOP-btn）不掛、無 log/錯誤",
+      "pass": true,
+      "detail": {
+        "logs": [],
+        "errors": []
+      }
+    },
+    {
+      "group": "live",
+      "name": "www 1920：已關閉網站 driver.js 導覽遮罩",
+      "pass": null,
+      "observation": true,
+      "detail": true
+    },
+    {
+      "group": "live",
+      "name": "www 1920：至少 1 個可見入口",
+      "pass": true,
+      "detail": [
+        {
+          "i": 0,
+          "where": "left",
+          "rect": [
+            8,
+            229,
+            224,
+            40
+          ],
+          "visible": true,
+          "hit": "self",
+          "cursor": "pointer"
+        },
+        {
+          "i": 1,
+          "where": "brief",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "visible": false,
+          "hit": null,
+          "cursor": "pointer"
+        }
+      ]
+    },
+    {
+      "group": "live",
+      "name": "www 1920：頁型特徵",
+      "pass": null,
+      "observation": true,
+      "detail": {
+        "topBtn": 0,
+        "asideAni": 0,
+        "mainSidebar": 2
+      }
+    },
+    {
+      "group": "live",
+      "name": "www 1920 left：點擊開 dialog 顯示「請先登入」",
+      "pass": true,
+      "detail": {
+        "how": "mouse",
+        "hit": "self",
+        "main": "請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特"
+      }
+    },
+    {
+      "group": "live",
+      "name": "www 1920：POST 0 次、無本腳本錯誤、console 無回應內容",
+      "pass": true,
+      "detail": {
+        "gets": 1,
+        "own": []
+      }
+    },
+    {
+      "group": "live",
+      "name": "www 1440：已關閉網站 driver.js 導覽遮罩",
+      "pass": null,
+      "observation": true,
+      "detail": true
+    },
+    {
+      "group": "live",
+      "name": "www 1440：至少 1 個可見入口",
+      "pass": true,
+      "detail": [
+        {
+          "i": 0,
+          "where": "left",
+          "rect": [
+            -232,
+            229,
+            224,
+            40
+          ],
+          "visible": false,
+          "hit": null,
+          "cursor": "pointer"
+        },
+        {
+          "i": 1,
+          "where": "brief",
+          "rect": [
+            8,
+            229,
+            47,
+            40
+          ],
+          "visible": true,
+          "hit": "self",
+          "cursor": "pointer"
+        }
+      ]
+    },
+    {
+      "group": "live",
+      "name": "www 1440：頁型特徵",
+      "pass": null,
+      "observation": true,
+      "detail": {
+        "topBtn": 0,
+        "asideAni": 0,
+        "mainSidebar": 2
+      }
+    },
+    {
+      "group": "live",
+      "name": "www 1440 brief：點擊開 dialog 顯示「請先登入」",
+      "pass": true,
+      "detail": {
+        "how": "mouse",
+        "hit": "self",
+        "main": "請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特"
+      }
+    },
+    {
+      "group": "live",
+      "name": "www 1440：POST 0 次、無本腳本錯誤、console 無回應內容",
+      "pass": true,
+      "detail": {
+        "gets": 1,
+        "own": []
+      }
+    },
+    {
+      "group": "live",
+      "name": "www 1024：已關閉網站 driver.js 導覽遮罩",
+      "pass": null,
+      "observation": true,
+      "detail": true
+    },
+    {
+      "group": "live",
+      "name": "www 1024：至少 1 個可見入口",
+      "pass": true,
+      "detail": [
+        {
+          "i": 0,
+          "where": "left",
+          "rect": [
+            -232,
+            229,
+            224,
+            40
+          ],
+          "visible": false,
+          "hit": null,
+          "cursor": "pointer"
+        },
+        {
+          "i": 1,
+          "where": "brief",
+          "rect": [
+            8,
+            229,
+            47,
+            40
+          ],
+          "visible": true,
+          "hit": "self",
+          "cursor": "pointer"
+        }
+      ]
+    },
+    {
+      "group": "live",
+      "name": "www 1024：頁型特徵",
+      "pass": null,
+      "observation": true,
+      "detail": {
+        "topBtn": 0,
+        "asideAni": 0,
+        "mainSidebar": 2
+      }
+    },
+    {
+      "group": "live",
+      "name": "www 1024 brief：點擊開 dialog 顯示「請先登入」",
+      "pass": true,
+      "detail": {
+        "how": "mouse",
+        "hit": "self",
+        "main": "請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特"
+      }
+    },
+    {
+      "group": "live",
+      "name": "www 1024：POST 0 次、無本腳本錯誤、console 無回應內容",
+      "pass": true,
+      "detail": {
+        "gets": 1,
+        "own": []
+      }
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1920：至少 1 個可見入口",
+      "pass": true,
+      "detail": [
+        {
+          "i": 0,
+          "where": "aside-compact",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "visible": false,
+          "hit": null,
+          "cursor": "pointer"
+        },
+        {
+          "i": 1,
+          "where": "aside",
+          "rect": [
+            8,
+            229,
+            224,
+            40
+          ],
+          "visible": true,
+          "hit": "self",
+          "cursor": "pointer"
+        }
+      ]
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1920：頁型特徵",
+      "pass": null,
+      "observation": true,
+      "detail": {
+        "topBtn": 0,
+        "asideAni": 2,
+        "mainSidebar": 0
+      }
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1920 aside：點擊開 dialog 顯示「請先登入」",
+      "pass": true,
+      "detail": {
+        "how": "mouse",
+        "hit": "self",
+        "main": "請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特"
+      }
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1920：POST 0 次、無本腳本錯誤、console 無回應內容",
+      "pass": true,
+      "detail": {
+        "gets": 1,
+        "own": []
+      }
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1440：至少 1 個可見入口",
+      "pass": true,
+      "detail": [
+        {
+          "i": 0,
+          "where": "aside-compact",
+          "rect": [
+            8,
+            229,
+            48,
+            40
+          ],
+          "visible": true,
+          "hit": "self",
+          "cursor": "pointer"
+        },
+        {
+          "i": 1,
+          "where": "aside",
+          "rect": [
+            -256,
+            229,
+            224,
+            40
+          ],
+          "visible": false,
+          "hit": null,
+          "cursor": "pointer"
+        }
+      ]
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1440：頁型特徵",
+      "pass": null,
+      "observation": true,
+      "detail": {
+        "topBtn": 0,
+        "asideAni": 2,
+        "mainSidebar": 0
+      }
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1440 aside-compact：點擊開 dialog 顯示「請先登入」",
+      "pass": true,
+      "detail": {
+        "how": "mouse",
+        "hit": "self",
+        "main": "請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特"
+      }
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1440：POST 0 次、無本腳本錯誤、console 無回應內容",
+      "pass": true,
+      "detail": {
+        "gets": 1,
+        "own": []
+      }
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1440 左上按鈕",
+      "pass": null,
+      "observation": true,
+      "detail": [
+        {
+          "label": null,
+          "cls": "duration-300 ease-out select-none disabled:disable"
+        },
+        {
+          "label": null,
+          "cls": "duration-300 ease-out select-none disabled:disable"
+        }
+      ]
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1440 連續切換側欄 6 次（aside 是否被替換、入口數）",
+      "pass": null,
+      "observation": true,
+      "detail": [
+        {
+          "ok": true,
+          "entries": 2,
+          "asides": [
+            "0",
+            "1"
+          ],
+          "visible": [
+            "aside-compact",
+            "aside"
+          ]
+        },
+        {
+          "ok": true,
+          "entries": 2,
+          "asides": [
+            "0",
+            "1"
+          ],
+          "visible": [
+            "aside-compact"
+          ]
+        },
+        {
+          "ok": true,
+          "entries": 2,
+          "asides": [
+            "0",
+            "1"
+          ],
+          "visible": [
+            "aside-compact",
+            "aside"
+          ]
+        },
+        {
+          "ok": true,
+          "entries": 2,
+          "asides": [
+            "0",
+            "1"
+          ],
+          "visible": [
+            "aside-compact"
+          ]
+        },
+        {
+          "ok": true,
+          "entries": 2,
+          "asides": [
+            "0",
+            "1"
+          ],
+          "visible": [
+            "aside-compact",
+            "aside"
+          ]
+        },
+        {
+          "ok": true,
+          "entries": 2,
+          "asides": [
+            "0",
+            "1"
+          ],
+          "visible": [
+            "aside-compact"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1440 切換後 debug 訊息",
+      "pass": null,
+      "observation": true,
+      "detail": []
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1024：至少 1 個可見入口",
+      "pass": true,
+      "detail": [
+        {
+          "i": 0,
+          "where": "aside-compact",
+          "rect": [
+            8,
+            229,
+            48,
+            40
+          ],
+          "visible": true,
+          "hit": "self",
+          "cursor": "pointer"
+        },
+        {
+          "i": 1,
+          "where": "aside",
+          "rect": [
+            -256,
+            229,
+            224,
+            40
+          ],
+          "visible": false,
+          "hit": null,
+          "cursor": "pointer"
+        }
+      ]
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1024：頁型特徵",
+      "pass": null,
+      "observation": true,
+      "detail": {
+        "topBtn": 0,
+        "asideAni": 2,
+        "mainSidebar": 0
+      }
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1024 aside-compact：點擊開 dialog 顯示「請先登入」",
+      "pass": true,
+      "detail": {
+        "how": "mouse",
+        "hit": "self",
+        "main": "請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特"
+      }
+    },
+    {
+      "group": "live",
+      "name": "forum-home 1024：POST 0 次、無本腳本錯誤、console 無回應內容",
+      "pass": true,
+      "detail": {
+        "gets": 1,
+        "own": []
+      }
+    },
+    {
+      "group": "live",
+      "name": "www 390：driver.js 導覽遮罩是否出現並已關閉",
+      "pass": null,
+      "observation": true,
+      "detail": true
+    },
+    {
+      "group": "live",
+      "name": "www 390：開抽屜後入口可見",
+      "pass": true,
+      "detail": {
+        "opener": "A.main-sidebar__control",
+        "vis": [
+          {
+            "i": 0,
+            "where": "left",
+            "rect": [
+              8,
+              229,
+              224,
+              40
+            ],
+            "visible": true,
+            "hit": "self",
+            "cursor": "pointer"
+          }
+        ]
+      }
+    },
+    {
+      "group": "live",
+      "name": "www 390：dialog 內 Tab 焦點留在 dialog（未被抽屜 focus trap 搶走）",
+      "pass": true,
+      "detail": [
+        "shadow:BUTTON.opt",
+        "shadow:BUTTON.opt",
+        "shadow:BUTTON.opt",
+        "shadow:BUTTON.opt"
+      ]
+    },
+    {
+      "group": "live",
+      "name": "www 390：mock 送答（不轉發）顯示結果",
+      "pass": true,
+      "detail": "已送出答案mock5 秒後自動關閉"
+    },
+    {
+      "group": "live",
+      "name": "www 390：無本腳本錯誤",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "group": "live",
+      "name": "forum-home 390：driver.js 導覽遮罩是否出現並已關閉",
+      "pass": null,
+      "observation": true,
+      "detail": false
+    },
+    {
+      "group": "live",
+      "name": "forum-home 390：開抽屜後入口可見",
+      "pass": true,
+      "detail": {
+        "opener": "BUTTON.duration-300 ease-out select-none disabl",
+        "vis": [
+          {
+            "i": 1,
+            "where": "aside",
+            "rect": [
+              8,
+              229,
+              224,
+              40
+            ],
+            "visible": true,
+            "hit": "self",
+            "cursor": "pointer"
+          }
+        ]
+      }
+    },
+    {
+      "group": "live",
+      "name": "forum-home 390：dialog 內 Tab 焦點留在 dialog（未被抽屜 focus trap 搶走）",
+      "pass": true,
+      "detail": [
+        "shadow:BUTTON.opt",
+        "shadow:BUTTON.opt",
+        "shadow:BUTTON.opt",
+        "shadow:BUTTON.opt"
+      ]
+    },
+    {
+      "group": "live",
+      "name": "forum-home 390：mock 送答（不轉發）顯示結果",
+      "pass": true,
+      "detail": "已送出答案mock5 秒後自動關閉"
+    },
+    {
+      "group": "live",
+      "name": "forum-home 390：無本腳本錯誤",
+      "pass": true,
+      "detail": [
+        "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+      ]
+    },
+    {
+      "group": "live",
+      "name": "B/C 未登入 https://forum.gamer.com.tw/B.php?bsn=60030：不掛、無錯誤迴圈",
+      "pass": true,
+      "detail": {
+        "n": 0,
+        "env": {
+          "topBtn": 0,
+          "asideAni": 0
+        }
+      }
+    },
+    {
+      "group": "live",
+      "name": "B/C 未登入：選單開啟顯示「請先登入」、POST 0",
+      "pass": true,
+      "detail": "請先登入巴哈姆特登入後再開啟動畫瘋答題。"
+    },
+    {
+      "group": "live",
+      "name": "B/C 未登入 https://forum.gamer.com.tw/C.php?bsn=60030&snA=518915：不掛、無錯誤迴圈",
+      "pass": true,
+      "detail": {
+        "n": 0,
+        "env": {
+          "topBtn": 0,
+          "asideAni": 0
+        }
+      }
+    },
+    {
+      "group": "live",
+      "name": "B/C 未登入：選單開啟顯示「請先登入」、POST 0",
+      "pass": true,
+      "detail": "請先登入巴哈姆特登入後再開啟動畫瘋答題。"
+    },
+    {
+      "group": "safety",
+      "name": "送答 URL 網路層嘗試 0 次（route 攔截計數）",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "group": "safety",
+      "name": "實站代發 GET 次數（未登入、不帶 cookie）",
+      "pass": null,
+      "observation": true,
+      "detail": 8
+    }
+  ]
+}

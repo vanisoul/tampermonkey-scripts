@@ -1,0 +1,146 @@
+[
+  {
+    "url": "https://www.gamer.com.tw/",
+    "run": 0,
+    "tp": [
+      {
+        "tag": "DCL",
+        "t": 535,
+        "main": [
+          "main-sidebar__left:true",
+          "main-sidebar__brief:true"
+        ],
+        "aside": 0
+      },
+      {
+        "tag": "DCL+0",
+        "t": 555,
+        "main": [
+          "main-sidebar__left:true",
+          "main-sidebar__brief:true"
+        ],
+        "aside": 0
+      },
+      {
+        "tag": "load",
+        "t": 2014,
+        "main": [
+          "main-sidebar__left:true",
+          "main-sidebar__brief:true"
+        ],
+        "aside": 0
+      },
+      {
+        "tag": "load+3s",
+        "t": 5026,
+        "main": [
+          "main-sidebar__left:true",
+          "main-sidebar__brief:true"
+        ],
+        "aside": 0
+      }
+    ]
+  },
+  {
+    "url": "https://www.gamer.com.tw/",
+    "run": 1,
+    "tp": [
+      {
+        "tag": "DCL",
+        "t": 462,
+        "main": [
+          "main-sidebar__left:true",
+          "main-sidebar__brief:true"
+        ],
+        "aside": 0
+      },
+      {
+        "tag": "DCL+0",
+        "t": 474,
+        "main": [
+          "main-sidebar__left:true",
+          "main-sidebar__brief:true"
+        ],
+        "aside": 0
+      },
+      {
+        "tag": "load",
+        "t": 1289,
+        "main": [
+          "main-sidebar__left:true",
+          "main-sidebar__brief:true"
+        ],
+        "aside": 0
+      },
+      {
+        "tag": "load+3s",
+        "t": 4302,
+        "main": [
+          "main-sidebar__left:true",
+          "main-sidebar__brief:true"
+        ],
+        "aside": 0
+      }
+    ]
+  },
+  {
+    "url": "https://forum.gamer.com.tw/",
+    "run": 0,
+    "tp": [
+      {
+        "tag": "DCL",
+        "t": 385,
+        "main": [],
+        "aside": 2
+      },
+      {
+        "tag": "DCL+0",
+        "t": 388,
+        "main": [],
+        "aside": 2
+      },
+      {
+        "tag": "load",
+        "t": 2451,
+        "main": [],
+        "aside": 2
+      },
+      {
+        "tag": "load+3s",
+        "t": 5503,
+        "main": [],
+        "aside": 2
+      }
+    ]
+  },
+  {
+    "url": "https://forum.gamer.com.tw/",
+    "run": 1,
+    "tp": [
+      {
+        "tag": "DCL",
+        "t": 400,
+        "main": [],
+        "aside": 2
+      },
+      {
+        "tag": "DCL+0",
+        "t": 403,
+        "main": [],
+        "aside": 2
+      },
+      {
+        "tag": "load",
+        "t": 1539,
+        "main": [],
+        "aside": 2
+      },
+      {
+        "tag": "load+3s",
+        "t": 4561,
+        "main": [],
+        "aside": 2
+      }
+    ]
+  }
+]
