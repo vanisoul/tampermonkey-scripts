@@ -35,7 +35,7 @@
 @license      MIT
 ```
 
-不得使用 React、MUI、外部 `@require` 或打包工具。檔案以 IIFE + `"use strict"` 包裝，並以 `window` 上的唯一 Symbol 旗標防止同頁重複執行。
+不得使用 React、MUI、外部 `@require` 或打包工具。檔案以 IIFE + `"use strict"` 包裝，並以 `window` 上的唯一 Symbol 旗標加上共享 DOM 標記（`document.documentElement` 的 `data-` 屬性，可跨 Tampermonkey 沙箱）防止同頁重複執行。
 
 ## 3. 設定
 
@@ -65,7 +65,7 @@ GM key：`anime1-player:v1:settings`，值為單一物件。讀取時逐欄驗�
 2. 最近一次播放或使用者點擊過（在其播放器容器內 `pointerdown`）的 video。
 3. 頁面只有一支 video 時就是它。
 
-都沒有時（例如分類頁尚未播放任何一集）不動作，以吐司提示「請先播放一集」。
+都沒有時（例如分類頁尚未播放任何一集）不動作，以吐司提示「請先播放一集」。頁面完全沒有 `<video>`（首頁、搜尋頁）時不提示，避免打擾。
 
 ### 4.2 快轉／快退鍵
 
@@ -88,11 +88,11 @@ GM key：`anime1-player:v1:settings`，值為單一物件。讀取時逐欄驗�
 
 - `autoStart` 開啟時，每次頁面載入只嘗試一次：對頁面第一個播放器（沿用舊版行為）點擊可見的 `.vjs-big-play-button`（站方以點擊觸發 `data-apireq` 取得影片來源，不可只呼叫 `video.play()`）。
 - 播放器尚未出現時以 MutationObserver 等待，找到或逾時（15 秒）後立即 `disconnect`；不在每次 DOM 變動時重複點擊，因此使用者暫停後不會被重新播放。
-- 點擊後約 4 秒內未進入播放狀態時，吐司提示「瀏覽器擋下自動播放，請手動點擊播放」。
+- 點擊後約 4 秒內未進入播放狀態時檢查：若影片仍在載入（`networkState` 為 LOADING 或尚未取得來源、且沒有 `error`），延後再檢查，最多到點擊後約 12 秒；仍未播放才以吐司提示「尚未開始播放，若被瀏覽器擋下請手動點擊播放」。
 
 ### 4.5 預設播放速度
 
-- 每個 video＋來源在第一次 `playing` 時套用 `defaultSpeed`（`defaultSpeed === 1` 也套用以覆蓋殘留值）。
+- 每個 video＋來源（`loadstart` 視為新來源，含同網址重新載入）在第一次 `playing` 時套用 `defaultSpeed`（`defaultSpeed === 1` 也套用以覆蓋殘留值）。
 - 套用後不再覆寫：使用者在播放器內手動調整的速度保留到換來源為止。
 - 設定改動時，對目前目標影片立即套用新速度。
 
