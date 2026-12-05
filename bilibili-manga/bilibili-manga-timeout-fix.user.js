@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Bilibili 漫畫逾時修正
-// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @namespace    https://github.com/vanisoul/tampermonkey-scripts
 // @version      2.1.0
 // @description  延長 Bilibili 漫畫閱讀器 XHR 的 timeout（API 與漫畫圖片），避免慢網路時閱讀器初始化或圖片載入失敗。
 // @author       Vanisoul

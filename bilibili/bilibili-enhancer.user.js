@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Bilibili 播放增強
-// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @namespace    https://github.com/vanisoul/tampermonkey-scripts
 // @version      4.0.0
 // @description  原生 JavaScript Bilibili 快轉、緩衝、畫質與保守 CDN 增強；預設全部停用。
 // @author       Vanisoul

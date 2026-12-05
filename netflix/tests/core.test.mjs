@@ -134,7 +134,7 @@ test("A1 node --check 通過且沒有 import/export/require、React、MUI", () =
 test("A2 Metadata 與 SPEC §2 完全一致，@grant 恰為 7 項", () => {
   assert.deepEqual(metadata(), [
     ["name", "Netflix 增強器"],
-    ["namespace", "https://github.com/vanisoul/tampermonkey-typescript"],
+    ["namespace", "https://github.com/vanisoul/tampermonkey-scripts"],
     ["version", "2.1.0"],
     ["description", "Netflix 播放頁自動跳過簡介、前情提要與預告，自動下一集，預設播放速度"],
     ["author", "Vanisoul"],

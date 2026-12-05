@@ -55,7 +55,7 @@ try {
       };
     });
     const source = await readFile(`${folder}/${file}.user.js`, "utf8");
-    assert.match(source, /@namespace\s+https:\/\/github\.com\/vanisoul\/tampermonkey-typescript/);
+    assert.match(source, /@namespace\s+https:\/\/github\.com\/vanisoul\/tampermonkey-scripts/);
     assert.match(source, /@grant\s+GM_openInTab/);
     await page.addScriptTag({ content: source });
     await page.waitForTimeout(250);

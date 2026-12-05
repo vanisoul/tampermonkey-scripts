@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         動畫瘋播放增強
-// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @namespace    https://github.com/vanisoul/tampermonkey-scripts
 // @version      2.1.0
 // @description  動畫瘋播放頁：J 鍵快轉、預設播放速度、可選的自動同意分級提示
 // @author       Vanisoul

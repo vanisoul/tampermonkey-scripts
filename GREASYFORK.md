@@ -38,13 +38,17 @@ Netflix、YouTube、LINE TV、ANIHK、Anime1、Bilibili 漫畫、優酷沒有出
 每支保留的 Greasy Fork 專案，設定「程式碼同步」來源為其 GitHub Raw 檔案。以 `main` 為發佈分支時，例如：
 
 ```
-https://raw.githubusercontent.com/vanisoul/tampermonkey-typescript/main/bilibili/bilibili-enhancer.user.js
-https://raw.githubusercontent.com/vanisoul/tampermonkey-typescript/main/ani-gamer/ani-gamer-player.user.js
-https://raw.githubusercontent.com/vanisoul/tampermonkey-typescript/main/iqiyi/iqiyi-skip.user.js
-https://raw.githubusercontent.com/vanisoul/tampermonkey-typescript/main/gamer-question/gamer-question.user.js
+https://raw.githubusercontent.com/vanisoul/tampermonkey-scripts/main/bilibili/bilibili-enhancer.user.js
+https://raw.githubusercontent.com/vanisoul/tampermonkey-scripts/main/ani-gamer/ani-gamer-player.user.js
+https://raw.githubusercontent.com/vanisoul/tampermonkey-scripts/main/iqiyi/iqiyi-skip.user.js
+https://raw.githubusercontent.com/vanisoul/tampermonkey-scripts/main/gamer-question/gamer-question.user.js
 ```
 
-必須先確認該分支與路徑已公開可讀，再設定同步。本機追蹤的 `origin/HEAD` 曾指向 `master`，因此不要只依 GitHub 預設分支推定發佈位置，應明確選擇並核對 Raw 網址。
+正式 repo 為 `git@github.com:vanisoul/tampermonkey-scripts.git`，主要／發佈分支固定為 `main`。GitHub 預設分支與本機 `origin/HEAD` 都已核對為 `main`。必須先確認 `main` 的新路徑已推送並公開可讀，再設定同步，不使用舊 repo 或 `master`。
+
+## 代操作的登入前提
+
+目前 GitHub CLI 已登入 vanisoul，可操作此儲存庫；Greasy Fork 尚未取得可用登入瀏覽器。現有 Playwright MCP 以 `--headless --isolated` 啟動，而且所需 Chromium 版本未安裝，不能繼承使用者瀏覽器的登入。必須先接上可供使用者登入、且能持續由工具操作的瀏覽器，才可代填同步來源、更新導流版與取得帳號專屬 webhook 資訊。不要求使用者傳送密碼、Cookie 或驗證碼，不以擷取其他瀏覽器的登入檔案繞過此步驟。
 
 接著登入 [Greasy Fork Webhook 說明](https://greasyfork.org/zh-TW/users/webhook-info)，依帳號頁提供的資訊設定 GitHub webhook（push 或 release）。Webhook 位址或驗證資料不要寫進公開儲存庫。之後流程為：
 

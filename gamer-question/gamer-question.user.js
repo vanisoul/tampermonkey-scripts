@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name           巴哈動畫瘋答題
-// @namespace      https://github.com/vanisoul/tampermonkey-typescript
+// @namespace      https://github.com/vanisoul/tampermonkey-scripts
 // @version        2.2.0
 // @description    巴哈主站與論壇新增動畫瘋答題入口，手動作答
 // @author         Vanisoul

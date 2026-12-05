@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         愛奇藝快轉
-// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @namespace    https://github.com/vanisoul/tampermonkey-scripts
 // @version      2.1.0
 // @description  愛奇藝播放頁：快捷鍵快轉（預設 J 鍵 90 秒），設定走油猴選單
 // @author       Vanisoul

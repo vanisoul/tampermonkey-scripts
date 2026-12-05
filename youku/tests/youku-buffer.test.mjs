@@ -28,7 +28,7 @@ describe("靜態檢查與 metadata（驗收 1、4）", () => {
     const meta = src.slice(src.indexOf("// ==UserScript=="), src.indexOf("// ==/UserScript==") + 18);
     const field = (name) => [...meta.matchAll(new RegExp(`^// @${name}\\s+(.+)$`, "gm"))].map((m) => m[1].trim());
     assert.deepEqual(field("name"), ["優酷緩衝調整"]);
-    assert.deepEqual(field("namespace"), ["https://github.com/vanisoul/tampermonkey-typescript"]);
+    assert.deepEqual(field("namespace"), ["https://github.com/vanisoul/tampermonkey-scripts"]);
     assert.deepEqual(field("version"), ["2.1.0"]);
     assert.deepEqual(field("description"), ["調整優酷播放器緩衝時間（預設 250 秒）；尚未實站測試，待訂閱後驗證"]);
     assert.deepEqual(field("author"), ["Vanisoul"]);

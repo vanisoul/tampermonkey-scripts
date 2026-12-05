@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Anime1 播放增強
-// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @namespace    https://github.com/vanisoul/tampermonkey-scripts
 // @version      1.1.0
 // @description  Anime1.me 快轉／快退、自動下一集（含倒數）、自動開始與預設播放速度
 // @author       Vanisoul

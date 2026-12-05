@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         YouTube 快轉
-// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @namespace    https://github.com/vanisoul/tampermonkey-scripts
 // @version      1.1.0
 // @description  按觸發鍵（預設 h）讓 YouTube 影片往後跳指定秒數（預設 90 秒），可在 Tampermonkey 選單修改
 // @author       Vanisoul

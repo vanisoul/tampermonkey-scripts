@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Netflix 增強器
-// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @namespace    https://github.com/vanisoul/tampermonkey-scripts
 // @version      2.1.0
 // @description  Netflix 播放頁自動跳過簡介、前情提要與預告，自動下一集，預設播放速度
 // @author       Vanisoul

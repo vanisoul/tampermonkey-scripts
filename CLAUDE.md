@@ -8,6 +8,8 @@
 
 各站腳本清單見根目錄 [README.md](README.md)。
 
+正式儲存庫為 `git@github.com:vanisoul/tampermonkey-scripts.git`，主要與發佈分支為 `main`；同步來源固定使用新 repo 的 `main`，不可再指向舊 repo 或 `master`。本機目錄暫仍叫 `tampermonkey-typescript`，不要因目錄名而推定 remote。
+
 ## 目錄結構
 
 一站一個資料夾，彼此獨立，避免各任務合併衝突：

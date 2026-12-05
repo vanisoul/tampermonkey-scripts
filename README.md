@@ -2,6 +2,10 @@
 
 自用的 Tampermonkey 使用者腳本合集。每支腳本都是**原生 JavaScript 單一檔案，不需建置**，一站一個資料夾，裡面有安裝檔、規格與使用說明。
 
+- 儲存庫：[vanisoul/tampermonkey-scripts](https://github.com/vanisoul/tampermonkey-scripts)
+- Git remote：`git@github.com:vanisoul/tampermonkey-scripts.git`
+- 主要／發佈分支：`main`
+
 ## 腳本清單
 
 | 站點 | 腳本 | 版本 | 功能 | 說明 |

@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         LINE TV 快轉
-// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @namespace    https://github.com/vanisoul/tampermonkey-scripts
 // @version      2.2.0
 // @description  LINE TV 快捷鍵快轉
 // @author       Vanisoul

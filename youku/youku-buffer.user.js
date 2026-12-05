@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         優酷緩衝調整
-// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @namespace    https://github.com/vanisoul/tampermonkey-scripts
 // @version      2.1.0
 // @description  調整優酷播放器緩衝時間（預設 250 秒）；尚未實站測試，待訂閱後驗證
 // @author       Vanisoul
