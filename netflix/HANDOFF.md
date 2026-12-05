@@ -23,6 +23,7 @@
 
 | T302 | 撰寫 SPEC／README | w3K:p6 / nf-spec | netflix/SPEC.md、netflix/README.md | review（21b4ef6，三輪審查通過） |
 | T303 | 獨立審查 SPEC | w3K:p7 / nf-spec-review | 只讀 | review（三輪完成，剩餘低風險項寫入 SPEC §12） |
+| T315 | 實作 .user.js 與自動化測試 | w3K:p8 / nf-impl | netflix/netflix-enhancer.user.js、tests/netflix-native/**、package.json（僅新增兩個 test scripts）、README.md（必要時） | started |
 
 後續：SPEC 撰寫 → SPEC 獨立審查 → 使用者確認 → 實作與自動測試 → 獨立審查 → 實站驗收 → 移除舊程式。
 
@@ -57,7 +58,7 @@
 
 ## 待決事項
 
-- SPEC 第 3 版（21b4ef6）待使用者確認細部驗收條件與實測清單；確認後派實作。
+- 2026-12-05 使用者已「確認」SPEC 第 3 版（21b4ef6）。實作 T315 → 程式審查 T316 → 使用者實測 T317 → 移除舊程式 T318。
 
 ## Lessons
 
