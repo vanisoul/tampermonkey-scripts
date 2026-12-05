@@ -10,6 +10,7 @@
 
 | 站點 | 腳本 | 版本 | 功能 | 說明 |
 | --- | --- | --- | --- | --- |
+| Crunchyroll | [Crunchyroll 播放增強](crunchyroll/crunchyroll-enhancer.user.js) | 1.0.0 | 自動跳過片頭／片尾、結尾換集、依影片與語系記住字幕時序校正 | [README](crunchyroll/README.md)／[規格](crunchyroll/SPEC.md) |
 | Netflix | [Netflix 增強器](netflix/netflix-enhancer.user.js) | 2.1.0 | 自動跳過簡介、前情提要與預告，自動下一集，預設播放速度 | [README](netflix/README.md)／[規格](netflix/SPEC.md) |
 | YouTube | [YouTube 快轉](youtube/youtube-enhancer.user.js) | 1.1.0 | 觸發鍵（預設 `h`）往後跳指定秒數 | [README](youtube/README.md)／[規格](youtube/SPEC.md) |
 | Bilibili | [Bilibili 播放增強](bilibili/bilibili-enhancer.user.js) | 4.0.0 | 快轉、緩衝、畫質與保守 CDN 選路，預設全部停用 | [README](bilibili/README.md)／[規格](bilibili/SPEC.md) |
