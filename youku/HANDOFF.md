@@ -24,7 +24,7 @@
 | T322 | SPEC 2.0.0 定稿與使用者決定紀錄 | w3N:p5 | youku/SPEC.md、youku/2026-12-05-youku-native-assessment.md | review（已提交） |
 | T323 | 實作 2.0.0 腳本、測試、README | w3N:p8 / yk-impl（tab w3N:t3） | youku/youku-buffer.user.js、youku/tests/**、youku/README.md | review（兩輪修正，59 測試通過，已提交） |
 | T324 | 獨立審查 2.0.0 腳本與測試 | w3N:p9 / yk-codereview | youku/research/2026-12-05-code-review.md | review（兩輪通過，已提交；N2 吐司與選單無效值格式小差異未修，屬外觀） |
-| T325 | 移除舊程式（2 檔） | 調度者 | src/youku-buffer-time-change.tsx、dist/src/youku-buffer-time-change.js | open（需實站驗收通過或使用者接受只模擬） |
+| T325 | 移除舊程式（2 檔） | 調度者 | src/youku-buffer-time-change.tsx、dist/src/youku-buffer-time-change.js | done 待使用者確認（使用者接受只模擬，已於 7fb80f4 移除） |
 
 本檔只由調度者維護。
 
@@ -36,7 +36,8 @@
 
 ## 待決事項
 
-- 等待使用者實站驗收（README 步驟／site-probe/devtools-readonly-check.js），通過後才執行 T325。
+- 使用者 2026-12-05 決定：腳本標示「尚未實站測試，待訂閱後驗證」，移除舊程式並合併回 main（已授權 merge，未授權 push）。
+- 後續：訂閱優酷後做實站驗收（README「實站驗收步驟」），另建任務追蹤。
 - 使用者 2026-12-05 確認 D1–D17 全部照推薦（含 D7 移除範圍、D10 由使用者瀏覽器實站驗收）。
 
 ## Lessons
