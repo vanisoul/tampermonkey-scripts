@@ -12,7 +12,9 @@
 		"test:anihk": "node --test tests/anihk-streaming/core.test.mjs",
 		"test:anihk:browser": "node tests/anihk-streaming/browser.test.mjs",
 		"test:bilibili": "node --test tests/bilibili-native/*.test.mjs",
-		"test:bilibili:browser": "node tests/bilibili-native/browser.test.mjs"
+		"test:bilibili:browser": "node tests/bilibili-native/browser.test.mjs",
+		"test:netflix": "node --test tests/netflix-native/core.test.mjs",
+		"test:netflix:browser": "node --test tests/netflix-native/browser.test.mjs"
 	},
 	"dependencies": {
 		"@emotion/react": "^11.11.3",
