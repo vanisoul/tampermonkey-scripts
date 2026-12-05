@@ -3,8 +3,10 @@
 import { readUserscript } from "./load-userscript.mjs";
 
 export const SETTINGS_KEY = "netflix-enhancer:v2:settings";
-export const PLAYWRIGHT_MODULE =
-  process.env.PLAYWRIGHT_MODULE || "/home/ansible/.npm/_npx/a834d668983c9b97/node_modules/playwright/index.mjs";
+// Playwright 來源：優先使用 PLAYWRIGHT_MODULE 或可解析的 "playwright" 套件；
+// 本機沒有 node_modules 時，退回 npx 快取（與 bilibili、T291 相同的本機路徑）。不下載瀏覽器。
+export const PLAYWRIGHT_MODULE = process.env.PLAYWRIGHT_MODULE || "playwright";
+export const PLAYWRIGHT_FALLBACK = "/home/ansible/.npm/_npx/a834d668983c9b97/node_modules/playwright/index.mjs";
 export const CHROMIUM_PATH =
   process.env.CHROMIUM_PATH || "/home/ansible/.cache/ms-playwright/chromium-1243/chrome-linux64/chrome";
 
@@ -262,7 +264,14 @@ function initFake({ settings, settingsKey }) {
 }
 
 export async function launchBrowser() {
-  const { chromium } = await import(PLAYWRIGHT_MODULE);
+  let playwright;
+  try {
+    playwright = await import(PLAYWRIGHT_MODULE);
+  } catch (error) {
+    if (process.env.PLAYWRIGHT_MODULE) throw error;
+    playwright = await import(PLAYWRIGHT_FALLBACK);
+  }
+  const { chromium } = playwright;
   return chromium.launch({ executablePath: CHROMIUM_PATH, headless: true, args: ["--no-sandbox"] });
 }
 
@@ -294,7 +303,9 @@ export async function openFake(
     return route.fulfill({ status: 204, body: "" });
   });
   await page.route(/^(?!https:\/\/www\.netflix\.com\/)/, (route) => route.abort());
+  // 假時鐘安裝後立即暫停：虛擬時間只隨 tick()（clock.runFor）前進，不隨真實時間流動，避免計時相關斷言不穩定。
   await page.clock.install({ time: new Date("2026-12-05T00:00:00Z") });
+  await page.clock.pauseAt(new Date("2026-12-05T00:00:01Z"));
   await page.addInitScript(initFake, { settings, settingsKey: SETTINGS_KEY });
   await page.goto(`https://www.netflix.com${path}`);
   const id = /^\/watch\/(\d+)/.exec(path)?.[1] ?? "1";

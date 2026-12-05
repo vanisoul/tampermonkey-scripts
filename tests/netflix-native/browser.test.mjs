@@ -907,23 +907,45 @@ test("A30 document.hidden 時 DOM 變動經 setTimeout 路徑掃描並點擊跳�
   );
 });
 
+// 假頁面中 Chromium 不一定送出 fullscreenchange，因此以替換 document.fullscreenElement＋合成事件驗證監聽路徑（T316 M2）。
 test("A31 全螢幕時吐司 host 移進 fullscreenElement，離開後移回 documentElement", async () => {
   await withFake({}, async (fake) => {
-    await fake.eval(() => document.querySelector(".watch-video").requestFullscreen());
-    await fake.tick(100);
-    await fake.eval(() => T.menu(0));
-    assert.equal(
-      await fake.eval(() => document.querySelector("[data-netflix-enhancer-toast]").parentElement.className),
-      "watch-video",
-    );
-    await fake.eval(() => document.exitFullscreen());
-    await fake.tick(100);
-    assert.equal(
-      await fake.eval(
-        () => document.querySelector("[data-netflix-enhancer-toast]").parentNode === document.documentElement,
-      ),
-      true,
-    );
+    await fake.eval(() => {
+      window.fakeFullscreen = null;
+      Object.defineProperty(document, "fullscreenElement", { configurable: true, get: () => window.fakeFullscreen });
+    });
+    const hostParent = () =>
+      fake.eval(() => {
+        const parent = document.querySelector("[data-netflix-enhancer-toast]").parentNode;
+        return parent === document.documentElement ? "html" : parent.className;
+      });
+    assert.equal(await hostParent(), "html");
+    const toastCount = await fake.eval(() => T.toasts.length);
+    await fake.eval(() => {
+      window.fakeFullscreen = document.querySelector(".watch-video");
+      document.dispatchEvent(new Event("fullscreenchange"));
+    });
+    assert.equal(await hostParent(), "watch-video", "進入全螢幕時由 fullscreenchange 移動 host");
+    await fake.eval(() => {
+      window.fakeFullscreen = null;
+      document.dispatchEvent(new Event("fullscreenchange"));
+    });
+    assert.equal(await hostParent(), "html", "離開全螢幕時移回 documentElement");
+    assert.equal(await fake.eval(() => T.toasts.length), toastCount, "移動 host 不依賴新吐司");
+    // fullscreenElement 等於 documentElement 時不移動。
+    await fake.eval(() => {
+      window.fakeFullscreen = document.documentElement;
+      document.dispatchEvent(new Event("fullscreenchange"));
+    });
+    assert.equal(await hostParent(), "html");
+    // 全螢幕中顯示新吐司也在 fullscreenElement 內。
+    await fake.eval(() => {
+      window.fakeFullscreen = document.querySelector(".watch-video");
+      document.dispatchEvent(new Event("fullscreenchange"));
+      T.menu(0);
+    });
+    assert.equal(await hostParent(), "watch-video");
+    assert.deepEqual(await fake.eval(() => T.liveToasts().at(-1)), "跳過簡介／前情提要／預告：關");
   });
 });
 
@@ -946,5 +968,117 @@ test("A32 對原生速度選項按 Enter（trusted keydown）也判定為手動�
     await fake.eval(() => T.revert(1));
     await fake.tick(1000);
     assert.equal(await fake.rate(), 1.5);
+  });
+});
+
+test("M1 套用後 250 ms 內 trusted 點原生速度選項：本集維持手動速度（>2x 與 ≤2x）", async () => {
+  await withFake({ settings: { defaultSpeed: 3 }, sessions: ["2"] }, async (fake) => {
+    assert.equal(await fake.rate(), 3);
+    await fake.page.click('[data-uia="playback-speed-item"][data-rate="1"]');
+    await fake.tick(100);
+    assert.equal(await fake.rate(), 1);
+    await fake.tick(5000);
+    assert.equal(await fake.rate(), 1, ">2x 的 250 ms 檢查不得覆寫手動速度");
+    assert.deepEqual(await fake.eval(() => T.rateCalls()), [2]);
+    await switchEpisode(fake, 2);
+    await fake.tick(300);
+    assert.equal(await fake.rate(), 3, "換集恢復預設");
+  });
+  // ≤2x：API 不生效時套用在 250 ms 檢查等待中。
+  await withFake(
+    {
+      before: () => {
+        T.mode.noop = true;
+      },
+    },
+    async (fake) => {
+      assert.equal(await fake.rate(), 1);
+      await fake.page.click('[data-uia="playback-speed-item"][data-rate="1.25"]');
+      await fake.tick(100);
+      assert.equal(await fake.rate(), 1.25);
+      await fake.tick(5000);
+      assert.equal(await fake.rate(), 1.25, "≤2x 的 250 ms 檢查不得覆寫手動速度");
+      assert.deepEqual(await fake.eval(() => T.speedToasts()), []);
+    },
+  );
+});
+
+test("L6 同一跳過選擇器 2 秒冷卻：2 秒內重新渲染的新元素不點，2 秒後可點", async () => {
+  await withFake({}, async (fake) => {
+    await fake.eval(() => T.button("player-skip-intro"));
+    await fake.tick(50);
+    assert.equal(await fake.eval(() => T.clickCount("player-skip-intro")), 1);
+    await fake.eval(() => {
+      document.querySelector('[data-uia="player-skip-intro"]').remove();
+      T.button("player-skip-intro");
+    });
+    await fake.tick(1500);
+    await fake.eval(() => T.fire("timeupdate"));
+    await fake.tick(50);
+    assert.equal(await fake.eval(() => T.clickCount("player-skip-intro")), 1, "冷卻內重新渲染的新元素不點");
+    await fake.tick(500);
+    await fake.eval(() => T.fire("timeupdate"));
+    await fake.tick(50);
+    assert.equal(await fake.eval(() => T.clickCount("player-skip-intro")), 2, "冷卻後的新元素可點一次");
+    assert.deepEqual(await fake.eval(() => T.toastTexts().filter((text) => text === "已跳過簡介").length), 2);
+  });
+});
+
+async function measureRevertDelay(fake) {
+  await fake.eval(() => T.revert(1));
+  let elapsed = 0;
+  while ((await fake.rate()) !== 1.5 && elapsed < 5000) {
+    await fake.tick(25);
+    elapsed += 25;
+  }
+  return elapsed;
+}
+
+test("L6 §12.1 退避延遲期間速度自行回到目標：從那一刻起 10 秒歸零", async () => {
+  for (const [wait, expected] of [
+    [10200, 200],
+    [9000, 400],
+  ]) {
+    await withFake({}, async (fake) => {
+      await fake.tick(1500);
+      await fake.eval(() => T.revert(1));
+      await fake.tick(50);
+      // 退避（200 ms）尚未到期，播放器自行把速度改回 1.5。
+      await fake.eval(() => {
+        T.currentSession().internal = 1.5;
+        T.video().playbackRate = 1.5;
+      });
+      await fake.tick(wait, 100);
+      assert.deepEqual(await fake.eval(() => T.rateCalls()), [1.5], "自行回到目標，不需重套");
+      const elapsed = await measureRevertDelay(fake);
+      assert.ok(Math.abs(elapsed - expected) <= 50, `等待 ${wait} ms 後：預期約 ${expected} ms，實際 ${elapsed} ms`);
+    });
+  }
+});
+
+test("L1 歸零計時到期時速度不等於目標則不歸零，回到目標後重新計時", async () => {
+  await withFake({}, async (fake) => {
+    await fake.tick(1500);
+    assert.ok(Math.abs((await measureRevertDelay(fake)) - 200) <= 50, "第 1 次改回 200 ms");
+    // readyState 0 時被改成 1x：不可自動套用、不計改回，也不取消歸零計時；到期時速度不在目標 → 不歸零。
+    await fake.tick(5000, 100);
+    await fake.eval(() => {
+      T.video().setReady(0);
+      T.revert(1);
+    });
+    await fake.tick(6000, 100);
+    await fake.eval(() => {
+      T.video().setReady(4);
+      T.fire("playing");
+    });
+    let elapsed = 0;
+    while ((await fake.rate()) !== 1.5 && elapsed < 5000) {
+      await fake.tick(25);
+      elapsed += 25;
+    }
+    assert.ok(Math.abs(elapsed - 400) <= 50, `未歸零，第 2 次退避約 400 ms，實際 ${elapsed} ms`);
+    // 回到目標後連續 10 秒未被改回 → 歸零，下次改回又是 200 ms。
+    await fake.tick(10200, 100);
+    assert.ok(Math.abs((await measureRevertDelay(fake)) - 200) <= 50, "回到目標 10 秒後歸零");
   });
 });

@@ -220,6 +220,7 @@ pointer-events:none;overflow-wrap:anywhere}`;
     let lastIntentAt = null;
     let lastNextClickAt = Number.NEGATIVE_INFINITY;
     let menuIds = [];
+    // 情境以 video 元素為 key 保存（SPEC §4.2）；媒體事件經此對應目前情境，元素移除後可被回收。
     const contexts = new WeakMap();
     const speedToasted = new WeakMap();
     const clickedButtons = new WeakSet();
@@ -286,6 +287,7 @@ pointer-events:none;overflow-wrap:anywhere}`;
         transitionExpired: false,
         transitionTimer: 0,
         manual: Boolean(inherit.manual),
+        // manualRate 只用於 emptied 後同一集重建情境時繼承手動速度（SPEC §4.2）。
         manualRate: inherit.manual ? inherit.manualRate : null,
         manualInherited: Boolean(inherit.manual),
         target: null,
@@ -425,6 +427,11 @@ pointer-events:none;overflow-wrap:anywhere}`;
       }
     }
 
+    // 非選單／開關指令的套用，遇到使用者已手動改速時一律讓步、不寫入（Q5，T316 M1）。
+    function yieldsToManual(ctx, options) {
+      return ctx.manual && !options.command;
+    }
+
     function applyRate(ctx, rate, options = {}) {
       ctx.target = rate;
       if (ctx.applying) {
@@ -460,6 +467,7 @@ pointer-events:none;overflow-wrap:anywhere}`;
         setTimer(() => {
           if (ctx.dead) return finishApply(ctx, rate, false, options);
           if (ratesClose(video.playbackRate, rate)) return finishApply(ctx, rate, false, options);
+          if (yieldsToManual(ctx, options)) return finishApply(ctx, rate, false, options);
           writeVideoRate(ctx, ctx.target);
           finishApply(ctx, rate, true, options);
         }, API_VERIFY_DELAY_MS);
@@ -467,7 +475,10 @@ pointer-events:none;overflow-wrap:anywhere}`;
       }
 
       // rate > 2：API 先設 2，再直接寫目標，250 ms 後補寫一次。
-      setMark(ctx, [API_MAX_RATE, rate], Number.POSITIVE_INFINITY);
+      // 中間值 2 只在首次套用的第 1 步到 250 ms 檢查完成前接受；改回後的重套只接受目標（SPEC §4.3，T316 L2）。
+      const acceptsIntermediate = !options.revert;
+      if (acceptsIntermediate) setMark(ctx, [API_MAX_RATE, rate], Number.POSITIVE_INFINITY);
+      else setMark(ctx, [rate], now() + SCRIPT_WRITE_WINDOW_MS);
       const called = callSetRate(player, API_MAX_RATE);
       try {
         video.playbackRate = rate;
@@ -476,11 +487,9 @@ pointer-events:none;overflow-wrap:anywhere}`;
       }
       setTimer(() => {
         if (ctx.dead) return finishApply(ctx, rate, !called, options);
-        if (ratesClose(video.playbackRate, rate)) {
-          setMark(ctx, [API_MAX_RATE, rate], now());
-        } else {
-          writeVideoRate(ctx, ctx.target);
-        }
+        if (acceptsIntermediate) setMark(ctx, [API_MAX_RATE, rate], now());
+        if (yieldsToManual(ctx, options)) return finishApply(ctx, rate, !called, options);
+        if (!ratesClose(video.playbackRate, rate)) writeVideoRate(ctx, ctx.target);
         finishApply(ctx, rate, !called, options);
       }, API_VERIFY_DELAY_MS);
     }
@@ -503,9 +512,11 @@ pointer-events:none;overflow-wrap:anywhere}`;
       }
       // 流程結束前以最新目標再檢查一次；只有速度不符或有待辦的 API 同步時才再走一次。
       const pending = ctx.rerunOptions || {};
+      const merged = { ...options, ...pending };
       const needsRerun = ctx.rerun && (pending.sync || !ratesClose(ctx.video.playbackRate, ctx.target));
-      if (needsRerun || (ctx.target !== rate && !ratesClose(ctx.video.playbackRate, ctx.target))) {
-        runApply(ctx, { ...options, ...pending });
+      const targetChanged = ctx.target !== rate && !ratesClose(ctx.video.playbackRate, ctx.target);
+      if ((needsRerun || targetChanged) && !yieldsToManual(ctx, merged)) {
+        runApply(ctx, merged);
       } else {
         ctx.rerun = false;
         ctx.rerunOptions = null;
@@ -542,6 +553,7 @@ pointer-events:none;overflow-wrap:anywhere}`;
     }
 
     // ── 改回退避（SPEC §4.5、§12.1）──
+    // 10 秒後速度仍等於目標才歸零；到期時不等於目標就不歸零，等下次回到目標再重新計時（SPEC §4.5、§12.1）。
     function scheduleRevertReset(ctx) {
       if (ctx.resetTimer) clearTimer(ctx.resetTimer);
       ctx.resetTimer = setTimer(() => {
@@ -571,6 +583,8 @@ pointer-events:none;overflow-wrap:anywhere}`;
         clearTimer(ctx.resetTimer);
         ctx.resetTimer = 0;
       }
+      // 套用進行中：該流程的 250 ms 檢查與結束前重新檢查會處理這次改回，不另計數。
+      // 退避等待中：已排定的重套會處理，合併為同一次改回、不重複計數（T316 L3）。
       if (ctx.applying || ctx.backoffTimer) return;
       if (ctx.reverts >= MAX_REVERTS) {
         ctx.abandoned = true;
@@ -583,7 +597,8 @@ pointer-events:none;overflow-wrap:anywhere}`;
         ctx.backoffTimer = 0;
         if (ctx.dead || ctx !== current) return;
         if (ratesClose(ctx.video.playbackRate, settings.defaultSpeed)) {
-          scheduleRevertReset(ctx);
+          // 延遲期間速度已自行回到目標：歸零計時應已由 onRateChange 啟動，未啟動才補上（SPEC §12.1）。
+          if (!ctx.resetTimer) scheduleRevertReset(ctx);
           return;
         }
         if (ctx.applying || !canAutoApply(ctx)) return;
@@ -593,8 +608,8 @@ pointer-events:none;overflow-wrap:anywhere}`;
 
     // ── 媒體事件（document capture，SPEC §4.4）──
     function onMediaEvent(event) {
-      const ctx = current;
-      if (!ctx || event.target !== ctx.video) return;
+      const ctx = contexts.get(event.target);
+      if (!ctx || ctx !== current) return;
       if (parseWatchId(window.location.pathname) === null) {
         clearContext();
         return;
@@ -631,6 +646,8 @@ pointer-events:none;overflow-wrap:anywhere}`;
     function onRateChange(ctx) {
       if (ctx.transitional) return;
       const rate = ctx.video.playbackRate;
+      // 觀察到速度等於目標即開始（或重新開始）10 秒歸零計時（SPEC §12.1，T316 L1）。
+      if (ctx.reverts > 0 && !ctx.manual && ratesClose(rate, settings.defaultSpeed)) scheduleRevertReset(ctx);
       const kind = classifyRateChange({ rate, mark: ctx.mark, now: now(), lastIntentAt });
       if (kind === "script") return;
       if (kind === "manual") {
@@ -754,7 +771,7 @@ pointer-events:none;overflow-wrap:anywhere}`;
       if (previous.speedEnabled && !next.speedEnabled) {
         if (ctx) {
           cancelBackoff(ctx);
-          applyRate(ctx, 1);
+          applyRate(ctx, 1, { command: true });
         }
         return;
       }
@@ -764,7 +781,7 @@ pointer-events:none;overflow-wrap:anywhere}`;
         if (!remote) markToasted(ctx);
         ctx.target = next.defaultSpeed;
         if (canApplyNow(ctx) && !ratesClose(ctx.video.playbackRate, next.defaultSpeed))
-          applyRate(ctx, next.defaultSpeed);
+          applyRate(ctx, next.defaultSpeed, { command: true });
         return;
       }
       if (previous.defaultSpeed !== next.defaultSpeed) {
@@ -776,7 +793,7 @@ pointer-events:none;overflow-wrap:anywhere}`;
         markToasted(ctx);
         ctx.target = next.defaultSpeed;
         if (canApplyNow(ctx) && !ratesClose(ctx.video.playbackRate, next.defaultSpeed))
-          applyRate(ctx, next.defaultSpeed);
+          applyRate(ctx, next.defaultSpeed, { command: true });
       }
     }
 
@@ -834,7 +851,7 @@ pointer-events:none;overflow-wrap:anywhere}`;
       requestScan();
     }
 
-    return { start, contexts };
+    return { start };
   }
 
   function bootstrap() {

@@ -316,20 +316,11 @@ test("parseWatchId 只接受 /watch/<數字>", () => {
   assert.equal(parseWatchId("/tw/watch/1"), null);
 });
 
-test("A23(c) 預備檢查：共用 composable 與舊程式未被修改", () => {
+// 只檢查共用 composable／lib；舊 Netflix 檔案將於 SPEC §11（T318）刪除，屆時以 A23(a)(b) 的 git grep 驗證。
+test("A23(c) 預備檢查：共用 composable 與 lib 未被修改", () => {
   const diff = execFileSync(
     "git",
-    [
-      "diff",
-      "--name-only",
-      "4653af49eea3ae26c8c6f17394f3f175fb606ff7",
-      "--",
-      "src/composable",
-      "src/lib",
-      "src/netflix-enhancer.tsx",
-      "dist",
-      "specs",
-    ],
+    ["diff", "--name-only", "4653af49eea3ae26c8c6f17394f3f175fb606ff7", "--", "src/composable", "src/lib"],
     { cwd: fileURLToPath(new URL("../../", import.meta.url)), encoding: "utf8" },
   );
   assert.equal(diff.trim(), "");
