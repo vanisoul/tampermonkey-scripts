@@ -1,0 +1,65 @@
+# Bilibili Manga Timeout Fix
+
+延長 [Bilibili 漫畫](https://manga.bilibili.com/)閱讀器 XHR 的逾時時間（timeout），減少網路慢的時候出現「漫画阅读器初始化失败」或單頁圖片「载入失败了」的情況。
+
+原生 JavaScript userscript，主檔 [`bilibili-manga-timeout-fix.user.js`](bilibili-manga-timeout-fix.user.js) 就是安裝檔，不需要建置。行為規格見 [SPEC.md](SPEC.md)。
+
+## 和舊版的差別
+
+| | 舊版 1.0（`dist/src/bilibili-manga-timeout-fix.js`） | 新版 2.0.0 |
+| --- | --- | --- |
+| 延長範圍 | 只有 timeout 在 0～5000 ms 的請求 | timeout 大於 0 且小於目標值的請求，**包含 15000 ms 的漫畫圖片** |
+| 目標值 | 固定 60 秒 | 30／60／120 秒可選，預設 60 秒 |
+| console 輸出 | 每次都印 | 預設不印；開啟除錯紀錄才印，網址的 query 會遮蔽 |
+| 設定 | 無 | 油猴選單，立即生效 |
+
+## 安裝
+
+1. 安裝 Tampermonkey。
+2. 開啟本儲存庫 `bilibili-manga/bilibili-manga-timeout-fix.user.js` 的 **Raw** 版本交給 Tampermonkey 安裝，或在 Tampermonkey 新增腳本後貼上整份檔案並儲存。
+3. **到 Tampermonkey 的「已安裝腳本」停用或刪除舊的「Bilibili Manga Timeout Fix」1.0。**
+   - 新版的 `@namespace` 是 `https://github.com/vanisoul/bilibili-manga-timeout-fix`，舊版是 `local`。Tampermonkey 用 `@name`＋`@namespace` 辨識腳本，所以新版**不會升級或取代舊版**，而是裝成另一支同名腳本，清單裡會同時出現兩支「Bilibili Manga Timeout Fix」（版本 1.0 和 2.0.0）。
+   - **新舊版不要同時啟用**：兩者都會攔截 `XMLHttpRequest.prototype.send`，同時啟用會互相干擾（例如新版關閉或目標設 30 秒時，舊版仍可能把 5 秒以下的改成 60 秒），舊版也會一直在 console 輸出。
+4. 重新整理 `https://manga.bilibili.com/` 的頁面。
+
+## 使用
+
+安裝後預設就會生效，不需要任何操作。在漫畫頁點 Tampermonkey 圖示，可以看到三個選單項目，標題會顯示目前狀態：
+
+| 選單 | 預設 | 說明 |
+| --- | --- | --- |
+| 逾時延長：開啟／關閉 | 開啟 | 整個功能的開關 |
+| 目標逾時：60 秒 | 60 秒 | 每點一次依 30 → 60 → 120 → 30 秒切換 |
+| 除錯紀錄：開啟／關閉 | 關閉 | 開啟後，每次延長都會在開發者工具的 console 印出 `[BiliManga] timeout 原值 → 新值 網址`，網址的 query 會顯示成 `?<redacted>` |
+
+- 變更設定後畫面右上角會短暫顯示提示（約 2.5 秒），不會搶走輸入焦點，也不會擋住下方的點擊。平常延長時不會有任何提示。
+- 設定在**目前分頁立即生效**，下一個請求就會套用，不需要重新整理；已經送出的請求不受影響。
+- 同時開多個分頁時，其他分頁要重新整理或下次點選單時才會讀到新設定。點選單時會先讀取最新的儲存值再切換，所以不會用舊設定蓋掉其他分頁剛改的值；但在那之前，其他分頁的選單標題和延長行為仍是舊設定。
+- 設定存在 Tampermonkey 的腳本儲存空間（key：`bilibili-manga-timeout-fix:v2:settings`）。
+
+延長規則：請求原本的 timeout 大於 0 且小於目標值時，改成目標值；timeout 為 0（不限時）或已經大於等於目標值時不動。不處理 `fetch`，也不會在逾時後自動重試。
+
+## 驗證
+
+在 repo 根目錄執行（不需要改根目錄的 `package.json`）：
+
+```sh
+node --check bilibili-manga/bilibili-manga-timeout-fix.user.js
+node --test bilibili-manga/tests/*.test.mjs
+```
+
+- `tests/core.test.mjs`：單元測試，用 `node:vm` 載入主檔，測延長條件、設定正規化、選單、除錯紀錄、網址遮蔽、重複安裝。
+- `tests/browser.test.mjs`：瀏覽器模擬測試，使用本機已有的 Playwright 與 Chromium（不會下載瀏覽器），開本機 HTTP 測試頁並模擬 GM API。包含 timeout 5000／延遲 8 秒與 timeout 15000／延遲 20 秒的比較，所以大約要跑 25 秒。可用環境變數覆寫路徑：
+  - `PLAYWRIGHT_MODULE`：Playwright 套件目錄，預設 `~/.npm/_npx/5c7e3b7cfdc5b0e3/node_modules/playwright`
+  - `CHROMIUM_PATH`：Chromium 執行檔，預設 `~/.cache/ms-playwright/chromium-1243/chrome-linux64/chrome`
+  - 找不到時這 3 個測試會**失敗**，並列出找不到的變數與路徑。只有設定 `SKIP_BROWSER=1` 時才會跳過（顯示為 skipped），例如 `SKIP_BROWSER=1 node --test bilibili-manga/tests/*.test.mjs`。完整驗證要看到 `skipped 0`。
+- `tests/live-probe.mjs`：選用的實站驗證工具，不會被上面的指令執行。結果見 [research/2026-12-05-v2-live-verification.md](research/2026-12-05-v2-live-verification.md)。
+
+## 限制與驗證界線
+
+- **尚未在真正的 Tampermonkey 擴充功能上驗證。** 自動測試與實站驗證都是用 Playwright 在頁面主世界注入，並以替身模擬 GM API 與 `unsafeWindow`；Tampermonkey 選單和提示沒有在實際擴充功能中點過。
+- 執行環境是 `@sandbox raw`，會注入頁面本身的 context（MAIN_WORLD）。2026-12-05（台灣時間，UTC 2026-12-04 17:39）用 `curl -D -` 檢查 `https://manga.bilibili.com/` 與閱讀頁 `https://manga.bilibili.com/mc26908/352109`：回應沒有 `Content-Security-Policy`（也沒有 `-Report-Only`）標頭，HTML 也沒有 `<meta http-equiv="Content-Security-Policy">`。官方文件寫明 raw 只有在「無法注入 MAIN_WORLD（例如因為 CSP）」時才會退到其他 sandbox，所以目前預期 raw 會在 MAIN_WORLD 執行。網站之後如果加上 CSP，這個前提就要重新確認。
+- 只在 Chromium 驗證過。Firefox 上如果 Tampermonkey 沒有把腳本注入頁面 context（例如網站日後加上 CSP，導致退到 sandbox），延長可能不生效，細節見 [SPEC.md](SPEC.md) 的「Firefox／Chrome 差異風險」。
+- 實站只測了未登入、一部作品的預告話；登入後的付費章節與行動版沒有測。
+- 延長逾時只是讓網站等久一點，無法讓網路變快；伺服器真的沒有回應時，最後仍會逾時。
+- `api.bilibili.com/x/kv-frontend`（原本 2 秒）也會一起延長，目前看來無害。
