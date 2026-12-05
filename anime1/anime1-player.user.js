@@ -15,6 +15,9 @@
 // @license      MIT
 // ==/UserScript==
 
+// 注意：Anime1.me 已停站（2026-12-05 起持續回 Cloudflare 522），此改版尚未在實站驗證，
+// 僅通過本機模擬頁測試。如未來復站，再依 README「待實站驗證」清單重新確認。
+
 (function () {
 "use strict";
 

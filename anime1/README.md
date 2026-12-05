@@ -1,5 +1,7 @@
 # Anime1 播放增強
 
+> **注意：Anime1.me 已停站**（2026-12-05 起持續回 Cloudflare 522），此改版**尚未在實站驗證**，只通過本機模擬頁測試。如未來復站，再依下方[待實站驗證](#待實站驗證)清單重新確認。
+
 原生 JavaScript userscript，可安裝檔就是 [`anime1-player.user.js`](anime1-player.user.js)：不需要建置，沒有 React、MUI、`@require` 或其他外部依賴。規格見 [SPEC.md](SPEC.md)。
 
 ## 安裝

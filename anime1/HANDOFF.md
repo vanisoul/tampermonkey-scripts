@@ -36,7 +36,7 @@
 
 - 已確認：分類頁跳下一集連結（a）；新增吐司、倒數、快退、預設速度，不做自動全螢幕；新名稱新 key、不遷移、不提醒；根目錄 README 不改。
 - 數值設定採小型設定視窗（調度者選定，使用者未反對前照此實作）。
-- anime1.me 目前回 522，實站驗收待站台恢復（README「待實站驗證」清單、`research/evidence/probe.cjs`）。
+- Anime1.me 已停站（2026-12-05 起 522）；已在腳本與 README 註明「尚未實站驗證，如未來復站再行確認」。實站驗收待復站（README「待實站驗證」清單、`research/evidence/probe.cjs`）。
 - 全部成果在 `feat/anime1-native`，未 merge／push。
 
 ## Lessons
