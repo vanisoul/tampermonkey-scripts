@@ -1,4 +1,4 @@
-// LINE TV 增強功能 2.0.0 實站自動測試（SPEC §9 自動測試 1–13）
+// LINE TV 增強功能 2.1.0 實站自動測試（SPEC §8 自動測試 1–6、8–16）
 // - 用 GM shim 在 document-idle（DOMContentLoaded 後）把 linetv-enhancer.user.js 注入 https://www.linetv.tw/
 // - 只使用未登入可觀看的免費集數；只按登入提示的「直接觀看」；不點廣告、不繞過付費或 CAPTCHA。
 // 用法：node linetv/test/run-live.mjs
@@ -43,8 +43,7 @@ const TEST_NAMES = {
   4: "preroll 期間按 j 不快轉，提示「廣告播放中，未快轉」",
   5: "Ctrl+J、Shift+J、按住不放（repeat）不處理",
   6: "在輸入框中按 j 不處理",
-  7: "暫停廣告隱藏；選單關閉後恢復站方原本行為",
-  8: "選單三項文字、點擊效果、id 不變、秒數循環",
+  8: "選單兩項文字、點擊效果、id 不變、秒數循環",
   9: "設定正規化",
   10: "跨分頁同步（模擬值變更）",
   11: "全螢幕時吐司掛在全螢幕元素底下",
@@ -52,7 +51,7 @@ const TEST_NAMES = {
   13: "無播放器頁面按 j 不 preventDefault",
   14: "片尾保護：少跳時顯示實際秒數（最少 1）；最後 1 秒內不快轉",
   15: "按鍵設定實際生效（K → 按 k 快轉、按 j 不會）",
-  16: "保守 GM shim：選單項目總數維持 3；GM_addStyle 回傳 undefined 時開關仍有效",
+  16: "保守 GM shim：多次切換後選單項目總數維持 2",
 };
 const runTest = async (id, fn) => {
   try {
@@ -109,7 +108,7 @@ const buildInitScript = (seed) => `(() => {
   const store = new Map(Object.entries(${JSON.stringify(seed)}));
   const valueListeners = [];
   const menu = new Map();
-  const shim = { store, menu, setLog: [], menuLog: [], styleLog: [], errors: [] };
+  const shim = { store, menu, setLog: [], menuLog: [], errors: [] };
   let autoId = 0;
   const fire = (key, oldValue, newValue, remote) => {
     for (const l of valueListeners) if (l.key === key) {
@@ -122,14 +121,6 @@ const buildInitScript = (seed) => `(() => {
     store.set(key, value);
     shim.setLog.push({ key, value });
     setTimeout(() => fire(key, old, value, false), 0); // Tampermonkey 本分頁寫入也會觸發 listener（remote=false）
-  };
-  // 保守行為：回傳 undefined（官方文件對回傳值說法不一致）
-  window.GM_addStyle = (css) => {
-    const s = document.createElement("style");
-    s.textContent = css;
-    (document.head || document.documentElement).appendChild(s);
-    shim.styleLog.push(css);
-    return undefined;
   };
   // 保守行為：只有傳入「先前回傳的 id」才原地更新；其他情況（含第一次帶自訂 id）一律產生新的數字 id
   window.GM_registerMenuCommand = (name, fn, options) => {
@@ -191,11 +182,6 @@ const currentToast = (page) =>
     const h = document.querySelector("[data-linetv-enhancer-toast]");
     return h ? h.shadowRoot?.querySelector(".toast")?.textContent : null;
   });
-const adHideState = (page) =>
-  page.evaluate(() => ({
-    hideAttr: document.documentElement.hasAttribute("data-linetv-enhancer-hide-pause-ad"),
-    styleCount: [...document.querySelectorAll("style")].filter((s) => s.textContent.includes(".vjs-overlay-pause-ad")).length,
-  }));
 let menuEvidence16 = null;
 const menuItems = (page) => page.evaluate(() => window.__gmShim.menuItems());
 const clickMenu = (page, id) => page.evaluate((i) => window.__gmShim.clickMenu(i), id);
@@ -248,26 +234,37 @@ const waitMainPlaying = (page, timeout = 60000) =>
     null,
     { timeout, polling: 250 },
   );
-const ensurePlaying = async (page) => {
-  const s = await videoState(page);
-  if (s && s.paused) await page.evaluate(() => document.querySelector("video#player_html5_api").play().catch(() => {}));
-  await waitMainPlaying(page, 30000);
-};
-// 等主片播放：廣告結束後主片若停在暫停狀態（headless 偶發），呼叫 play() 並記錄次數
-const waitPlayingRecover = async (page, timeoutMs = 90000) => {
-  const deadline = Date.now() + timeoutMs;
+// 等主片播放：期間若遇到廣告（preroll 或站方中段廣告）就等它結束；
+// 廣告結束後主片若停在暫停狀態（headless 偶發），呼叫 play() 並記錄次數
+const playbackWaits = [];
+const waitPlayingRecover = async (page, timeoutMs = 90000, label = null) => {
+  const t0 = Date.now();
+  const deadline = t0 + timeoutMs;
   let manualPlay = 0;
+  let adSeen = false;
+  const s0 = await videoState(page);
+  if (s0 && s0.paused && !s0.ad) {
+    manualPlay++;
+    await page.evaluate(() => document.querySelector("video#player_html5_api").play().catch(() => {}));
+  }
   while (Date.now() < deadline) {
     const ok = await waitMainPlaying(page, 5000).then(() => true, () => false);
-    if (ok) return { manualPlay };
+    if (ok) {
+      const info = { manualPlay, adSeen, waitedMs: Date.now() - t0 };
+      if (label && (adSeen || info.waitedMs > 5000)) playbackWaits.push({ label, ...info });
+      return info;
+    }
     const s = await videoState(page);
+    if (s?.ad) adSeen = true;
     if (s && s.paused && !s.ad) {
       manualPlay++;
       await page.evaluate(() => document.querySelector("video#player_html5_api").play().catch(() => {}));
     }
   }
-  throw new Error(`主片未在 ${timeoutMs / 1000} 秒內開始播放（manualPlay=${manualPlay}）`);
+  throw new Error(`主片未在 ${timeoutMs / 1000} 秒內開始播放（manualPlay=${manualPlay}，adSeen=${adSeen}）`);
 };
+// 快轉後可能觸發站方中段廣告，最多等 240 秒
+const ensurePlaying = (page, label = "ensurePlaying") => waitPlayingRecover(page, 240000, label);
 // 播放頁起播：關閉登入提示 → 起播 → 等主片播放
 const startPlayback = async (page, timeoutMs = 240000) => {
   const dismissed = await dismissLoginPrompt(page);
@@ -468,38 +465,33 @@ await runTest(8, async () => {
     await page.waitForTimeout(200);
     const items = await menuItems(page);
     const store = await page.evaluate(() => Object.fromEntries(window.__gmShim.store));
-    const { hideAttr, styleCount } = await adHideState(page);
     const toast = await currentToast(page);
-    steps.push({ label, items, store, hideAttr, styleCount, toast });
+    steps.push({ label, items, store, toast });
     return steps.at(-1);
   };
   const ids = (await menuItems(page)).map((i) => i.id);
-  const [AD, SKIP, SEC] = ids;
+  const [SKIP, SEC] = ids;
   const checks = [];
   const expect = (label, cond, detail) => checks.push({ label, ok: !!cond, detail });
   const names = (s) => s.items.map((i) => i.name);
 
   const s0 = await record("初始");
-  expect("初始文字", JSON.stringify(names(s0)) === JSON.stringify(["✅ 隱藏暫停廣告", "✅ 快轉快捷鍵 J", "⏩ 快轉秒數：90 秒"]), names(s0));
-  const s1 = await record("廣告 → 關", AD);
-  expect("廣告關", names(s1)[0] === "⬜ 隱藏暫停廣告" && s1.toast === "已關閉隱藏暫停廣告" && s1.store.lineTvAdSkipEnabled === false && s1.hideAttr === false && s1.styleCount === 1, s1);
-  const s2 = await record("廣告 → 開", AD);
-  expect("廣告開", names(s2)[0] === "✅ 隱藏暫停廣告" && s2.toast === "已開啟隱藏暫停廣告" && s2.store.lineTvAdSkipEnabled === true && s2.hideAttr === true && s2.styleCount === 1, s2);
-  const s3 = await record("快轉 → 關", SKIP);
-  expect("快轉關", names(s3)[1] === "⬜ 快轉快捷鍵 J" && s3.toast === "已關閉快轉快捷鍵" && s3.store.lineTvVideoSkipEnabled === false, s3);
+  expect("初始文字（只有兩項）", JSON.stringify(names(s0)) === JSON.stringify(["✅ 快轉快捷鍵 J", "⏩ 快轉秒數：90 秒"]), names(s0));
+  const s1 = await record("快轉 → 關", SKIP);
+  expect("快轉關", names(s1)[0] === "⬜ 快轉快捷鍵 J" && s1.toast === "已關閉快轉快捷鍵" && s1.store.lineTvVideoSkipEnabled === false, s1);
   await page.waitForTimeout(2600);
   const offPress = await pressAndMeasure(page, "j", { waitMs: 800 });
   expect("快轉關閉時按 j 不處理（立即生效）", Math.abs(offPress.delta) < 3 && !prevented(offPress) && toastTexts(offPress).length === 0, {
     delta: offPress.delta,
     toasts: toastTexts(offPress),
   });
-  const s4 = await record("快轉 → 開", SKIP);
-  expect("快轉開", names(s4)[1] === "✅ 快轉快捷鍵 J" && s4.toast === "已開啟快轉快捷鍵" && s4.store.lineTvVideoSkipEnabled === true, s4);
+  const s2 = await record("快轉 → 開", SKIP);
+  expect("快轉開", names(s2)[0] === "✅ 快轉快捷鍵 J" && s2.toast === "已開啟快轉快捷鍵" && s2.store.lineTvVideoSkipEnabled === true, s2);
   const cycle = [];
   for (const expected of [120, 30, 60, 90]) {
     const s = await record(`秒數 → ${expected}`, SEC);
     cycle.push(s.store.lineTvSkipSeconds);
-    expect(`秒數 ${expected}`, names(s)[2] === `⏩ 快轉秒數：${expected} 秒` && s.toast === `快轉秒數：${expected} 秒` && s.store.lineTvSkipSeconds === expected, s);
+    expect(`秒數 ${expected}`, names(s)[1] === `⏩ 快轉秒數：${expected} 秒` && s.toast === `快轉秒數：${expected} 秒` && s.store.lineTvSkipSeconds === expected, s);
     if (expected === 30) {
       await page.waitForTimeout(2600);
       await ensurePlaying(page);
@@ -510,11 +502,11 @@ await runTest(8, async () => {
   const menuLog = await page.evaluate(() => window.__gmShim.menuLog);
   const finalIds = (await menuItems(page)).map((i) => i.id);
   const distinct = [...new Set(menuLog.map((l) => l.id))];
-  const firstThree = menuLog.slice(0, 3);
-  const laterOk = menuLog.slice(3).every((l) => l.update === true && ids.includes(l.requestedId));
-  expect("選單 id 不變（只有 3 個 id）", distinct.length === 3 && JSON.stringify(finalIds) === JSON.stringify(ids), { ids, finalIds, distinct, registrations: menuLog.length });
-  expect("第一次註冊不帶 id，之後都用先前回傳的 id 更新", firstThree.every((l) => l.requestedId === null) && laterOk, { firstThree, laterOk });
-  menuEvidence16 = { menuSizeAfterToggles: finalIds.length, registrations: menuLog.length, distinctIds: distinct, firstThree, laterAllUpdates: laterOk, adToggle: { off: { hideAttr: s1.hideAttr, styleCount: s1.styleCount }, on: { hideAttr: s2.hideAttr, styleCount: s2.styleCount } } };
+  const firstTwo = menuLog.slice(0, 2);
+  const laterOk = menuLog.slice(2).every((l) => l.update === true && ids.includes(l.requestedId));
+  expect("選單 id 不變（只有 2 個 id）", distinct.length === 2 && JSON.stringify(finalIds) === JSON.stringify(ids), { ids, finalIds, distinct, registrations: menuLog.length });
+  expect("第一次註冊不帶 id，之後都用先前回傳的 id 更新", firstTwo.every((l) => l.requestedId === null) && laterOk, { firstTwo, laterOk });
+  menuEvidence16 = { menuSizeAfterToggles: finalIds.length, registrations: menuLog.length, distinctIds: distinct, firstTwo, laterAllUpdates: laterOk };
   const ok = checks.every((c) => c.ok);
   return { status: ok ? "PASS" : "FAIL", evidence: { checks: ok ? checks.map((c) => ({ label: c.label, ok: c.ok })) : checks, secondsCycle: cycle, menuIds: ids } };
 });
@@ -573,8 +565,7 @@ await runTest(11, async () => {
   };
 });
 
-// ---- #3 暫停時按 j ＋ #7 暫停廣告 ----
-let pausedOk = false;
+// ---- #3 暫停時按 j ----
 await runTest(3, async () => {
   await page.waitForTimeout(2600);
   await ensurePlaying(page);
@@ -583,62 +574,10 @@ await runTest(3, async () => {
     await page.evaluate(() => document.querySelector("video#player_html5_api").pause());
   });
   await page.waitForFunction(() => document.querySelector("video#player_html5_api")?.paused, null, { timeout: 5000 });
-  pausedOk = true;
   await blurAll(page);
   const m = await pressAndMeasure(page, "j", { waitMs: 600 });
   const ok = m.before?.paused && Math.abs(m.delta) < 0.05 && !prevented(m) && toastTexts(m).includes("影片暫停中，未快轉");
   return { status: ok ? "PASS" : "FAIL", evidence: { before: m.before, delta: m.delta, keydowns: m.keydowns, toasts: toastTexts(m), screenshot: await shot(page, "03-paused") } };
-});
-
-await runTest(7, async () => {
-  if (!pausedOk) return { status: "BLOCKED", evidence: { reason: "無法暫停影片" } };
-  await page.waitForTimeout(2000);
-  const adState = () =>
-    page.evaluate(() => {
-      const el = document.querySelector(".vjs-overlay-pause-ad-pc");
-      if (!el) return null;
-      const r = el.getBoundingClientRect();
-      return {
-        display: getComputedStyle(el).display,
-        siteHidden: el.classList.contains("vjs-hidden"),
-        w: Math.round(r.width),
-        h: Math.round(r.height),
-        hasGptSlot: !!el.querySelector("[id^='div-gpt-ad']"),
-        hideAttr: document.documentElement.hasAttribute("data-linetv-enhancer-hide-pause-ad"),
-        styleCount: [...document.querySelectorAll("style")].filter((s) => s.textContent.includes(".vjs-overlay-pause-ad")).length,
-      };
-    });
-  const adMenuId = (await menuItems(page))[0].id;
-  const hiddenOn = await adState();
-  const shotOn = await shot(page, "07-paused-ad-hidden");
-  await clickMenu(page, adMenuId);
-  await page.waitForTimeout(800);
-  const off = await adState();
-  const shotOff = await shot(page, "07-paused-ad-site-default");
-  // 關閉狀態下「下一次暫停」的站方行為
-  await page.evaluate(() => document.querySelector("video#player_html5_api").play().catch(() => {}));
-  await waitMainPlaying(page, 30000).catch(() => {});
-  await page.waitForTimeout(2000);
-  await page.evaluate(() => document.querySelector("video#player_html5_api").pause());
-  await page.waitForTimeout(3000);
-  const offNextPause = await adState();
-  const shotOffNext = await shot(page, "07-paused-ad-site-default-next-pause");
-  await clickMenu(page, adMenuId);
-  await page.waitForTimeout(500);
-  const onAgain = await adState();
-  if (!hiddenOn) return { status: "BLOCKED", evidence: { reason: "頁面上找不到 .vjs-overlay-pause-ad-pc" } };
-  // 新 SPEC §9 #7：關閉後樣式不再作用，容器顯示與否只由站方的 vjs-hidden 決定；廣告位尺寸不列入驗收
-  const followsSite = (s) => (s.siteHidden ? s.display === "none" : s.display !== "none");
-  const ok =
-    hiddenOn.display === "none" && hiddenOn.hideAttr && hiddenOn.styleCount === 1 &&
-    !off.hideAttr && off.styleCount === 1 && followsSite(off) &&
-    !offNextPause.hideAttr && followsSite(offNextPause) &&
-    onAgain.display === "none" && onAgain.hideAttr && onAgain.styleCount === 1;
-  const note =
-    `關閉後容器由站方 vjs-hidden 控制（display=${off.display}，siteHidden=${off.siteHidden}）。` +
-    `廣告位尺寸不列入驗收（SPEC §3 已知限制）：關閉當下 ${off.w}×${off.h}、下一次暫停 ${offNextPause.w}×${offNextPause.h}；` +
-    "對照 diagnostics.pauseAdBaseline（一開始就關閉隱藏）";
-  return { status: ok ? "PASS" : "FAIL", evidence: { enabled: hiddenOn, disabled: off, disabledNextPause: offNextPause, reEnabled: onAgain, note, screenshots: [shotOn, shotOff, shotOffNext] } };
 });
 
 // ---- #14 片尾保護 ----
@@ -648,25 +587,37 @@ await runTest(14, async () => {
     x.playbackRate = 0.1; // 放慢播放，避免量測期間自然播到片尾
     x.play().catch(() => {});
   });
+  // 跳到距片尾 offset 秒處；若跳轉觸發站方中段廣告，等廣告結束後再跳一次（最多 3 次）
   const seekFromEnd = async (offset) => {
-    await page.evaluate(
-      (o) =>
-        new Promise((resolve) => {
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      await page.evaluate(
+        (o) =>
+          new Promise((resolve) => {
+            const x = document.querySelector("video#player_html5_api");
+            x.addEventListener("seeked", () => resolve(), { once: true });
+            x.playbackRate = 0.1;
+            x.currentTime = x.duration - o;
+            setTimeout(resolve, 10000);
+          }),
+        offset,
+      );
+      await page.waitForFunction(
+        () => {
           const x = document.querySelector("video#player_html5_api");
-          x.addEventListener("seeked", () => resolve(), { once: true });
-          x.currentTime = x.duration - o;
-          setTimeout(resolve, 10000);
-        }),
-      offset,
-    );
-    await page.waitForFunction(
-      () => {
+          return !x.seeking && x.readyState >= 2;
+        },
+        null,
+        { timeout: 20000, polling: 100 },
+      );
+      await waitPlayingRecover(page, 240000, `#14 seekFromEnd(${offset}) 第 ${attempt} 次`);
+      const s = await page.evaluate(() => {
         const x = document.querySelector("video#player_html5_api");
-        return !x.paused && !x.seeking && x.readyState >= 2;
-      },
-      null,
-      { timeout: 20000, polling: 100 },
-    );
+        x.playbackRate = 0.1;
+        return { remaining: x.duration - x.currentTime };
+      });
+      if (Math.abs(s.remaining - offset) <= 0.5) return;
+    }
+    throw new Error(`無法穩定跳到距片尾 ${offset} 秒處`);
   };
   await blurAll(page);
   const cases = {};
@@ -705,13 +656,13 @@ await runTest(14, async () => {
   return { status: ok ? "PASS" : "FAIL", evidence: { playbackRateDuringTest: rate, cases, screenshot: shotPath } };
 });
 
-mainErrors = { mainStart, pageErrorsMentioningScript: page.__pageErrors.filter((e) => /linetv-enhancer|toast|GM_/.test(e)), shimErrors: await page.evaluate(() => window.__gmShim.errors).catch((e) => [`無法讀取（${String(e).slice(0, 80)}）`]), singleToast };
+mainErrors = { mainStart, playbackWaits, pageErrorsMentioningScript: page.__pageErrors.filter((e) => /linetv-enhancer|toast|GM_/.test(e)), shimErrors: await page.evaluate(() => window.__gmShim.errors).catch((e) => [`無法讀取（${String(e).slice(0, 80)}）`]), singleToast };
 await main.context.close();
 } catch (error) {
   // 主流程中斷（例如 renderer crash）：尚未執行的主流程測試會在輸出時標為 BLOCKED
   mainFlowError = String(error?.stack || error).slice(0, 1500);
   console.log("主流程中斷：", mainFlowError.slice(0, 300));
-  mainErrors = { ...mainErrors, mainFlowError };
+  mainErrors = { ...mainErrors, playbackWaits, mainFlowError };
   await main.context.close().catch(() => {});
 }
 
@@ -734,8 +685,8 @@ await runTest(9, async () => {
     const stored = await p.evaluate(() => Object.fromEntries(window.__gmShim.store));
     const actual =
       c.field === "seconds"
-        ? Number(items[2].name.match(/：(\d+) 秒/)?.[1])
-        : items[1].name.match(/快轉快捷鍵 (\S+)$/)?.[1]?.toLowerCase();
+        ? Number(items[1].name.match(/：(\d+) 秒/)?.[1])
+        : items[0].name.match(/快轉快捷鍵 (\S+)$/)?.[1]?.toLowerCase();
     // 實際使用值以選單文字判讀（選單文字直接由腳本記憶體狀態產生）；同時確認正規化沒有寫回 GM
     out.push({ seed: c.seed, actual, expected: c.expected, menu: items.map((i) => i.name), setLog, storedUnchanged: JSON.stringify(stored) === JSON.stringify(c.seed), ok: actual === c.expected && setLog.length === 0 && JSON.stringify(stored) === JSON.stringify(c.seed) });
     await context.close();
@@ -753,8 +704,6 @@ await runTest(10, async () => {
     return p.evaluate((l) => ({
       label: l,
       menu: window.__gmShim.menuItems().map((i) => i.name),
-      hideAttr: document.documentElement.hasAttribute("data-linetv-enhancer-hide-pause-ad"),
-      styleCount: [...document.querySelectorAll("style")].filter((s) => s.textContent.includes(".vjs-overlay-pause-ad")).length,
       toastHosts: document.querySelectorAll("[data-linetv-enhancer-toast]").length,
     }), label);
   };
@@ -763,31 +712,28 @@ await runTest(10, async () => {
     await snap("秒數 → 60", "lineTvSkipSeconds", 60),
     await snap("快捷鍵 → k", "lineTvSkipHotkey", "k"),
     await snap("快轉 → false", "lineTvVideoSkipEnabled", false),
-    await snap("廣告 → false", "lineTvAdSkipEnabled", false),
-    await snap("廣告 → true", "lineTvAdSkipEnabled", true),
     await snap("秒數 → 999（不合法）", "lineTvSkipSeconds", 999),
   ];
   const toastLog = await p.evaluate(() => window.__toastLog.slice());
   await context.close();
   const m = steps.map((s) => s.menu);
   const ok =
-    ["lineTvAdSkipEnabled", "lineTvVideoSkipEnabled", "lineTvSkipHotkey", "lineTvSkipSeconds"].every((k) => listenerKeys.includes(k)) &&
-    m[0][2] === "⏩ 快轉秒數：60 秒" &&
-    m[1][1] === "✅ 快轉快捷鍵 K" &&
-    m[2][1] === "⬜ 快轉快捷鍵 K" &&
-    m[3][0] === "⬜ 隱藏暫停廣告" && steps[3].hideAttr === false && steps[3].styleCount === 1 &&
-    m[4][0] === "✅ 隱藏暫停廣告" && steps[4].hideAttr === true && steps[4].styleCount === 1 &&
-    m[5][2] === "⏩ 快轉秒數：90 秒" &&
+    listenerKeys.length === 3 &&
+    ["lineTvVideoSkipEnabled", "lineTvSkipHotkey", "lineTvSkipSeconds"].every((k) => listenerKeys.includes(k)) &&
+    m.every((items) => items.length === 2) &&
+    m[0][1] === "⏩ 快轉秒數：60 秒" &&
+    m[1][0] === "✅ 快轉快捷鍵 K" &&
+    m[2][0] === "⬜ 快轉快捷鍵 K" &&
+    m[3][1] === "⏩ 快轉秒數：90 秒" &&
     toastLog.length === 0;
   return { status: ok ? "PASS" : "FAIL", evidence: { listenerKeys, steps, toastsShown: toastLog.length } };
 });
 
-// ---- #15 按鍵設定實際生效 ＋ 補充：暫停廣告基準線（一開始就關閉隱藏，供 #7 對照）----
-let pauseAdBaseline;
+// ---- #15 按鍵設定實際生效 ----
 {
   let ctx;
   await runTest(15, async () => {
-    const { context, page: p } = await openPage({ lineTvAdSkipEnabled: false, lineTvSkipHotkey: "K" });
+    const { context, page: p } = await openPage({ lineTvSkipHotkey: "K" });
     ctx = { context, page: p };
     await p.goto(`${ORIGIN}${EPISODE}`, { waitUntil: "domcontentloaded", timeout: 60000 });
     const start = await startPlayback(p);
@@ -797,65 +743,39 @@ let pauseAdBaseline;
     const j = await pressAndMeasure(p, "j", { waitMs: 1000 });
     const k = await pressAndMeasure(p, "k", { waitMs: 1000 });
     const ok =
-      menu[1] === "✅ 快轉快捷鍵 K" &&
+      menu[0] === "✅ 快轉快捷鍵 K" &&
       Math.abs(j.delta) < 3 && !prevented(j) && toastTexts(j).length === 0 &&
       near(k.delta, 90, 4) && prevented(k) && toastTexts(k).includes("⏭️ 快轉 90 秒");
     return { status: ok ? "PASS" : "FAIL", evidence: { seed: { lineTvSkipHotkey: "K" }, start, menu, pressJ: { delta: j.delta, prevented: prevented(j), toasts: toastTexts(j) }, pressK: { delta: k.delta, prevented: prevented(k), toasts: toastTexts(k) } } };
   });
-  try {
-    if (!ctx) throw new Error("#15 context 未建立");
-    const p = ctx.page;
-    await ensurePlaying(p);
-    await p.waitForTimeout(2000);
-    await p.evaluate(() => document.querySelector("video#player_html5_api").pause());
-    await p.waitForTimeout(3000);
-    pauseAdBaseline = await p.evaluate(() => {
-      const el = document.querySelector(".vjs-overlay-pause-ad-pc");
-      const r = el?.getBoundingClientRect();
-      return el && { display: getComputedStyle(el).display, siteHidden: el.classList.contains("vjs-hidden"), w: Math.round(r.width), h: Math.round(r.height), gptIframe: !!el.querySelector("iframe") };
-    });
-    pauseAdBaseline.screenshot = await shot(p, "07-baseline-ad-hiding-off");
-  } catch (error) {
-    pauseAdBaseline = { error: String(error).slice(0, 300) };
-  }
   await ctx?.context.close();
 }
-console.log("pauseAdBaseline", JSON.stringify(pauseAdBaseline));
 
 // ---- #16 保守 GM shim ----
 await runTest(16, async () => {
   const { context, page: p } = await openPage({});
   await p.goto(`${ORIGIN}/`, { waitUntil: "domcontentloaded", timeout: 60000 });
   await p.waitForFunction(() => window.__gmShim?.loaded === true, null, { timeout: 30000 });
-  const initial = await p.evaluate(() => ({ menuLog: window.__gmShim.menuLog.slice(), styleLog: window.__gmShim.styleLog.length }));
+  const initial = await p.evaluate(() => ({ menuLog: window.__gmShim.menuLog.slice() }));
   const ids = (await menuItems(p)).map((i) => i.id);
-  const attrs = [];
-  for (let i = 0; i < 3; i++) {
-    await clickMenu(p, ids[0]);
-    await p.waitForTimeout(50);
-    attrs.push((await adHideState(p)).hideAttr);
-  }
-  for (let i = 0; i < 5; i++) await clickMenu(p, ids[2]);
-  for (let i = 0; i < 2; i++) await clickMenu(p, ids[1]);
+  for (let i = 0; i < 5; i++) await clickMenu(p, ids[1]);
+  for (let i = 0; i < 2; i++) await clickMenu(p, ids[0]);
   await p.waitForTimeout(200); // 讓 listener 觸發的重繪也跑完
-  const after = await p.evaluate(() => ({ items: window.__gmShim.menuItems(), registrations: window.__gmShim.menuLog.length, styleLog: window.__gmShim.styleLog.length }));
+  const after = await p.evaluate(() => ({ items: window.__gmShim.menuItems(), registrations: window.__gmShim.menuLog.length }));
   // shim 自我檢查：第一次帶自訂 id 會被忽略
   const shimSelfTest = await p.evaluate(() => {
     const r = window.GM_registerMenuCommand("shim 自我檢查", () => {}, { id: "custom-id" });
-    const s = window.GM_addStyle("/* shim */");
-    return { returnedId: r, ignoredCustomId: r !== "custom-id" && typeof r === "number", addStyleReturned: String(s) };
+    return { returnedId: r, ignoredCustomId: r !== "custom-id" && typeof r === "number" };
   });
   await context.close();
   const ok =
-    initial.menuLog.length === 3 && initial.menuLog.every((l) => l.requestedId === null) &&
-    initial.styleLog === 1 && after.styleLog === 1 &&
-    JSON.stringify(attrs) === JSON.stringify([false, true, false]) &&
-    after.items.length === 3 && JSON.stringify(after.items.map((i) => i.id)) === JSON.stringify(ids) &&
-    shimSelfTest.ignoredCustomId && shimSelfTest.addStyleReturned === "undefined" &&
-    menuEvidence16?.menuSizeAfterToggles === 3 && menuEvidence16?.laterAllUpdates === true;
+    initial.menuLog.length === 2 && initial.menuLog.every((l) => l.requestedId === null) &&
+    after.items.length === 2 && JSON.stringify(after.items.map((i) => i.id)) === JSON.stringify(ids) &&
+    shimSelfTest.ignoredCustomId &&
+    menuEvidence16?.menuSizeAfterToggles === 2 && menuEvidence16?.laterAllUpdates === true;
   return {
     status: ok ? "PASS" : "FAIL",
-    evidence: { initialRegistrations: initial.menuLog, addStyleCalls: after.styleLog, hideAttrAfterAdClicks: attrs, menuAfterToggles: after.items, registrations: after.registrations, shimSelfTest, fromTest8: menuEvidence16 },
+    evidence: { initialRegistrations: initial.menuLog, menuAfterToggles: after.items, registrations: after.registrations, shimSelfTest, fromTest8: menuEvidence16 },
   };
 });
 
@@ -890,7 +810,7 @@ const report = {
   environment: { episode: EPISODE, headless: HEADLESS, chromium: "CHROMIUM_PATH（本機路徑不記錄）", playwright: "PLAYWRIGHT_MODULE（本機路徑不記錄）", viewport: "1366x800", locale: "zh-TW", loadAvgAtStart: loadAtStart, loadAvgAtEnd: loadavg().map((n) => Math.round(n * 10) / 10) },
   injection: "GM shim（page.addInitScript，DOMContentLoaded 後執行 user.js，主世界；非 Tampermonkey sandbox）",
   summary,
-  diagnostics: { ...mainErrors, pauseAdBaseline },
+  diagnostics: { ...mainErrors },
   tests,
 };
 writeFileSync(join(RESULTS_DIR, "latest.json"), `${JSON.stringify(sanitize(report), null, 2)}\n`);
