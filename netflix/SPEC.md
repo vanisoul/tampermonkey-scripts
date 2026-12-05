@@ -2,7 +2,7 @@
 
 > 依據：`netflix/HANDOFF.md`「使用者決定」Q1–Q15（以此為準）；研究 `research/2026-12-05-legacy-behavior.md`（下稱〔舊碼〕，§7 缺陷 D1–D15、§10 建議）與 `research/2026-12-05-player-dom-research.md`（下稱〔DOM〕，§7 選擇器與訊號、§8 實測項 L1–L12）。
 > 取代舊版 `src/netflix-enhancer.tsx`（Netflix 增強器 1.0.0，TS／React）。
-> 狀態：草稿第 3 版（已通過 T303 三輪獨立審查），待使用者確認細部驗收條件後才實作。
+> 狀態：第 3 版，使用者已於 2026-12-05 確認（21b4ef6）；2.0.0 依此實作。
 
 ## 1. 交付
 
