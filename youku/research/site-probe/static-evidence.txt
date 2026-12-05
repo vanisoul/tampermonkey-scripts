@@ -1,0 +1,69 @@
+### js/youku-node__pc-playpage-v2__4.3.11__v2__static__js__Play.chunk.js :: /window\.videoPlayer=new window\.YoukuPlayer/
+@1744859: ckSpeed=this.props.playerOneClickSpeed),window.videoPlayer=new window.YoukuPlayer(document.querySelector("#ykPlayer"),u),window.YouKuBarrageCore&&window.YouKuBa
+
+### js/youku-node__pc-playpage-v2__4.3.11__v2__static__js__Play.chunk.js :: /window\.videoPlayer\.playByVid/
+@1735544: window.videoPlayer&&window.videoPlayer.playByVid(function(t){for(var e=1;e<argum
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /window\.YoukuPlayer=sb/
+@2133419: type.reload=function(){this._player&&this._player.reload()},t.prototype.setPlayHeadSkin=function(t){},t}();e.default=sb;window.YoukuPlayer=sb}]);
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /this\._player=new ob/
+@2122976: (e.fullscreenCtn=n),this._player=new ob(t,e),this.context=this._player.context,this.addEvent(),setTi
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /this\.context=t,t\.core=this/
+@1884700: Key.Error"}(Ag||(Ag={}));var Fg,Bg=function(){function t(t){this.context=t,t.core=this,this.eventBus=new s.a,this.listeners=[],this._currentTime=0,this.mediaEngine=o.b.NONE,this.cd
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /this\.core=new Bg/
+@2094542: nitCore=function(){var t=this;this.core=new Bg(this.context),this.core.on(fi.PlayerEvent.TIME_UPDATE,this.onTimeUpdate),this.core.on(fi.PlayerEvent.PLAYING,this.onPlaying),this.core.on(fi.PlayerEvent.PLAY,(function(){t.updateDurat
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /this\.onPlaying=function\(\)\{i\.updateDuration/
+@2092060: us.emit(t.code,t)}},this.onPlaying=function(){i.updateDuration(),i.context.debugLogger.log("playing"),i._sourceChangePending&&(i._sourceChan
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /yh=\{maxBufferLength/
+@1646301: "SEG",ph),yh={maxBufferLength:90,checkTimeout:3e3,maxDecodeBufferLength:30,mergeChunk:!0,autoCleanupChunk:!1,drmType:gd.c.NONE},vh=function(t){functio
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /a\.config=fh\(fh\(\{\},yh\),n\)/
+@1647062: der=i,a.type=e.type,a.config=fh(fh({},yh),n),a.transmuxer=o,a.track=e,a.monitor=
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /c\.start-e<this\.config\.maxBufferLength/
+@1655746: 1&&(c=this.mediaRanges[h],p=!0)}if(c)if(c.start-e<this.config.maxBufferLength||p){var f=this.segmentList.find((function(
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /o\.bufferLength<this\.config\.maxDecodeBufferLength/
+@1656372: }}else u={state:uh.OVERFLOW,id:c.id};if(o.bufferLength<this.config.maxDecodeBufferLength){var g=this.findMediaRange(l,t)
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /e\.timelineList\.push/
+@1669354: ame,t.exec)}))},e.prototype.initTimeline=function(t){var e=this;t.forEach((function(t){var i=new vh(t,e.loader,Th({drmType:e.config.drmType,segmentFilter:e.config.filters&&e.config.filters.segmentFilter},e.config.timeline),e.monitor,e.transmuxer);if(e.mediaEngine.createTrack(t.type,t.current.codec),e.timelineList.push(i),i.on(ch.MEDIA_REA
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /replaceManifest=function/
+@1671886: replaceManifest=function(t){this.timelineList=this.timelineList.filter((function(t){return t.destroy(),!1})),this.initManifest(t)},e}(fi.Eve
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /this\._core=new Mf/
+@1894182: ement)||this.mediaElement instanceof HTMLElement)&&this.attachMediaElement(this.mediaElement),this.context.config.environment==o.d.CarWeb?i.timeline={maxBufferLength:10}:b.isWin7()&&this.context.config.environment==o.d.PCWeb&&(i.timeline={maxBufferLength:20}),this._core=new Mf(i),this._state=Ii.START,this._core.muted=t
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /this\._proxy\?this\._proxy\.reloadProxy/
+@1892622: mediaElement=this.getMediaElement(t);var i={attached:this.mediaElement};t===o.b.HLS?(i.abr=!0,this.context.config.p2p&&(this._proxy?this._proxy.reloadProxy():this._proxy=new Dm({cna:this.context.cna,clientId:"20000011005abb70c3b0976b0d3742c428fb91586510c090a9",chunkEnabled:!0}),i
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /PCDNDataManager\.isSupported\(\)&&\(this\.player=t/
+@1828082: nction(t){"function"==typeof window.PCDNDataManager&&window.PCDNDataManager.isSupported()&&(this.player=t,this.monitor=this.player.mainController.monitor,this.addProxy())},e.protot
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /p2p:1/
+@974638: ccode:"0502",autoplay:!0,isInnerPlay:!1,p2p:1,playRecord:!0,playerMode:o.c.NORMA
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /this\.context\.config\.p2p=!1/
+@2074481: dexOf(a.code)>-1){switch(l){case o.a.ReloadSource:try{this.context.core.reset(),this.context.config.p2p=!1,-1===this.sta
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /ID="BufferRemoveController"/
+@1730735: unction(){function t(t){var e=this;this.ID="BufferRemoveController",this.config=t||{},this.bufferChangedEvent=function(t){e.timer||t!==fi.MediaType.MIXED&&t!==fi.MediaType.VIDEO||(e.timer=window.setTimeout((function(){e.cleanBuffer(),clearTimeout(e.timer),e.timer=null}),500))},this.bufferFullEvent=function(t){e.cleanBuffer()}}return t.prototype.reset=function(){},t.prototype.setConfig=function(t){t&&(this.config=Object.assign({},this.config,t))},t.prototyp
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /getRightRemoveTime=function/
+@1733835: getRightRemoveTime=function(t){for(var e=-1,i=this.mediaEngine.getBuffered(t),n=this.mediaEngine.currentTime,r=this.config&&this.config.maxBufferLength||90,o=i.toGap(),a=0;a<o.length;a++)if(o.end(a)-o.start(a)>3&&n+r<o.end(a)){e=o.end(a);break}return e},t.prot
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /n\.maxBufferLength=t\.timeline\.maxBufferLength/
+@1740251: .latencyController)),!this.bufferRemoveController){var n=Rf({},t.bufferRemove);t.timeline&&t.timeline.maxBufferLength&&(n.maxBufferLength=t.timeline.maxBufferLength),this.bufferRemoveController=new Pf
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /t\.lastBufferInfo\[i\.type\]=\{bufferLength/
+@1767317: .Length-l.rangeLength)>.04)&&(t.lastBufferInfo[i.type]={bufferLength:s.bufferLength,bufferEnd:s.bufferEnd,rangeLength:a.Length},t.mixedTrack||t.eventB
+
+### js/kplayer__kuplayer__4.25.1-xmedia__index.js :: /t\.PLAYING="playing",t\.SEEKING/
+@988189: i=i(37);!function(t){t.NOT_START="notstart",t.START="start",t.PLAYING="playing",t.SEEKING="seeking",t.PAUSED="paused",t.ERROR="error",t.PLAY_END="playend",t.TRIAL_END="trialend"}(Ii||(Ii={})),function
+

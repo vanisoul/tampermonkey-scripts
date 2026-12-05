@@ -1,0 +1,7 @@
+# js/ 內第三方公開 JS 不進 Git（約 6.3MB）；需要重跑 static-evidence.sh 時依下列網址下載到 js/，再以 sha256sums.txt 核對
+https://g.alicdn.com/kplayer/kuplayer/4.25.1-xmedia/index.js	js/kplayer__kuplayer__4.25.1-xmedia__index.js
+https://g.alicdn.com/youku-node/pc-playpage-v2/4.3.11/v2/static/js/Play.chunk.js	js/youku-node__pc-playpage-v2__4.3.11__v2__static__js__Play.chunk.js
+https://g.alicdn.com/kplayer/index-player/0.0.22/index.js	js/kplayer__index-player__0.0.22__index.js
+https://g.alicdn.com/player/ykplayer/0.5.81/done_aes-secret_.js	js/player__ykplayer__0.5.81__done_aes-secret_.js
+https://g.alicdn.com/xmedia/mds/0.1.2/main.js	js/xmedia__mds__0.1.2__main.js
+https://g.alicdn.com/xmedia/yksdk/0.0.60/playersdk.js	js/xmedia__yksdk__0.0.60__playersdk.js
