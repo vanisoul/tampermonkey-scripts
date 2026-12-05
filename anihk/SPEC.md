@@ -1,27 +1,29 @@
 # ANIHK Streaming Enhancer：實作規格
 
-## 0.2.1 範圍與優先決策
+## 0.2.2 範圍與優先決策
 
-1. 使用原生 ES2022 JavaScript 模組，打包單一 `.user.js`，不影響既有 TypeScript／Rollup 入口。
+1. 使用原生 ES2022 JavaScript，直接維護單一 `anihk/anihk-streaming-enhancer.user.js`，不需建置或打包。
 2. 使用者補充要求優先於原始規格的 TTL 與 SWR：localStorage 永久保留查詢紀錄，只有手動重抓才重查；空結果、錯誤與中斷同樣不自動重抓。
 3. 先顯示雙來源連結，再主動補找缺少的巴哈、YouTube、Crunchyroll。官方搜尋不表示地區授權驗證，遇安全驗證或無公開結果即降級。
 4. 預設只有地區與觀看連結、重抓及詳細入口；來源、候選與狀態收進詳細。設定、快取及匯入匯出由 Tampermonkey 選單管理。
 
-## 模組邊界
+## 區段邊界
 
-| 檔案 | 責任 |
+單一檔案依下列區段排列（以 `// ── 名稱 ──` 註解分隔），各區段責任如下：
+
+| 區段 | 責任 |
 | --- | --- |
-| `src/anihk-streaming/config.js` | 平台網域白名單、地區、設定、網址分類 |
-| `core.js` | JSON-LD／作品資訊、名稱與版本配對、資料正規化、來源合併、快取結構驗證 |
-| `request.js` | 匿名 GM 請求、3 個並行上限、15 秒獨立逾時計時器、退避重試 |
-| `providers/acgsecrets.js` | 季度表定位、作品頁解析、地區與版權持有人 |
-| `providers/anime-library.js` | 公開搜尋、詳細頁 JSON-LD、線上觀看區解析 |
-| `providers/official.js` | 巴哈公開搜尋、YouTube 官方頻道與正片配對、Crunchyroll 受限降級 |
-| `service.js` | 雙來源先回報、缺平台才補找、快取與失敗保留 |
-| `panel.js` | Shadow DOM、簡潔連結列與詳細模式 |
-| `menu.js` | Tampermonkey 管理操作與設定開關 |
-| `main.js` | SPA 掛載、手動操作、選單、目前作品生命週期 |
-| `scripts/build-anihk.mjs` | Bun 打包 IIFE 並保留 metadata |
+| `config` | 平台網域白名單、地區、設定、網址分類 |
+| `core` | JSON-LD／作品資訊、名稱與版本配對、資料正規化、來源合併、快取結構驗證 |
+| `request` | 匿名 GM 請求、3 個並行上限、15 秒獨立逾時計時器、退避重試 |
+| `providers/acgsecrets` | 季度表定位、作品頁解析、地區與版權持有人 |
+| `providers/anime-library` | 公開搜尋、詳細頁 JSON-LD、線上觀看區解析 |
+| `providers/official` | 巴哈公開搜尋、YouTube 官方頻道與正片配對、Crunchyroll 受限降級 |
+| `service` | 雙來源先回報、缺平台才補找、快取與失敗保留 |
+| `panel` | Shadow DOM、簡潔連結列與詳細模式 |
+| `menu` | Tampermonkey 管理操作與設定開關 |
+| 啟動（`bootstrap()`） | SPA 掛載、手動操作、選單、目前作品生命週期 |
+| `/* TEST_EXPORTS */` | 測試標記；只由 `anihk/tests/load-userscript.mjs` 在記憶體中替換，正式執行時為註解 |
 
 ## 資料契約
 

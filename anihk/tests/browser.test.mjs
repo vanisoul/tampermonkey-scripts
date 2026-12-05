@@ -1,30 +1,15 @@
 import assert from "node:assert/strict";
-import { readFile, writeFile, mkdtemp, rm } from "node:fs/promises";
-import { tmpdir } from "node:os";
-import { resolve } from "node:path";
-import { pathToFileURL } from "node:url";
-import { spawnSync } from "node:child_process";
+import { readFile } from "node:fs/promises";
+import { USERSCRIPT_PATH, transformUserscript } from "./load-userscript.mjs";
 
 const { chromium } = await import(process.env.PLAYWRIGHT_MODULE || "playwright");
 const browser = await chromium.launch({
   headless: true,
   ...(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {}),
 });
-const temp = await mkdtemp(`${tmpdir()}/anihk-tests-`);
 let checks = 0;
 try {
-  const bridge = `${temp}/bridge.js`;
-  await writeFile(
-    bridge,
-    `import * as core from ${JSON.stringify(pathToFileURL(resolve("src/anihk-streaming/core.js")).pathname)};\nimport {parseAcgDetail,acgsecrets} from ${JSON.stringify(resolve("src/anihk-streaming/providers/acgsecrets.js"))};\nimport {parseLibraryDetail,animeLibrary} from ${JSON.stringify(resolve("src/anihk-streaming/providers/anime-library.js"))};\nimport {parseBahamut,parseYoutube,youtubeData,crunchyroll} from ${JSON.stringify(resolve("src/anihk-streaming/providers/official.js"))};\nglobalThis.testing={...core,parseAcgDetail,parseLibraryDetail,acgsecrets,animeLibrary,parseBahamut,parseYoutube,youtubeData,crunchyroll};`,
-  );
-  const result = spawnSync(
-    "bun",
-    ["build", bridge, "--target=browser", "--format=iife", `--outfile=${temp}/bridge.bundle.js`],
-    { encoding: "utf8" },
-  );
-  assert.equal(result.status, 0, result.stderr);
-  const fixture = async (name) => readFile(`tests/anihk-streaming/fixtures/${name}`, "utf8");
+  const fixture = async (name) => readFile(new URL(`./fixtures/${name}`, import.meta.url), "utf8");
   const fixtures = {
     anihk: await fixture("anihk.html"),
     acg: await fixture("acg-detail.html"),
@@ -38,7 +23,7 @@ try {
   const page = await browser.newPage();
   await page.route("**/*", (route) => route.fulfill({ contentType: "text/html", body: fixtures.anihk }));
   await page.goto("https://anihk.com/anime/a-wild-last-boss-appeared-season-2");
-  await page.addScriptTag({ content: await readFile(`${temp}/bridge.bundle.js`, "utf8") });
+  await page.addScriptTag({ content: transformUserscript(undefined, { global: "testing" }) });
   const parsed = await page.evaluate(async (f) => {
     const t = globalThis.testing;
     const anime = t.readAnime(document, "a-wild-last-boss-appeared-season-2");
@@ -128,7 +113,7 @@ try {
       return { abort() {} };
     };
   }, fixtures);
-  await page.addScriptTag({ content: await readFile("dist/anihk-streaming-enhancer.user.js", "utf8") });
+  await page.addScriptTag({ content: await readFile(USERSCRIPT_PATH, "utf8") });
   const panel = page.locator("#anihk-streaming-enhancer");
   await panel.locator("[data-streams] .region").first().waitFor();
   assert.equal(await panel.locator("aside").count(), 0);
@@ -248,7 +233,7 @@ try {
       },
     });
   });
-  await denied.addScriptTag({ content: await readFile("dist/anihk-streaming-enhancer.user.js", "utf8") });
+  await denied.addScriptTag({ content: await readFile(USERSCRIPT_PATH, "utf8") });
   await denied.locator("#anihk-streaming-enhancer").getByRole("button", { name: "詳細", exact: true }).click();
   await denied
     .locator("#anihk-streaming-enhancer")
@@ -259,5 +244,4 @@ try {
   console.log(`瀏覽器檢查通過：${checks} 項；另以 ${parsed.titles} 部真實作品名稱驗證配對。`);
 } finally {
   await browser.close();
-  await rm(temp, { recursive: true, force: true });
 }

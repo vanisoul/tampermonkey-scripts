@@ -1,11 +1,11 @@
-# ANIHK Streaming Enhancer 0.2.1
+# ANIHK Streaming Enhancer 0.2.2
 
 在 ANIHK 動畫詳細頁「基本資訊」前加入正版觀看平台面板。使用原生 JavaScript、Shadow DOM，不載入 React 或外部 UI 套件，也不需要後端。
 
 ## 安裝
 
 1. 安裝 Tampermonkey，並依瀏覽器要求允許使用者腳本執行。
-2. 開啟儲存庫中的 [`dist/anihk-streaming-enhancer.user.js`](../../dist/anihk-streaming-enhancer.user.js)，使用 GitHub Raw 原始檔網址開啟並安裝；也可將完整內容貼到 Tampermonkey 的新腳本編輯器。
+2. 開啟本資料夾的 [`anihk-streaming-enhancer.user.js`](./anihk-streaming-enhancer.user.js)，使用 GitHub Raw 原始檔網址開啟並安裝；也可將完整內容貼到 Tampermonkey 的新腳本編輯器。
 3. 前往 <https://anihk.com/anime/a-wild-last-boss-appeared-season-2>。
 4. 首次使用允許連線至 `acgsecrets.hk`、`anime.kaistarstudio.me`、`ani.gamer.com.tw`、`www.youtube.com`、`www.crunchyroll.com`。沒有 `@connect *`。前兩來源未提供巴哈、YouTube 或 Crunchyroll 播放連結時，才對缺少的平台各查一次公開搜尋頁。
 
@@ -56,32 +56,33 @@ Key：`anihk:stream:v1:{animeSlug}`，儲存在 `https://anihk.com` 的 localSto
 
 設定使用 Tampermonkey Storage。作品資料使用 localStorage，而非 GM Storage：同網域網站程式也能讀取，清除 ANIHK 網站資料會一併刪除；請先匯出需要保留的資料。不儲存 API Key、登入資訊或個人瀏覽紀錄。不同瀏覽器、不同設定檔不共用快取。
 
-## 建置與測試
+## 測試
 
-需要 Node.js 20+ 與 Bun；本腳本不增加任何執行期相依套件，既有 `yarn build` 流程不變。
+腳本是單一原生 JavaScript 檔案，不需建置，直接安裝即可。測試只需要 Node.js 20+，不需安裝任何套件：
 
 ```bash
-node scripts/build-anihk.mjs
-node --test tests/anihk-streaming/core.test.mjs
+node --test anihk/tests/core.test.mjs
 ```
+
+測試透過 `anihk/tests/load-userscript.mjs` 讀取正式腳本，只在記憶體中停用自動啟動並取出內部函式，正式腳本不暴露測試 API。
 
 瀏覽器測試需要可匯入的 Playwright 與相容 Chromium。若環境沒有 Playwright，請先自行準備測試依賴；測試不會自動下載瀏覽器。
 
 ```bash
 # 已安裝 playwright 時
-node tests/anihk-streaming/browser.test.mjs
+node anihk/tests/browser.test.mjs
 
 # 使用現有的外部測試環境
 PLAYWRIGHT_MODULE=/absolute/path/to/playwright/index.mjs \
 CHROMIUM_PATH=/absolute/path/to/chrome \
-node tests/anihk-streaming/browser.test.mjs
+node anihk/tests/browser.test.mjs
 ```
 
-也提供 `npm run build:anihk`、`npm run test:anihk` 與 `npm run test:anihk:browser`。瀏覽器測試全部攔截成 fixture，不重複請求來源網站。
+瀏覽器測試全部攔截成 fixture，不重複請求來源網站。
 
 ## 限制
 
-- 0.2.1 是可安裝的核心版本，不宣稱已完成原規格所有階段。
+- 0.2.2 是可安裝的核心版本，不宣稱已完成原規格所有階段。
 - 沒有地區可播性探測、搜尋 API Key 設定、Logo／favicon 請求或下架偵測；補找官方正片也不等同地區授權驗證。
 - 名稱採保守配對：完全相符才自動採用；相似度 80–94 僅列來源候選，不自動掛觀看連結。不同譯名若來源沒有共同別名，可能找不到。
 - 尚未實作外部 ID 優先配對與完整簡繁轉換；保留來源提供的名稱／別名，避免不受控轉換造成誤配。

@@ -1,11 +1,24 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { identity, matchScore, mergeStreams, createCache, validCache } from "../../src/anihk-streaming/core.js";
-import { safeUrl, urlType, SOURCE_HOSTS, DEFAULT_SETTINGS } from "../../src/anihk-streaming/config.js";
-import { createService } from "../../src/anihk-streaming/service.js";
-import { createRequester } from "../../src/anihk-streaming/request.js";
-import { hasPlatform, youtubeTitle, parseYoutube } from "../../src/anihk-streaming/providers/official.js";
-import { registerMenus } from "../../src/anihk-streaming/menu.js";
+import { loadUserscript } from "./load-userscript.mjs";
+
+const {
+  identity,
+  matchScore,
+  mergeStreams,
+  createCache,
+  validCache,
+  safeUrl,
+  urlType,
+  SOURCE_HOSTS,
+  DEFAULT_SETTINGS,
+  createService,
+  createRequester,
+  hasPlatform,
+  youtubeTitle,
+  parseYoutube,
+  registerMenus,
+} = loadUserscript();
 
 const anime = { slug: "example", titles: ["作品 第二季"], year: 2026 };
 function storage() {

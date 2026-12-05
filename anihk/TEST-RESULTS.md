@@ -1,5 +1,9 @@
 # 測試結果
 
+## 0.2.2 結構調整驗證
+
+2026-12-05：改為單一原生檔案後，`node --check`、28／28 單元測試（`node --test anihk/tests/core.test.mjs`）、42 項 Chromium fixture 檢查（`node anihk/tests/browser.test.mjs`）全數通過，與 0.2.1 結果一致。以下各節中的 `scripts/build-anihk.mjs`、`dist/`、`tests/anihk-streaming/` 為當時路徑，保留作歷史紀錄。
+
 ## 0.2.1 更新驗證
 
 2026-12-04：28／28 單元測試、42 項 Chromium fixture 檢查全數通過，Biome format／lint、單檔建置及 JavaScript 語法檢查通過。

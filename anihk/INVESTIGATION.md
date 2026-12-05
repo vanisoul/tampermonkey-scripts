@@ -103,4 +103,4 @@ GET https://anime.kaistarstudio.me/api/anime/summaries?q=%E9%87%8E%E7%94%9F&page
 
 ## Fixtures
 
-`tests/anihk-streaming/fixtures/` 為上述實際公開頁面的精簡 HTML／JSON 摘錄。保留解析所需 DOM，不保留廣告、Cookie、追蹤請求、圖片與無關頁面資源。連結及地區是調查時來源內容，不保證目前仍可觀看；測試的目的為驗證解析契約，並非驗證授權真實性。
+`anihk/tests/fixtures/` 為上述實際公開頁面的精簡 HTML／JSON 摘錄。保留解析所需 DOM，不保留廣告、Cookie、追蹤請求、圖片與無關頁面資源。連結及地區是調查時來源內容，不保證目前仍可觀看；測試的目的為驗證解析契約，並非驗證授權真實性。
