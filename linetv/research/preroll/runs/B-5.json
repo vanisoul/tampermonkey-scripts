@@ -1,0 +1,1597 @@
+{
+  "scenario": "B",
+  "runNo": "5",
+  "epPath": "/drama/23569/eps/1",
+  "startedAt": "2026-12-04T15:54:15.946Z",
+  "directWatch": true,
+  "pauseResume": {
+    "beforePause": {
+      "ms": 14949,
+      "paused": false,
+      "t": 13.8,
+      "pauseAd": "absent"
+    },
+    "paused800": {
+      "ms": 16684,
+      "paused": true,
+      "t": 14.7,
+      "pauseAd": "absent"
+    },
+    "paused3300": {
+      "ms": 19189,
+      "paused": true,
+      "t": 14.7,
+      "pauseAd": "absent"
+    },
+    "resumed1000": {
+      "ms": 20322,
+      "paused": false,
+      "t": 15.7,
+      "pauseAd": "absent"
+    },
+    "resumed4000": {
+      "ms": 23325,
+      "paused": false,
+      "t": 18.7,
+      "pauseAd": "absent"
+    },
+    "resumeAdvanced": true
+  },
+  "t0PerfMs": 6673,
+  "removals": {
+    "ima": 1,
+    "pauseAd": 1
+  },
+  "events": [
+    {
+      "ms": -3550,
+      "type": "vjs-class",
+      "cls": "vjs-paused"
+    },
+    {
+      "ms": -2983,
+      "type": "legacy-mounted"
+    },
+    {
+      "ms": -921,
+      "type": "legacy-remove",
+      "cls": "player_ima-ad-container"
+    },
+    {
+      "ms": -914,
+      "type": "legacy-remove",
+      "cls": "vjs-overlay-pause-ad-pc"
+    },
+    {
+      "ms": -346,
+      "type": "main:loadedmetadata",
+      "t": 0,
+      "dur": 2567.1,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": 199,
+      "type": "vjs-class",
+      "cls": "vjs-ad-loading vjs-has-started vjs-paused"
+    },
+    {
+      "ms": 1128,
+      "type": "main:play",
+      "t": 0,
+      "dur": 2567.1,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": 1190,
+      "type": "main:playing",
+      "t": 0,
+      "dur": 2567.1,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": 1202,
+      "type": "vjs-class",
+      "cls": "vjs-has-started vjs-playing"
+    },
+    {
+      "ms": 15881,
+      "type": "main:pause",
+      "t": 14.7,
+      "dur": 2567.1,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": 15948,
+      "type": "vjs-class",
+      "cls": "vjs-has-started vjs-paused"
+    },
+    {
+      "ms": 19331,
+      "type": "main:play",
+      "t": 14.8,
+      "dur": 2567.1,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": 19332,
+      "type": "main:playing",
+      "t": 14.8,
+      "dur": 2567.1,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": 19451,
+      "type": "vjs-class",
+      "cls": "vjs-has-started vjs-playing"
+    }
+  ],
+  "samples": [
+    {
+      "ms": -3751,
+      "main": null,
+      "ima": "absent",
+      "ads": [],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": -1958,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 0
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": -294,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 1
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 698,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 1699,
+      "main": {
+        "paused": false,
+        "t": 0.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 2698,
+      "main": {
+        "paused": false,
+        "t": 1.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 3698,
+      "main": {
+        "paused": false,
+        "t": 2.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 4699,
+      "main": {
+        "paused": false,
+        "t": 3.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 5698,
+      "main": {
+        "paused": false,
+        "t": 4.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 6699,
+      "main": {
+        "paused": false,
+        "t": 5.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 7699,
+      "main": {
+        "paused": false,
+        "t": 6.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 8698,
+      "main": {
+        "paused": false,
+        "t": 7.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 9698,
+      "main": {
+        "paused": false,
+        "t": 8.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 10698,
+      "main": {
+        "paused": false,
+        "t": 9.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 11698,
+      "main": {
+        "paused": false,
+        "t": 10.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 12698,
+      "main": {
+        "paused": false,
+        "t": 11.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 13699,
+      "main": {
+        "paused": false,
+        "t": 12.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 14699,
+      "main": {
+        "paused": false,
+        "t": 13.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 15698,
+      "main": {
+        "paused": false,
+        "t": 14.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 16698,
+      "main": {
+        "paused": true,
+        "t": 14.7,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 17698,
+      "main": {
+        "paused": true,
+        "t": 14.7,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 18698,
+      "main": {
+        "paused": true,
+        "t": 14.7,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 19698,
+      "main": {
+        "paused": false,
+        "t": 15.1,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 20698,
+      "main": {
+        "paused": false,
+        "t": 16.1,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 21701,
+      "main": {
+        "paused": false,
+        "t": 17.1,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 22698,
+      "main": {
+        "paused": false,
+        "t": 18.1,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    }
+  ],
+  "console": [
+    {
+      "at": 1796399658605,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: videojs.plugin() is deprecated; use videojs.registerPlugin() instead",
+      "ms": -4019
+    },
+    {
+      "at": 1796399658869,
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 400 ()",
+      "ms": -3755
+    },
+    {
+      "at": 1796399658869,
+      "type": "error",
+      "text": "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "ms": -3755
+    },
+    {
+      "at": 1796399658898,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: Setting attributes in the second argument of createEl()\nhas been deprecated. Use the third argument instead.\ncreateEl(type, properties, attributes). Attempting to set type to button.",
+      "ms": -3726
+    },
+    {
+      "at": 1796399658898,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: Setting attributes in the second argument of createEl()\nhas been deprecated. Use the third argument instead.\ncreateEl(type, properties, attributes). Attempting to set type to button.",
+      "ms": -3726
+    },
+    {
+      "at": 1796399658899,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: Setting attributes in the second argument of createEl()\nhas been deprecated. Use the third argument instead.\ncreateEl(type, properties, attributes). Attempting to set type to button.",
+      "ms": -3725
+    },
+    {
+      "at": 1796399659194,
+      "type": "warning",
+      "text": "[GPT] PubAdsService.enableSingleRequest is deprecated, use googletag.setConfig({singleRequest: ...}) instead.\nhttps://goo.gle/gpt-message",
+      "ms": -3430
+    },
+    {
+      "at": 1796399659196,
+      "type": "warning",
+      "text": "The following functions are deprecated: googletag.pubads().setTagForChildDirectedTreatment(), googletag.pubads().clearTagForChildDirectedTreatment(), googletag.pubads().setRequestNonPersonalizedAds(), and googletag.pubads().setTagForUnderAgeOfConsent(). Please use googletag.pubads().setPrivacySettin",
+      "ms": -3428
+    },
+    {
+      "at": 1796399659196,
+      "type": "warning",
+      "text": "googletag.pubads().setCookieOptions() has been removed, and no longer has any effect. Consider migrating to Limited Ads.",
+      "ms": -3428
+    },
+    {
+      "at": 1796399659849,
+      "type": "warning",
+      "text": "[GPT] Using deprecated googletag.encryptedSignalProviders. Please use googletag.secureSignalProviders instead.\nhttps://goo.gle/gpt-message",
+      "ms": -2775
+    },
+    {
+      "at": 1796399660491,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: smoothQualityChange is deprecated and will be removed in the next major version",
+      "ms": -2133
+    },
+    {
+      "at": 1796399660666,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: player.tech().hls is deprecated. Use player.tech().vhs instead.",
+      "ms": -1958
+    },
+    {
+      "at": 1796399660759,
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "ms": -1865
+    },
+    {
+      "at": 1796399661444,
+      "type": "warning",
+      "text": "Google Deploy of the SharedId library has been deprecated. Please select another option in the GAM UI. If you use Prebid, we suggest the Prebid.js UserId option. If you do not, you may configure GAM to allow Google to share a first party user identifier with OB and AB participants, which is either t",
+      "ms": -1180
+    },
+    {
+      "at": 1796399662282,
+      "type": "warning",
+      "text": "It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior.",
+      "ms": -342
+    },
+    {
+      "at": 1796399662282,
+      "type": "warning",
+      "text": "It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior.",
+      "ms": -342
+    }
+  ],
+  "network": {
+    "adRequests": [
+      {
+        "at": 1796399656858,
+        "type": "image",
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/989285595/",
+        "ms": -5766
+      },
+      {
+        "at": 1796399656859,
+        "type": "image",
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/944142328/",
+        "ms": -5765
+      },
+      {
+        "at": 1796399657265,
+        "type": "script",
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/18499259890/",
+        "ms": -5359
+      },
+      {
+        "at": 1796399657282,
+        "type": "image",
+        "url": "https://www.google.com/pagead/1p-user-list/989285595/",
+        "ms": -5342
+      },
+      {
+        "at": 1796399657282,
+        "type": "image",
+        "url": "https://www.google.com/pagead/1p-user-list/944142328/",
+        "ms": -5342
+      },
+      {
+        "at": 1796399657322,
+        "type": "image",
+        "url": "https://www.google.com.tw/pagead/1p-user-list/944142328/",
+        "ms": -5302
+      },
+      {
+        "at": 1796399657322,
+        "type": "image",
+        "url": "https://www.google.com.tw/pagead/1p-user-list/989285595/",
+        "ms": -5302
+      },
+      {
+        "at": 1796399658803,
+        "type": "image",
+        "url": "https://www.google.com/pagead/1p-user-list/18499259890/",
+        "ms": -3821
+      },
+      {
+        "at": 1796399658803,
+        "type": "image",
+        "url": "https://www.google.com.tw/pagead/1p-user-list/18499259890/",
+        "ms": -3821
+      },
+      {
+        "at": 1796399658897,
+        "type": "script",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js",
+        "ms": -3727
+      },
+      {
+        "at": 1796399659113,
+        "type": "script",
+        "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612010401/pubads_impl.js",
+        "ms": -3511
+      },
+      {
+        "at": 1796399659140,
+        "type": "document",
+        "url": "https://imasdk.googleapis.com/js/core/bridge3.801.1_en.html",
+        "ms": -3484
+      },
+      {
+        "at": 1796399659147,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/omsdk/releases/live/omweb-v1.js",
+        "ms": -3477
+      },
+      {
+        "at": 1796399659308,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/gampad/ads",
+        "ms": -3316
+      },
+      {
+        "at": 1796399659343,
+        "type": "other",
+        "url": "https://pubads.g.doubleclick.net/pagead/managed/dict/m202612030101/ima",
+        "ms": -3281
+      },
+      {
+        "at": 1796399659774,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -2850
+      },
+      {
+        "at": 1796399659774,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+        "ms": -2850
+      },
+      {
+        "at": 1796399660670,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -1954
+      },
+      {
+        "at": 1796399660671,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+        "ms": -1953
+      },
+      {
+        "at": 1796399660675,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+        "ms": -1949
+      },
+      {
+        "at": 1796399660732,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -1892
+      },
+      {
+        "at": 1796399660733,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+        "ms": -1891
+      },
+      {
+        "at": 1796399660740,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+        "ms": -1884
+      },
+      {
+        "at": 1796399661402,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1222
+      },
+      {
+        "at": 1796399661431,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1193
+      },
+      {
+        "at": 1796399661432,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1192
+      },
+      {
+        "at": 1796399661734,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -890
+      },
+      {
+        "at": 1796399661738,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -886
+      },
+      {
+        "at": 1796399661743,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -881
+      },
+      {
+        "at": 1796399661845,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -779
+      },
+      {
+        "at": 1796399661846,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -778
+      },
+      {
+        "at": 1796399661846,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -778
+      },
+      {
+        "at": 1796399661870,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -754
+      },
+      {
+        "at": 1796399661871,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -753
+      },
+      {
+        "at": 1796399661872,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -752
+      },
+      {
+        "at": 1796399661894,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612030101/show_ads_impl.js",
+        "ms": -730
+      },
+      {
+        "at": 1796399661908,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612030101/show_ads_impl.js",
+        "ms": -716
+      },
+      {
+        "at": 1796399661977,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+        "ms": -647
+      },
+      {
+        "at": 1796399661977,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -647
+      },
+      {
+        "at": 1796399661983,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": -641
+      },
+      {
+        "at": 1796399662023,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": -601
+      },
+      {
+        "at": 1796399662025,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -599
+      },
+      {
+        "at": 1796399662119,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": -505
+      },
+      {
+        "at": 1796399662126,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": -498
+      },
+      {
+        "at": 1796399662237,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/ping",
+        "ms": -387
+      },
+      {
+        "at": 1796399662237,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/ping",
+        "ms": -387
+      },
+      {
+        "at": 1796399662282,
+        "type": "other",
+        "url": "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612030101/gpt",
+        "ms": -342
+      },
+      {
+        "at": 1796399662344,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/bg/S6JXjXMZFyp98eKOzxCbLr46AfXhIHZROLLlSSX38Ms.js",
+        "ms": -280
+      },
+      {
+        "at": 1796399662348,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/bg/S6JXjXMZFyp98eKOzxCbLr46AfXhIHZROLLlSSX38Ms.js",
+        "ms": -276
+      },
+      {
+        "at": 1796399662350,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/sodar",
+        "ms": -274
+      },
+      {
+        "at": 1796399662350,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/sodar",
+        "ms": -274
+      },
+      {
+        "at": 1796399662851,
+        "type": "fetch",
+        "url": "https://www.linetv.tw/api/ads/test-ad-1796399662849.js",
+        "ms": 227
+      },
+      {
+        "at": 1796399662879,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/sodar",
+        "ms": 255
+      },
+      {
+        "at": 1796399662881,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/bg/S6JXjXMZFyp98eKOzxCbLr46AfXhIHZROLLlSSX38Ms.js",
+        "ms": 257
+      },
+      {
+        "at": 1796399662911,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/bg/S6JXjXMZFyp98eKOzxCbLr46AfXhIHZROLLlSSX38Ms.js",
+        "ms": 287
+      },
+      {
+        "at": 1796399663063,
+        "type": "image",
+        "url": "https://ep1.adtrafficquality.google/pagead/sodar",
+        "ms": 439
+      },
+      {
+        "at": 1796399663064,
+        "type": "image",
+        "url": "https://ep1.adtrafficquality.google/pagead/sodar",
+        "ms": 440
+      },
+      {
+        "at": 1796399663490,
+        "type": "image",
+        "url": "https://ep1.adtrafficquality.google/pagead/sodar",
+        "ms": 866
+      },
+      {
+        "at": 1796399663504,
+        "type": "image",
+        "url": "https://ep1.adtrafficquality.google/pagead/sodar",
+        "ms": 880
+      },
+      {
+        "at": 1796399663814,
+        "type": "script",
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/18499259890/",
+        "ms": 1190
+      },
+      {
+        "at": 1796399663824,
+        "type": "image",
+        "url": "https://www.google.com/pagead/1p-user-list/18499259890/",
+        "ms": 1200
+      },
+      {
+        "at": 1796399663824,
+        "type": "image",
+        "url": "https://www.google.com.tw/pagead/1p-user-list/18499259890/",
+        "ms": 1200
+      }
+    ],
+    "failed": [
+      {
+        "at": 1796399657323,
+        "url": "https://www.google.com/ccm/collect",
+        "err": "net::ERR_ABORTED",
+        "ms": -5301
+      },
+      {
+        "at": 1796399657323,
+        "url": "https://www.google.com/rmkt/collect/18499259890/",
+        "err": "net::ERR_ABORTED",
+        "ms": -5301
+      },
+      {
+        "at": 1796399661735,
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "err": "net::ERR_ABORTED",
+        "ms": -889
+      },
+      {
+        "at": 1796399661736,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -888
+      },
+      {
+        "at": 1796399661736,
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "err": "net::ERR_ABORTED",
+        "ms": -888
+      },
+      {
+        "at": 1796399661737,
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "err": "net::ERR_ABORTED",
+        "ms": -887
+      },
+      {
+        "at": 1796399661737,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -887
+      },
+      {
+        "at": 1796399661743,
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "err": "net::ERR_ABORTED",
+        "ms": -881
+      },
+      {
+        "at": 1796399661888,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -736
+      },
+      {
+        "at": 1796399661888,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -736
+      },
+      {
+        "at": 1796399662133,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -491
+      },
+      {
+        "at": 1796399662133,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -491
+      },
+      {
+        "at": 1796399662497,
+        "url": "https://a.amnet.tw/cksync/common/",
+        "err": "net::ERR_ABORTED",
+        "ms": -127
+      },
+      {
+        "at": 1796399663822,
+        "url": "https://www.google.com/rmkt/collect/18499259890/",
+        "err": "net::ERR_ABORTED",
+        "ms": 1198
+      },
+      {
+        "at": 1796399663826,
+        "url": "https://www.google.com/measurement/1p-conversion/",
+        "err": "net::ERR_ABORTED",
+        "ms": 1202
+      },
+      {
+        "at": 1796399663827,
+        "url": "https://www.google.com/ccm/collect",
+        "err": "net::ERR_ABORTED",
+        "ms": 1203
+      },
+      {
+        "at": 1796399663888,
+        "url": "https://connect.facebook.net/en_US/fbevents.js",
+        "err": "net::ERR_ABORTED",
+        "ms": 1264
+      }
+    ]
+  },
+  "summary": {
+    "mainFirstPlayingMs": 1190,
+    "firstAdPlayingMs": null,
+    "lastAdEndedOrPauseMs": null,
+    "adDurations": [],
+    "adPlayedWhileDisconnected": false,
+    "adMutedEver": false,
+    "vjsClassTimeline": [
+      "-3550ms vjs-paused",
+      "199ms vjs-ad-loading vjs-has-started vjs-paused",
+      "1202ms vjs-has-started vjs-playing",
+      "15948ms vjs-has-started vjs-paused",
+      "19451ms vjs-has-started vjs-playing"
+    ],
+    "finalMain": {
+      "paused": false,
+      "t": 18.1,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "removals": {
+      "ima": 1,
+      "pauseAd": 1
+    },
+    "pauseAdVisibleWhenPaused": "absent",
+    "resumeAdvanced": true,
+    "recoveredByPlayClick": null,
+    "consoleErrorCount": 3,
+    "pageErrors": [],
+    "failedRequests": [
+      "2× https://www.google.com/ccm/collect net::ERR_ABORTED",
+      "2× https://www.google.com/rmkt/collect/18499259890/ net::ERR_ABORTED",
+      "4× https://pagead2.googlesyndication.com/pagead/gen_204 net::ERR_ABORTED",
+      "6× https://securepubads.g.doubleclick.net/pcs/view net::ERR_ABORTED",
+      "1× https://a.amnet.tw/cksync/common/ net::ERR_ABORTED",
+      "1× https://www.google.com/measurement/1p-conversion/ net::ERR_ABORTED",
+      "1× https://connect.facebook.net/en_US/fbevents.js net::ERR_ABORTED"
+    ],
+    "adRequestCount": 62
+  }
+}

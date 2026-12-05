@@ -1,0 +1,973 @@
+[
+  {
+    "run": "A-1",
+    "adLoadingMs": 409,
+    "firstAdPlayingMs": 5402,
+    "adDurations": "4",
+    "adMaxT": 3.9,
+    "mainFirstPlayingMs": 10003,
+    "mainStartAfterAdLoadingMs": 9594,
+    "finalMain": {
+      "paused": false,
+      "t": 18.9,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-has-started vjs-playing",
+    "adMutedEver": true,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": false,
+    "removals": [],
+    "pauseAdWhenPaused": "block",
+    "resumeAdvanced": true,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()",
+      "VIDEOJS: WARN: Unexpected startLinearAdMode invocation (Preroll)"
+    ],
+    "vjsClassTimeline": [
+      "-3995ms vjs-paused",
+      "409ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+      "5659ms vjs-ad-playing vjs-has-started vjs-paused",
+      "10060ms vjs-has-started vjs-playing",
+      "25797ms vjs-has-started vjs-paused",
+      "29410ms vjs-has-started vjs-playing"
+    ],
+    "adRequestCount": 143,
+    "gampadAds": [
+      -3629,
+      558,
+      563,
+      573,
+      586,
+      606,
+      640,
+      2762,
+      2795,
+      2811,
+      2841,
+      2866,
+      2882,
+      3381,
+      3478,
+      3529,
+      3585,
+      3617,
+      3807,
+      3865,
+      4011,
+      4011,
+      4656,
+      4656,
+      4694
+    ]
+  },
+  {
+    "run": "A-2",
+    "adLoadingMs": 327,
+    "firstAdPlayingMs": 3441,
+    "adDurations": "4",
+    "adMaxT": 3.3,
+    "mainFirstPlayingMs": 8164,
+    "mainStartAfterAdLoadingMs": 7837,
+    "finalMain": {
+      "paused": false,
+      "t": 17.1,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-has-started vjs-playing",
+    "adMutedEver": true,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": false,
+    "removals": [],
+    "pauseAdWhenPaused": "block",
+    "resumeAdvanced": true,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()",
+      "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()",
+      "VIDEOJS: WARN: Unexpected startLinearAdMode invocation (Preroll)"
+    ],
+    "vjsClassTimeline": [
+      "-3363ms vjs-paused",
+      "327ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+      "3577ms vjs-ad-playing vjs-has-started vjs-paused",
+      "8174ms vjs-has-started vjs-playing",
+      "21827ms vjs-has-started vjs-paused",
+      "25332ms vjs-has-started vjs-playing"
+    ],
+    "adRequestCount": 139,
+    "gampadAds": [
+      -3123,
+      355,
+      357,
+      365,
+      388,
+      407,
+      421,
+      1989,
+      2014,
+      2028,
+      2060,
+      2077,
+      2097,
+      2550,
+      2638,
+      2746,
+      2747,
+      2795,
+      2841,
+      2870,
+      2927,
+      2997,
+      3035,
+      3046,
+      3096
+    ]
+  },
+  {
+    "run": "A-3",
+    "adLoadingMs": 191,
+    "firstAdPlayingMs": 3561,
+    "adDurations": "22/4",
+    "adMaxT": 21.4,
+    "mainFirstPlayingMs": 30555,
+    "mainStartAfterAdLoadingMs": 30364,
+    "finalMain": {
+      "paused": false,
+      "t": 18.1,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-has-started vjs-playing",
+    "adMutedEver": true,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": false,
+    "removals": [],
+    "pauseAdWhenPaused": "block",
+    "resumeAdvanced": true,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()",
+      "VIDEOJS: WARN: Unexpected startLinearAdMode invocation (Preroll)"
+    ],
+    "vjsClassTimeline": [
+      "-3765ms vjs-paused",
+      "191ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+      "3687ms vjs-ad-playing vjs-has-started vjs-paused",
+      "30590ms vjs-has-started vjs-playing",
+      "44937ms vjs-has-started vjs-paused",
+      "48437ms vjs-has-started vjs-playing"
+    ],
+    "adRequestCount": 170,
+    "gampadAds": [
+      -3479,
+      247,
+      247,
+      253,
+      260,
+      260,
+      261,
+      997,
+      1003,
+      1028,
+      1074,
+      1207,
+      1411,
+      1495,
+      1640,
+      1758,
+      1866,
+      2014,
+      2467,
+      2470,
+      2504,
+      2624,
+      2649
+    ]
+  },
+  {
+    "run": "B-1",
+    "adLoadingMs": 90,
+    "firstAdPlayingMs": null,
+    "adDurations": "",
+    "adMaxT": 0,
+    "mainFirstPlayingMs": null,
+    "mainStartAfterAdLoadingMs": null,
+    "finalMain": {
+      "paused": true,
+      "t": 0,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+    "adMutedEver": false,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": false,
+    "removals": [
+      "-1829ms player_ima-ad-container",
+      "-1811ms vjs-overlay-pause-ad-pc"
+    ],
+    "pauseAdWhenPaused": null,
+    "resumeAdvanced": null,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()"
+    ],
+    "vjsClassTimeline": [
+      "-3333ms vjs-paused",
+      "90ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused"
+    ],
+    "adRequestCount": 61,
+    "gampadAds": [
+      -3355
+    ]
+  },
+  {
+    "run": "B-2",
+    "adLoadingMs": 216,
+    "firstAdPlayingMs": null,
+    "adDurations": "",
+    "adMaxT": 0,
+    "mainFirstPlayingMs": null,
+    "mainStartAfterAdLoadingMs": null,
+    "finalMain": {
+      "paused": true,
+      "t": 0,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+    "adMutedEver": false,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": false,
+    "removals": [
+      "-1731ms player_ima-ad-container",
+      "-1725ms vjs-overlay-pause-ad-pc"
+    ],
+    "pauseAdWhenPaused": null,
+    "resumeAdvanced": null,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Experiment initExperiment error Error: Request timeout after 800 milliseconds",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()"
+    ],
+    "vjsClassTimeline": [
+      "-3202ms vjs-paused",
+      "216ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused"
+    ],
+    "adRequestCount": 62,
+    "gampadAds": [
+      -2548
+    ]
+  },
+  {
+    "run": "B-3",
+    "adLoadingMs": 327,
+    "firstAdPlayingMs": null,
+    "adDurations": "",
+    "adMaxT": 0,
+    "mainFirstPlayingMs": null,
+    "mainStartAfterAdLoadingMs": null,
+    "finalMain": {
+      "paused": true,
+      "t": 0,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+    "adMutedEver": false,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": false,
+    "removals": [
+      "-2080ms player_ima-ad-container",
+      "-2076ms vjs-overlay-pause-ad-pc"
+    ],
+    "pauseAdWhenPaused": null,
+    "resumeAdvanced": null,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()",
+      "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()"
+    ],
+    "vjsClassTimeline": [
+      "-3609ms vjs-paused",
+      "327ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused"
+    ],
+    "adRequestCount": 61,
+    "gampadAds": [
+      -3397
+    ]
+  },
+  {
+    "run": "B-4",
+    "adLoadingMs": 201,
+    "firstAdPlayingMs": null,
+    "adDurations": "",
+    "adMaxT": 0,
+    "mainFirstPlayingMs": null,
+    "mainStartAfterAdLoadingMs": null,
+    "finalMain": {
+      "paused": true,
+      "t": 0,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+    "adMutedEver": false,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": false,
+    "removals": [
+      "-1977ms player_ima-ad-container",
+      "-1967ms vjs-overlay-pause-ad-pc"
+    ],
+    "pauseAdWhenPaused": null,
+    "resumeAdvanced": null,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()"
+    ],
+    "vjsClassTimeline": [
+      "-3295ms vjs-paused",
+      "201ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused"
+    ],
+    "adRequestCount": 60,
+    "gampadAds": [
+      -3065
+    ]
+  },
+  {
+    "run": "B-5",
+    "adLoadingMs": 199,
+    "firstAdPlayingMs": null,
+    "adDurations": "",
+    "adMaxT": 0,
+    "mainFirstPlayingMs": 1190,
+    "mainStartAfterAdLoadingMs": 991,
+    "finalMain": {
+      "paused": false,
+      "t": 18.1,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-has-started vjs-playing",
+    "adMutedEver": false,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": false,
+    "removals": [
+      "-921ms player_ima-ad-container",
+      "-914ms vjs-overlay-pause-ad-pc"
+    ],
+    "pauseAdWhenPaused": "absent",
+    "resumeAdvanced": true,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()"
+    ],
+    "vjsClassTimeline": [
+      "-3550ms vjs-paused",
+      "199ms vjs-ad-loading vjs-has-started vjs-paused",
+      "1202ms vjs-has-started vjs-playing",
+      "15948ms vjs-has-started vjs-paused",
+      "19451ms vjs-has-started vjs-playing"
+    ],
+    "adRequestCount": 62,
+    "gampadAds": [
+      -3316
+    ]
+  },
+  {
+    "run": "B-6",
+    "adLoadingMs": 201,
+    "firstAdPlayingMs": null,
+    "adDurations": "",
+    "adMaxT": 0,
+    "mainFirstPlayingMs": 123759,
+    "mainStartAfterAdLoadingMs": 123558,
+    "finalMain": {
+      "paused": false,
+      "t": 4.6,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-ad-loading vjs-ad-playing vjs-has-started vjs-playing",
+    "adMutedEver": false,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": false,
+    "removals": [
+      "-1997ms player_ima-ad-container",
+      "-1990ms vjs-overlay-pause-ad-pc"
+    ],
+    "pauseAdWhenPaused": null,
+    "resumeAdvanced": null,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()"
+    ],
+    "vjsClassTimeline": [
+      "-3984ms vjs-paused",
+      "201ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+      "123784ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-playing"
+    ],
+    "adRequestCount": 60,
+    "gampadAds": [
+      -3677
+    ]
+  },
+  {
+    "run": "BL-1",
+    "adLoadingMs": 2468,
+    "firstAdPlayingMs": 4767,
+    "adDurations": "4",
+    "adMaxT": 1,
+    "mainFirstPlayingMs": null,
+    "mainStartAfterAdLoadingMs": null,
+    "finalMain": {
+      "paused": true,
+      "t": 0,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-ad-playing vjs-has-started vjs-paused",
+    "adMutedEver": true,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": false,
+    "removals": [
+      "5776ms player_ima-ad-container",
+      "5816ms vjs-overlay-pause-ad-pc"
+    ],
+    "pauseAdWhenPaused": null,
+    "resumeAdvanced": null,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()",
+      "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()",
+      "VIDEOJS: WARN: Unexpected startLinearAdMode invocation (Preroll)"
+    ],
+    "vjsClassTimeline": [
+      "-3127ms vjs-paused",
+      "2468ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+      "4897ms vjs-ad-playing vjs-has-started vjs-paused"
+    ],
+    "adRequestCount": 132,
+    "gampadAds": [
+      -2511,
+      2384,
+      2389,
+      2399,
+      2399,
+      2401,
+      2447,
+      3432,
+      3433,
+      3439,
+      3452,
+      3453,
+      3464,
+      3790,
+      3887,
+      3946,
+      3973,
+      4003,
+      4032,
+      4081,
+      4115,
+      4160,
+      4187,
+      4200,
+      4251
+    ]
+  },
+  {
+    "run": "BL-2",
+    "adLoadingMs": 462,
+    "firstAdPlayingMs": 3921,
+    "adDurations": "4",
+    "adMaxT": 0.9,
+    "mainFirstPlayingMs": null,
+    "mainStartAfterAdLoadingMs": null,
+    "finalMain": {
+      "paused": true,
+      "t": 0,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-ad-playing vjs-has-started vjs-paused",
+    "adMutedEver": true,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": false,
+    "removals": [
+      "4930ms player_ima-ad-container",
+      "4949ms vjs-overlay-pause-ad-pc"
+    ],
+    "pauseAdWhenPaused": null,
+    "resumeAdvanced": null,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()",
+      "VIDEOJS: WARN: Unexpected startLinearAdMode invocation (Preroll)"
+    ],
+    "vjsClassTimeline": [
+      "-3813ms vjs-paused",
+      "462ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+      "4190ms vjs-ad-playing vjs-has-started vjs-paused"
+    ],
+    "adRequestCount": 133,
+    "gampadAds": [
+      -3474,
+      947,
+      967,
+      969,
+      969,
+      972,
+      975,
+      2124,
+      2137,
+      2141,
+      2219,
+      2237,
+      2293,
+      2768,
+      2805,
+      2871,
+      2933,
+      3012,
+      3025,
+      3070,
+      3083,
+      3140,
+      3195,
+      3251,
+      3388
+    ]
+  },
+  {
+    "run": "BL-3",
+    "adLoadingMs": 205,
+    "firstAdPlayingMs": 5047,
+    "adDurations": "4",
+    "adMaxT": 0.9,
+    "mainFirstPlayingMs": null,
+    "mainStartAfterAdLoadingMs": null,
+    "finalMain": {
+      "paused": true,
+      "t": 0,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-ad-playing vjs-has-started vjs-paused",
+    "adMutedEver": true,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": false,
+    "removals": [
+      "6050ms player_ima-ad-container",
+      "6055ms vjs-overlay-pause-ad-pc"
+    ],
+    "pauseAdWhenPaused": null,
+    "resumeAdvanced": null,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()",
+      "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()",
+      "VIDEOJS: WARN: Unexpected startLinearAdMode invocation (Preroll)"
+    ],
+    "vjsClassTimeline": [
+      "-3777ms vjs-paused",
+      "205ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+      "5204ms vjs-ad-playing vjs-has-started vjs-paused"
+    ],
+    "adRequestCount": 129,
+    "gampadAds": [
+      -3552,
+      261,
+      264,
+      282,
+      285,
+      286,
+      290,
+      1105,
+      1111,
+      1199,
+      1278,
+      1504,
+      1626,
+      1687,
+      1704,
+      1888,
+      2082,
+      2301,
+      2628,
+      2710,
+      2782,
+      2973,
+      3202,
+      3532,
+      3908
+    ]
+  },
+  {
+    "run": "BL-4",
+    "adLoadingMs": 214,
+    "firstAdPlayingMs": 5778,
+    "adDurations": "4",
+    "adMaxT": 1,
+    "mainFirstPlayingMs": 73785,
+    "mainStartAfterAdLoadingMs": 73571,
+    "finalMain": {
+      "paused": false,
+      "t": 4.4,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-ad-playing vjs-has-started vjs-playing",
+    "adMutedEver": true,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": false,
+    "removals": [
+      "6810ms player_ima-ad-container",
+      "6893ms vjs-overlay-pause-ad-pc"
+    ],
+    "pauseAdWhenPaused": null,
+    "resumeAdvanced": null,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()",
+      "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()",
+      "VIDEOJS: WARN: Unexpected startLinearAdMode invocation (Preroll)"
+    ],
+    "vjsClassTimeline": [
+      "-4295ms vjs-paused",
+      "214ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+      "5944ms vjs-ad-playing vjs-has-started vjs-paused",
+      "73794ms vjs-ad-playing vjs-has-started vjs-playing"
+    ],
+    "adRequestCount": 128,
+    "gampadAds": [
+      -4141,
+      381,
+      384,
+      387,
+      389,
+      398,
+      399,
+      2627,
+      2635,
+      2649,
+      2652,
+      2661,
+      3278,
+      3396,
+      3490,
+      3680,
+      3857,
+      4091,
+      4179,
+      4298,
+      4438,
+      4654
+    ]
+  },
+  {
+    "run": "C-1",
+    "adLoadingMs": 161,
+    "firstAdPlayingMs": 3179,
+    "adDurations": "4",
+    "adMaxT": 3.9,
+    "mainFirstPlayingMs": 9117,
+    "mainStartAfterAdLoadingMs": 8956,
+    "finalMain": {
+      "paused": false,
+      "t": 18.6,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-has-started vjs-playing",
+    "adMutedEver": true,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": true,
+    "removals": [],
+    "pauseAdWhenPaused": "block",
+    "resumeAdvanced": true,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()",
+      "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()",
+      "VIDEOJS: WARN: Unexpected startLinearAdMode invocation (Preroll)"
+    ],
+    "vjsClassTimeline": [
+      "-2749ms vjs-paused",
+      "161ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+      "3411ms vjs-ad-playing vjs-has-started vjs-paused",
+      "9138ms vjs-has-started vjs-playing",
+      "23051ms vjs-has-started vjs-paused",
+      "26911ms vjs-has-started vjs-playing"
+    ],
+    "adRequestCount": 143,
+    "gampadAds": [
+      -2602,
+      288,
+      289,
+      301,
+      323,
+      356,
+      361,
+      1119,
+      1159,
+      1225,
+      1358,
+      1375,
+      1463,
+      1547,
+      1669,
+      1688,
+      1755,
+      1827,
+      1892,
+      1941,
+      1986,
+      2041,
+      2103,
+      2193,
+      2280
+    ]
+  },
+  {
+    "run": "C-2",
+    "adLoadingMs": 176,
+    "firstAdPlayingMs": 9218,
+    "adDurations": "4",
+    "adMaxT": 3.9,
+    "mainFirstPlayingMs": 13596,
+    "mainStartAfterAdLoadingMs": 13420,
+    "finalMain": {
+      "paused": false,
+      "t": 17.2,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-has-started vjs-playing",
+    "adMutedEver": true,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": true,
+    "removals": [],
+    "pauseAdWhenPaused": "block",
+    "resumeAdvanced": true,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()",
+      "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()",
+      "VIDEOJS: WARN: Unexpected startLinearAdMode invocation (Preroll)"
+    ],
+    "vjsClassTimeline": [
+      "-2692ms vjs-paused",
+      "176ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+      "9426ms vjs-ad-playing vjs-has-started vjs-paused",
+      "13676ms vjs-has-started vjs-playing",
+      "27676ms vjs-has-started vjs-paused",
+      "31176ms vjs-has-started vjs-playing"
+    ],
+    "adRequestCount": 143,
+    "gampadAds": [
+      -2717,
+      313,
+      314,
+      326,
+      332,
+      337,
+      341,
+      1178,
+      1259,
+      1300,
+      1329,
+      1412,
+      1474,
+      1639,
+      1705,
+      1801,
+      1977,
+      2032,
+      2069,
+      2977,
+      3043,
+      3104,
+      3165,
+      8732,
+      8859
+    ]
+  },
+  {
+    "run": "C-3",
+    "adLoadingMs": 201,
+    "firstAdPlayingMs": 2713,
+    "adDurations": "4",
+    "adMaxT": 3.7,
+    "mainFirstPlayingMs": 7057,
+    "mainStartAfterAdLoadingMs": 6856,
+    "finalMain": {
+      "paused": false,
+      "t": 17.7,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "lastVjsClass": "vjs-has-started vjs-playing",
+    "adMutedEver": true,
+    "adPlayedWhileDisconnected": false,
+    "adPlayingWhileHidden": true,
+    "removals": [],
+    "pauseAdWhenPaused": "block",
+    "resumeAdvanced": true,
+    "pageErrors": [],
+    "consoleErrorTexts": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "Failed to load resource: the server responded with a status of 404 ()",
+      "Failed to load resource: the server responded with a status of 502 ()"
+    ],
+    "ptWarnings": [
+      "VIDEOJS: WARN: Setting attributes in the second argument of createEl()",
+      "VIDEOJS: WARN: Unexpected startLinearAdMode invocation (Preroll)"
+    ],
+    "vjsClassTimeline": [
+      "-4010ms vjs-paused",
+      "201ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+      "2951ms vjs-ad-playing vjs-has-started vjs-paused",
+      "7202ms vjs-has-started vjs-playing",
+      "21762ms vjs-has-started vjs-paused",
+      "25452ms vjs-has-started vjs-playing"
+    ],
+    "adRequestCount": 139,
+    "gampadAds": [
+      -3709,
+      271,
+      273,
+      277,
+      285,
+      288,
+      288,
+      1120,
+      1133,
+      1141,
+      1188,
+      1261,
+      1383,
+      1464,
+      1563,
+      1621,
+      1688,
+      1759,
+      1847,
+      1915,
+      2024,
+      2113,
+      2152,
+      2194,
+      2290
+    ]
+  }
+]

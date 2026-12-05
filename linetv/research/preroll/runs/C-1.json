@@ -1,0 +1,2860 @@
+{
+  "scenario": "C",
+  "runNo": "1",
+  "epPath": "/drama/23569/eps/1",
+  "startedAt": "2026-12-04T15:40:22.670Z",
+  "directWatch": true,
+  "pauseResume": {
+    "beforePause": {
+      "ms": 21924,
+      "paused": false,
+      "t": 13.7,
+      "pauseAd": "hidden"
+    },
+    "paused800": {
+      "ms": 23889,
+      "paused": true,
+      "t": 14.7,
+      "pauseAd": "block"
+    },
+    "paused3300": {
+      "ms": 26403,
+      "paused": true,
+      "t": 14.7,
+      "pauseAd": "block"
+    },
+    "resumed1000": {
+      "ms": 27723,
+      "paused": false,
+      "t": 15.7,
+      "pauseAd": "hidden"
+    },
+    "resumed4000": {
+      "ms": 30732,
+      "paused": false,
+      "t": 18.7,
+      "pauseAd": "hidden"
+    },
+    "resumeAdvanced": true
+  },
+  "t0PerfMs": 6684,
+  "removals": {
+    "ima": 0,
+    "pauseAd": 0
+  },
+  "events": [
+    {
+      "ms": -6057,
+      "type": "css-hide-installed"
+    },
+    {
+      "ms": -2749,
+      "type": "vjs-class",
+      "cls": "vjs-paused"
+    },
+    {
+      "ms": -2729,
+      "type": "main:volumechange",
+      "t": 0,
+      "dur": null,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": -1713,
+      "type": "main:loadedmetadata",
+      "t": 0,
+      "dur": 2567.1,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": 161,
+      "type": "vjs-class",
+      "cls": "vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused"
+    },
+    {
+      "ms": 2927,
+      "type": "ad:emptied",
+      "t": 0,
+      "dur": null,
+      "muted": true,
+      "vol": 0,
+      "connected": true
+    },
+    {
+      "ms": 3178,
+      "type": "ad:loadedmetadata",
+      "t": 0,
+      "dur": 4,
+      "muted": true,
+      "vol": 0,
+      "connected": true
+    },
+    {
+      "ms": 3179,
+      "type": "ad:play",
+      "t": 0,
+      "dur": 4,
+      "muted": true,
+      "vol": 0,
+      "connected": true
+    },
+    {
+      "ms": 3179,
+      "type": "ad:playing",
+      "t": 0,
+      "dur": 4,
+      "muted": true,
+      "vol": 0,
+      "connected": true
+    },
+    {
+      "ms": 3411,
+      "type": "vjs-class",
+      "cls": "vjs-ad-playing vjs-has-started vjs-paused"
+    },
+    {
+      "ms": 6513,
+      "type": "ad:stalled",
+      "t": 3.3,
+      "dur": 4,
+      "muted": true,
+      "vol": 0,
+      "connected": true
+    },
+    {
+      "ms": 7479,
+      "type": "ad:pause",
+      "t": 4,
+      "dur": 4,
+      "muted": true,
+      "vol": 0,
+      "connected": true
+    },
+    {
+      "ms": 7489,
+      "type": "ad:ended",
+      "t": 4,
+      "dur": 4,
+      "muted": true,
+      "vol": 0,
+      "connected": true
+    },
+    {
+      "ms": 8473,
+      "type": "main:play",
+      "t": 0.9,
+      "dur": 2567.1,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": 9117,
+      "type": "main:playing",
+      "t": 1.5,
+      "dur": 2567.1,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": 9138,
+      "type": "vjs-class",
+      "cls": "vjs-has-started vjs-playing"
+    },
+    {
+      "ms": 9141,
+      "type": "ad:emptied",
+      "t": 0,
+      "dur": null,
+      "muted": true,
+      "vol": 0,
+      "connected": true
+    },
+    {
+      "ms": 22985,
+      "type": "main:pause",
+      "t": 14.7,
+      "dur": 2567.1,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": 23051,
+      "type": "vjs-class",
+      "cls": "vjs-has-started vjs-paused"
+    },
+    {
+      "ms": 26697,
+      "type": "main:play",
+      "t": 14.7,
+      "dur": 2567.1,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": 26701,
+      "type": "main:playing",
+      "t": 14.7,
+      "dur": 2567.1,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": 26911,
+      "type": "vjs-class",
+      "cls": "vjs-has-started vjs-playing"
+    }
+  ],
+  "samples": [
+    {
+      "ms": -2749,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": false,
+        "vol": 1,
+        "rs": 0
+      },
+      "ima": "absent",
+      "ads": [],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": -1737,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 0
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": -812,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 161,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 1161,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 2161,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 3162,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 4161,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": false,
+          "t": 0.9,
+          "dur": 4,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 5161,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": false,
+          "t": 1.9,
+          "dur": 4,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 6163,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": false,
+          "t": 2.9,
+          "dur": 4,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 7161,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": false,
+          "t": 3.9,
+          "dur": 4,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 9411,
+      "main": {
+        "paused": false,
+        "t": 1.8,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 10418,
+      "main": {
+        "paused": false,
+        "t": 2.8,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 11411,
+      "main": {
+        "paused": false,
+        "t": 3.8,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 12411,
+      "main": {
+        "paused": false,
+        "t": 4.6,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 13418,
+      "main": {
+        "paused": false,
+        "t": 5.6,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 14411,
+      "main": {
+        "paused": false,
+        "t": 6.6,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 15430,
+      "main": {
+        "paused": false,
+        "t": 7.6,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 16664,
+      "main": {
+        "paused": false,
+        "t": 8.7,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 17698,
+      "main": {
+        "paused": false,
+        "t": 9.7,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 18668,
+      "main": {
+        "paused": false,
+        "t": 10.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 19758,
+      "main": {
+        "paused": false,
+        "t": 11.5,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 20661,
+      "main": {
+        "paused": false,
+        "t": 12.4,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 21681,
+      "main": {
+        "paused": false,
+        "t": 13.4,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 22662,
+      "main": {
+        "paused": false,
+        "t": 14.4,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 23661,
+      "main": {
+        "paused": true,
+        "t": 14.7,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "block",
+      "errorDisplay": null
+    },
+    {
+      "ms": 24661,
+      "main": {
+        "paused": true,
+        "t": 14.7,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "block",
+      "errorDisplay": null
+    },
+    {
+      "ms": 25661,
+      "main": {
+        "paused": true,
+        "t": 14.7,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "block",
+      "errorDisplay": null
+    },
+    {
+      "ms": 26661,
+      "main": {
+        "paused": true,
+        "t": 14.7,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "block",
+      "errorDisplay": null
+    },
+    {
+      "ms": 27661,
+      "main": {
+        "paused": false,
+        "t": 15.6,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 28661,
+      "main": {
+        "paused": false,
+        "t": 16.6,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 29668,
+      "main": {
+        "paused": false,
+        "t": 17.6,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": 30662,
+      "main": {
+        "paused": false,
+        "t": 18.6,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": true,
+          "hasSrc": true
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    }
+  ],
+  "console": [
+    {
+      "at": 1796398826093,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: videojs.plugin() is deprecated; use videojs.registerPlugin() instead",
+      "ms": -3272
+    },
+    {
+      "at": 1796398826471,
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 400 ()",
+      "ms": -2894
+    },
+    {
+      "at": 1796398826472,
+      "type": "error",
+      "text": "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "ms": -2893
+    },
+    {
+      "at": 1796398826540,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: Setting attributes in the second argument of createEl()\nhas been deprecated. Use the third argument instead.\ncreateEl(type, properties, attributes). Attempting to set type to button.",
+      "ms": -2825
+    },
+    {
+      "at": 1796398826540,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: Setting attributes in the second argument of createEl()\nhas been deprecated. Use the third argument instead.\ncreateEl(type, properties, attributes). Attempting to set type to button.",
+      "ms": -2825
+    },
+    {
+      "at": 1796398826540,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: Setting attributes in the second argument of createEl()\nhas been deprecated. Use the third argument instead.\ncreateEl(type, properties, attributes). Attempting to set type to button.",
+      "ms": -2825
+    },
+    {
+      "at": 1796398826699,
+      "type": "warning",
+      "text": "[GPT] PubAdsService.enableSingleRequest is deprecated, use googletag.setConfig({singleRequest: ...}) instead.\nhttps://goo.gle/gpt-message",
+      "ms": -2666
+    },
+    {
+      "at": 1796398826703,
+      "type": "warning",
+      "text": "The following functions are deprecated: googletag.pubads().setTagForChildDirectedTreatment(), googletag.pubads().clearTagForChildDirectedTreatment(), googletag.pubads().setRequestNonPersonalizedAds(), and googletag.pubads().setTagForUnderAgeOfConsent(). Please use googletag.pubads().setPrivacySettin",
+      "ms": -2662
+    },
+    {
+      "at": 1796398826703,
+      "type": "warning",
+      "text": "googletag.pubads().setCookieOptions() has been removed, and no longer has any effect. Consider migrating to Limited Ads.",
+      "ms": -2662
+    },
+    {
+      "at": 1796398826802,
+      "type": "warning",
+      "text": "Google Deploy of the SharedId library has been deprecated. Please select another option in the GAM UI. If you use Prebid, we suggest the Prebid.js UserId option. If you do not, you may configure GAM to allow Google to share a first party user identifier with OB and AB participants, which is either t",
+      "ms": -2563
+    },
+    {
+      "at": 1796398827092,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: smoothQualityChange is deprecated and will be removed in the next major version",
+      "ms": -2273
+    },
+    {
+      "at": 1796398827099,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: player.tech().hls is deprecated. Use player.tech().vhs instead.",
+      "ms": -2266
+    },
+    {
+      "at": 1796398827112,
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "ms": -2253
+    },
+    {
+      "at": 1796398827221,
+      "type": "warning",
+      "text": "[GPT] Using deprecated googletag.encryptedSignalProviders. Please use googletag.secureSignalProviders instead.\nhttps://goo.gle/gpt-message",
+      "ms": -2144
+    },
+    {
+      "at": 1796398827393,
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 502 ()",
+      "ms": -1972
+    },
+    {
+      "at": 1796398827646,
+      "type": "warning",
+      "text": "It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior.",
+      "ms": -1719
+    },
+    {
+      "at": 1796398827653,
+      "type": "warning",
+      "text": "It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior.",
+      "ms": -1712
+    },
+    {
+      "at": 1796398830135,
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+      "ms": 770
+    },
+    {
+      "at": 1796398832270,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: Unexpected startLinearAdMode invocation (Preroll)",
+      "ms": 2905
+    }
+  ],
+  "network": {
+    "adRequests": [
+      {
+        "at": 1796398826418,
+        "type": "script",
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/18499259890/",
+        "ms": -2947
+      },
+      {
+        "at": 1796398826478,
+        "type": "image",
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/989285595/",
+        "ms": -2887
+      },
+      {
+        "at": 1796398826478,
+        "type": "image",
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/944142328/",
+        "ms": -2887
+      },
+      {
+        "at": 1796398826510,
+        "type": "image",
+        "url": "https://www.google.com/pagead/1p-user-list/944142328/",
+        "ms": -2855
+      },
+      {
+        "at": 1796398826510,
+        "type": "image",
+        "url": "https://www.google.com/pagead/1p-user-list/989285595/",
+        "ms": -2855
+      },
+      {
+        "at": 1796398826540,
+        "type": "script",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js",
+        "ms": -2825
+      },
+      {
+        "at": 1796398826570,
+        "type": "image",
+        "url": "https://www.google.com.tw/pagead/1p-user-list/989285595/",
+        "ms": -2795
+      },
+      {
+        "at": 1796398826570,
+        "type": "image",
+        "url": "https://www.google.com.tw/pagead/1p-user-list/944142328/",
+        "ms": -2795
+      },
+      {
+        "at": 1796398826588,
+        "type": "script",
+        "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612010401/pubads_impl.js",
+        "ms": -2777
+      },
+      {
+        "at": 1796398826606,
+        "type": "image",
+        "url": "https://www.google.com/pagead/1p-user-list/18499259890/",
+        "ms": -2759
+      },
+      {
+        "at": 1796398826606,
+        "type": "image",
+        "url": "https://www.google.com.tw/pagead/1p-user-list/18499259890/",
+        "ms": -2759
+      },
+      {
+        "at": 1796398826763,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/gampad/ads",
+        "ms": -2602
+      },
+      {
+        "at": 1796398826830,
+        "type": "document",
+        "url": "https://imasdk.googleapis.com/js/core/bridge3.801.1_en.html",
+        "ms": -2535
+      },
+      {
+        "at": 1796398826839,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/omsdk/releases/canary/omweb-v1.js",
+        "ms": -2526
+      },
+      {
+        "at": 1796398826958,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -2407
+      },
+      {
+        "at": 1796398826958,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+        "ms": -2407
+      },
+      {
+        "at": 1796398826987,
+        "type": "other",
+        "url": "https://pubads.g.doubleclick.net/pagead/managed/dict/m202612030101/ima",
+        "ms": -2378
+      },
+      {
+        "at": 1796398826995,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -2370
+      },
+      {
+        "at": 1796398826995,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+        "ms": -2370
+      },
+      {
+        "at": 1796398826995,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+        "ms": -2370
+      },
+      {
+        "at": 1796398827004,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -2361
+      },
+      {
+        "at": 1796398827004,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+        "ms": -2361
+      },
+      {
+        "at": 1796398827004,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+        "ms": -2361
+      },
+      {
+        "at": 1796398827045,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -2320
+      },
+      {
+        "at": 1796398827045,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -2320
+      },
+      {
+        "at": 1796398827045,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -2320
+      },
+      {
+        "at": 1796398827070,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -2295
+      },
+      {
+        "at": 1796398827070,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -2295
+      },
+      {
+        "at": 1796398827070,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -2295
+      },
+      {
+        "at": 1796398827087,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -2278
+      },
+      {
+        "at": 1796398827088,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -2277
+      },
+      {
+        "at": 1796398827088,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -2277
+      },
+      {
+        "at": 1796398827137,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612010201/show_ads_impl.js",
+        "ms": -2228
+      },
+      {
+        "at": 1796398827141,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612010201/show_ads_impl.js",
+        "ms": -2224
+      },
+      {
+        "at": 1796398827307,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+        "ms": -2058
+      },
+      {
+        "at": 1796398827314,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -2051
+      },
+      {
+        "at": 1796398827317,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": -2048
+      },
+      {
+        "at": 1796398827334,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": -2031
+      },
+      {
+        "at": 1796398827338,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -2027
+      },
+      {
+        "at": 1796398827370,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": -1995
+      },
+      {
+        "at": 1796398827380,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": -1985
+      },
+      {
+        "at": 1796398827628,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/ping",
+        "ms": -1737
+      },
+      {
+        "at": 1796398827630,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/ping",
+        "ms": -1735
+      },
+      {
+        "at": 1796398827796,
+        "type": "other",
+        "url": "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612030101/gpt",
+        "ms": -1569
+      },
+      {
+        "at": 1796398827951,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/sodar",
+        "ms": -1414
+      },
+      {
+        "at": 1796398827962,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/sodar",
+        "ms": -1403
+      },
+      {
+        "at": 1796398827966,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/bg/S6JXjXMZFyp98eKOzxCbLr46AfXhIHZROLLlSSX38Ms.js",
+        "ms": -1399
+      },
+      {
+        "at": 1796398827969,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/bg/S6JXjXMZFyp98eKOzxCbLr46AfXhIHZROLLlSSX38Ms.js",
+        "ms": -1396
+      },
+      {
+        "at": 1796398828517,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -848
+      },
+      {
+        "at": 1796398828749,
+        "type": "image",
+        "url": "https://ep1.adtrafficquality.google/pagead/sodar",
+        "ms": -616
+      },
+      {
+        "at": 1796398828757,
+        "type": "image",
+        "url": "https://ep1.adtrafficquality.google/pagead/sodar",
+        "ms": -608
+      },
+      {
+        "at": 1796398828832,
+        "type": "fetch",
+        "url": "https://www.linetv.tw/api/ads/test-ad-1796398828831.js",
+        "ms": -533
+      },
+      {
+        "at": 1796398828884,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/bg/S6JXjXMZFyp98eKOzxCbLr46AfXhIHZROLLlSSX38Ms.js",
+        "ms": -481
+      },
+      {
+        "at": 1796398828891,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/sodar",
+        "ms": -474
+      },
+      {
+        "at": 1796398828934,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/bg/S6JXjXMZFyp98eKOzxCbLr46AfXhIHZROLLlSSX38Ms.js",
+        "ms": -431
+      },
+      {
+        "at": 1796398829543,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 178
+      },
+      {
+        "at": 1796398829594,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 229
+      },
+      {
+        "at": 1796398829648,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 283
+      },
+      {
+        "at": 1796398829653,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 288
+      },
+      {
+        "at": 1796398829654,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 289
+      },
+      {
+        "at": 1796398829661,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 296
+      },
+      {
+        "at": 1796398829666,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 301
+      },
+      {
+        "at": 1796398829685,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 320
+      },
+      {
+        "at": 1796398829688,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 323
+      },
+      {
+        "at": 1796398829707,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 342
+      },
+      {
+        "at": 1796398829710,
+        "type": "image",
+        "url": "https://ep1.adtrafficquality.google/pagead/sodar",
+        "ms": 345
+      },
+      {
+        "at": 1796398829712,
+        "type": "image",
+        "url": "https://ep1.adtrafficquality.google/pagead/sodar",
+        "ms": 347
+      },
+      {
+        "at": 1796398829721,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 356
+      },
+      {
+        "at": 1796398829722,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 357
+      },
+      {
+        "at": 1796398829726,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 361
+      },
+      {
+        "at": 1796398829877,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 512
+      },
+      {
+        "at": 1796398829936,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 571
+      },
+      {
+        "at": 1796398829936,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 571
+      },
+      {
+        "at": 1796398829971,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 606
+      },
+      {
+        "at": 1796398829971,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 606
+      },
+      {
+        "at": 1796398830313,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 948
+      },
+      {
+        "at": 1796398830484,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1119
+      },
+      {
+        "at": 1796398830516,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 1151
+      },
+      {
+        "at": 1796398830524,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1159
+      },
+      {
+        "at": 1796398830524,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 1159
+      },
+      {
+        "at": 1796398830590,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1225
+      },
+      {
+        "at": 1796398830615,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 1250
+      },
+      {
+        "at": 1796398830720,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 1355
+      },
+      {
+        "at": 1796398830723,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1358
+      },
+      {
+        "at": 1796398830737,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 1372
+      },
+      {
+        "at": 1796398830740,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1375
+      },
+      {
+        "at": 1796398830773,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 1408
+      },
+      {
+        "at": 1796398830773,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 1408
+      },
+      {
+        "at": 1796398830796,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 1431
+      },
+      {
+        "at": 1796398830812,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 1447
+      },
+      {
+        "at": 1796398830828,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1463
+      },
+      {
+        "at": 1796398830864,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 1499
+      },
+      {
+        "at": 1796398830899,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 1534
+      },
+      {
+        "at": 1796398830912,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1547
+      },
+      {
+        "at": 1796398831034,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1669
+      },
+      {
+        "at": 1796398831053,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1688
+      },
+      {
+        "at": 1796398831120,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1755
+      },
+      {
+        "at": 1796398831192,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1827
+      },
+      {
+        "at": 1796398831254,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 1889
+      },
+      {
+        "at": 1796398831257,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1892
+      },
+      {
+        "at": 1796398831306,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1941
+      },
+      {
+        "at": 1796398831339,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 1974
+      },
+      {
+        "at": 1796398831351,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 1986
+      },
+      {
+        "at": 1796398831406,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 2041
+      },
+      {
+        "at": 1796398831414,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 2049
+      },
+      {
+        "at": 1796398831468,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 2103
+      },
+      {
+        "at": 1796398831479,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 2114
+      },
+      {
+        "at": 1796398831554,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 2189
+      },
+      {
+        "at": 1796398831558,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 2193
+      },
+      {
+        "at": 1796398831645,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/gampad/ads",
+        "ms": 2280
+      },
+      {
+        "at": 1796398831808,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 2443
+      },
+      {
+        "at": 1796398831813,
+        "type": "fetch",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": 2448
+      },
+      {
+        "at": 1796398831869,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 2504
+      },
+      {
+        "at": 1796398831869,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 2504
+      },
+      {
+        "at": 1796398831873,
+        "type": "fetch",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": 2508
+      },
+      {
+        "at": 1796398831931,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 2566
+      },
+      {
+        "at": 1796398831950,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 2585
+      },
+      {
+        "at": 1796398832265,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 2900
+      },
+      {
+        "at": 1796398832265,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": 2900
+      },
+      {
+        "at": 1796398832277,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": 2912
+      },
+      {
+        "at": 1796398832343,
+        "type": "media",
+        "url": "https://redirector.gvt1.com/api/manifest/hls_playlist/id/ea5caad9fe63dcce/itag/91/source/dclk_video_ads/requiressl/yes/ratebypass/yes/pfa/1/goi/160/sgoap/clen%3",
+        "ms": 2978
+      },
+      {
+        "at": 1796398832364,
+        "type": "media",
+        "url": "https://rr4---sn-ipoxu-u2xr.googlevideo.com/videoplayback/id/ea5caad9fe63dcce/itag/91/source/dclk_video_ads/begin/0/len/4004/goap/slices%3D0-26033/govp/slices%3",
+        "ms": 2999
+      },
+      {
+        "at": 1796398832541,
+        "type": "media",
+        "url": "https://redirector.gvt1.com/api/manifest/hls_playlist/id/ea5caad9fe63dcce/itag/94/source/dclk_video_ads/requiressl/yes/ratebypass/yes/pfa/1/goi/160/sgoap/clen%3",
+        "ms": 3176
+      },
+      {
+        "at": 1796398832548,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 3183
+      },
+      {
+        "at": 1796398832560,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": 3195
+      },
+      {
+        "at": 1796398832560,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 3195
+      },
+      {
+        "at": 1796398832560,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 3195
+      },
+      {
+        "at": 1796398832560,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 3195
+      },
+      {
+        "at": 1796398832560,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 3195
+      },
+      {
+        "at": 1796398832567,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pcs/activeview",
+        "ms": 3202
+      },
+      {
+        "at": 1796398832567,
+        "type": "image",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 3202
+      },
+      {
+        "at": 1796398833865,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 4500
+      },
+      {
+        "at": 1796398833871,
+        "type": "image",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 4506
+      },
+      {
+        "at": 1796398834660,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 5295
+      },
+      {
+        "at": 1796398834667,
+        "type": "image",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 5302
+      },
+      {
+        "at": 1796398835731,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 6366
+      },
+      {
+        "at": 1796398835799,
+        "type": "image",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 6434
+      },
+      {
+        "at": 1796398836860,
+        "type": "fetch",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 7495
+      },
+      {
+        "at": 1796398836874,
+        "type": "image",
+        "url": "https://pubads.g.doubleclick.net/pagead/interaction/",
+        "ms": 7509
+      },
+      {
+        "at": 1796398838492,
+        "type": "script",
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/18499259890/",
+        "ms": 9127
+      },
+      {
+        "at": 1796398838606,
+        "type": "image",
+        "url": "https://www.google.com/pagead/1p-user-list/18499259890/",
+        "ms": 9241
+      },
+      {
+        "at": 1796398838607,
+        "type": "image",
+        "url": "https://www.google.com.tw/pagead/1p-user-list/18499259890/",
+        "ms": 9242
+      },
+      {
+        "at": 1796398853464,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pcs/activeview",
+        "ms": 24099
+      }
+    ],
+    "failed": [
+      {
+        "at": 1796398826606,
+        "url": "https://www.google.com/ccm/collect",
+        "err": "net::ERR_ABORTED",
+        "ms": -2759
+      },
+      {
+        "at": 1796398826606,
+        "url": "https://www.google.com/rmkt/collect/18499259890/",
+        "err": "net::ERR_ABORTED",
+        "ms": -2759
+      },
+      {
+        "at": 1796398827059,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -2306
+      },
+      {
+        "at": 1796398827111,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -2254
+      },
+      {
+        "at": 1796398827116,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -2249
+      },
+      {
+        "at": 1796398827448,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -1917
+      },
+      {
+        "at": 1796398827512,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -1853
+      },
+      {
+        "at": 1796398828553,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -812
+      },
+      {
+        "at": 1796398828769,
+        "url": "https://a.amnet.tw/cksync/common/",
+        "err": "net::ERR_ABORTED",
+        "ms": -596
+      },
+      {
+        "at": 1796398828841,
+        "url": "https://ad.holmesmind.com/adserver/cm",
+        "err": "net::ERR_BLOCKED_BY_ORB",
+        "ms": -524
+      },
+      {
+        "at": 1796398829748,
+        "url": "https://connect.facebook.net/en_US/fbevents.js",
+        "err": "net::ERR_ABORTED",
+        "ms": 383
+      },
+      {
+        "at": 1796398830056,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 691
+      },
+      {
+        "at": 1796398830056,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 691
+      },
+      {
+        "at": 1796398830083,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 718
+      },
+      {
+        "at": 1796398830125,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 760
+      },
+      {
+        "at": 1796398830135,
+        "url": "https://match.sharethrough.com/sync/v1",
+        "err": "net::ERR_NAME_NOT_RESOLVED",
+        "ms": 770
+      },
+      {
+        "at": 1796398830165,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 800
+      },
+      {
+        "at": 1796398830219,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 854
+      },
+      {
+        "at": 1796398830304,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 939
+      },
+      {
+        "at": 1796398830366,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1001
+      },
+      {
+        "at": 1796398830381,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1016
+      },
+      {
+        "at": 1796398830416,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1051
+      },
+      {
+        "at": 1796398830451,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1086
+      },
+      {
+        "at": 1796398830463,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1098
+      },
+      {
+        "at": 1796398830493,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1128
+      },
+      {
+        "at": 1796398830525,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1160
+      },
+      {
+        "at": 1796398830533,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1168
+      },
+      {
+        "at": 1796398830567,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1202
+      },
+      {
+        "at": 1796398830573,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1208
+      },
+      {
+        "at": 1796398830590,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1225
+      },
+      {
+        "at": 1796398830625,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1260
+      },
+      {
+        "at": 1796398830661,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1296
+      },
+      {
+        "at": 1796398830696,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1331
+      },
+      {
+        "at": 1796398830724,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1359
+      },
+      {
+        "at": 1796398830731,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1366
+      },
+      {
+        "at": 1796398830822,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1457
+      },
+      {
+        "at": 1796398830838,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1473
+      },
+      {
+        "at": 1796398830912,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1547
+      },
+      {
+        "at": 1796398830916,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1551
+      },
+      {
+        "at": 1796398830945,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1580
+      },
+      {
+        "at": 1796398830954,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1589
+      },
+      {
+        "at": 1796398830979,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1614
+      },
+      {
+        "at": 1796398830983,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1618
+      },
+      {
+        "at": 1796398831075,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1710
+      },
+      {
+        "at": 1796398831080,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1715
+      },
+      {
+        "at": 1796398831105,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1740
+      },
+      {
+        "at": 1796398831113,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1748
+      },
+      {
+        "at": 1796398831116,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1751
+      },
+      {
+        "at": 1796398831125,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1760
+      },
+      {
+        "at": 1796398831193,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1828
+      },
+      {
+        "at": 1796398831193,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1828
+      },
+      {
+        "at": 1796398831224,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1859
+      },
+      {
+        "at": 1796398831254,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1889
+      },
+      {
+        "at": 1796398831302,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1937
+      },
+      {
+        "at": 1796398831343,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 1978
+      },
+      {
+        "at": 1796398831385,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 2020
+      },
+      {
+        "at": 1796398831438,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 2073
+      },
+      {
+        "at": 1796398831502,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 2137
+      },
+      {
+        "at": 1796398831600,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 2235
+      },
+      {
+        "at": 1796398831682,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 2317
+      },
+      {
+        "at": 1796398831948,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 2583
+      },
+      {
+        "at": 1796398832086,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 2721
+      },
+      {
+        "at": 1796398832153,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 2788
+      },
+      {
+        "at": 1796398832225,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 2860
+      },
+      {
+        "at": 1796398832277,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": 2912
+      },
+      {
+        "at": 1796398832290,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 2925
+      },
+      {
+        "at": 1796398832565,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": 3200
+      },
+      {
+        "at": 1796398832592,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/impression_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 3227
+      },
+      {
+        "at": 1796398833906,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 4541
+      },
+      {
+        "at": 1796398834707,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 5342
+      },
+      {
+        "at": 1796398835807,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 6442
+      },
+      {
+        "at": 1796398836917,
+        "url": "https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking",
+        "err": "net::ERR_ABORTED",
+        "ms": 7552
+      },
+      {
+        "at": 1796398838602,
+        "url": "https://www.google.com/rmkt/collect/18499259890/",
+        "err": "net::ERR_ABORTED",
+        "ms": 9237
+      },
+      {
+        "at": 1796398838612,
+        "url": "https://www.google.com/ccm/collect",
+        "err": "net::ERR_ABORTED",
+        "ms": 9247
+      },
+      {
+        "at": 1796398838612,
+        "url": "https://www.google.com/measurement/1p-conversion/",
+        "err": "net::ERR_ABORTED",
+        "ms": 9247
+      }
+    ]
+  },
+  "summary": {
+    "mainFirstPlayingMs": 9117,
+    "firstAdPlayingMs": 3179,
+    "lastAdEndedOrPauseMs": 7489,
+    "adDurations": [
+      4
+    ],
+    "adPlayedWhileDisconnected": false,
+    "adMutedEver": true,
+    "vjsClassTimeline": [
+      "-2749ms vjs-paused",
+      "161ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused",
+      "3411ms vjs-ad-playing vjs-has-started vjs-paused",
+      "9138ms vjs-has-started vjs-playing",
+      "23051ms vjs-has-started vjs-paused",
+      "26911ms vjs-has-started vjs-playing"
+    ],
+    "finalMain": {
+      "paused": false,
+      "t": 18.6,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "removals": {
+      "ima": 0,
+      "pauseAd": 0
+    },
+    "pauseAdVisibleWhenPaused": "block",
+    "resumeAdvanced": true,
+    "consoleErrorCount": 5,
+    "pageErrors": [],
+    "failedRequests": [
+      "2× https://www.google.com/ccm/collect net::ERR_ABORTED",
+      "2× https://www.google.com/rmkt/collect/18499259890/ net::ERR_ABORTED",
+      "8× https://securepubads.g.doubleclick.net/pcs/view net::ERR_ABORTED",
+      "1× https://a.amnet.tw/cksync/common/ net::ERR_ABORTED",
+      "1× https://ad.holmesmind.com/adserver/cm net::ERR_BLOCKED_BY_ORB",
+      "1× https://connect.facebook.net/en_US/fbevents.js net::ERR_ABORTED",
+      "57× https://smartdata1.linetv.tw/api/v2/video_ad/click_tracking net::ERR_ABORTED",
+      "1× https://match.sharethrough.com/sync/v1 net::ERR_NAME_NOT_RESOLVED",
+      "1× https://smartdata1.linetv.tw/api/v2/video_ad/impression_tracking net::ERR_ABORTED",
+      "1× https://www.google.com/measurement/1p-conversion/ net::ERR_ABORTED"
+    ],
+    "adRequestCount": 143
+  }
+}

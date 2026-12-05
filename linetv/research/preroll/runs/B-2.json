@@ -1,0 +1,2859 @@
+{
+  "scenario": "B",
+  "runNo": "2",
+  "epPath": "/drama/23569/eps/1",
+  "startedAt": "2026-12-04T15:43:54.673Z",
+  "directWatch": true,
+  "pauseResume": {},
+  "t0PerfMs": 6358,
+  "removals": {
+    "ima": 1,
+    "pauseAd": 1
+  },
+  "events": [
+    {
+      "ms": -3202,
+      "type": "vjs-class",
+      "cls": "vjs-paused"
+    },
+    {
+      "ms": -3187,
+      "type": "main:volumechange",
+      "t": 0,
+      "dur": null,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": -2865,
+      "type": "legacy-mounted"
+    },
+    {
+      "ms": -1731,
+      "type": "legacy-remove",
+      "cls": "player_ima-ad-container"
+    },
+    {
+      "ms": -1725,
+      "type": "legacy-remove",
+      "cls": "vjs-overlay-pause-ad-pc"
+    },
+    {
+      "ms": -1681,
+      "type": "main:loadedmetadata",
+      "t": 0,
+      "dur": 2567.1,
+      "muted": true,
+      "vol": 1,
+      "connected": true
+    },
+    {
+      "ms": 216,
+      "type": "vjs-class",
+      "cls": "vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused"
+    }
+  ],
+  "samples": [
+    {
+      "ms": -4483,
+      "main": null,
+      "ima": "absent",
+      "ads": [],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": -2361,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 0
+      },
+      "ima": {
+        "display": "none",
+        "w": 0
+      },
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": true,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "hidden",
+      "errorDisplay": null
+    },
+    {
+      "ms": -1477,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 1
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": -531,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 1466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 2468,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 3466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 4466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 5466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 6466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 7466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 8466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 9466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 10476,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 11467,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 12466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 13466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 14466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 15467,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 16466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 17466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 18467,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 19466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 20466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 21466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 22466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 23466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 24467,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 25467,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 26466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 27466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 28467,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 29466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 30466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 31466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 32466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 33467,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 34466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 35466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 36466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 37467,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 38466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 39466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 40466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 41467,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 42466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 43466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 44467,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 45466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 46466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 47466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 48466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 49466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 50466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 51466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 52466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 53467,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 54467,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 55467,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 56466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 57466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 58466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 59466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 60466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 61468,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    },
+    {
+      "ms": 62466,
+      "main": {
+        "paused": true,
+        "t": 0,
+        "muted": true,
+        "vol": 1,
+        "rs": 4
+      },
+      "ima": "absent",
+      "ads": [
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": true,
+          "vol": 0,
+          "connected": false,
+          "hasSrc": false
+        },
+        {
+          "paused": true,
+          "t": 0,
+          "dur": null,
+          "muted": false,
+          "vol": 1,
+          "connected": false,
+          "hasSrc": false
+        }
+      ],
+      "pauseAd": "absent",
+      "errorDisplay": null
+    }
+  ],
+  "console": [
+    {
+      "at": 1796399036244,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: videojs.plugin() is deprecated; use videojs.registerPlugin() instead",
+      "ms": -4791
+    },
+    {
+      "at": 1796399037264,
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 400 ()",
+      "ms": -3771
+    },
+    {
+      "at": 1796399037271,
+      "type": "error",
+      "text": "[postABDivide] Post AB Divide Failed:  Experiment is inactive",
+      "ms": -3764
+    },
+    {
+      "at": 1796399037466,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: Setting attributes in the second argument of createEl()\nhas been deprecated. Use the third argument instead.\ncreateEl(type, properties, attributes). Attempting to set type to button.",
+      "ms": -3569
+    },
+    {
+      "at": 1796399037466,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: Setting attributes in the second argument of createEl()\nhas been deprecated. Use the third argument instead.\ncreateEl(type, properties, attributes). Attempting to set type to button.",
+      "ms": -3569
+    },
+    {
+      "at": 1796399037466,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: Setting attributes in the second argument of createEl()\nhas been deprecated. Use the third argument instead.\ncreateEl(type, properties, attributes). Attempting to set type to button.",
+      "ms": -3569
+    },
+    {
+      "at": 1796399037619,
+      "type": "error",
+      "text": "Experiment initExperiment error Error: Request timeout after 800 milliseconds\n    at new t (https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js:2:1070233)\n    at https://web-static.linetv.tw/release-fargate/public/dist/main-6ce6907a-prod.js:2:1081222",
+      "ms": -3416
+    },
+    {
+      "at": 1796399038177,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: smoothQualityChange is deprecated and will be removed in the next major version",
+      "ms": -2858
+    },
+    {
+      "at": 1796399038206,
+      "type": "warning",
+      "text": "VIDEOJS: WARN: player.tech().hls is deprecated. Use player.tech().vhs instead.",
+      "ms": -2829
+    },
+    {
+      "at": 1796399038271,
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "ms": -2764
+    },
+    {
+      "at": 1796399038384,
+      "type": "warning",
+      "text": "[GPT] PubAdsService.enableSingleRequest is deprecated, use googletag.setConfig({singleRequest: ...}) instead.\nhttps://goo.gle/gpt-message",
+      "ms": -2651
+    },
+    {
+      "at": 1796399038385,
+      "type": "warning",
+      "text": "The following functions are deprecated: googletag.pubads().setTagForChildDirectedTreatment(), googletag.pubads().clearTagForChildDirectedTreatment(), googletag.pubads().setRequestNonPersonalizedAds(), and googletag.pubads().setTagForUnderAgeOfConsent(). Please use googletag.pubads().setPrivacySettin",
+      "ms": -2650
+    },
+    {
+      "at": 1796399038386,
+      "type": "warning",
+      "text": "googletag.pubads().setCookieOptions() has been removed, and no longer has any effect. Consider migrating to Limited Ads.",
+      "ms": -2649
+    },
+    {
+      "at": 1796399038813,
+      "type": "warning",
+      "text": "Google Deploy of the SharedId library has been deprecated. Please select another option in the GAM UI. If you use Prebid, we suggest the Prebid.js UserId option. If you do not, you may configure GAM to allow Google to share a first party user identifier with OB and AB participants, which is either t",
+      "ms": -2222
+    },
+    {
+      "at": 1796399039332,
+      "type": "warning",
+      "text": "It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior.",
+      "ms": -1703
+    },
+    {
+      "at": 1796399039346,
+      "type": "warning",
+      "text": "It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior.",
+      "ms": -1689
+    },
+    {
+      "at": 1796399041146,
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+      "ms": 111
+    }
+  ],
+  "network": {
+    "adRequests": [
+      {
+        "at": 1796399036563,
+        "type": "image",
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/989285595/",
+        "ms": -4472
+      },
+      {
+        "at": 1796399036572,
+        "type": "image",
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/944142328/",
+        "ms": -4463
+      },
+      {
+        "at": 1796399036727,
+        "type": "script",
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/18499259890/",
+        "ms": -4308
+      },
+      {
+        "at": 1796399036733,
+        "type": "image",
+        "url": "https://www.google.com/pagead/1p-user-list/944142328/",
+        "ms": -4302
+      },
+      {
+        "at": 1796399036733,
+        "type": "image",
+        "url": "https://www.google.com/pagead/1p-user-list/989285595/",
+        "ms": -4302
+      },
+      {
+        "at": 1796399036785,
+        "type": "image",
+        "url": "https://www.google.com.tw/pagead/1p-user-list/989285595/",
+        "ms": -4250
+      },
+      {
+        "at": 1796399036785,
+        "type": "image",
+        "url": "https://www.google.com.tw/pagead/1p-user-list/944142328/",
+        "ms": -4250
+      },
+      {
+        "at": 1796399037466,
+        "type": "script",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js",
+        "ms": -3569
+      },
+      {
+        "at": 1796399037890,
+        "type": "document",
+        "url": "https://imasdk.googleapis.com/js/core/bridge3.801.1_en.html",
+        "ms": -3145
+      },
+      {
+        "at": 1796399037910,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/omsdk/releases/live/omweb-v1.js",
+        "ms": -3125
+      },
+      {
+        "at": 1796399037961,
+        "type": "script",
+        "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612010401/pubads_impl.js",
+        "ms": -3074
+      },
+      {
+        "at": 1796399038331,
+        "type": "other",
+        "url": "https://pubads.g.doubleclick.net/pagead/managed/dict/m202612030101/ima",
+        "ms": -2704
+      },
+      {
+        "at": 1796399038487,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/gampad/ads",
+        "ms": -2548
+      },
+      {
+        "at": 1796399038680,
+        "type": "image",
+        "url": "https://www.google.com/pagead/1p-user-list/18499259890/",
+        "ms": -2355
+      },
+      {
+        "at": 1796399038680,
+        "type": "image",
+        "url": "https://www.google.com.tw/pagead/1p-user-list/18499259890/",
+        "ms": -2355
+      },
+      {
+        "at": 1796399038875,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -2160
+      },
+      {
+        "at": 1796399038875,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+        "ms": -2160
+      },
+      {
+        "at": 1796399038920,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -2115
+      },
+      {
+        "at": 1796399038922,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+        "ms": -2113
+      },
+      {
+        "at": 1796399038922,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+        "ms": -2113
+      },
+      {
+        "at": 1796399038929,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -2106
+      },
+      {
+        "at": 1796399038929,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+        "ms": -2106
+      },
+      {
+        "at": 1796399038929,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+        "ms": -2106
+      },
+      {
+        "at": 1796399039033,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -2002
+      },
+      {
+        "at": 1796399039033,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -2002
+      },
+      {
+        "at": 1796399039033,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -2002
+      },
+      {
+        "at": 1796399039060,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1975
+      },
+      {
+        "at": 1796399039061,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1974
+      },
+      {
+        "at": 1796399039061,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1974
+      },
+      {
+        "at": 1796399039101,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1934
+      },
+      {
+        "at": 1796399039101,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1934
+      },
+      {
+        "at": 1796399039101,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1934
+      },
+      {
+        "at": 1796399039292,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "ms": -1743
+      },
+      {
+        "at": 1796399039300,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202611110101/show_ads_impl.js",
+        "ms": -1735
+      },
+      {
+        "at": 1796399039300,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1735
+      },
+      {
+        "at": 1796399039306,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -1729
+      },
+      {
+        "at": 1796399039318,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1717
+      },
+      {
+        "at": 1796399039318,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1717
+      },
+      {
+        "at": 1796399039381,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/html/r20261203/r20190131/zrt_lookup.html",
+        "ms": -1654
+      },
+      {
+        "at": 1796399039397,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -1638
+      },
+      {
+        "at": 1796399039397,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": -1638
+      },
+      {
+        "at": 1796399039417,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1618
+      },
+      {
+        "at": 1796399039420,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": -1615
+      },
+      {
+        "at": 1796399039420,
+        "type": "fetch",
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "ms": -1615
+      },
+      {
+        "at": 1796399039445,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": -1590
+      },
+      {
+        "at": 1796399039462,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "ms": -1573
+      },
+      {
+        "at": 1796399039473,
+        "type": "document",
+        "url": "https://googleads.g.doubleclick.net/pagead/ads",
+        "ms": -1562
+      },
+      {
+        "at": 1796399039637,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/ping",
+        "ms": -1398
+      },
+      {
+        "at": 1796399039648,
+        "type": "other",
+        "url": "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612030101/gpt",
+        "ms": -1387
+      },
+      {
+        "at": 1796399039657,
+        "type": "fetch",
+        "url": "https://pagead2.googlesyndication.com/pagead/ping",
+        "ms": -1378
+      },
+      {
+        "at": 1796399039797,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/sodar",
+        "ms": -1238
+      },
+      {
+        "at": 1796399039799,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/sodar",
+        "ms": -1236
+      },
+      {
+        "at": 1796399039820,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/bg/S6JXjXMZFyp98eKOzxCbLr46AfXhIHZROLLlSSX38Ms.js",
+        "ms": -1215
+      },
+      {
+        "at": 1796399039821,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/bg/S6JXjXMZFyp98eKOzxCbLr46AfXhIHZROLLlSSX38Ms.js",
+        "ms": -1214
+      },
+      {
+        "at": 1796399040504,
+        "type": "image",
+        "url": "https://ep1.adtrafficquality.google/pagead/sodar",
+        "ms": -531
+      },
+      {
+        "at": 1796399040511,
+        "type": "image",
+        "url": "https://ep1.adtrafficquality.google/pagead/sodar",
+        "ms": -524
+      },
+      {
+        "at": 1796399040947,
+        "type": "fetch",
+        "url": "https://www.linetv.tw/api/ads/test-ad-1796399040946.js",
+        "ms": -88
+      },
+      {
+        "at": 1796399041004,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/bg/S6JXjXMZFyp98eKOzxCbLr46AfXhIHZROLLlSSX38Ms.js",
+        "ms": -31
+      },
+      {
+        "at": 1796399041004,
+        "type": "image",
+        "url": "https://pagead2.googlesyndication.com/pagead/sodar",
+        "ms": -31
+      },
+      {
+        "at": 1796399041004,
+        "type": "script",
+        "url": "https://pagead2.googlesyndication.com/bg/S6JXjXMZFyp98eKOzxCbLr46AfXhIHZROLLlSSX38Ms.js",
+        "ms": -31
+      },
+      {
+        "at": 1796399041670,
+        "type": "image",
+        "url": "https://ep1.adtrafficquality.google/pagead/sodar",
+        "ms": 635
+      },
+      {
+        "at": 1796399041671,
+        "type": "image",
+        "url": "https://ep1.adtrafficquality.google/pagead/sodar",
+        "ms": 636
+      }
+    ],
+    "failed": [
+      {
+        "at": 1796399037634,
+        "url": "https://www.google.com/ccm/collect",
+        "err": "net::ERR_ABORTED",
+        "ms": -3401
+      },
+      {
+        "at": 1796399037634,
+        "url": "https://www.google.com/rmkt/collect/18499259890/",
+        "err": "net::ERR_ABORTED",
+        "ms": -3401
+      },
+      {
+        "at": 1796399039101,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -1934
+      },
+      {
+        "at": 1796399039255,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -1780
+      },
+      {
+        "at": 1796399039270,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -1765
+      },
+      {
+        "at": 1796399039305,
+        "url": "https://cdn.holmesmind.com/js/presetfn.js",
+        "err": "net::ERR_ABORTED",
+        "ms": -1730
+      },
+      {
+        "at": 1796399039306,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -1729
+      },
+      {
+        "at": 1796399039306,
+        "url": "https://cdn.holmesmind.com/js/contextual_trigger.min.js",
+        "err": "net::ERR_ABORTED",
+        "ms": -1729
+      },
+      {
+        "at": 1796399039312,
+        "url": "https://fcm.holmesmind.com/cm.php",
+        "err": "net::ERR_ABORTED",
+        "ms": -1723
+      },
+      {
+        "at": 1796399039318,
+        "url": "https://pagead2.googlesyndication.com/pagead/gen_204",
+        "err": "net::ERR_ABORTED",
+        "ms": -1717
+      },
+      {
+        "at": 1796399039474,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -1561
+      },
+      {
+        "at": 1796399039475,
+        "url": "https://securepubads.g.doubleclick.net/pcs/view",
+        "err": "net::ERR_ABORTED",
+        "ms": -1560
+      },
+      {
+        "at": 1796399040051,
+        "url": "https://a.amnet.tw/cksync/common/",
+        "err": "net::ERR_ABORTED",
+        "ms": -984
+      },
+      {
+        "at": 1796399041146,
+        "url": "https://match.sharethrough.com/sync/v1",
+        "err": "net::ERR_NAME_NOT_RESOLVED",
+        "ms": 111
+      },
+      {
+        "at": 1796399041728,
+        "url": "https://connect.facebook.net/en_US/fbevents.js",
+        "err": "net::ERR_ABORTED",
+        "ms": 693
+      }
+    ]
+  },
+  "summary": {
+    "mainFirstPlayingMs": null,
+    "firstAdPlayingMs": null,
+    "lastAdEndedOrPauseMs": null,
+    "adDurations": [],
+    "adPlayedWhileDisconnected": false,
+    "adMutedEver": false,
+    "vjsClassTimeline": [
+      "-3202ms vjs-paused",
+      "216ms vjs-ad-loading vjs-ad-playing vjs-has-started vjs-paused"
+    ],
+    "finalMain": {
+      "paused": true,
+      "t": 0,
+      "muted": true,
+      "vol": 1,
+      "rs": 4
+    },
+    "removals": {
+      "ima": 1,
+      "pauseAd": 1
+    },
+    "resumeAdvanced": null,
+    "consoleErrorCount": 5,
+    "pageErrors": [],
+    "failedRequests": [
+      "1× https://www.google.com/ccm/collect net::ERR_ABORTED",
+      "1× https://www.google.com/rmkt/collect/18499259890/ net::ERR_ABORTED",
+      "6× https://securepubads.g.doubleclick.net/pcs/view net::ERR_ABORTED",
+      "1× https://cdn.holmesmind.com/js/presetfn.js net::ERR_ABORTED",
+      "1× https://cdn.holmesmind.com/js/contextual_trigger.min.js net::ERR_ABORTED",
+      "1× https://fcm.holmesmind.com/cm.php net::ERR_ABORTED",
+      "1× https://pagead2.googlesyndication.com/pagead/gen_204 net::ERR_ABORTED",
+      "1× https://a.amnet.tw/cksync/common/ net::ERR_ABORTED",
+      "1× https://match.sharethrough.com/sync/v1 net::ERR_NAME_NOT_RESOLVED",
+      "1× https://connect.facebook.net/en_US/fbevents.js net::ERR_ABORTED"
+    ],
+    "adRequestCount": 62
+  }
+}
