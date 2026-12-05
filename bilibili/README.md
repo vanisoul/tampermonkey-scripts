@@ -31,9 +31,8 @@
 
 ```sh
 node --check bilibili/bilibili-enhancer.user.js
-npm run test:bilibili
-npm run test:bilibili:browser
-npm run test:anihk
+node --test bilibili/tests/*.test.mjs
+node bilibili/tests/browser.test.mjs
 ```
 
 瀏覽器測試使用既有本機 Playwright／Chromium，沒有下載瀏覽器；`CHROMIUM_PATH` 可覆寫 Chromium 執行檔。測試頁的 GM API 與播放器均為模擬，**不代表已實際安裝 Tampermonkey、通過 Firefox 或所有 Bilibili 頁面驗證**。bfcache 測試是合成生命週期事件，不是完整跨頁瀏覽器快取驗收。研究中的 getter 可讀不代表 setter／還原已於實站驗收。

@@ -11,8 +11,7 @@
 | `netflix/netflix-enhancer.user.js` | 唯一正式腳本，也是可安裝檔。手寫原生 JS 單檔，不需建置；沒有 React、MUI、打包、module import/export 或 CDN 函式庫（〔舊碼〕D12；Q13） |
 | `netflix/SPEC.md` | 本規格 |
 | `netflix/README.md` | 安裝、使用、從舊版移轉、使用者實測清單 |
-| `tests/netflix-native/*` | 自動化測試（§10.1） |
-| `package.json` | 新增 scripts `test:netflix`、`test:netflix:browser`（§10.1，實作階段加入） |
+| `netflix/tests/*` | 自動化測試（§10.1） |
 
 ## 2. Metadata
 
@@ -247,15 +246,15 @@ Netflix 每集換新的 `<video>`，並以 Navigation API `replace` 改 URL；�
 
 | 檔案 | 內容 |
 | --- | --- |
-| `tests/netflix-native/load-userscript.mjs` | 讀取正式腳本，只在記憶體中把唯一的 `/* TEST_EXPORTS */` 標記換成匯出測試函式，並可停用末端的 `bootstrap();`。正式腳本不暴露任何測試 API |
-| `tests/netflix-native/core.test.mjs` | 純邏輯單元測試（`node:vm`，不需 DOM）：metadata、設定正規化、段位、改回視窗與退避計算、選單文字等 |
-| `tests/netflix-native/browser.test.mjs` | Playwright 瀏覽器測試 |
+| `netflix/tests/load-userscript.mjs` | 讀取正式腳本，只在記憶體中把唯一的 `/* TEST_EXPORTS */` 標記換成匯出測試函式，並可停用末端的 `bootstrap();`。正式腳本不暴露任何測試 API |
+| `netflix/tests/core.test.mjs` | 純邏輯單元測試（`node:vm`，不需 DOM）：metadata、設定正規化、段位、改回視窗與退避計算、選單文字等 |
+| `netflix/tests/browser.test.mjs` | Playwright 瀏覽器測試 |
 
-`package.json` 新增 scripts（已核准，實作階段加入）：
+執行方式（不需 `package.json`）：
 
-```json
-"test:netflix": "node --test tests/netflix-native/core.test.mjs",
-"test:netflix:browser": "node --test tests/netflix-native/browser.test.mjs"
+```sh
+node --test netflix/tests/core.test.mjs
+node --test netflix/tests/browser.test.mjs
 ```
 
 瀏覽器測試：

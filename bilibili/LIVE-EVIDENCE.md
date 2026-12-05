@@ -12,9 +12,9 @@
 
 成功須同時滿足206、精確Content-Range、16384 bytes、允許的MP4／ISO-segment MIME，以及從offset 0按BMFF size/header邊界解析出完整 ftyp/styp/moof/sidx 至少一種box。不搜尋任意body字串，不保存body或signed URL。本輪六筆全部通過；這是有限片段格式證明，仍非完整解碼／持續播放驗收。
 
-審查後已補程式檢查：Content-Range 必須是 `bytes 0-16383/total`，且 total > 16383。離線 fixture 覆蓋合法、長度不足、起點錯誤與缺少標頭，可用 `node tests/bilibili-native/live-probe.mjs --self-test` 重跑。本次未重跑網路；上方六筆 total 為 53332971、17638966、13466217、78521103、2085023、12168299，皆大於 16383。
+審查後已補程式檢查：Content-Range 必須是 `bytes 0-16383/total`，且 total > 16383。離線 fixture 覆蓋合法、長度不足、起點錯誤與缺少標頭，可用 `node bilibili/tests/live-probe.mjs --self-test` 重跑。本次未重跑網路；上方六筆 total 為 53332971、17638966、13466217、78521103、2085023、12168299，皆大於 16383。
 
-重跑：node tests/bilibili-native/live-probe.mjs > /tmp/bili-live-media-validated.json
+重跑：node bilibili/tests/live-probe.mjs > /tmp/bili-live-media-validated.json
 
 ```json
 {
@@ -351,7 +351,7 @@
 
 執行：
 
-	node tests/bilibili-native/live-probe.mjs > /tmp/bili-live-redacted.json
+	node bilibili/tests/live-probe.mjs > /tmp/bili-live-redacted.json
 
 目前預設三頁依序執行、每頁兩候選探測、並行1、每次6秒，Range bytes=0-16383。每次成功最多保留16KiB，三頁六次最多96KiB有效探測內容；403／200或錯誤 Content-Range 在標頭立即 destroy，不等待影片 body。串流若超出上限在第一個超額 chunk 立即中止（底層接收與TLS緩衝仍可能多出一個chunk，非嚴格網卡位元組上限）。頁面本身播放器8秒播放流量不包含在96KiB探測預算內，可能高於探測量；不應宣稱整個瀏覽器總流量只有96KiB。只存主機、公開BV識別、量測與header，signed URL僅在記憶體；無Cookie、APIKey或登入資料，HTTPS不跟隨重新導向。
 
@@ -373,7 +373,7 @@ Context7查詢 Tampermonkey 官方文件指出 document-start 是盡可能早；
 
 只額外檢查 BV1xx411c7mD 一頁的已載資料，不查私有欄位。initialize args[0] 與返回後 player.getSource() 都提供 video/audio representation 陣列；每個項目同時含 baseUrl/base_url、backupUrl/backup_url、mimeType/mime_type、codecs、id、bandwidth、SegmentBase。mediaType 由所屬 video/audio 陣列判定。應以當前 XHR URL 精確匹配同項 base/backup，才附上 codec，不按檔名或id猜測，也不跨representation配對。所有完整 URL 僅限記憶體。getTracksFor 的 type/mimeType/codec/bitrateList 可交叉檢查，但沒有URL，不單獨用來建立相容候選。
 
-此來源補測重跑方式：node tests/bilibili-native/live-probe.mjs BV1xx411c7mD。shape輸出陣列最多兩項、物件深度六層，保留結構但所有URL已替換為 [url-redacted]。完整初始化資料不得持久化。
+此來源補測重跑方式：node bilibili/tests/live-probe.mjs BV1xx411c7mD。shape輸出陣列最多兩項、物件深度六層，保留結構但所有URL已替換為 [url-redacted]。完整初始化資料不得持久化。
 
 ```json
 {

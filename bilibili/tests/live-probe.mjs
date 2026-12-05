@@ -1,4 +1,4 @@
-// 重跑：node tests/bilibili-native/live-probe.mjs > /tmp/bili-live-redacted.json
+// 重跑：node bilibili/tests/live-probe.mjs > /tmp/bili-live-redacted.json
 // 僅輸出去識別量測；signed URL 僅存在記憶體，不寫入磁碟。
 import { chromium } from '/home/ansible/.npm/_npx/a834d668983c9b97/node_modules/playwright/index.mjs';
 import https from 'node:https';

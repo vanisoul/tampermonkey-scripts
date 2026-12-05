@@ -49,7 +49,7 @@ test("延後A片背景探測不得回填B片設定介面（模擬頁面）", asy
 
 // Fake page + fake privileged GM APIs, not a Tampermonkey installation or real Bilibili test.
 test("單一 userscript：GM 選單、儲存、快捷鍵、SPA、bfcache 與清理（模擬頁面）", async () => {
-  const source = await readFile(new URL("../../bilibili/bilibili-enhancer.user.js", import.meta.url), "utf8");
+  const source = await readFile(new URL("../bilibili-enhancer.user.js", import.meta.url), "utf8");
   const browser = await chromium.launch({
     executablePath: process.env.CHROMIUM_PATH || "/home/ansible/.cache/ms-playwright/chromium-1243/chrome-linux64/chrome",
     headless: true,

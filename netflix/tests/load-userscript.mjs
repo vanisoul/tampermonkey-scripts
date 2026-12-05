@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { createContext, Script } from "node:vm";
 
-export const USERSCRIPT_PATH = new URL("../../netflix/netflix-enhancer.user.js", import.meta.url);
+export const USERSCRIPT_PATH = new URL("../netflix-enhancer.user.js", import.meta.url);
 export const TEST_MARKER = "/* TEST_EXPORTS */";
 export const TEST_GLOBAL = "NETFLIX_TEST_EXPORTS";
 export const CORE_EXPORTS = Object.freeze([

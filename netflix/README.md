@@ -62,8 +62,8 @@
 
 ```sh
 node --check netflix/netflix-enhancer.user.js
-npm run test:netflix           # 純邏輯單元測試（tests/netflix-native/core.test.mjs）
-npm run test:netflix:browser   # 瀏覽器測試（tests/netflix-native/browser.test.mjs）
+node --test netflix/tests/core.test.mjs      # 純邏輯單元測試
+node --test netflix/tests/browser.test.mjs   # 瀏覽器測試
 ```
 
 瀏覽器測試使用本機既有的 Playwright／Chromium 與模擬的 Netflix 頁面，不連線到 Netflix，也不代表已實際安裝到 Tampermonkey 或在登入帳號上驗證。
