@@ -6,7 +6,7 @@
 
 ## 和舊版的差別
 
-| | 舊版 1.0（`dist/src/bilibili-manga-timeout-fix.js`） | 新版 2.0.0 |
+| | 舊版 1.0（[`bilibili-manga-timeout-fix.legacy.user.js`](bilibili-manga-timeout-fix.legacy.user.js)） | 新版 2.0.0 |
 | --- | --- | --- |
 | 延長範圍 | 只有 timeout 在 0～5000 ms 的請求 | timeout 大於 0 且小於目標值的請求，**包含 15000 ms 的漫畫圖片** |
 | 目標值 | 固定 60 秒 | 30／60／120 秒可選，預設 60 秒 |
@@ -21,6 +21,14 @@
    - 新版的 `@namespace` 是 `https://github.com/vanisoul/bilibili-manga-timeout-fix`，舊版是 `local`。Tampermonkey 用 `@name`＋`@namespace` 辨識腳本，所以新版**不會升級或取代舊版**，而是裝成另一支同名腳本，清單裡會同時出現兩支「Bilibili Manga Timeout Fix」（版本 1.0 和 2.0.0）。
    - **新舊版不要同時啟用**：兩者都會攔截 `XMLHttpRequest.prototype.send`，同時啟用會互相干擾（例如新版關閉或目標設 30 秒時，舊版仍可能把 5 秒以下的改成 60 秒），舊版也會一直在 console 輸出。
 4. 重新整理 `https://manga.bilibili.com/` 的頁面。
+
+## 保留的舊版
+
+新版還沒在真正的 Tampermonkey 上實測，所以暫時保留舊版 1.0：[`bilibili-manga-timeout-fix.legacy.user.js`](bilibili-manga-timeout-fix.legacy.user.js)。內容和原本的 `dist/src/bilibili-manga-timeout-fix.js` 完全相同（只改檔名），已安裝舊版的人不受影響。
+
+- 新版有問題時，停用新版、重新啟用（或用上述檔案重新安裝）舊版即可回退。
+- 新舊版一次只啟用一支。
+- 新版實測穩定後，再移除這個舊版檔案。
 
 ## 使用
 

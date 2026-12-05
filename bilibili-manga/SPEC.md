@@ -91,7 +91,7 @@
 - `patchXhr()` 在 `XMLHttpRequest.prototype` 上設定 `Symbol.for("bilibili-manga-timeout-fix:patched")`；已存在時不再包一層。
 - 加上 `@noframes`，iframe 中不執行（研究顯示 iframe 沒有相關請求），也避免選單重複。
 - 新版的 `@namespace` 和舊版（`local`）不同，Tampermonkey 會把新版裝成另一支同名腳本，不會取代舊版；安裝後必須在 Tampermonkey 停用或刪除舊的「Bilibili Manga Timeout Fix」1.0。
-- 與舊版 `dist/src/bilibili-manga-timeout-fix.js` 沒有互相偵測；兩者同時啟用時會各包一層 send，結果取決於 Tampermonkey 的載入順序（例如新版關閉或目標設 30 秒時，舊版仍可能把 ≤5000 改成 60000），而且舊版每次都會印 console，**請只啟用新版**。
+- 與舊版 `bilibili-manga-timeout-fix.legacy.user.js`（原 `dist/src/bilibili-manga-timeout-fix.js`）沒有互相偵測；兩者同時啟用時會各包一層 send，結果取決於 Tampermonkey 的載入順序（例如新版關閉或目標設 30 秒時，舊版仍可能把 ≤5000 改成 60000），而且舊版每次都會印 console，**新舊版一次只啟用一支**。
 
 ## 程式結構與測試掛點
 
