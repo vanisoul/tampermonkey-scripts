@@ -1,0 +1,190 @@
+PASS [static] node --check
+PASS [static] @grant 只有 GM_xmlhttpRequest、GM_registerMenuCommand — ["GM_xmlhttpRequest","GM_registerMenuCommand"]
+FAIL [static] @connect 只有 ani.gamer.com.tw
+PASS [static] @noframes 存在
+PASS [static] @author Vanisoul
+FAIL [static] @version 2.0.0
+PASS [static] @name/@namespace 沿用
+PASS [static] 無 @updateURL/@downloadURL
+PASS [static] @match 只有 www/forum
+PASS [static] @run-at document-idle、@license MIT
+PASS [static] 保留舊 updateHistory 1.0.1–1.3.0 並新增 2.0.0
+PASS [static] 無 innerHTML/outerHTML/insertAdjacentHTML/document.write
+PASS [static] 無 console.log/info/warn/error（只允許 console.debug） — ["console.debug"]
+PASS [static] 不讀 cookie、不用 storage
+PASS [static] 程式碼不引用 userid
+PASS [static] ANS_URL 只在定義與 submitAnswer 各出現一次
+PASS [static] 無 head 樣式注入（document.head 未出現）
+OBS  [env] 暖機：rAF 開始觸發所需時間（ms） — {"ok":true,"ms":1633}
+OBS  [zz-raf-probe] https://forum.gamer.com.tw/__rv_home — "raf-ok"
+OBS  [zz-raf-probe] https://www.gamer.com.tw/__rv_main — "raf-ok"
+OBS  [zz-raf-probe] https://www.gamer.com.tw/__rv_main_late?d=2000 — "raf-ok"
+OBS  [zz-raf-probe] https://www.gamer.com.tw/__rv_main — "raf-ok"
+PASS [mount-main] 兩個側欄各 1 個入口，插在動畫瘋 li 後 — [{"container":"left","prevIsAni":"https://ani.gamer.com.tw","tag":"A","cls":"sidenav-section__link","href":null,"target":null,"gtm":false,"role":"button","tabindex":"0","aria":"動畫瘋答題","title":"動畫瘋答題","icon":true,"liCls":"sidenav-section__item","cursor":"pointer"},{"container":"brief","prevIsAni":"https://ani.gamer.com.tw","tag":"A","cls":"sidenav-section__link","href":null,"target":null,"gtm":false,"role":"button","tabindex":"0","aria":"動畫瘋答題","title":"動畫瘋答題","icon":true,"liCls":"sidenav-section__item","cursor":"pointer"}]
+PASS [mount-main] 入口無 href/target/data-gtm，role=button tabindex=0 aria-label/title
+PASS [mount-main] 未掛在漢堡列 #burger
+OBS  [mount-main] 入口 cursor（fixture 無官方 CSS，僅供參考） — ["pointer","pointer"]
+PASS [mount-main] DOM 變動後不重複掛載
+PASS [mount-main] 無 pageerror — []
+PASS [mount-main-late] 側欄 2 秒後才出現仍會掛上 2 個 — {"entries":2,"containers":2,"ani":2}
+PASS [mount-main-late] 超過 30 秒才出現則不掛（監看已停止）
+OBS  [mount-main-hidden-tab] （模擬）rAF 暫停超過 30 秒後切回前景的入口數 — 2
+PASS [mount-main-hidden-tab] 背景分頁晚於 30 秒切回仍應掛上側欄入口 — 2
+OBS  [mount-main-topbtn-first] （假想）同頁先有 p.TOP-btn、側欄稍後出現時的掛載結果 — {"top":1,"side":2}
+PASS [mount-main-topbtn-first] 側欄晚到時仍應掛上側欄入口 — {"top":1,"side":2}
+PASS [iframe-guard] iframe 內不掛入口、不註冊選單（程式內 top 檢查） — {"n":0,"menu":0}
+PASS [get-success] 顯示作品名、題目 — "審查作品審查題目：哪一個正確？這是一段很長很長很長很長很長很長很長很長很長很長很長很長的題目A.選項一：非常長的選項文字"
+PASS [get-success] 4 個選項 aria-label「選項 X：…」 — ["選項 A：選項一：非常長","選項 B：選項二","選項 C：選項三","選項 D：選項四"]
+PASS [get-success] 長選項不截斷（無水平溢出、文字換成多行） — {"opts":[{"aria":"選項 A：選項一：非常長的選項文字用來確認不會被截斷而會自動換行，非常長非常長非常長非常長非常長非常長","overflow":0,"h":68},{"aria":"選項 B：選項二","overflow":0,"h":68},{"aria":"選項 C：選項三","overflow":0,"h":46},{"aria":"選項 D：選項四","overflow":0,"h":46}],"spanH":[48,24,24,24]}
+PASS [get-success] 1440 寬選項 2 欄 — 2
+PASS [get-success] GET 帶 nocache、timeout=10000；POST 0 次 — [{"id":0,"method":"GET","url":"https://ani.gamer.com.tw/ajax/animeGetQuestion.php","data":null,"timeout":10000,"nocache":true,"headers":null,"aborted":false,"delivered":1}]
+PASS [get-success] token 不在 DOM（含 shadow）
+PASS [get-success] document.head 樣式數不變
+PASS [get-success] dialog 有 aria-labelledby 指向標題
+PASS [get-success] console 無 token — []
+PASS [get-success] 取題完成後不倒數、不自動關閉
+PASS [get-variants] nologin：顯示正確訊息與按鈕 — {"main":"請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特","footer":["關閉"]}
+PASS [get-variants] nologin 登入連結為固定常數、新分頁、noopener — {"href":"https://user.gamer.com.tw/login.php","target":"_blank","rel":"noopener noreferrer"}
+PASS [get-variants] 已答過 error+msg：顯示正確訊息與按鈕 — {"main":"無法取得題目今日已經答過題目了，一天僅限一次機會","footer":["關閉"]}
+PASS [get-variants] 非 JSON（HTML）：顯示正確訊息與按鈕 — {"main":"伺服器回應異常伺服器回應格式異常","footer":["重新取題","關閉"]}
+PASS [get-variants] JSON 陣列：顯示正確訊息與按鈕 — {"main":"伺服器回應異常伺服器回應格式異常","footer":["重新取題","關閉"]}
+PASS [get-variants] HTTP 500：顯示正確訊息與按鈕 — {"main":"伺服器回應異常伺服器回應異常（HTTP 500）","footer":["重新取題","關閉"]}
+PASS [get-variants] timeout：顯示正確訊息與按鈕 — {"main":"載入問題失敗，請檢查網路連線連線逾時","footer":["重新取題","關閉"]}
+PASS [get-variants] network error：顯示正確訊息與按鈕 — {"main":"載入問題失敗，請檢查網路連線網路錯誤","footer":["重新取題","關閉"]}
+PASS [get-variants] 缺 token：顯示正確訊息與按鈕 — {"main":"題目格式異常伺服器回傳的題目缺少必要欄位，請稍後再試。","footer":["重新取題","關閉"]}
+PASS [get-variants] a3 空白：顯示正確訊息與按鈕 — {"main":"題目格式異常伺服器回傳的題目缺少必要欄位，請稍後再試。","footer":["重新取題","關閉"]}
+PASS [get-variants] a2 為數字：顯示正確訊息與按鈕 — {"main":"題目格式異常伺服器回傳的題目缺少必要欄位，請稍後再試。","footer":["重新取題","關閉"]}
+PASS [get-variants] 重新取題：GET +1、POST 0、顯示題目 — {"before":11,"after":12}
+OBS  [get-variants] 重新取題後焦點位置（按鈕被移除） — "shadow:P.q"
+PASS [xss] 伺服器字串以純文字輸出，未產生元素或執行 — {"xss":null,"img":0}
+PASS [stale-get] 取題中關閉：舊 GET 被 abort；再開發出新 GET — [{"id":0,"aborted":true},{"id":1,"aborted":false}]
+PASS [stale-get] 舊回應晚到被忽略（仍在載入中） — "載入題目中…"
+PASS [stale-get] 新回應正常顯示
+PASS [stale-get] 題目顯示後舊回應再到也不覆蓋
+PASS [stale-get] 關閉後才到的取題回應不會重新開啟 dialog
+OBS  [stale-get] 重新取題按鈕同一節點連點兩下的 GET 呼叫 — [{"id":3,"aborted":false},{"id":4,"aborted":true},{"id":5,"aborted":false}]
+PASS [submit-once] 點選前 POST 0 次
+PASS [submit-once] 雙擊後 POST 恰 1 次、ans=2、token 正確、form content-type — [{"id":1,"method":"POST","url":"https://ani.gamer.com.tw/ajax/animeAnsQuestion.php","data":"token=RVFAKETOKEN_7c2e91d4&ans=2","timeout":10000,"nocache":false,"headers":{"Content-Type":"application/x-www-form-urlencoded; charset=UTF-8"},"aborted":false}]
+PASS [submit-once] 送答中顯示「送答中…」且無重新取題
+PASS [submit-once] 送答後 token 不在 DOM、console
+PASS [submit-once] 成功顯示 gift 與「5 秒後自動關閉」 — {"open":true,"main":"已送出答案恭喜獲得 巴幣 x105 秒後自動關閉","footer":["關閉"],"toast":"","countdown":"5 秒後自動關閉","gets":1,"posts":1,"active":"shadow:DIALOG."}
+PASS [submit-once] 倒數每秒更新 — "3 秒後自動關閉"
+PASS [submit-once] 倒數到 0 自動關閉，焦點回入口 — {"open":false,"main":"已送出答案恭喜獲得 巴幣 x101 秒後自動關閉","footer":["關閉"],"toast":"","countdown":"1 秒後自動關閉","gets":1,"posts":1,"active":"A[entry]"}
+PASS [submit-once] POST 全程 1 次
+PASS [submit-enter] Enter 連按 4 次＋Space：POST 恰 1 次、ans=1 — {"open":true,"main":"送答中…","footer":["關閉"],"toast":"","countdown":null,"gets":1,"posts":1,"active":"shadow:P.status"}
+OBS  [submit-enter] 送出後焦點位置（選項被移除） — "shadow:P.status"
+PASS [submit-enter] 送出後焦點遺失時 Esc 仍可關閉
+PASS [submit-variants] 成功有 gift 無 ok：標題「已送出答案」、內容含「巴幣 x5」、有倒數、無重新取題 — {"main":"已送出答案巴幣 x55 秒後自動關閉","footer":["關閉"]}
+PASS [submit-variants] 成功無 gift 有 msg：標題「已送出答案」、內容含「答對了」、有倒數、無重新取題 — {"main":"已送出答案答對了5 秒後自動關閉","footer":["關閉"]}
+PASS [submit-variants] 成功空物件：標題「已送出答案」、內容含「已送出，結果不明，請至動畫瘋確認」、有倒數、無重新取題 — {"main":"已送出答案已送出，結果不明，請至動畫瘋確認5 秒後自動關閉","footer":["關閉"]}
+PASS [submit-variants] error 有 msg：標題「送答結果」、內容含「答錯囉」、有倒數、無重新取題 — {"main":"送答結果答錯囉5 秒後自動關閉","footer":["關閉"]}
+PASS [submit-variants] error 無 msg：標題「送答結果」、內容含「伺服器未提供訊息」、有倒數、無重新取題 — {"main":"送答結果伺服器未提供訊息5 秒後自動關閉","footer":["關閉"]}
+PASS [submit-variants] nologin：標題「送答結果」、內容含「請先登入」、有倒數、無重新取題 — {"main":"送答結果請先登入5 秒後自動關閉","footer":["關閉"]}
+PASS [submit-variants] timeout：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題 — {"main":"送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉","footer":["關閉"]}
+PASS [submit-variants] network error：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題 — {"main":"送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉","footer":["關閉"]}
+PASS [submit-variants] abort 事件：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題 — {"main":"送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉","footer":["關閉"]}
+PASS [submit-variants] HTTP 500：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題 — {"main":"送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉","footer":["關閉"]}
+PASS [submit-variants] HTTP 302→0：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題 — {"main":"送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉","footer":["關閉"]}
+PASS [submit-variants] 非 JSON：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題 — {"main":"送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉","footer":["關閉"]}
+PASS [submit-variants] JSON null：標題「送答結果不明」、內容含「請勿重複作答」、有倒數、無重新取題 — {"main":"送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉","footer":["關閉"]}
+PASS [submit-close-toast] 送答中可關閉
+PASS [submit-close-toast] 關閉後 POST 未被 abort
+PASS [submit-close-toast] 送答中重開：顯示「送答中…」、GET 仍 1 次 — {"open":true,"main":"送答中…","footer":["關閉"],"toast":"","countdown":null,"gets":1,"posts":1,"active":"shadow:BUTTON.x"}
+PASS [submit-close-toast] dialog 開啟中再點入口/選單：不重新取題 — {"open":true,"main":"送答中…","footer":["關閉"],"toast":"","countdown":null,"gets":1,"posts":1,"active":"shadow:BUTTON.x"}
+PASS [submit-close-toast] dialog 關閉時結果以 toast 顯示且不重開 dialog — "動畫瘋答題｜已送出答案：晚到的禮物"
+PASS [submit-close-toast] toast aria-live=polite — {"live":"polite","role":"status"}
+PASS [submit-close-toast] toast 約 5 秒後消失 — ""
+PASS [submit-close-toast] 結果處理後狀態回 idle：再開會重新取題
+PASS [submit-reopen-result] 重開後結果寫回 dialog 並倒數、無 toast — {"open":true,"main":"送答結果已作答5 秒後自動關閉","footer":["關閉"],"toast":"","countdown":"5 秒後自動關閉","gets":1,"posts":1,"active":"shadow:BUTTON.x"}
+PASS [submit-reopen-result] 倒數結束關閉，焦點回第二個入口
+PASS [countdown-leak] 倒數中再點入口/選單：不重新取題、不重置結果 — {"open":true,"main":"已送出答案x4 秒後自動關閉","footer":["關閉"],"toast":"","countdown":"4 秒後自動關閉","gets":1,"posts":1,"active":"shadow:BUTTON.x"}
+PASS [countdown-leak] 提早關閉後再開：舊倒數已清除，5 秒後仍開著題目 — {"open":true,"main":"審查作品審查題目：哪一個正確？這是一段很長很長很長很長很長很長很長很長很長很長很長很長的題目A.選項一：非常長的選項文字用來確認不會被截斷而會自動換行，非常長非常長非常長非常長非常長非常長B.選項二C.選項三D.選項四查閱建議答案","footer":["關閉"],"toast":"","countdown":null,"gets":2,"posts":1,"active":"shadow:BUTTON.x"}
+PASS [a11y-close] Tab 可聚焦入口 — {"tabs":1}
+PASS [a11y-close] Enter 開啟且保持開啟、不捲動頁面 — {"open":true,"main":"請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特","footer":["關閉"],"toast":"","countdown":null,"gets":1,"posts":0,"active":"shadow:BUTTON.x"}
+PASS [a11y-close] Enter 開啟後 Esc 關閉、焦點回入口 — "A[entry]"
+PASS [a11y-close] Space 開啟且保持開啟、不捲動頁面 — {"open":true,"main":"請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特","footer":["關閉"],"toast":"","countdown":null,"gets":2,"posts":0,"active":"shadow:BUTTON.x"}
+PASS [a11y-close] Space 開啟後 Esc 關閉、焦點回入口 — "A[entry]"
+PASS [a11y-close] x 關閉、焦點回被點的入口 — "A[entry]"
+PASS [a11y-close] backdrop 關閉、焦點回被點的入口 — "A[entry]"
+PASS [a11y-close] button 關閉、焦點回被點的入口 — "A[entry]"
+PASS [a11y-close] 點 dialog 內部不關閉
+OBS  [a11y-close] 開啟 dialog 時初始焦點 — "shadow:DIALOG."
+PASS [menu] 只註冊 1 個選單「開啟動畫瘋答題」 — ["開啟動畫瘋答題"]
+PASS [menu] 選單 callback 開啟 dialog 並取題
+OBS  [menu] 選單開啟後關閉的焦點位置 — "shadow:BUTTON.x"
+PASS [layout] 390 寬全螢幕、選項 1 欄、不溢出 — {"w":390,"h":844,"cols":1,"bg":"rgb(28, 33, 40)","overflow":[0,0,0,0]}
+PASS [layout] prefers-color-scheme: dark 時 dialog 為暗色 — "rgb(28, 33, 40)"
+PASS [r2-focus] 滑鼠開啟、題目到達時焦點不被移到選項 — "shadow:BUTTON.x"
+PASS [r2-focus] L2（第 3 輪預期）：點選項送出後焦點在 dialog 內的狀態文字 — "shadow:P.status"
+PASS [r2-focus] L2：dialog 關閉時結果到達不搶焦點 — {"ae":"first","open":false}
+PASS [r2-focus] 第 3 輪：結果畫面焦點在結果區（非「關閉」） — "shadow:DIV.box ok"
+PASS [r2-focus] L5：結果無 role=alert、倒數 aria-live=off — {"alerts":0,"cdLive":"off"}
+OBS  [r2-retry-focus] 取題失敗後焦點 — "shadow:BUTTON.x"
+PASS [r2-retry-focus] R1：重新取題、題目到達後焦點在題目文字（非選項） — "shadow:P.q"
+PASS [r2-retry-focus] 重新取題後再按一次 Enter 不應直接送出答案 — {"posts":0,"main":"審查作品審查題目：哪一個正確？這是一段很"}
+PASS [r2-retry-focus] 第 3 輪：選項上 Enter 連按 2 次不會誤關 dialog — {"posts":1,"open":true,"active":"shadow:P.status"}
+PASS [r2-retry-focus] Enter 連按仍只送 1 次
+PASS [r2-bc-30s] M1：B/C 頁 30 秒內 TOP-btn 重繪會補回、30 秒後停止監看 — {"n0":1,"n1":1,"n2":0}
+PASS [forum-home] 收合列與抽屜各 1 個、沿用 class、自有圖示、不複製 clipPath — [{"where":"rail","cls":"_navBtn_rv text-base","text":"答","svgRect":true,"clip":false,"prevAni":"https://ani.gamer.com.tw"},{"where":"drawer","cls":"_navBtn_rv text-base","text":"答動畫瘋答題","svgRect":true,"clip":false,"prevAni":"https://ani.gamer.com.tw"}]
+PASS [forum-home] 收合列無文字、抽屜有文字 — ["答","答動畫瘋答題"]
+PASS [forum-home] 移除入口 li 後補回（第 1 次）
+PASS [forum-home] 只移除 a 時仍補回（第 2 次） — {"n2":2,"emptyLi":1}
+PASS [forum-home] aside 被整個替換後補回（第 3 次）
+OBS  [forum-home] 第 4–7 次替換後入口數 — [2,2,1,1]
+PASS [forum-home] 每分鐘補回上限 5 次後停止，且 debug 只印 1 次 — {"history":[2,2,1,1],"dbg":["debug: [gamer-question] 論壇首頁入口補回次數已達上限，停止監看；可改用選單開啟"]}
+PASS [forum-home] debug 訊息類型為 console.debug
+PASS [forum-home] 停止監看後選單仍可開啟
+PASS [forum-home] 無 pageerror — []
+OBS  [forum-home-toggle] 兩個 aside 同時重繪 4 次後的入口數（每次耗 2 額度） — [2,2,1,0]
+PASS [forum-bc] TOP-btn 延遲出現後 append gq-topbtn（非 topb5） — {"cls":"gq-topbtn","last":true,"topb5":1,"role":"button","tabindex":"0","aria":"動畫瘋答題","official":2}
+PASS [forum-bc] 點 TOP-btn 入口開 dialog
+PASS [forum-bc] 無 pageerror — []
+PASS [forum-bc] 未登入（無 TOP-btn）不掛、無 log/錯誤 — {"logs":[],"errors":[]}
+OBS  [live] www 1920：已關閉網站 driver.js 導覽遮罩 — true
+PASS [live] www 1920：至少 1 個可見入口 — [{"i":0,"where":"left","rect":[8,229,224,40],"visible":true,"hit":"self","cursor":"pointer"},{"i":1,"where":"brief","rect":[0,0,0,0],"visible":false,"hit":null,"cursor":"pointer"}]
+OBS  [live] www 1920：頁型特徵 — {"topBtn":0,"asideAni":0,"mainSidebar":2}
+PASS [live] www 1920 left：點擊開 dialog 顯示「請先登入」 — {"how":"mouse","hit":"self","main":"請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特"}
+PASS [live] www 1920：POST 0 次、無本腳本錯誤、console 無回應內容 — {"gets":1,"own":[]}
+OBS  [live] www 1440：已關閉網站 driver.js 導覽遮罩 — true
+PASS [live] www 1440：至少 1 個可見入口 — [{"i":0,"where":"left","rect":[-232,229,224,40],"visible":false,"hit":null,"cursor":"pointer"},{"i":1,"where":"brief","rect":[8,229,47,40],"visible":true,"hit":"self","cursor":"pointer"}]
+OBS  [live] www 1440：頁型特徵 — {"topBtn":0,"asideAni":0,"mainSidebar":2}
+PASS [live] www 1440 brief：點擊開 dialog 顯示「請先登入」 — {"how":"mouse","hit":"self","main":"請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特"}
+PASS [live] www 1440：POST 0 次、無本腳本錯誤、console 無回應內容 — {"gets":1,"own":[]}
+OBS  [live] www 1024：已關閉網站 driver.js 導覽遮罩 — true
+PASS [live] www 1024：至少 1 個可見入口 — [{"i":0,"where":"left","rect":[-232,229,224,40],"visible":false,"hit":null,"cursor":"pointer"},{"i":1,"where":"brief","rect":[8,229,47,40],"visible":true,"hit":"self","cursor":"pointer"}]
+OBS  [live] www 1024：頁型特徵 — {"topBtn":0,"asideAni":0,"mainSidebar":2}
+PASS [live] www 1024 brief：點擊開 dialog 顯示「請先登入」 — {"how":"mouse","hit":"self","main":"請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特"}
+PASS [live] www 1024：POST 0 次、無本腳本錯誤、console 無回應內容 — {"gets":1,"own":[]}
+PASS [live] forum-home 1920：至少 1 個可見入口 — [{"i":0,"where":"aside-compact","rect":[0,0,0,0],"visible":false,"hit":null,"cursor":"pointer"},{"i":1,"where":"aside","rect":[8,229,224,40],"visible":true,"hit":"self","cursor":"pointer"}]
+OBS  [live] forum-home 1920：頁型特徵 — {"topBtn":0,"asideAni":2,"mainSidebar":0}
+PASS [live] forum-home 1920 aside：點擊開 dialog 顯示「請先登入」 — {"how":"mouse","hit":"self","main":"請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特"}
+PASS [live] forum-home 1920：POST 0 次、無本腳本錯誤、console 無回應內容 — {"gets":1,"own":[]}
+PASS [live] forum-home 1440：至少 1 個可見入口 — [{"i":0,"where":"aside-compact","rect":[8,229,48,40],"visible":true,"hit":"self","cursor":"pointer"},{"i":1,"where":"aside","rect":[-256,229,224,40],"visible":false,"hit":null,"cursor":"pointer"}]
+OBS  [live] forum-home 1440：頁型特徵 — {"topBtn":0,"asideAni":2,"mainSidebar":0}
+PASS [live] forum-home 1440 aside-compact：點擊開 dialog 顯示「請先登入」 — {"how":"mouse","hit":"self","main":"請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特"}
+PASS [live] forum-home 1440：POST 0 次、無本腳本錯誤、console 無回應內容 — {"gets":1,"own":[]}
+OBS  [live] forum-home 1440 左上按鈕 — [{"label":null,"cls":"duration-300 ease-out select-none disabled:disable"},{"label":null,"cls":"duration-300 ease-out select-none disabled:disable"}]
+OBS  [live] forum-home 1440 連續切換側欄 6 次（aside 是否被替換、入口數） — [{"ok":true,"entries":2,"asides":["0","1"],"visible":["aside-compact","aside"]},{"ok":true,"entries":2,"asides":["0","1"],"visible":["aside-compact"]},{"ok":true,"entries":2,"asides":["0","1"],"visible":["aside-compact","aside"]},{"ok":true,"entries":2,"asides":["0","1"],"visible":["aside-compact"]},{"ok":true,"entries":2,"asides":["0","1"],"visible":["aside-compact","aside"]},{"ok":true,"entries":2,"asides":["0","1"],"visible":["aside-compact"]}]
+OBS  [live] forum-home 1440 切換後 debug 訊息 — []
+PASS [live] forum-home 1024：至少 1 個可見入口 — [{"i":0,"where":"aside-compact","rect":[8,229,48,40],"visible":true,"hit":"self","cursor":"pointer"},{"i":1,"where":"aside","rect":[-256,229,224,40],"visible":false,"hit":null,"cursor":"pointer"}]
+OBS  [live] forum-home 1024：頁型特徵 — {"topBtn":0,"asideAni":2,"mainSidebar":0}
+PASS [live] forum-home 1024 aside-compact：點擊開 dialog 顯示「請先登入」 — {"how":"mouse","hit":"self","main":"請先登入巴哈姆特登入後再開啟動畫瘋答題。前往登入巴哈姆特"}
+PASS [live] forum-home 1024：POST 0 次、無本腳本錯誤、console 無回應內容 — {"gets":1,"own":[]}
+OBS  [live] www 390：driver.js 導覽遮罩是否出現並已關閉 — true
+PASS [live] www 390：開抽屜後入口可見 — {"opener":"A.main-sidebar__control","vis":[{"i":0,"where":"left","rect":[8,229,224,40],"visible":true,"hit":"self","cursor":"pointer"}]}
+PASS [live] www 390：dialog 內 Tab 焦點留在 dialog（未被抽屜 focus trap 搶走） — ["shadow:BUTTON.opt","shadow:BUTTON.opt","shadow:BUTTON.opt","shadow:BUTTON.opt"]
+PASS [live] www 390：mock 送答（不轉發）顯示結果 — "已送出答案mock5 秒後自動關閉"
+PASS [live] www 390：無本腳本錯誤 — []
+OBS  [live] forum-home 390：driver.js 導覽遮罩是否出現並已關閉 — false
+PASS [live] forum-home 390：開抽屜後入口可見 — {"opener":"BUTTON.duration-300 ease-out select-none disabl","vis":[{"i":1,"where":"aside","rect":[8,229,224,40],"visible":true,"hit":"self","cursor":"pointer"}]}
+PASS [live] forum-home 390：dialog 內 Tab 焦點留在 dialog（未被抽屜 focus trap 搶走） — ["shadow:BUTTON.opt","shadow:BUTTON.opt","shadow:BUTTON.opt","shadow:BUTTON.opt"]
+PASS [live] forum-home 390：mock 送答（不轉發）顯示結果 — "已送出答案mock5 秒後自動關閉"
+PASS [live] forum-home 390：無本腳本錯誤 — ["Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."]
+PASS [live] B/C 未登入 https://forum.gamer.com.tw/B.php?bsn=60030：不掛、無錯誤迴圈 — {"n":0,"env":{"topBtn":0,"asideAni":0}}
+PASS [live] B/C 未登入：選單開啟顯示「請先登入」、POST 0 — "請先登入巴哈姆特登入後再開啟動畫瘋答題。"
+PASS [live] B/C 未登入 https://forum.gamer.com.tw/C.php?bsn=60030&snA=518915：不掛、無錯誤迴圈 — {"n":0,"env":{"topBtn":0,"asideAni":0}}
+PASS [live] B/C 未登入：選單開啟顯示「請先登入」、POST 0 — "請先登入巴哈姆特登入後再開啟動畫瘋答題。"
+PASS [safety] 送答 URL 網路層嘗試 0 次（route 攔截計數） — 0
+OBS  [safety] 實站代發 GET 次數（未登入、不帶 cookie） — 8
+
+155/157 passed; failed=2; observations=31

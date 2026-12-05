@@ -1,0 +1,81 @@
+PASS [static] node --check
+PASS [static] @version 2.1.0
+PASS [static] @connect 含 home.gamer.com.tw（與 ani、api） — ["ani.gamer.com.tw","api.gamer.com.tw","home.gamer.com.tw"]
+PASS [static] @grant 仍只有 GM_xmlhttpRequest、GM_registerMenuCommand
+PASS [static] @updateHistory 2.1.0 (2026-12-05) 且保留舊紀錄
+PASS [static] 無 innerHTML/outerHTML/insertAdjacentHTML/document.write
+PASS [static] 以 DOMParser 解析來源
+PASS [static] 文章連結只用固定前綴 + 數字 sn
+PASS [static] POST 只在 submitAnswer（全檔 "POST" 一處）
+PASS [static] 建議答案流程不呼叫 submitAnswer/focus
+PASS [static] 無 console.log 等輸出
+PASS [no-click] 題目畫面顯示「查閱建議答案」按鈕 — "查閱建議答案"
+PASS [no-click] 未按按鈕時對 home.gamer.com.tw 與列表的請求為 0 — ["https://ani.gamer.com.tw/ajax/animeGetQuestion.php"]
+PASS [no-click] 未按按鈕時建議區為空、無選項標示
+PASS [no-click] 結果畫面沒有建議按鈕，且送答後仍未查詢來源
+PASS [no-click] 無頁面錯誤 — []
+PASS [mock-match] 今天的文章優先：列表後第一個文章請求是今天的 sn — ["https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10","https://home.gamer.com.tw/artwork.php?sn=100"]
+PASS [mock-match] 非數字 sn 被略過，不產生請求
+PASS [mock-match] 比對成功後不再抓其他文章 — ["https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10","https://home.gamer.com.tw/artwork.php?sn=100"]
+PASS [mock-match] 選項打亂後依文字對應：建議 C. 狗派 — "建議答案：C. 狗派（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [mock-match] 對應選項加上視覺標示（index 2） — [2]
+PASS [mock-match] 來源連結為固定前綴 + 數字 sn — "https://home.gamer.com.tw/artwork.php?sn=100"
+PASS [mock-match] 來源請求皆為 GET 且 anonymous（不帶 cookie）
+PASS [mock-match] 顯示建議後送答呼叫 0 次
+PASS [mock-match] 焦點不在選項上（仍在建議按鈕） — "shadow:BUTTON.btn"
+PASS [mock-match] 選項仍可操作（未被停用）
+PASS [mock-match] 文章內 script 未執行
+PASS [mock-match] 建議選項 aria-label 註明（建議答案） — "選項 C：狗派（建議答案）"
+PASS [mock-match] 再次查詢：文章使用快取，只多 1 次列表請求 — ["https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10","https://home.gamer.com.tw/artwork.php?sn=100","https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10"]
+PASS [mock-match] 再次查詢結果相同
+PASS [mock-match] 使用者點選後才送出 1 次
+PASS [mock-match] token 不在 console
+PASS [mock-match] 無頁面錯誤 — []
+PASS [mismatch] 題目不同：顯示「找不到相符題目」 — "找不到相符題目"
+PASS [mismatch] 往回比對列表內全部文章（2 篇）
+PASS [mismatch] 無選項標示、送答 0 次、選項可用
+PASS [mismatch] 按鈕改為可重試 — "重新查閱建議答案"
+PASS [mismatch] 題目相同但找不到對應選項：視為比對失敗 — "找不到相符題目"
+PASS [normalize] 全形／半形、大小寫、空白正規化後比對成功（C. RIN） — "建議答案：C. RIN（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [errors] 列表 HTTP 500：顯示錯誤、題目與選項不受影響 — "查閱建議答案失敗：伺服器回應異常（HTTP 500）"
+PASS [errors] 查詢失敗後仍可正常手動送答（POST 1 次）
+PASS [errors] 列表非 JSON：顯示錯誤、題目與選項不受影響 — "來源格式無法解析"
+PASS [errors] 列表 JSON 結構不符：顯示錯誤、題目與選項不受影響 — "來源格式無法解析"
+PASS [errors] 列表沒有動漫通文章：顯示錯誤、題目與選項不受影響 — "來源格式無法解析"
+PASS [errors] 列表 timeout：顯示錯誤、題目與選項不受影響 — "查閱建議答案失敗：連線逾時"
+PASS [errors] 列表網路錯誤：顯示錯誤、題目與選項不受影響 — "查閱建議答案失敗：網路錯誤"
+PASS [errors] 文章 HTTP 404：顯示錯誤、題目與選項不受影響 — "查閱建議答案失敗：伺服器回應異常（HTTP 404）"
+PASS [errors] 文章 timeout：顯示錯誤、題目與選項不受影響 — "查閱建議答案失敗：連線逾時"
+PASS [errors] 文章非預期 HTML（無 #article_content）：顯示錯誤、題目與選項不受影響 — "來源格式無法解析"
+PASS [errors] 文章缺答案行：顯示錯誤、題目與選項不受影響 — "來源格式無法解析"
+PASS [errors] 失敗後再按一次可重試成功 — "建議答案：B. 狗派（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [errors] M1 第一次文章非預期 HTML：來源格式無法解析 — "來源格式無法解析"
+PASS [errors] M1 重試：文章被重抓（共 2 次）且比對成功 — {"hint":"建議答案：B. 狗派（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。","articleFetches":2}
+PASS [errors] M1 解析成功後才快取：第三次不再抓文章
+PASS [xss] 來源內的 script／onerror／iframe 都未執行
+PASS [xss] 來源文字以文字顯示（含原樣的 <img …>） — "建議答案：A. <img src=x onerror=window.__pwn=1>（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [xss] 無頁面錯誤 — []
+PASS [late] 查詢中顯示「查詢中…」
+PASS [late] 查詢中再按不重複請求
+PASS [late] 關閉 dialog 時 abort 進行中的來源請求
+PASS [late] 關閉後晚到：不抓文章
+PASS [late] 重新開啟後建議區為初始狀態 — {"hint":"","btn":"查閱建議答案"}
+PASS [late] 重新取題後舊文章回應晚到：不寫入建議、不標示選項 — ""
+PASS [late] 晚到的舊回應未寫入快取（再查重新抓文章並成功） — 2
+PASS [late] 查詢中送答：送答 1 次、結果正常顯示
+PASS [late] 送答後列表晚到：不抓文章、不改畫面
+OBS  [live] 實站列表第 1 頁 — {"status":200,"count":10,"titles":["6442957 [動畫瘋]12/05 動漫通","6442338 [動畫瘋]12/04 動漫通","6441726 [動畫瘋]12/03 動漫通","6441177 [動畫瘋]12/02 動漫通","6440579 [動畫瘋]12/01 動漫通","6440054 [動畫瘋]11/30 動漫通","6439436 [動畫瘋]11/29 動漫通","6438904 [動畫瘋]11/28 動漫通","6438389 [動畫瘋]11/27 動漫通","6437808 [動畫瘋]11/26 動漫通"]}
+PASS [live] 實站列表含今天（12/05）的動漫通 — {"sn":"6442957","title":"[動畫瘋]12/05 動漫通"}
+OBS  [live] 今天文章（Node 端以 regex 獨立擷取） — {"sn":"6442957","question":"問題：可愛過頭大危機動畫第01話，矢薙華澄是什麼派?","opts":["貓派","狗派","鳥派","魚派"],"ans":2}
+PASS [live] 未按按鈕前實站來源代發 0 次
+PASS [live] 實站：今天文章 + mock 題目（選項打亂）比對成功 — "建議答案：B. 狗派（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [live] 實站：只抓列表 1 次 + 今天文章 1 次 — {"list":1,"article":1}
+PASS [live] 實站：來源連結指向今天文章 — "https://home.gamer.com.tw/artwork.php?sn=6442957"
+PASS [live] 實站：送答 0 次、焦點不在選項
+PASS [live] 無頁面錯誤 — []
+PASS [live] 實站：題目不同顯示「找不到相符題目」 — "找不到相符題目"
+PASS [live] 實站：往回比對文章數 ≤ 10 — 10
+PASS [safety] 送答 URL 網路層嘗試 0 次 — 0
+PASS [safety] 代發只限建議答案來源（其他 URL 0 次） — {"list":3,"article":12,"other":0}
+
+77 PASS / 0 FAIL；實站代發 {"list":3,"article":12,"other":0}；送答網路嘗試 0

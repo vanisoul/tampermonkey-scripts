@@ -1,0 +1,118 @@
+PASS [static] node --check
+PASS [static] @version 2.1.0 — ["2.1.0"]
+PASS [static] @connect 恰為三個 — ["ani.gamer.com.tw","api.gamer.com.tw","home.gamer.com.tw"]
+PASS [static] @grant 只有兩個 — ["GM_xmlhttpRequest","GM_registerMenuCommand"]
+PASS [static] @updateHistory 有 2.1.0 且保留舊紀錄
+PASS [static] 無 @updateURL／@downloadURL
+PASS [static] 無 innerHTML／outerHTML 寫入／insertAdjacentHTML／document.write
+PASS [static] console 只有既有的論壇補回上限 debug（不含回應內容） — ["console.debug(\"[gamer-question] 論壇首頁入口補回次數已達上限，停止監看；可改用選單開啟\");"]
+PASS [static] 無 eval／new Function
+PASS [static] DOMParser 只在 parseArticle 呼叫一次
+PASS [static] 來源網址為固定常數
+PASS [static] artwork 網址只以 HINT_ARTICLE_PREFIX + sn 組成
+PASS [static] 建議區程式碼不呼叫 focus()／submitAnswer
+PASS [static] 建議區程式碼不碰 token／state.phase 賦值
+PASS [static] gmText 帶 anonymous: true
+PASS [static] 列表請求帶 anonymous: true
+PASS [static] POST 仍無 abort（submitAnswer 不保存 handle）
+PASS [zero/regression] 未按按鈕：來源請求 0 次（api／home） — ["https://ani.gamer.com.tw/ajax/animeGetQuestion.php"]
+PASS [zero/regression] 按鈕文字「查閱建議答案」、建議區為空 — {"open":true,"main":"審查作品審查題目，誰是主角?A.甲B.乙C.丙D.丁查閱建議答案","hint":"","hintBtn":"查閱建議答案","hintBusy":"false","link":null,"tagged":[],"tagCount":0,"optLabels":["選項 A：甲","選項 B：乙","選項 C：丙","選項 D：丁"],"optDisabled":[false,false,false,false],"active":"BUTTON.x","posts":0}
+PASS [zero/regression] 取題 GET：nocache、timeout 10000、不帶 anonymous、無 data/headers — {"id":0,"method":"GET","url":"https://ani.gamer.com.tw/ajax/animeGetQuestion.php","data":null,"timeout":10000,"nocache":true,"anonymous":null,"headers":null,"keys":["method","nocache","onabort","onerror","onload","ontimeout","timeout","url"],"aborted":false,"delivered":1}
+PASS [zero/regression] 取題 GET details 欄位與 2.0.0 相同（無多餘 key） — ["method","nocache","onabort","onerror","onload","ontimeout","timeout","url"]
+PASS [zero/regression] 送答 POST：恰 1 次、data/headers/timeout 正確、不帶 anonymous/nocache — {"id":1,"method":"POST","url":"https://ani.gamer.com.tw/ajax/animeAnsQuestion.php","data":"token=RVHINTFAKETOKEN_9c3e&ans=2","timeout":10000,"nocache":null,"anonymous":null,"headers":{"Content-Type":"application/x-www-form-urlencoded; charset=UTF-8"},"keys":["data","headers","method","onabort","onerror","onload","ontimeout","timeout","url"],"aborted":false}
+PASS [zero/regression] 送答 POST details 欄位與 2.0.0 相同 — ["data","headers","method","onabort","onerror","onload","ontimeout","timeout","url"]
+PASS [zero/regression] 送答中關閉：POST 未被 abort
+PASS [zero/regression] POST timeout（關閉後）→ toast「送答結果不明…」 — "動畫瘋答題｜送答結果不明：送答結果不明，請勿重複作答，請至動畫瘋確認"
+PASS [zero/regression] 回歸：無頁面錯誤 — []
+PASS [zero/regression] 取題 timeout → 連線逾時、無建議按鈕 — "載入問題失敗，請檢查網路連線連線逾時"
+PASS [zero/regression] 取題非 JSON → 伺服器回應格式異常 — "伺服器回應異常伺服器回應格式異常"
+PASS [zero/regression] POST 非 2xx → 送答結果不明、結果畫面無建議按鈕 — "送答結果不明送答結果不明，請勿重複作答，請至動畫瘋確認5 秒後自動關閉"
+PASS [zero/regression] POST 成功 → 顯示 gift — "已送出答案禮物RV5 秒後自動關閉"
+PASS [zero/regression] 回歸 b：無頁面錯誤 — []
+PASS [match] 選項順序不同仍依文字對應（乙→D） — "建議答案：D. 乙（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [match] 只有 D 被標示、恰 1 個「建議」tag、aria-label 加註 — {"open":true,"main":"審查作品審查題目，誰是主角？A.丁B.甲C.丙D.乙建議重新查閱建議答案建議答案：D. 乙（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。","hint":"建議答案：D. 乙（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。","hintBtn":"重新查閱建議答案","hintBusy":"false","link":{"href":"https://home.gamer.com.tw/artwork.php?sn=900002","target":"_blank","rel":"noopener noreferrer"},"tagged":[3],"tagCount":1,"optLabels":["選項 A：丁","選項 B：甲","選項 C：丙","選項 D：乙（建議答案）"],"optDisabled":[false,false,false,false],"active":"BUTTON.btn[hint]","posts":0}
+PASS [match] 連結 = 固定前綴 + 今天 sn、_blank、noopener noreferrer — {"href":"https://home.gamer.com.tw/artwork.php?sn=900002","target":"_blank","rel":"noopener noreferrer"}
+PASS [match] 焦點仍在建議按鈕（未移到選項） — "BUTTON.btn[hint]"
+PASS [match] 送答 0 次、選項未停用 — {"open":true,"main":"審查作品審查題目，誰是主角？A.丁B.甲C.丙D.乙建議重新查閱建議答案建議答案：D. 乙（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。","hint":"建議答案：D. 乙（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。","hintBtn":"重新查閱建議答案","hintBusy":"false","link":{"href":"https://home.gamer.com.tw/artwork.php?sn=900002","target":"_blank","rel":"noopener noreferrer"},"tagged":[3],"tagCount":1,"optLabels":["選項 A：丁","選項 B：甲","選項 C：丙","選項 D：乙（建議答案）"],"optDisabled":[false,false,false,false],"active":"BUTTON.btn[hint]","posts":0}
+PASS [match] 今天文章優先：只抓 列表 + 今天文章（不抓 01/01） — ["https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10","https://home.gamer.com.tw/artwork.php?sn=900002"]
+PASS [match] 列表與文章都 anonymous:true、GET、timeout 10000；列表 nocache — [{"url":"https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10","anonymous":true,"nocache":true,"timeout":10000},{"url":"https://home.gamer.com.tw/artwork.php?sn=900002","anonymous":true,"nocache":null,"timeout":10000}]
+PASS [match] 按鈕改為「重新查閱建議答案」、aria-busy=false — "重新查閱建議答案"
+PASS [match] 快取：第二次查詢不重抓文章（只多一次列表） — ["https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10","https://home.gamer.com.tw/artwork.php?sn=900002","https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10"]
+PASS [match] 使用者點選後才送 1 次（ans=4） — ["token=RVHINTFAKETOKEN_9c3e&ans=4"]
+PASS [match] token 未出現在 console
+PASS [match] 真實網路對來源站 0 次（全走 stub）
+PASS [match] 無頁面錯誤 — []
+PASS [order/limit/csn] 非數字 csn 一律不請求 — ["800001","800003","800005","800006","800007"]
+PASS [order/limit/csn] 只看列表前 10 項（800009 等第 11、12 項不抓） — ["800001","800003","800005","800006","800007"]
+PASS [order/limit/csn] 非動漫通標題不抓（800002） — ["800001","800003","800005","800006","800007"]
+OBS  [order/limit/csn] 全形括號標題 800003 經 NFKC 後接受；標題帶後綴 800004 被排除 — {"800003":true,"800004":false}
+PASS [order/limit/csn] 數字型 csn（800001）可接受 — ["800001","800003","800005","800006","800007"]
+PASS [order/limit/csn] 全部比對失敗 → 找不到相符題目 — "找不到相符題目"
+PASS [order/limit/csn] 每篇最多抓一次 — ["800001","800003","800005","800006","800007"]
+PASS [order/limit/csn] 順序：今天(700003) → 700001 → 700002 命中即停 — ["https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10","art:700003","art:700001","art:700002"]
+PASS [order/limit/csn] 命中舊文章時日期顯示舊日期 11/02 — "建議答案：C. 丙（來源：X洨妹 11/02）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [order/limit/csn] 無頁面錯誤 — []
+PASS [order/limit/csn] 瀏覽器時區 UTC 12/05 16:30 → 以台灣 12/06 為今天，先抓 600006 — ["600006","600005"]
+PASS [parse/normalize] 全形冒號/點/答案、全形英數與大小寫、空白差異 — "建議答案：B. ＲＥＭ（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [parse/normalize] 以 <br> 分行、inline 標籤切斷文字 — "建議答案：D. 丁（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [parse/normalize] script/style/template/noscript 內的假答案被排除 — "建議答案：C. 丙（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [parse/normalize] 答案選項文字在目前題目中重複（正規化後）→ 不建議 — "找不到相符題目"
+PASS [parse/normalize] 答案文字不在目前選項中 → 找不到相符題目 — "找不到相符題目"
+PASS [parse/normalize] 題目只差一字 → 找不到相符題目 — "找不到相符題目"
+OBS  [parse/normalize] 缺選項 1（稀疏陣列）→ 應視為格式無法解析 — {"got":"找不到相符題目","expectedBySpec":"來源格式無法解析"}
+OBS  [parse/normalize] 題目跨兩行（第二行為題目延續） — {"got":"找不到相符題目","expectedBySpec":null}
+PASS [parse/normalize] 無頁面錯誤 — []
+PASS [xss] 比對成功且以純文字顯示含 <img …> 的選項 — "建議答案：A. <img src=/__hv_pwn_img onerror=window.__pwn=1>（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [xss] 來源 script/onerror/iframe/svg onload 均未執行（__pwn 未設） — {"img":0,"ifr":0,"all":17,"pwn":null,"shadowImg":0}
+PASS [xss] 來源節點未插入頁面或 shadow root — {"before":{"img":0,"ifr":0,"all":17},"after":{"img":0,"ifr":0,"all":17,"pwn":null,"shadowImg":0}}
+PASS [xss] DOMParser 文件未載入來源圖片／樣式資源 — 0
+PASS [xss] 無頁面錯誤 — []
+PASS [errors] 列表 HTTP 500 → 「查閱建議答案失敗：伺服器回應異常（HTTP 500）」，題目與選項不變 — "查閱建議答案失敗：伺服器回應異常（HTTP 500）"
+PASS [errors] 列表非 JSON → 「來源格式無法解析」，題目與選項不變 — "來源格式無法解析"
+PASS [errors] 列表 JSON 結構不符 → 「來源格式無法解析」，題目與選項不變 — "來源格式無法解析"
+PASS [errors] 列表 timeout → 「查閱建議答案失敗：連線逾時」，題目與選項不變 — "查閱建議答案失敗：連線逾時"
+PASS [errors] 列表網路錯誤 → 「查閱建議答案失敗：網路錯誤」，題目與選項不變 — "查閱建議答案失敗：網路錯誤"
+PASS [errors] 文章 404 → 「查閱建議答案失敗：伺服器回應異常（HTTP 404）」，題目與選項不變 — "查閱建議答案失敗：伺服器回應異常（HTTP 404）"
+PASS [errors] 文章 timeout → 「查閱建議答案失敗：連線逾時」，題目與選項不變 — "查閱建議答案失敗：連線逾時"
+PASS [errors] 文章非預期 HTML → 「來源格式無法解析」，題目與選項不變 — "來源格式無法解析"
+PASS [errors] 建議失敗後仍可正常作答 — "已送出答案G5 秒後自動關閉"
+OBS  [errors] 文章當下無法解析（null 被快取）後再按重試 — {"first":"來源格式無法解析","retry":"來源格式無法解析","articleFetches":1}
+PASS [errors] 無頁面錯誤 — []
+PASS [race] 查詢中：按鈕「查詢中…」、aria-busy=true、顯示正在查詢 — {"open":true,"main":"審查作品審查題目，誰是主角?A.甲B.乙C.丙D.丁查詢中…正在查詢建議答案…","hint":"正在查詢建議答案…","hintBtn":"查詢中…","hintBusy":"true","link":null,"tagged":[],"tagCount":0,"optLabels":["選項 A：甲","選項 B：乙","選項 C：丙","選項 D：丁"],"optDisabled":[false,false,false,false],"active":"BUTTON.x","posts":0}
+PASS [race] 查詢中連按不重複請求 — 1
+PASS [race] 查詢中仍可看到選項且未停用、焦點不在選項 — "BUTTON.x"
+PASS [race] 關閉 dialog → 列表請求被 abort
+PASS [race] abort 後晚到的 onload 無作用、未抓文章 — {"late":true}
+PASS [race] 換題後舊文章晚到（即使內容符合新題）：不寫入建議、不標示 — {"open":true,"main":"審查作品新題A.甲B.乙C.丙D.丁查閱建議答案","hint":"","hintBtn":"查閱建議答案","hintBusy":"false","link":null,"tagged":[],"tagCount":0,"optLabels":["選項 A：甲","選項 B：乙","選項 C：丙","選項 D：丁"],"optDisabled":[false,false,false,false],"active":"BUTTON.x","posts":0}
+PASS [race] 舊文章請求已被 abort
+PASS [race] 晚到結果未污染快取：新題可正確比對（B） — "建議答案：B. 乙（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [race] 送答時 abort 進行中的建議請求
+PASS [race] 送答中畫面無建議按鈕、POST 1 次 — {"open":true,"main":"送答中…","hint":null,"hintBtn":null,"hintBusy":null,"link":null,"tagged":[],"tagCount":0,"optLabels":[],"optDisabled":[],"active":"BUTTON.x","posts":1}
+PASS [race] 結果正常顯示 — "已送出答案RACEGIFT5 秒後自動關閉"
+PASS [race] loading 畫面沒有建議按鈕
+PASS [race] 無頁面錯誤 — []
+OBS  [live] 實站列表（Node 端，未登入） — {"status":200,"items":["6442957 [動畫瘋]12/05 動漫通","6442338 [動畫瘋]12/04 動漫通","6441726 [動畫瘋]12/03 動漫通","6441177 [動畫瘋]12/02 動漫通","6440579 [動畫瘋]12/01 動漫通","6440054 [動畫瘋]11/30 動漫通","6439436 [動畫瘋]11/29 動漫通","6438904 [動畫瘋]11/28 動漫通","6438389 [動畫瘋]11/27 動漫通","6437808 [動畫瘋]11/26 動漫通"]}
+OBS  [live] Node 端獨立擷取各篇 — [{"sn":"6442957","date":"12/05","ok":true,"q":"可愛過頭大危機動畫第01話，矢薙華澄是什麼派?"},{"sn":"6442338","date":"12/04","ok":true,"q":"《鐵旅！meet with 鐵道少女》裡，美咲雖然是為了存旅"},{"sn":"6441726","date":"12/03","ok":true,"q":"動畫《冰菓》第一話提到 折木奉太郎 就讀的高中為?"},{"sn":"6441177","date":"12/02","ok":true,"q":"動畫《炎炎消防隊》第一季第一話提到 第8特殊消防隊 的修女為"},{"sn":"6440579","date":"12/01","ok":true,"q":"《異獸魔都 第二季》中，能井和心前往老大俱樂部找煙老大，然後"},{"sn":"6440054","date":"11/30","ok":true,"q":"櫻花莊的寵物女孩裡,椎名真白的房號是多少?"},{"sn":"6439436","date":"11/29","ok":true,"q":"動畫《泛而不精的我被逐出了勇者隊伍》第一話提到 被逐出勇者隊"},{"sn":"6438904","date":"11/28","ok":true,"q":"小傑在鯨魚島上的阿姨叫什麼名字?"},{"sn":"6438389","date":"11/27","ok":true,"q":"雅姆萊哈的魔法是哪一種？"},{"sn":"6437808","date":"11/26","ok":true,"q":"作品《K-ON！！輕音部》裡，小律想讓小澪上台唸作文的時候不"}]
+PASS [live] 列表含今天（12/05）文章 — "6442957"
+PASS [live] 未按按鈕：實站代發 0 次 — {"list":1,"article":10,"refused":0}
+PASS [live] 實站 12/05（sn 6442957）打亂選項後比對正確 — "建議答案：D. 狗派（來源：X洨妹 12/05）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [live] 實站 12/04（sn 6442338）打亂選項後比對正確 — "建議答案：D. 熱敷眼罩（來源：X洨妹 12/04）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [live] 實站 12/03（sn 6441726）打亂選項後比對正確 — "建議答案：D. 神山高中（來源：X洨妹 12/03）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [live] 實站 12/02（sn 6441177）打亂選項後比對正確 — "建議答案：D. 愛麗絲（來源：X洨妹 12/02）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [live] 實站 12/01（sn 6440579）打亂選項後比對正確 — "建議答案：B. 美人魚（來源：X洨妹 12/01）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [live] 實站 11/30（sn 6440054）打亂選項後比對正確 — "建議答案：D. 202（來源：X洨妹 11/30）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [live] 實站 11/29（sn 6439436）打亂選項後比對正確 — "建議答案：C. 蘇菲亞·克羅德爾（來源：X洨妹 11/29）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [live] 實站 11/28（sn 6438904）打亂選項後比對正確 — "建議答案：A. 米特（來源：X洨妹 11/28）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [live] 實站 11/27（sn 6438389）打亂選項後比對正確 — "建議答案：D. 水（來源：X洨妹 11/27）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [live] 實站 11/26（sn 6437808）打亂選項後比對正確 — "建議答案：A. 鳳梨（來源：X洨妹 11/26）查看來源文章僅供參考，請自行點選選項作答。"
+PASS [live] 實站：題目不同 →「找不到相符題目」 — "找不到相符題目"
+PASS [live] 實站：每篇文章只抓一次（快取）、總數 ≤ 10 — 10
+PASS [live] 實站：所有來源請求都 anonymous:true、GET — 21
+PASS [live] 實站：stub 白名單拒絕 0 次、真實網路直連 0 次 — {"list":12,"article":20,"refused":0}
+PASS [live] 實站：送答 0 次
+PASS [live] 無頁面錯誤 — []
+OBS  [live] 實站比對成功篇數 — {"ok":10,"total":10}
+PASS [safety] 送答 URL 網路層嘗試 0 次 — 0
+OBS  [safety] 實站代發次數（未登入、不帶 cookie） — {"list":12,"article":20,"refused":0}
+
+108 PASS / 0 FAIL；observations=8；實站代發 {"list":12,"article":20,"refused":0}；送答網路嘗試 0
