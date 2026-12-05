@@ -14,6 +14,9 @@
 // @grant        unsafeWindow
 // ==/UserScript==
 
+// 注意：2.0.0 只通過本機假頁面的自動化測試與程式審查，尚未以 Netflix 訂閱帳號實測。
+// 之後有訂閱帳號時，依 netflix/SPEC.md §10.3（L-A1～L-N）實測再確認行為。
+
 (() => {
   // biome-ignore lint/suspicious/noRedundantUseStrict: userscript 以 classic script 執行，需要明確啟用 strict mode。
   "use strict";
