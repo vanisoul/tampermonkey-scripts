@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         Bilibili Manga Timeout Fix
-// @namespace    https://github.com/vanisoul/bilibili-manga-timeout-fix
-// @version      2.0.0
+// @name         Bilibili 漫畫逾時修正
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      2.1.0
 // @description  延長 Bilibili 漫畫閱讀器 XHR 的 timeout（API 與漫畫圖片），避免慢網路時閱讀器初始化或圖片載入失敗。
 // @author       Vanisoul
 // @match        https://manga.bilibili.com/*
@@ -11,6 +11,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @grant        GM_unregisterMenuCommand
 // @noframes
 // @license      MIT
@@ -178,6 +179,7 @@ function bootstrap({
       registerMenus();
       try { (show ||= notify || createToast(pageWindow.document))(result.message); } catch { /* 吐司失敗不影響設定 */ }
     }));
+    menuIds.push(gm.registerMenu("贊助", () => GM_openInTab("https://p.ecpay.com.tw/599195F", { active: true })));
   }
 
   const patched = patchXhr(pageWindow, { getSettings: () => settings, log });

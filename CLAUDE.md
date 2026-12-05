@@ -23,14 +23,14 @@
 └── tests/             # （選用）自動測試
 ```
 
-根目錄只放專案規範與文件：`CLAUDE.md`、`README.md`、`LICENSE`、`biome.json`、`.gitignore`。新增站點時建立新資料夾，並在根目錄 README 的腳本清單補上一列。
+根目錄只放專案規範與文件：`CLAUDE.md`、`README.md`、`GREASYFORK.md`、`LICENSE`、`biome.json`、`.gitignore`。新增站點時建立新資料夾，並在根目錄 README 的腳本清單補上一列。
 
 ## 腳本撰寫規範
 
 1. **原生 JS 單一檔案**：整支包在 IIFE 內並啟用 `"use strict"`；不 `import`、不打包、不引入外部 UI 框架。必要時可用 `@require`，但優先自己寫。
 2. **Metadata**：`@author Vanisoul`；`@version` 依語意化版本號，行為或安裝位置改變就升版；`@grant` 只列實際用到的 GM API；`@match` 盡量收窄，需要跨頁 SPA 導覽時才放寬並在 README 說明。
 3. **使用體驗盡量無感**：
-   - 設定走 Tampermonkey 選單（`GM_registerMenuCommand`），選單標題顯示目前值，切換後原地更新不累積項目。
+   - 設定走 Tampermonkey 選單（`GM_registerMenuCommand`），選單標題顯示目前值，切換後原地更新不累積項目；最後一項為「贊助」，僅於使用者點擊後以 `GM_openInTab("https://p.ecpay.com.tw/599195F", { active: true })` 另開新分頁，必須宣告 `@grant GM_openInTab`。
    - 提示用吐司（toast），不使用 `alert`／頁內大面板，除非是確認破壞性操作。
    - 快捷鍵不得干擾輸入：在 `input`／`textarea`／`contenteditable`、輸入法組字（`isComposing`）、帶修飾鍵、長按連發（`repeat`）時都不觸發。
 4. **穩健性**：每次操作時才找當下的 `video`／播放器，換集或 SPA 換頁後仍可運作；不要依賴單一可能被改版拿掉的 DOM 元素；設定值要正規化與驗證範圍。

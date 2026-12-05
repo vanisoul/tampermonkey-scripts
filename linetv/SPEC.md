@@ -1,4 +1,11 @@
-# LINE TV 增強功能 2.1.0 規格
+# LINE TV 快轉 規格 2.2.0
+
+## 名稱與設定遷移（2026-12-05）
+
+本版統一腳本顯示名稱與 `@namespace` 為 `https://github.com/vanisoul/tampermonkey-typescript`。Tampermonkey 可能視為另一支腳本；請先備份舊設定、停用或刪除舊版，再安裝新版並重新設定。GM Storage 不會自動跨腳本遷移；腳本內部儲存鍵不變，ANIHK 的同站 localStorage 快取也不變。以下舊版升級／沿用設定的敘述若與本節衝突，以本節為準。
+
+油猴選單最後一項為「贊助」，點擊才會以 `GM_openInTab` 另開新分頁到 https://p.ecpay.com.tw/599195F；不會自動連線或開啟付款頁，不會自動付款。
+
 
 - 正式腳本：`linetv/linetv-enhancer.user.js`（原生 JS、免建置、單一檔案）
 - 依據：[`2026-12-04-linetv-native-assessment.md`](2026-12-04-linetv-native-assessment.md)。使用者已於 2026-12-04 確認 Q1–Q9 全部照建議。
@@ -16,9 +23,9 @@
 ## 1. Metadata
 
 ```
-// @name         Line TV 增強功能
-// @namespace    https://greasyfork.org/users/429936
-// @version      2.1.0
+// @name         LINE TV 快轉
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      2.2.0
 // @description  LINE TV 快捷鍵快轉
 // @author       Vanisoul
 // @match        https://www.linetv.tw/*
@@ -28,6 +35,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @grant        GM_addValueChangeListener
 ```
 

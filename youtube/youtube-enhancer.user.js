@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         YouTube Enhancer
-// @namespace    https://greasyfork.org/users/429936
-// @version      1.0.0
+// @name         YouTube 快轉
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      1.1.0
 // @description  按觸發鍵（預設 h）讓 YouTube 影片往後跳指定秒數（預設 90 秒），可在 Tampermonkey 選單修改
 // @author       Vanisoul
 // @license      MIT
@@ -10,6 +10,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @grant        GM_addValueChangeListener
 // @grant        unsafeWindow
 // ==/UserScript==
@@ -351,6 +352,11 @@
         menuIds.seconds = GM_registerMenuCommand(secondsLabel(), menuSeconds);
       } catch (err) {
         console.debug("[YouTube Enhancer] 註冊選單失敗", err);
+      }
+      try {
+        GM_registerMenuCommand("贊助", () => GM_openInTab("https://p.ecpay.com.tw/599195F", { active: true }));
+      } catch (err) {
+        console.debug("[YouTube Enhancer] 註冊贊助選單失敗", err);
       }
     }
 

@@ -1,4 +1,11 @@
-# Netflix 增強器 2.0.0
+# Netflix 增強器 2.1.0
+
+## 名稱與設定遷移（2026-12-05）
+
+本版統一腳本顯示名稱與 `@namespace` 為 `https://github.com/vanisoul/tampermonkey-typescript`。Tampermonkey 可能視為另一支腳本；請先備份舊設定、停用或刪除舊版，再安裝新版並重新設定。GM Storage 不會自動跨腳本遷移；腳本內部儲存鍵不變，ANIHK 的同站 localStorage 快取也不變。以下舊版升級／沿用設定的敘述若與本節衝突，以本節為準。
+
+油猴選單最後一項為「贊助」，點擊才會以 `GM_openInTab` 另開新分頁到 https://p.ecpay.com.tw/599195F；不會自動連線或開啟付款頁，不會自動付款。
+
 
 原生 JavaScript userscript。主要原始碼與可安裝檔是同一個 [`netflix-enhancer.user.js`](netflix-enhancer.user.js)，不需要建置，也沒有 React、MUI 或其他外部依賴。
 
@@ -14,7 +21,7 @@
 
 1. 安裝 Tampermonkey，並依瀏覽器要求允許 userscript 執行。
 2. 開啟本儲存庫 `netflix/netflix-enhancer.user.js` 的 **Raw** 版本，交給 Tampermonkey 安裝；也可以把整份檔案貼進新增腳本後儲存。
-3. 確認 Tampermonkey 管理頁只有一支「Netflix 增強器」且版本為 2.0.0。舊版 1.0.0（原 `dist/src/netflix-enhancer.js`）預期會被當成同一支腳本更新覆蓋；若仍以另一支腳本存在，請停用或移除。**新舊版本不要同時啟用**，否則會重複點擊與搶著調整速度。
+3. 確認 Tampermonkey 管理頁只有一支啟用中的「Netflix 增強器」且版本為 2.1.0。名稱與 namespace 已統一，請停用或移除舊版後重新安裝設定，避免重複點擊與搶著調整速度。
 4. 重新整理 Netflix 頁面。
 
 腳本會讀取 Netflix 播放器的內部 API 來調整速度，因此需要 `unsafeWindow` 權限；安裝時 Tampermonkey 顯示的權限清單屬正常現象。

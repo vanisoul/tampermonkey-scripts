@@ -1,4 +1,11 @@
-# SPEC：動畫瘋播放增強（原生 JS 2.0.0）
+# 動畫瘋播放增強 規格 2.1.0
+
+## 名稱與設定遷移（2026-12-05）
+
+本版統一腳本顯示名稱與 `@namespace` 為 `https://github.com/vanisoul/tampermonkey-typescript`。Tampermonkey 可能視為另一支腳本；請先備份舊設定、停用或刪除舊版，再安裝新版並重新設定。GM Storage 不會自動跨腳本遷移；腳本內部儲存鍵不變，ANIHK 的同站 localStorage 快取也不變。以下舊版升級／沿用設定的敘述若與本節衝突，以本節為準。
+
+油猴選單最後一項為「贊助」，點擊才會以 `GM_openInTab` 另開新分頁到 https://p.ecpay.com.tw/599195F；不會自動連線或開啟付款頁，不會自動付款。
+
 
 > 依據：`2026-12-04-ani-gamer-native-assessment.md`（含 §4.1 使用者決定）及兩份研究：`research/2026-12-04-legacy-code-review.md`、`research/2026-12-04-public-page-observation.md`。
 > 2026-12-04 經使用者確認。取代舊版 `src/ani-gamer-tools.tsx`（ani gamer video 1.1.3）。
@@ -15,8 +22,8 @@
 
 ```
 // @name         動畫瘋播放增強
-// @namespace    https://greasyfork.org/users/429936
-// @version      2.0.0
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      2.1.0
 // @description  動畫瘋播放頁：J 鍵快轉、預設播放速度、可選的自動同意分級提示
 // @author       Vanisoul
 // @license      MIT
@@ -26,6 +33,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @grant        GM_unregisterMenuCommand
 // @grant        GM_addValueChangeListener
 ```

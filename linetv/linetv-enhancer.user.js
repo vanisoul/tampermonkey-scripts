@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         Line TV 增強功能
-// @namespace    https://greasyfork.org/users/429936
-// @version      2.1.0
+// @name         LINE TV 快轉
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      2.2.0
 // @description  LINE TV 快捷鍵快轉
 // @author       Vanisoul
 // @match        https://www.linetv.tw/*
@@ -11,6 +11,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @grant        GM_addValueChangeListener
 // ==/UserScript==
 
@@ -190,7 +191,7 @@
   const MENU_SKIP = "skip";
   const MENU_SECONDS = "seconds";
   // GM_registerMenuCommand 第一次回傳的 id；之後用它原地更新文字
-  const menuIds = { [MENU_SKIP]: null, [MENU_SECONDS]: null };
+  const menuIds = { [MENU_SKIP]: null, [MENU_SECONDS]: null, donate: null };
 
   const menuText = {
     [MENU_SKIP]: () => `${state.skipEnabled ? "✅" : "⬜"} 快轉快捷鍵 ${state.hotkey.toUpperCase()}`,
@@ -224,6 +225,9 @@
           ? GM_registerMenuCommand(text, menuHandlers[item])
           : GM_registerMenuCommand(text, menuHandlers[item], { id });
       if (id === null || id === undefined) menuIds[item] = result;
+    }
+    if (menuIds.donate === null || menuIds.donate === undefined) {
+      menuIds.donate = GM_registerMenuCommand("贊助", () => GM_openInTab("https://p.ecpay.com.tw/599195F", { active: true }));
     }
   };
 

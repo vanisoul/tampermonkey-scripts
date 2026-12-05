@@ -119,7 +119,7 @@ try {
   assert.equal(await panel.locator("aside").count(), 0);
   checks++;
   assert.equal(
-    await page.evaluate(() => [...globalThis.menus.values()].some((menu) => /廣告|贊助/.test(menu.name))),
+    await page.evaluate(() => [...globalThis.menus.values()].some((menu) => /廣告/.test(menu.name))),
     false,
   );
   checks++;

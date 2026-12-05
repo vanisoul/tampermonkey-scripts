@@ -1,8 +1,8 @@
 // ==UserScript==
-// @name         ANIHK Streaming Enhancer
+// @name         ANIHK 正版平台查詢
 // @author       Vanisoul
-// @namespace    anihk-streaming-enhancer
-// @version      0.2.2
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      0.3.0
 // @description  整合正版觀看平台與地區資料，永久本地快取並支援手動重抓
 // @match        https://anihk.com/*
 // @run-at       document-idle
@@ -10,6 +10,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @connect      acgsecrets.hk
 // @connect      anime.kaistarstudio.me
 // @connect      ani.gamer.com.tw
@@ -899,6 +900,7 @@
       };
       update();
     }
+    register("贊助", () => GM_openInTab("https://p.ecpay.com.tw/599195F", { active: true }));
   }
 
   // ── 啟動 ──

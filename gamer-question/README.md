@@ -1,4 +1,11 @@
-# 動畫瘋答題（ani-gamer-question）v2.1.0
+# 巴哈動畫瘋答題 2.2.0
+
+## 名稱與設定遷移（2026-12-05）
+
+本版統一腳本顯示名稱與 `@namespace` 為 `https://github.com/vanisoul/tampermonkey-typescript`。Tampermonkey 可能視為另一支腳本；請先備份舊設定、停用或刪除舊版，再安裝新版並重新設定。GM Storage 不會自動跨腳本遷移；腳本內部儲存鍵不變，ANIHK 的同站 localStorage 快取也不變。以下舊版升級／沿用設定的敘述若與本節衝突，以本節為準。
+
+油猴選單最後一項為「贊助」，點擊才會以 `GM_openInTab` 另開新分頁到 https://p.ecpay.com.tw/599195F；不會自動連線或開啟付款頁，不會自動付款。
+
 
 在巴哈姆特主站（www.gamer.com.tw）與論壇（forum.gamer.com.tw）加上「動畫瘋答題」入口。點開後取得當日題目，由你**自己點選**答案送出，再顯示結果。
 
@@ -37,11 +44,11 @@
 
 1. 瀏覽器先安裝 [Tampermonkey](https://www.tampermonkey.net/)。
 2. 開啟 Tampermonkey 管理面板，先確認是否已安裝舊版 `ani-gamer-question`（v1.x 或 2.0.0）：
-   - **已安裝舊版**：不要新增腳本。點舊腳本進入編輯，把內容全部換成 `gamer-question.user.js` 的完整內容後儲存（`@name` 與 `@namespace` 相同，會視為同一支腳本升級到新版）。
+   - **已安裝舊版**：新版顯示名稱為「巴哈動畫瘋答題」，namespace 已統一。先停用或移除舊版，再重新安裝本檔。
    - **沒有舊版**：按「新增腳本」，把 `gamer-question.user.js` 的完整內容貼上，取代預設範本後儲存。
 3. 重新整理巴哈頁面，確認左側欄出現「動畫瘋答題」。
 
-本腳本不設定 `@updateURL`／`@downloadURL`，不會自動更新；有新版時請重複上述步驟手動更新。
+本檔不指定 `@updateURL`／`@downloadURL`。直接貼上安裝者請手動更新；若日後從 Greasy Fork 安裝，更新位置由 Greasy Fork 提供，見根目錄 `GREASYFORK.md`。
 
 ## 權限說明
 

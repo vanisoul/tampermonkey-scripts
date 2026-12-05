@@ -1,4 +1,11 @@
-# Bilibili Native Enhancer
+# Bilibili 播放增強 4.0.0
+
+## 名稱與設定遷移（2026-12-05）
+
+本版統一腳本顯示名稱與 `@namespace` 為 `https://github.com/vanisoul/tampermonkey-typescript`。Tampermonkey 可能視為另一支腳本；請先備份舊設定、停用或刪除舊版，再安裝新版並重新設定。GM Storage 不會自動跨腳本遷移；腳本內部儲存鍵不變，ANIHK 的同站 localStorage 快取也不變。以下舊版升級／沿用設定的敘述若與本節衝突，以本節為準。
+
+油猴選單最後一項為「贊助」，點擊才會以 `GM_openInTab` 另開新分頁到 https://p.ecpay.com.tw/599195F；不會自動連線或開啟付款頁，不會自動付款。
+
 
 原生 JavaScript userscript，主要原始碼與可安裝檔是同一個 [`bilibili-enhancer.user.js`](bilibili-enhancer.user.js)，不需要建置，也沒有 React、MUI 或外部執行階段依賴。
 
@@ -38,3 +45,7 @@ node bilibili/tests/browser.test.mjs
 瀏覽器測試使用既有本機 Playwright／Chromium，沒有下載瀏覽器；`CHROMIUM_PATH` 可覆寫 Chromium 執行檔。測試頁的 GM API 與播放器均為模擬，**不代表已實際安裝 Tampermonkey、通過 Firefox 或所有 Bilibili 頁面驗證**。bfcache 測試是合成生命週期事件，不是完整跨頁瀏覽器快取驗收。研究中的 getter 可讀不代表 setter／還原已於實站驗收。
 
 詳見 [SPEC.md](SPEC.md)。
+
+## 舊專案導流
+
+聚合版承接 Greasy Fork 累計安裝最多的 **394445**，其餘三個專案先導流而非直接刪除。更新檔與可貼用公告見 [migration/README.md](migration/README.md)。

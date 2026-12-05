@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         youku BufferTime Change
-// @namespace    https://greasyfork.org/users/429936
-// @version      2.0.0
+// @name         優酷緩衝調整
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      2.1.0
 // @description  調整優酷播放器緩衝時間（預設 250 秒）；尚未實站測試，待訂閱後驗證
 // @author       Vanisoul
 // @match        https://v.youku.com/*
@@ -12,6 +12,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @grant        GM_unregisterMenuCommand
 // @updateHistory    1.0.0 (2024-02-14) 建立 youku BufferTime Change
 // @updateHistory    2.0.0 (2026-12-05) 改寫為原生 JS：不再掛勾播放事件、每秒補回緩衝設定、提示改用吐司、驗證選單輸入、快捷鍵不干擾輸入（尚未實站測試，待訂閱後驗證）
@@ -352,6 +353,7 @@
     state.menuIds = [];
     state.menuIds.push(GM_registerMenuCommand(bufferMenuText(), onBufferMenu));
     state.menuIds.push(GM_registerMenuCommand(shortcutMenuText(), onShortcutMenu));
+    state.menuIds.push(GM_registerMenuCommand("贊助", () => GM_openInTab("https://p.ecpay.com.tw/599195F", { active: true })));
   }
 
   // 在存檔、套用與吐司之後才呼叫；選單 API 丟例外時只影響選單文字，不影響前面的步驟。

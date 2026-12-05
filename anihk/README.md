@@ -1,4 +1,11 @@
-# ANIHK Streaming Enhancer 0.2.2
+# ANIHK 正版平台查詢 0.3.0
+
+## 名稱與設定遷移（2026-12-05）
+
+本版統一腳本顯示名稱與 `@namespace` 為 `https://github.com/vanisoul/tampermonkey-typescript`。Tampermonkey 可能視為另一支腳本；請先備份舊設定、停用或刪除舊版，再安裝新版並重新設定。GM Storage 不會自動跨腳本遷移；腳本內部儲存鍵不變，ANIHK 的同站 localStorage 快取也不變。以下舊版升級／沿用設定的敘述若與本節衝突，以本節為準。
+
+油猴選單最後一項為「贊助」，點擊才會以 `GM_openInTab` 另開新分頁到 https://p.ecpay.com.tw/599195F；不會自動連線或開啟付款頁，不會自動付款。
+
 
 在 ANIHK 動畫詳細頁「基本資訊」前加入正版觀看平台面板。使用原生 JavaScript、Shadow DOM，不載入 React 或外部 UI 套件，也不需要後端。
 
@@ -94,3 +101,7 @@ node anihk/tests/browser.test.mjs
 - 沒有在真正安裝 Tampermonkey 的瀏覽器中完成測試；目前使用 Chromium 與 GM API 測試替身驗證，仍需使用者確認擴充套件權限及實際安裝行為。
 
 相關文件：[規格](SPEC.md)、[網站調查與 Provider](INVESTIGATION.md)、[測試結果](TEST-RESULTS.md)、[版本紀錄](CHANGELOG.md)。
+
+## 全合集選單回歸
+
+本次統一名稱與贊助功能的跨站回歸測試暫放在 `anihk/tests/collection-menu.browser.mjs`；它會攔截全部網路並逐一載入十一支正式腳本，以 GM 替身確認贊助置底、點擊另開新分頁、沒有自動開頁或付款網站請求，且遠端設定更新後不重複註冊。使用與上述瀏覽器測試相同的 `PLAYWRIGHT_MODULE`、`CHROMIUM_PATH`，從根目錄執行 `node anihk/tests/collection-menu.browser.mjs`。

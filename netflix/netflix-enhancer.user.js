@@ -1,6 +1,7 @@
 // ==UserScript==
 // @name         Netflix 增強器
-// @version      2.0.0
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      2.1.0
 // @description  Netflix 播放頁自動跳過簡介、前情提要與預告，自動下一集，預設播放速度
 // @author       Vanisoul
 // @match        https://www.netflix.com/*
@@ -9,6 +10,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @grant        GM_unregisterMenuCommand
 // @grant        GM_addValueChangeListener
 // @grant        unsafeWindow
@@ -747,6 +749,7 @@ pointer-events:none;overflow-wrap:anywhere}`;
       }
       const handlers = [toggleSkip, toggleAutoNext, toggleSpeed, cycleSpeed];
       menuIds = menuLabels(settings).map((label, index) => gm.registerMenu(label, handlers[index]));
+      menuIds.push(gm.registerMenu("贊助", () => GM_openInTab("https://p.ecpay.com.tw/599195F", { active: true })));
     }
 
     function commitSettings(next, { remote }) {

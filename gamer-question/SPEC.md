@@ -1,4 +1,11 @@
-# SPEC：巴哈主站／論壇「動畫瘋答題」原生 JS 版（草稿 r2，待使用者確認）
+# 巴哈動畫瘋答題 規格 2.2.0
+
+## 名稱與設定遷移（2026-12-05）
+
+本版統一腳本顯示名稱與 `@namespace` 為 `https://github.com/vanisoul/tampermonkey-typescript`。Tampermonkey 可能視為另一支腳本；請先備份舊設定、停用或刪除舊版，再安裝新版並重新設定。GM Storage 不會自動跨腳本遷移；腳本內部儲存鍵不變，ANIHK 的同站 localStorage 快取也不變。以下舊版升級／沿用設定的敘述若與本節衝突，以本節為準。
+
+油猴選單最後一項為「贊助」，點擊才會以 `GM_openInTab` 另開新分頁到 https://p.ecpay.com.tw/599195F；不會自動連線或開啟付款頁，不會自動付款。
+
 
 > 狀態：**r4（2026-12-05）**：在 r3 的基礎上，新增 §4.8「查閱建議答案」，使用者已確認採用建議值（Q16、Q17）。r3 已確認（2026-12-04）：使用者確認 §5 Q1–Q15：除 Q5、Q9、Q12、Q15 另有指示外，其餘採用建議值。文中仍寫著「建議」的地方，凡是對應到已確認的 Q，一律以 §5 的決議為準。
 > 依據：
@@ -55,9 +62,9 @@
 ### 4.1 Metadata（建議）
 
 ```
-@name         ani-gamer-question        ← 沿用，讓 Tampermonkey 視為同一支腳本（Q7）
-@namespace    https://greasyfork.org/users/429936
-@version      2.0.0                     ← 建議（Q7）
+@name         巴哈動畫瘋答題
+@namespace    https://github.com/vanisoul/tampermonkey-typescript
+@version      2.2.0
 @description  巴哈主站與論壇新增動畫瘋答題入口，手動作答
 @author       Vanisoul
 @match        https://www.gamer.com.tw/*

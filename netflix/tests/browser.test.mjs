@@ -701,25 +701,27 @@ test("A19 吐司約 2 秒、在 shadow root、pointer-events none、不搶焦點
   });
 });
 
-test("A20 選單 4 項順序；變更後取消全部並依序重建一次，未變更不重建", async () => {
+test("A20 選單 5 項順序；變更後取消全部並依序重建一次，未變更不重建", async () => {
   await withFake({ settings: {} }, async (fake) => {
     assert.deepEqual(await fake.eval(() => T.registrations), [
       "跳過簡介／前情提要／預告：開",
       "自動下一集：開",
       "播放速度控制：開",
       "播放速度：1x",
+      "贊助",
     ]);
     await fake.eval(() => T.menu(1));
-    assert.deepEqual(await fake.eval(() => T.unregistered), [1, 2, 3, 4]);
+    assert.deepEqual(await fake.eval(() => T.unregistered), [1, 2, 3, 4, 5]);
     assert.deepEqual(await fake.eval(() => T.labels()), [
       "跳過簡介／前情提要／預告：開",
       "自動下一集：關",
       "播放速度控制：開",
       "播放速度：1x",
+      "贊助",
     ]);
     await fake.eval((key) => T.remote(T.store[key]), SETTINGS_KEY);
     await fake.tick(100);
-    assert.equal((await fake.eval(() => T.registrations)).length, 8);
+    assert.equal((await fake.eval(() => T.registrations)).length, 10);
   });
 });
 

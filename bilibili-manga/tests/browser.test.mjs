@@ -126,7 +126,7 @@ test("XHR timeout=5000、延遲 8 秒／timeout=15000、延遲 20 秒：沒有�
 test("選單切換：立即生效、重新註冊、除錯紀錄遮蔽網址；吐司不搶焦點、不擋點擊並自動消失", { skip, timeout: 30_000 }, async () => {
   const { context, page, logs, errors } = await openPage();
   try {
-    assert.equal(await page.evaluate(() => window.gmMenus.size), 3);
+    assert.equal(await page.evaluate(() => window.gmMenus.size), 4);
     assert.equal(await page.locator("[data-bili-manga-timeout-toast]").count(), 0, "平常不建立吐司");
     await page.evaluate(() => {
       window.underClicks = 0;
@@ -150,7 +150,7 @@ test("選單切換：立即生效、重新註冊、除錯紀錄遮蔽網址；�
     assert.equal(await page.evaluate(() => document.activeElement.id), "under");
 
     assert.equal((await page.evaluate(() => window.menuLabels()))[0], "逾時延長：關閉（點選切換）");
-    assert.equal(await page.evaluate(() => window.gmMenus.size), 3, "舊選單已解除註冊");
+    assert.equal(await page.evaluate(() => window.gmMenus.size), 4, "舊選單已解除註冊");
     const xhr = (timeout, query) => page.evaluate(([t, q]) => window.runXhr(t, 10, q), [timeout, query]);
     assert.equal((await xhr(5000)).timeout, 5000, "停用後不需重新整理就不再延長");
 
@@ -167,6 +167,7 @@ test("選單切換：立即生效、重新註冊、除錯紀錄遮蔽網址；�
       "逾時延長：開啟（點選切換）",
       "目標逾時：120 秒（點選切換 30／60／120 秒）",
       "除錯紀錄：開啟（點選切換）",
+      "贊助",
     ]);
     await xhr(5000, "&token=SECRET");
     const debugLogs = logs.filter((line) => line.includes("[BiliManga]"));

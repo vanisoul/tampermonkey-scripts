@@ -1,4 +1,11 @@
-# 優酷緩衝時間調整（原生 JS）規格 2.0.0
+# 優酷緩衝調整 規格 2.1.0
+
+## 名稱與設定遷移（2026-12-05）
+
+本版統一腳本顯示名稱與 `@namespace` 為 `https://github.com/vanisoul/tampermonkey-typescript`。Tampermonkey 可能視為另一支腳本；請先備份舊設定、停用或刪除舊版，再安裝新版並重新設定。GM Storage 不會自動跨腳本遷移；腳本內部儲存鍵不變，ANIHK 的同站 localStorage 快取也不變。以下舊版升級／沿用設定的敘述若與本節衝突，以本節為準。
+
+油猴選單最後一項為「贊助」，點擊才會以 `GM_openInTab` 另開新分頁到 https://p.ecpay.com.tw/599195F；不會自動連線或開啟付款頁，不會自動付款。
+
 
 > **定稿（使用者已於 2026-12-05 確認）。** 括號中的「Dn」對應 [評估文件](2026-12-05-youku-native-assessment.md) 第 4 節與「使用者決定」一節；標示「〔新增〕」的是舊版沒有的行為。
 > 依據：`research/2026-12-05-legacy-behavior.md`（L）、`research/2026-12-05-site-probe.md`（SP）、`research/2026-12-05-spec-review.md`（審查）、舊碼 `src/youku-buffer-time-change.tsx`（S）。
@@ -13,9 +20,9 @@
 
 | 欄位 | 值 | 依據 |
 | --- | --- | --- |
-| `@name` | `youku BufferTime Change`（不變） | S:2；D3 |
-| `@namespace` | `https://greasyfork.org/users/429936`（不變） | S:8；D3 |
-| `@version` | `2.0.0` | D8 |
+| `@name` | `優酷緩衝調整` | S:2；D3 |
+| `@namespace` | `https://github.com/vanisoul/tampermonkey-typescript` | S:8；D3 |
+| `@version` | `2.1.0` | D8 |
 | `@description` | `調整優酷播放器緩衝時間（預設 250 秒）；尚未實站測試，待訂閱後驗證` | L P8；D1；使用者 2026-12-05 決定先以未實站測試狀態合併 |
 | `@author` | `Vanisoul` | 共同原則 |
 | `@match` | `https://v.youku.com/*` | S:6；D6 |

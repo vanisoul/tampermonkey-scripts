@@ -51,14 +51,14 @@ function setup(initial) {
 test("metadata：版本、作者、match、run-at、sandbox 與 grant 只列實際用到的", () => {
   const source = readUserscript();
   const meta = source.slice(0, source.indexOf("// ==/UserScript=="));
-  assert.match(meta, /@version\s+2\.0\.0\n/);
+  assert.match(meta, /@version\s+2\.1\.0\n/);
   assert.match(meta, /@author\s+Vanisoul\n/);
   assert.match(meta, /@namespace\s+https:\/\/github\.com\/vanisoul\//);
   assert.match(meta, /@match\s+https:\/\/manga\.bilibili\.com\/\*\n/);
   assert.match(meta, /@run-at\s+document-start\n/);
   assert.match(meta, /@sandbox\s+raw\n/);
   const grants = [...meta.matchAll(/@grant\s+(\S+)/g)].map((m) => m[1]).sort();
-  assert.deepEqual(grants, ["GM_getValue", "GM_registerMenuCommand", "GM_setValue", "GM_unregisterMenuCommand", "unsafeWindow"]);
+  assert.deepEqual(grants, ["GM_getValue", "GM_openInTab", "GM_registerMenuCommand", "GM_setValue", "GM_unregisterMenuCommand", "unsafeWindow"]);
   for (const name of grants) assert.ok(source.slice(meta.length).includes(name), `${name} 應在程式中使用`);
   assert.doesNotMatch(source, /BILI_MANGA_TEST_EXPORTS/, "正式檔不得包含測試匯出");
 });
@@ -145,7 +145,7 @@ test("重複安裝只 patch 一次，也只註冊一組選單", () => {
   assert.equal(bootstrap({ pageWindow: page, gm: gm.gm, notify: () => {}, log: () => {} }), null);
   assert.equal(patchXhr(page, { getSettings: () => DEFAULT_SETTINGS, log: () => {} }), false);
   assert.equal(page.XMLHttpRequest.prototype.send, patchedSend);
-  assert.equal(gm.menus.size, 3);
+  assert.equal(gm.menus.size, 4);
   sendWith(page, 5000);
   assert.equal(page.XMLHttpRequest.sends, 1, "原始 send 只被呼叫一次");
 });
@@ -156,11 +156,12 @@ test("選單：標題顯示狀態，切換後儲存、重新註冊、顯示吐�
     "逾時延長：開啟（點選切換）",
     "目標逾時：60 秒（點選切換 30／60／120 秒）",
     "除錯紀錄：關閉（點選切換）",
+    "贊助",
   ]);
   const oldIds = [...env.menus.keys()];
   env.click("目標逾時");
   assert.ok(oldIds.every((id) => !env.menus.has(id)), "舊選單已解除註冊");
-  assert.equal(env.menus.size, 3);
+  assert.equal(env.menus.size, 4);
   assert.match(env.labels()[1], /^目標逾時：120 秒/);
   assert.deepEqual(env.store.get(SETTINGS_KEY), { enabled: true, targetMs: 120_000, debug: false });
   assert.deepEqual(env.toasts, ["目標逾時已改為 120 秒"]);
@@ -228,6 +229,7 @@ test("多分頁：選單先重讀儲存值，不用過期設定覆蓋另一分�
     "逾時延長：開啟（點選切換）",
     "目標逾時：120 秒（點選切換 30／60／120 秒）",
     "除錯紀錄：開啟（點選切換）",
+    "贊助",
   ]);
   assert.equal(sendWith(bPage, 60_000), 120_000, "B 重讀後立即生效");
   assert.deepEqual(bToasts, ["除錯紀錄已開啟"]);

@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name           ani-gamer-question
-// @namespace      https://greasyfork.org/users/429936
-// @version        2.1.0
+// @name           巴哈動畫瘋答題
+// @namespace      https://github.com/vanisoul/tampermonkey-typescript
+// @version        2.2.0
 // @description    巴哈主站與論壇新增動畫瘋答題入口，手動作答
 // @author         Vanisoul
 // @match          https://www.gamer.com.tw/*
@@ -11,6 +11,7 @@
 // @connect        home.gamer.com.tw
 // @grant          GM_xmlhttpRequest
 // @grant          GM_registerMenuCommand
+// @grant          GM_openInTab
 // @noframes
 // @run-at         document-idle
 // @license        MIT
@@ -929,6 +930,7 @@ footer { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 16px;
 
   if (typeof GM_registerMenuCommand === "function") {
     GM_registerMenuCommand("開啟動畫瘋答題", () => openDialog(null));
+    GM_registerMenuCommand("贊助", () => GM_openInTab("https://p.ecpay.com.tw/599195F", { active: true }));
   }
   if (document.body) startMounting();
   else document.addEventListener("DOMContentLoaded", startMounting, { once: true });

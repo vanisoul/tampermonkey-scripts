@@ -18,8 +18,8 @@ describe("Metadata 與正式腳本", () => {
   test("與 SPEC §2 完全一致", () => {
     assert.deepEqual(lines, [
       ["name", "愛奇藝快轉"],
-      ["namespace", "https://greasyfork.org/users/429936"],
-      ["version", "2.0.0"],
+      ["namespace", "https://github.com/vanisoul/tampermonkey-typescript"],
+      ["version", "2.1.0"],
       ["description", "愛奇藝播放頁：快捷鍵快轉（預設 J 鍵 90 秒），設定走油猴選單"],
       ["author", "Vanisoul"],
       ["license", "MIT"],
@@ -29,6 +29,7 @@ describe("Metadata 與正式腳本", () => {
       ["grant", "GM_getValue"],
       ["grant", "GM_setValue"],
       ["grant", "GM_registerMenuCommand"],
+      ["grant", "GM_openInTab"],
       ["grant", "GM_unregisterMenuCommand"],
       ["grant", "GM_addValueChangeListener"],
     ]);
@@ -234,7 +235,7 @@ describe("bootstrap（GM 替身、無 DOM）", () => {
     assert.equal(bootstrap({ window: win, gm }), first);
     assert.deepEqual(
       gm.calls.menus.map((m) => m.label),
-      ["開啟愛奇藝快轉設定"],
+      ["開啟愛奇藝快轉設定", "贊助"],
     );
     assert.equal(gm.calls.watch[0].key, "iqiyi-skip:v1:settings");
     const keydown = win.listeners.find((l) => l.type === "keydown");
@@ -244,7 +245,7 @@ describe("bootstrap（GM 替身、無 DOM）", () => {
     assert.equal(win.listeners.length, 2);
     pagehide.fn({ persisted: false });
     assert.equal(win.listeners.length, 0);
-    assert.deepEqual(gm.calls.unregistered, [7]);
+    assert.deepEqual(gm.calls.unregistered, [7, 7]);
     assert.equal(win[Symbol.for("iqiyi-skip:v1:instance")], undefined);
     assert.notEqual(bootstrap({ window: win, gm }), first);
   });

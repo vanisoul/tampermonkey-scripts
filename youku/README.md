@@ -1,4 +1,11 @@
-# 優酷緩衝時間調整（youku BufferTime Change）2.0.0
+# 優酷緩衝調整 2.1.0
+
+## 名稱與設定遷移（2026-12-05）
+
+本版統一腳本顯示名稱與 `@namespace` 為 `https://github.com/vanisoul/tampermonkey-typescript`。Tampermonkey 可能視為另一支腳本；請先備份舊設定、停用或刪除舊版，再安裝新版並重新設定。GM Storage 不會自動跨腳本遷移；腳本內部儲存鍵不變，ANIHK 的同站 localStorage 快取也不變。以下舊版升級／沿用設定的敘述若與本節衝突，以本節為準。
+
+油猴選單最後一項為「贊助」，點擊才會以 `GM_openInTab` 另開新分頁到 https://p.ecpay.com.tw/599195F；不會自動連線或開啟付款頁，不會自動付款。
+
 
 把優酷（`v.youku.com`）播放器的緩衝上限從網站預設的 90／30 秒調高（預設 250 秒），並可用快捷鍵查看目前已緩衝的秒數。2.0.0 版是舊 TypeScript／React 腳本的原生 JS 改寫版，不需要建置。規格見 [SPEC.md](SPEC.md)。
 
@@ -8,7 +15,7 @@
 
 1. 安裝 Tampermonkey（或相容的使用者腳本管理器）。
 2. 開啟 `youku/youku-buffer.user.js` 的 raw 檔案，或在管理器中新增腳本，貼上整份內容後存檔。
-3. 已安裝舊版（1.0.0）的使用者：直接覆蓋更新即可。`@name`、`@namespace` 都沒有改，原本存的設定（`bufferTime`、`key`）**預期**會沿用〔推測，需要實機確認，見「已知限制」〕。
+3. 已安裝舊版的使用者：先備份設定並停用舊腳本，安裝新版後重新設定。新版名稱與 namespace 已統一，不假設 GM Storage 會跨腳本移轉。
 
 ## 使用
 
@@ -63,5 +70,5 @@ node --test youku/tests/
 - 設定值只是播放器的上限，實際緩衝量仍受 MSE 配額、BUFFER_FULL 清理、CDN 與網路限制。
 - 依賴播放器內部路徑（`videoPlayer.context.core._core`／`_proxy.player`），沒有公開 API 保證，網站改版後可能失效；這時快捷鍵會顯示「讀不到緩衝資訊（播放器結構可能已改版）」。
 - 如果全螢幕元素本身是 `<video>`，吐司無法顯示在畫面上。
-- 沿用舊設定是根據「Tampermonkey 以 name＋namespace 辨識腳本」的推測〔推測〕，需要實機確認。
+- 若以新身分安裝，舊 GM 設定不會自動遷移；請依頂端遷移說明操作。
 - Firefox 的 Xray 包裝下，防重複執行的旗標可能失效〔推測〕；最壞情況是腳本重複執行，等同舊版。

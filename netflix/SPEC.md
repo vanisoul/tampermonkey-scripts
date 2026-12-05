@@ -1,4 +1,11 @@
-# SPEC：Netflix 增強器（原生 JS 2.0.0）
+# Netflix 增強器 規格 2.1.0
+
+## 名稱與設定遷移（2026-12-05）
+
+本版統一腳本顯示名稱與 `@namespace` 為 `https://github.com/vanisoul/tampermonkey-typescript`。Tampermonkey 可能視為另一支腳本；請先備份舊設定、停用或刪除舊版，再安裝新版並重新設定。GM Storage 不會自動跨腳本遷移；腳本內部儲存鍵不變，ANIHK 的同站 localStorage 快取也不變。以下舊版升級／沿用設定的敘述若與本節衝突，以本節為準。
+
+油猴選單最後一項為「贊助」，點擊才會以 `GM_openInTab` 另開新分頁到 https://p.ecpay.com.tw/599195F；不會自動連線或開啟付款頁，不會自動付款。
+
 
 > 依據：`netflix/HANDOFF.md`「使用者決定」Q1–Q15（以此為準）；研究 `research/2026-12-05-legacy-behavior.md`（下稱〔舊碼〕，§7 缺陷 D1–D15、§10 建議）與 `research/2026-12-05-player-dom-research.md`（下稱〔DOM〕，§7 選擇器與訊號、§8 實測項 L1–L12）。
 > 取代舊版 `src/netflix-enhancer.tsx`（Netflix 增強器 1.0.0，TS／React）。
@@ -18,7 +25,8 @@
 ```
 // ==UserScript==
 // @name         Netflix 增強器
-// @version      2.0.0
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      2.1.0
 // @description  Netflix 播放頁自動跳過簡介、前情提要與預告，自動下一集，預設播放速度
 // @author       Vanisoul
 // @match        https://www.netflix.com/*
@@ -27,6 +35,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @grant        GM_unregisterMenuCommand
 // @grant        GM_addValueChangeListener
 // @grant        unsafeWindow
@@ -39,7 +48,7 @@
 | `@run-at document-end` | 注入時 `document.body` 已存在，立即啟動，不再等 3 秒（〔舊碼〕D7） |
 | `@grant` | 僅以上 6 項：GM 儲存兩項、選單兩項、多分頁同步 `GM_addValueChangeListener`（Q12）、讀取頁面播放器 API 的 `unsafeWindow`（Q15）。不需要 `GM_removeValueChangeListener`（腳本與頁面同生命週期） |
 | `@author` | `Vanisoul`（共同原則） |
-| 不加 `@namespace` | 與舊版 1.0.0 相同（舊版沒有）。Tampermonkey 以 `@name`＋`@namespace` 識別腳本，預期會把 2.0.0 當成舊版的更新覆蓋安裝；加上 namespace 反而可能變成兩支並存。此為外部行為，未驗證，列入 L-K 實測 |
+| 舊版未加 `@namespace`（現行已統一，見頂端） | 與舊版 1.0.0 相同（舊版沒有）。Tampermonkey 以 `@name`＋`@namespace` 識別腳本，預期會把 2.0.0 當成舊版的更新覆蓋安裝；加上 namespace 反而可能變成兩支並存。此為外部行為，未驗證，列入 L-K 實測 |
 
 設定 GM key：**`netflix-enhancer:v2:settings`**（新 key）。不讀取、不遷移、不刪除舊 key `netflix-enhancer-settings`（Q7）。
 

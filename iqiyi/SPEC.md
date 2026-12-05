@@ -1,4 +1,11 @@
-# SPEC：愛奇藝快轉（原生 JS 2.0.0）
+# 愛奇藝快轉 規格 2.1.0
+
+## 名稱與設定遷移（2026-12-05）
+
+本版統一腳本顯示名稱與 `@namespace` 為 `https://github.com/vanisoul/tampermonkey-typescript`。Tampermonkey 可能視為另一支腳本；請先備份舊設定、停用或刪除舊版，再安裝新版並重新設定。GM Storage 不會自動跨腳本遷移；腳本內部儲存鍵不變，ANIHK 的同站 localStorage 快取也不變。以下舊版升級／沿用設定的敘述若與本節衝突，以本節為準。
+
+油猴選單最後一項為「贊助」，點擊才會以 `GM_openInTab` 另開新分頁到 https://p.ecpay.com.tw/599195F；不會自動連線或開啟付款頁，不會自動付款。
+
 
 > 依據：`2026-12-05-iqiyi-native-assessment.md`（含 §4.1 使用者決定）、`research/2026-12-05-site-probe.md`（T288，www.iq.com）、`research/2026-12-05-iqiyi-com-probe.md`（T304，www.iqiyi.com）。
 > 取代舊版 `src/iqiyi-tools.tsx`（iqiyi video tools 1.0.2）與 `dist/src/iqiyi-tools.js`（1.0.1）。
@@ -17,8 +24,8 @@
 
 ```
 // @name         愛奇藝快轉
-// @namespace    https://greasyfork.org/users/429936
-// @version      2.0.0
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      2.1.0
 // @description  愛奇藝播放頁：快捷鍵快轉（預設 J 鍵 90 秒），設定走油猴選單
 // @author       Vanisoul
 // @license      MIT
@@ -28,6 +35,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @grant        GM_unregisterMenuCommand
 // @grant        GM_addValueChangeListener
 ```

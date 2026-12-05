@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anime1 播放增強
-// @namespace    https://github.com/vanisoul/anime1-player
-// @version      1.0.0
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      1.1.0
 // @description  Anime1.me 快轉／快退、自動下一集（含倒數）、自動開始與預設播放速度
 // @author       Vanisoul
 // @match        https://anime1.me/*
@@ -10,6 +10,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @grant        GM_unregisterMenuCommand
 // @grant        GM_addValueChangeListener
 // @license      MIT
@@ -358,7 +359,7 @@ function bootstrap(env = {}) {
   const root = doc.documentElement;
   if (win[INSTANCE_FLAG] || root.hasAttribute(DOM_MARKER)) return null;
   Object.defineProperty(win, INSTANCE_FLAG, { value: true });
-  root.setAttribute(DOM_MARKER, "1.0.0");
+  root.setAttribute(DOM_MARKER, "1.1.0");
   const gm = env.gm || defaultGm();
   const navigate = env.navigate || ((href) => win.location.assign(href));
 
@@ -418,6 +419,7 @@ function bootstrap(env = {}) {
       gm.registerMenu(`自動下一集：${mark(settings.autoNext)}`, () => toggle("autoNext", "自動下一集")),
       gm.registerMenu(`自動開始：${mark(settings.autoStart)}`, () => toggle("autoStart", "自動開始")),
       gm.registerMenu("開啟設定…", () => dialog.open()),
+      gm.registerMenu("贊助", () => GM_openInTab("https://p.ecpay.com.tw/599195F", { active: true })),
     ];
   }
 

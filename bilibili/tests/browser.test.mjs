@@ -183,7 +183,7 @@ test("單一 userscript：GM 選單、儲存、快捷鍵、SPA、bfcache 與清�
     await host.getByRole("button", { name: "關閉", exact: true }).click();
     await page.evaluate(source);
     assert.equal(await host.count(), 1);
-    assert.equal(await page.evaluate(() => window.menus.size), 1);
+    assert.equal(await page.evaluate(() => window.menus.size), 2);
     await page.evaluate(() => { window.second = window.fixture("two"); });
     assert.equal(await page.evaluate(() => window.first.state.buffer), 70, "SPA 舊播放器還原原站最後要求值");
     assert.equal(await page.evaluate(() => window.first.state.ahead), 80);

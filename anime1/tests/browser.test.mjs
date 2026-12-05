@@ -124,7 +124,7 @@ describe("瀏覽器（模擬頁面）", () => {
         }
       }, SETTINGS_KEY);
       assert.equal(await media(page, "a", "v.playbackRate"), 2);
-      assert.deepEqual(await menuLabels(page), ["自動下一集：✓", "自動開始：○", "開啟設定…"]);
+      assert.deepEqual(await menuLabels(page), ["自動下一集：✓", "自動開始：○", "開啟設定…", "贊助"]);
       assert.deepEqual(errors, []);
     } finally { await close(); }
   });
@@ -313,11 +313,11 @@ describe("瀏覽器（模擬頁面）", () => {
   it("選單 ✓／○ 切換不重複註冊，關閉自動下一集後播完不跳轉", async () => {
     const { page, errors, close } = await openSite("/?p=101", { settings: { autoStart: false, nextCountdown: 0 } });
     try {
-      assert.deepEqual(await menuLabels(page), ["自動下一集：✓", "自動開始：○", "開啟設定…"]);
+      assert.deepEqual(await menuLabels(page), ["自動下一集：✓", "自動開始：○", "開啟設定…", "贊助"]);
       await clickMenu(page, "自動下一集：✓");
       await waitToast(page, "自動下一集：關閉");
-      assert.deepEqual(await menuLabels(page), ["自動下一集：○", "自動開始：○", "開啟設定…"]);
-      assert.deepEqual(await page.evaluate(() => window.__unregistered), [1, 2, 3]);
+      assert.deepEqual(await menuLabels(page), ["自動下一集：○", "自動開始：○", "開啟設定…", "贊助"]);
+      assert.deepEqual(await page.evaluate(() => window.__unregistered), [1, 2, 3, 4]);
       assert.equal((await stored(page)).autoNext, false);
       await playByButton(page, "a");
       await seek(page, "a", 59.5);
@@ -328,8 +328,8 @@ describe("瀏覽器（模擬頁面）", () => {
       await clickMenu(page, "自動開始：○");
       await waitToast(page, "自動開始：開啟");
       await clickMenu(page, "自動下一集：○");
-      assert.deepEqual(await menuLabels(page), ["自動下一集：✓", "自動開始：✓", "開啟設定…"]);
-      assert.equal(await page.evaluate(() => window.__menus.size), 3);
+      assert.deepEqual(await menuLabels(page), ["自動下一集：✓", "自動開始：✓", "開啟設定…", "贊助"]);
+      assert.equal(await page.evaluate(() => window.__menus.size), 4);
       // 重新開啟自動下一集後，重新播放（離開 ended 狀態）再播完會立即跳轉（倒數 0）
       await seek(page, "a", 59.5);
       await page.$eval(videoSelector("a"), (v) => v.play());
@@ -468,14 +468,14 @@ describe("瀏覽器（模擬頁面）", () => {
       const source = readUserscript();
       await page.addScriptTag({ content: source });
       await page.addScriptTag({ content: source });
-      assert.equal(await page.evaluate(() => window.__menus.size), 3);
+      assert.equal(await page.evaluate(() => window.__menus.size), 4);
       await playByButton(page, "a");
       await pause(page, "a");
       await seek(page, "a", 0);
       await page.keyboard.press("j");
       assert.equal(await media(page, "a", "v.currentTime"), 90, "只快轉一次");
       assert.equal(await page.locator("[data-anime1-player-ui]").count(), 1, "只有一個 UI host");
-      assert.equal(await page.evaluate(() => document.documentElement.getAttribute("data-anime1-player")), "1.0.0");
+      assert.equal(await page.evaluate(() => document.documentElement.getAttribute("data-anime1-player")), "1.1.0");
 
       await page.click("#fullscreen");
       await page.waitForFunction(() => document.fullscreenElement);

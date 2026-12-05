@@ -1,4 +1,11 @@
-# Bilibili Manga Timeout Fix
+# Bilibili 漫畫逾時修正 2.1.0
+
+## 名稱與設定遷移（2026-12-05）
+
+本版統一腳本顯示名稱與 `@namespace` 為 `https://github.com/vanisoul/tampermonkey-typescript`。Tampermonkey 可能視為另一支腳本；請先備份舊設定、停用或刪除舊版，再安裝新版並重新設定。GM Storage 不會自動跨腳本遷移；腳本內部儲存鍵不變，ANIHK 的同站 localStorage 快取也不變。以下舊版升級／沿用設定的敘述若與本節衝突，以本節為準。
+
+油猴選單最後一項為「贊助」，點擊才會以 `GM_openInTab` 另開新分頁到 https://p.ecpay.com.tw/599195F；不會自動連線或開啟付款頁，不會自動付款。
+
 
 延長 [Bilibili 漫畫](https://manga.bilibili.com/)閱讀器 XHR 的逾時時間（timeout），減少網路慢的時候出現「漫画阅读器初始化失败」或單頁圖片「载入失败了」的情況。
 
@@ -18,7 +25,7 @@
 1. 安裝 Tampermonkey。
 2. 開啟本儲存庫 `bilibili-manga/bilibili-manga-timeout-fix.user.js` 的 **Raw** 版本交給 Tampermonkey 安裝，或在 Tampermonkey 新增腳本後貼上整份檔案並儲存。
 3. **到 Tampermonkey 的「已安裝腳本」停用或刪除舊的「Bilibili Manga Timeout Fix」1.0。**
-   - 新版的 `@namespace` 是 `https://github.com/vanisoul/bilibili-manga-timeout-fix`，舊版是 `local`。Tampermonkey 用 `@name`＋`@namespace` 辨識腳本，所以新版**不會升級或取代舊版**，而是裝成另一支同名腳本，清單裡會同時出現兩支「Bilibili Manga Timeout Fix」（版本 1.0 和 2.0.0）。
+   - 新版名稱為「Bilibili 漫畫逾時修正」，namespace 為 `https://github.com/vanisoul/tampermonkey-typescript`。請停用舊的「Bilibili Manga Timeout Fix」，避免同時攔截 XHR。
    - **新舊版不要同時啟用**：兩者都會攔截 `XMLHttpRequest.prototype.send`，同時啟用會互相干擾（例如新版關閉或目標設 30 秒時，舊版仍可能把 5 秒以下的改成 60 秒），舊版也會一直在 console 輸出。
 4. 重新整理 `https://manga.bilibili.com/` 的頁面。
 

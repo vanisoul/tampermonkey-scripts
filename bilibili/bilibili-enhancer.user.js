@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         Bilibili Native Enhancer
-// @namespace    https://github.com/vanisoul/bilibili-native-enhancer
-// @version      1.0.0
+// @name         Bilibili 播放增強
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      4.0.0
 // @description  原生 JavaScript Bilibili 快轉、緩衝、畫質與保守 CDN 增強；預設全部停用。
 // @author       Vanisoul
 // @match        https://www.bilibili.com/*
@@ -10,6 +10,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @grant        GM_unregisterMenuCommand
 // @noframes
 // @license      MIT
@@ -1218,6 +1219,7 @@ function bootstrap({
   let observer;
   let pendingOpen = false;
   let menuId;
+  let donationMenuId;
   let player;
   let network;
   let currentResourceKey = null;
@@ -1283,6 +1285,7 @@ function bootstrap({
     document.removeEventListener("keydown", keydown);
     sandbox.removeEventListener("pagehide", pagehide);
     if (menuId !== undefined) safely(() => gm.unregisterMenu(menuId));
+    if (donationMenuId !== undefined) safely(() => gm.unregisterMenu(donationMenuId));
     player?.destroy();
     network?.destroy();
     ui?.destroy();
@@ -1318,6 +1321,7 @@ function bootstrap({
     document.addEventListener("keydown", keydown);
     sandbox.addEventListener("pagehide", pagehide);
     menuId = gm.registerMenu("開啟 Bilibili 原生增強設定", openSettings);
+    donationMenuId = gm.registerMenu("贊助", () => GM_openInTab("https://p.ecpay.com.tw/599195F", { active: true }));
     if (!ensureUI()) {
       observer = new sandbox.MutationObserver(ensureUI);
       observer.observe(document, { childList: true, subtree: true });

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         動畫瘋播放增強
-// @namespace    https://greasyfork.org/users/429936
-// @version      2.0.0
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      2.1.0
 // @description  動畫瘋播放頁：J 鍵快轉、預設播放速度、可選的自動同意分級提示
 // @author       Vanisoul
 // @license      MIT
@@ -11,6 +11,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @grant        GM_unregisterMenuCommand
 // @grant        GM_addValueChangeListener
 // ==/UserScript==
@@ -536,6 +537,7 @@
         saveSettings({ rememberManualRate: !settings.rememberManualRate });
         toast.show(`手動調速存為預設：${onOff(settings.rememberManualRate)}`);
       }),
+      GM_registerMenuCommand("贊助", () => GM_openInTab("https://p.ecpay.com.tw/599195F", { active: true })),
     ];
   };
 

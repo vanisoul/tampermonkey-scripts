@@ -597,7 +597,7 @@ describe("YouTube Enhancer 瀏覽器整合（假頁面）", { skip: SKIP }, () =
       assert.equal(await t.time(), 10);
       await t.page.keyboard.press("h");
       assert.equal(await t.time(), 100);
-      assert.deepEqual(await t.menus(), ["設定觸發鍵（目前 h）", "設定快轉秒數（目前 90 秒）"]);
+      assert.deepEqual(await t.menus(), ["設定觸發鍵（目前 h）", "設定快轉秒數（目前 90 秒）", "贊助"]);
     } finally {
       await t.close();
     }
@@ -610,7 +610,7 @@ describe("YouTube Enhancer 瀏覽器整合（假頁面）", { skip: SKIP }, () =
     try {
       await t.page.evaluate(() => window.__remoteSet("youtubeEnhancer.skipSeconds", 60));
       assert.deepEqual(await t.toasts(), []);
-      assert.deepEqual(await t.menus(), ["設定觸發鍵（目前 h）", "設定快轉秒數（目前 60 秒）"]);
+      assert.deepEqual(await t.menus(), ["設定觸發鍵（目前 h）", "設定快轉秒數（目前 60 秒）", "贊助"]);
       await t.page.keyboard.press("h");
       assert.equal(await t.time(), 70);
       assert.deepEqual(await t.toasts(), ["+60 秒"]);
@@ -619,7 +619,7 @@ describe("YouTube Enhancer 瀏覽器整合（假頁面）", { skip: SKIP }, () =
       await t.page.evaluate(() => window.__remoteSet("youtubeEnhancer.triggerKey", "x"));
       await t.page.keyboard.press("x");
       assert.equal(await t.time(), 130);
-      assert.deepEqual(await t.menus(), ["設定觸發鍵（目前 x）", "設定快轉秒數（目前 60 秒）"]);
+      assert.deepEqual(await t.menus(), ["設定觸發鍵（目前 x）", "設定快轉秒數（目前 60 秒）", "贊助"]);
     } finally {
       await t.close();
     }
@@ -629,9 +629,9 @@ describe("YouTube Enhancer 瀏覽器整合（假頁面）", { skip: SKIP }, () =
     const t = await open({ gmInfo: TM5 });
     try {
       await t.menu(1, "45");
-      assert.deepEqual(await t.menus(), ["設定觸發鍵（目前 h）", "設定快轉秒數（目前 45 秒）"]);
+      assert.deepEqual(await t.menus(), ["設定觸發鍵（目前 h）", "設定快轉秒數（目前 45 秒）", "贊助"]);
       const calls = await t.menuCalls();
-      assert.ok(calls.slice(2).every((c) => c.opts && c.opts.id !== undefined));
+      assert.ok(calls.slice(3).every((c) => c.opts && c.opts.id !== undefined));
       assert.ok(!calls.some((c) => /unregister/i.test(c.name)));
     } finally {
       await t.close();
@@ -643,8 +643,8 @@ describe("YouTube Enhancer 瀏覽器整合（假頁面）", { skip: SKIP }, () =
     try {
       await t.menu(1, "45");
       await t.page.evaluate(() => window.__remoteSet("youtubeEnhancer.triggerKey", "x"));
-      assert.deepEqual(await t.menus(), ["設定觸發鍵", "設定快轉秒數"]);
-      assert.equal((await t.menuCalls()).length, 2);
+      assert.deepEqual(await t.menus(), ["設定觸發鍵", "設定快轉秒數", "贊助"]);
+      assert.equal((await t.menuCalls()).length, 3);
     } finally {
       await t.close();
     }
@@ -712,8 +712,8 @@ describe("YouTube Enhancer 瀏覽器整合（假頁面）", { skip: SKIP }, () =
     let t = await open({ menuRegisterFails: 2 });
     try {
       await t.page.evaluate(() => window.__remoteSet("youtubeEnhancer.skipSeconds", 60));
-      assert.deepEqual(await t.menus(), []);
-      assert.deepEqual(await t.menuCalls(), []);
+      assert.deepEqual(await t.menus(), ["贊助"]);
+      assert.deepEqual(await t.menuCalls(), [{ name: "贊助", opts: null }]);
       await t.page.keyboard.press("h");
       assert.equal(await t.time(), 70);
       assert.deepEqual(t.errors, []);
@@ -724,7 +724,7 @@ describe("YouTube Enhancer 瀏覽器整合（假頁面）", { skip: SKIP }, () =
     t = await open({ menuRegisterFails: 1 });
     try {
       await t.page.evaluate(() => window.__remoteSet("youtubeEnhancer.skipSeconds", 60));
-      assert.deepEqual(await t.menus(), ["設定快轉秒數（目前 60 秒）"]);
+      assert.deepEqual(await t.menus(), ["設定快轉秒數（目前 60 秒）", "贊助"]);
     } finally {
       await t.close();
     }

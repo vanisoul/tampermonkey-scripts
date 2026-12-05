@@ -27,9 +27,9 @@ describe("靜態檢查與 metadata（驗收 1、4）", () => {
     const src = readSource();
     const meta = src.slice(src.indexOf("// ==UserScript=="), src.indexOf("// ==/UserScript==") + 18);
     const field = (name) => [...meta.matchAll(new RegExp(`^// @${name}\\s+(.+)$`, "gm"))].map((m) => m[1].trim());
-    assert.deepEqual(field("name"), ["youku BufferTime Change"]);
-    assert.deepEqual(field("namespace"), ["https://greasyfork.org/users/429936"]);
-    assert.deepEqual(field("version"), ["2.0.0"]);
+    assert.deepEqual(field("name"), ["優酷緩衝調整"]);
+    assert.deepEqual(field("namespace"), ["https://github.com/vanisoul/tampermonkey-typescript"]);
+    assert.deepEqual(field("version"), ["2.1.0"]);
     assert.deepEqual(field("description"), ["調整優酷播放器緩衝時間（預設 250 秒）；尚未實站測試，待訂閱後驗證"]);
     assert.deepEqual(field("author"), ["Vanisoul"]);
     assert.deepEqual(field("match"), ["https://v.youku.com/*"]);
@@ -38,6 +38,7 @@ describe("靜態檢查與 metadata（驗收 1、4）", () => {
     assert.deepEqual(field("license"), ["MIT"]);
     assert.deepEqual(field("grant").sort(), [
       "GM_getValue",
+      "GM_openInTab",
       "GM_registerMenuCommand",
       "GM_setValue",
       "GM_unregisterMenuCommand",
@@ -320,8 +321,8 @@ describe("7. 選單與設定", () => {
 
   test("初始選單文字與順序", () => {
     const env = boot();
-    assert.deepEqual(env.gm.menuTexts(), ["設定Buffer時間（目前 250 秒）", "設定查看目前 video buffer 按鈕（目前 v）"]);
-    assert.equal(env.gm.log.register.length, 2);
+    assert.deepEqual(env.gm.menuTexts(), ["設定Buffer時間（目前 250 秒）", "設定查看目前 video buffer 按鈕（目前 v）", "贊助"]);
+    assert.equal(env.gm.log.register.length, 3);
   });
 
   for (const [input, value] of [["250", 250], [" 250 ", 250], ["10", 10], ["1800", 1800]]) {
@@ -339,7 +340,7 @@ describe("7. 選單與設定", () => {
       const { env } = bufferCases(input);
       assert.deepEqual(env.gm.log.set, []);
       assert.equal(env.toastText(), "請輸入 10–1800 的整數");
-      assert.equal(env.gm.log.register.length, 2);
+      assert.equal(env.gm.log.register.length, 3);
     });
   }
 
@@ -471,17 +472,17 @@ describe("7. 選單與設定", () => {
     assert.equal(env.clock.intervals.size, 1);
   });
 
-  test("改值後正好 2 次取消、2 次註冊，順序不變", () => {
+  test("改值後正好 3 次取消、3 次註冊，順序不變", () => {
     const env = boot({ prompts: ["300", "k"] });
     const firstIds = env.gm.log.register.map((r) => r.id);
     env.gm.clickMenu(0);
     assert.deepEqual(env.gm.log.unregister, firstIds);
-    assert.equal(env.gm.log.register.length, 4);
-    assert.deepEqual(env.gm.menuTexts(), ["設定Buffer時間（目前 300 秒）", "設定查看目前 video buffer 按鈕（目前 v）"]);
-    env.gm.clickMenu(1);
-    assert.equal(env.gm.log.unregister.length, 4);
     assert.equal(env.gm.log.register.length, 6);
-    assert.deepEqual(env.gm.menuTexts(), ["設定Buffer時間（目前 300 秒）", "設定查看目前 video buffer 按鈕（目前 k）"]);
+    assert.deepEqual(env.gm.menuTexts(), ["設定Buffer時間（目前 300 秒）", "設定查看目前 video buffer 按鈕（目前 v）", "贊助"]);
+    env.gm.clickMenu(1);
+    assert.equal(env.gm.log.unregister.length, 6);
+    assert.equal(env.gm.log.register.length, 9);
+    assert.deepEqual(env.gm.menuTexts(), ["設定Buffer時間（目前 300 秒）", "設定查看目前 video buffer 按鈕（目前 k）", "贊助"]);
   });
 });
 
@@ -557,7 +558,7 @@ describe("8. 長時間模擬", () => {
     assert.equal(env.clock.intervals.size, 1);
     assert.equal(env.clock.stats.maxPendingTimeouts, 1);
     assert.ok(env.clock.timeouts.size <= 1);
-    assert.equal(env.gm.log.register.length, 2);
+    assert.equal(env.gm.log.register.length, 3);
     assert.equal(env.gm.log.unregister.length, 0);
     assert.equal(env.document.listeners.length, listenerCount);
     assert.deepEqual(env.document.listeners.map((l) => l.type).sort(), ["fullscreenchange", "keydown"]);
@@ -572,7 +573,7 @@ describe("9. 重複注入", () => {
     env.reinject();
     assert.equal(env.clock.stats.intervalsCreated, 1);
     assert.equal(env.document.listeners.length, 2);
-    assert.equal(env.gm.log.register.length, 2);
+    assert.equal(env.gm.log.register.length, 3);
     const flag = Symbol.for("vanisoul.youku-buffer");
     assert.equal(env.unsafeWindow[flag], true);
     assert.equal(Object.getOwnPropertyDescriptor(env.unsafeWindow, flag).enumerable, false);
@@ -586,7 +587,7 @@ describe("9. 重複注入", () => {
     boot({ unsafeWindow: uw, document, clock });
     assert.equal(clock.stats.intervalsCreated, 1);
     assert.equal(document.listeners.length, 2);
-    assert.equal(first.gm.log.register.length, 2);
+    assert.equal(first.gm.log.register.length, 3);
   });
 });
 

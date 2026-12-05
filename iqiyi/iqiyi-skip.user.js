@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         愛奇藝快轉
-// @namespace    https://greasyfork.org/users/429936
-// @version      2.0.0
+// @namespace    https://github.com/vanisoul/tampermonkey-typescript
+// @version      2.1.0
 // @description  愛奇藝播放頁：快捷鍵快轉（預設 J 鍵 90 秒），設定走油猴選單
 // @author       Vanisoul
 // @license      MIT
@@ -11,6 +11,7 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
+// @grant        GM_openInTab
 // @grant        GM_unregisterMenuCommand
 // @grant        GM_addValueChangeListener
 // ==/UserScript==
@@ -380,6 +381,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #70d8ff;outline-offse
     let destroyed = false;
     let ui;
     let menuId;
+    let donationMenuId;
 
     function ensureUI() {
       if (destroyed) return undefined;
@@ -436,6 +438,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #70d8ff;outline-offse
       view.removeEventListener("keydown", keydown, true);
       view.removeEventListener("pagehide", pagehide);
       if (menuId !== undefined) safely(() => gm.unregisterMenu(menuId));
+      if (donationMenuId !== undefined) safely(() => gm.unregisterMenu(donationMenuId));
       ui?.destroy();
       ui = undefined;
       if (view[GUARD] === instance) delete view[GUARD];
@@ -447,6 +450,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #70d8ff;outline-offse
       view.addEventListener("keydown", keydown, true);
       view.addEventListener("pagehide", pagehide);
       menuId = gm.registerMenu(MENU_LABEL, openSettings);
+      donationMenuId = gm.registerMenu("贊助", () => GM_openInTab("https://p.ecpay.com.tw/599195F", { active: true }));
       // 其他分頁修改設定時同步；GM 不支援時仍可運作。
       safely(() => gm.onValueChange(SETTINGS_KEY, onValueChange));
       return instance;

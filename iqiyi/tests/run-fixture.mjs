@@ -148,10 +148,10 @@ try {
 
   // ── 啟動、選單、guard ──
   let titles = await page.evaluate(() => window.__gm.menuTitles());
-  check("選單只有一項「開啟愛奇藝快轉設定」", titles.length === 1 && titles[0] === MENU, titles);
+  check("選單依序為設定、贊助", titles.length === 2 && titles[0] === MENU && titles[1] === "贊助", titles);
   await page.addScriptTag({ content: userscript });
   titles = await page.evaluate(() => window.__gm.menuTitles());
-  check("重複注入：guard 防止重複啟動（選單仍 1 項）", titles.length === 1, titles);
+  check("重複注入：guard 防止重複啟動（選單仍 2 項）", titles.length === 2 && titles[1] === "贊助", titles);
   check(
     "正式腳本不暴露測試 API",
     await page.evaluate(
@@ -458,7 +458,7 @@ try {
 
   // ── pagehide ──
   await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent("pagehide", { persisted: true })));
-  check("persisted pagehide：不清理", (await page.evaluate(() => window.__gm.menuTitles().length)) === 1);
+  check("persisted pagehide：不清理", (await page.evaluate(() => window.__gm.menuTitles().length)) === 2);
   await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent("pagehide", { persisted: false })));
   const cleaned = await page.evaluate(() => ({
     menus: window.__gm.menuTitles().length,

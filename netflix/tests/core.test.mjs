@@ -131,10 +131,11 @@ test("A1 node --check 通過且沒有 import/export/require、React、MUI", () =
   assert.doesNotMatch(source, /currentTime|fastSeek|\.seek\(/);
 });
 
-test("A2 Metadata 與 SPEC §2 完全一致，@grant 恰為 6 項", () => {
+test("A2 Metadata 與 SPEC §2 完全一致，@grant 恰為 7 項", () => {
   assert.deepEqual(metadata(), [
     ["name", "Netflix 增強器"],
-    ["version", "2.0.0"],
+    ["namespace", "https://github.com/vanisoul/tampermonkey-typescript"],
+    ["version", "2.1.0"],
     ["description", "Netflix 播放頁自動跳過簡介、前情提要與預告，自動下一集，預設播放速度"],
     ["author", "Vanisoul"],
     ["match", "https://www.netflix.com/*"],
@@ -143,14 +144,15 @@ test("A2 Metadata 與 SPEC §2 完全一致，@grant 恰為 6 項", () => {
     ["grant", "GM_getValue"],
     ["grant", "GM_setValue"],
     ["grant", "GM_registerMenuCommand"],
+      ["grant", "GM_openInTab"],
     ["grant", "GM_unregisterMenuCommand"],
     ["grant", "GM_addValueChangeListener"],
     ["grant", "unsafeWindow"],
   ]);
-  assert.equal(metadata().filter(([key]) => key === "grant").length, 6);
+  assert.equal(metadata().filter(([key]) => key === "grant").length, 7);
   assert.equal(
     metadata().some(([key]) => key === "namespace"),
-    false,
+    true,
   );
 });
 
@@ -192,7 +194,7 @@ test("A4 nextSpeed 依 11 段循環，5 → 0.5，不在清單 → 1", () => {
 test("A5 只讀寫 netflix-enhancer:v2:settings，從不讀取舊 key", () => {
   const runtime = fakeRuntime({ "netflix-enhancer-settings": { defaultSpeed: 2, skipEnabled: false } });
   assert.equal(SETTINGS_KEY, "netflix-enhancer:v2:settings");
-  assert.deepEqual(runtime.labels(), menuLabels(DEFAULT_SETTINGS));
+  assert.deepEqual(runtime.labels(), [...menuLabels(DEFAULT_SETTINGS), "贊助"]);
   for (let index = 0; index < 4; index += 1) runtime.click(index);
   assert.ok(runtime.reads.length > 0 && runtime.writes.length === 4);
   assert.deepEqual([...new Set([...runtime.reads, ...runtime.writes])], [SETTINGS_KEY]);
@@ -226,7 +228,7 @@ test("A12（計算）退避延遲與改回分類", () => {
   assert.equal(classifyRateChange({ rate: 3, mark, now: 1000, lastIntentAt: 1000 }), "script");
 });
 
-test("A20 選單 4 項文字與順序；設定變更才重建，未變更不重建", () => {
+test("A20 選單 5 項文字與順序；設定變更才重建，未變更不重建", () => {
   assert.deepEqual(menuLabels(DEFAULT_SETTINGS), [
     "跳過簡介／前情提要／預告：開",
     "自動下一集：開",
@@ -246,13 +248,14 @@ test("A20 選單 4 項文字與順序；設定變更才重建，未變更不重�
   assert.equal(speedStepToast({ speedEnabled: false, defaultSpeed: 1.75 }), "預設播放速度：1.75x（速度控制關閉中）");
 
   const runtime = fakeRuntime();
-  assert.equal(runtime.registrations.length, 4);
+  assert.equal(runtime.registrations.length, 5);
   runtime.click(0);
-  assert.deepEqual(runtime.registrations.slice(4), [
+  assert.deepEqual(runtime.registrations.slice(5), [
     "跳過簡介／前情提要／預告：關",
     "自動下一集：開",
     "播放速度控制：開",
     "播放速度：1x",
+    "贊助",
   ]);
   assert.deepEqual(runtime.toasts, ["跳過簡介／前情提要／預告：關"]);
   runtime.click(3);
@@ -261,6 +264,7 @@ test("A20 選單 4 項文字與順序；設定變更才重建，未變更不重�
     "自動下一集：開",
     "播放速度控制：開",
     "播放速度：1.25x",
+    "贊助",
   ]);
   assert.equal(runtime.toasts.at(-1), "預設播放速度：1.25x");
   const count = runtime.registrations.length;
@@ -288,10 +292,11 @@ test("A21 其他分頁寫入：同步設定與選單、不顯示吐司；交錯�
     "自動下一集：關",
     "播放速度控制：關",
     "播放速度：3x",
+    "贊助",
   ]);
   assert.deepEqual(runtime.toasts, ["跳過簡介／前情提要／預告：關"]);
   runtime.remote("壞資料");
-  assert.deepEqual(runtime.labels(), menuLabels(DEFAULT_SETTINGS));
+  assert.deepEqual(runtime.labels(), [...menuLabels(DEFAULT_SETTINGS), "贊助"]);
 });
 
 test("isSpeedIntentEvent：只接受原生速度選項的 trusted pointer/click/Enter/Space", () => {
