@@ -1,9 +1,9 @@
-# 動畫瘋答題（ani-gamer-question）v2.0.0
+# 動畫瘋答題（ani-gamer-question）v2.1.0
 
 在巴哈姆特主站（www.gamer.com.tw）與論壇（forum.gamer.com.tw）加上「動畫瘋答題」入口。點開後取得當日題目，由你**自己點選**答案送出，再顯示結果。
 
 - 單一檔案：[`gamer-question.user.js`](./gamer-question.user.js)，原生 JavaScript，沒有任何 runtime 依賴，也不需要建置。
-- 規格：[`SPEC.md`](./SPEC.md)（r3，已確認）。
+- 規格：[`SPEC.md`](./SPEC.md)（r4，已確認）。
 - 作者：Vanisoul；授權：MIT。
 
 ## 功能
@@ -17,6 +17,14 @@
   1. 點入口後開啟對話框，並以 GET 取得題目，顯示作品名、題目與 A–D 四個選項。選項文字會完整換行顯示。
   2. 你點選一個選項後才會送出答案。送出後所有選項立即停用，連點也只會送出一次。
   3. 顯示結果，結果下方從 5 秒開始倒數，倒數結束自動關閉；也可以提早用「關閉」、×、Esc 或點對話框外側關閉。
+- **查閱建議答案**（v2.1.0）
+  - 題目畫面的選項下方有「查閱建議答案」按鈕。**不按就不查詢**，也不會連到任何來源網站。
+  - 按下後讀取巴哈小屋 X洨妹（`blackxblue`）每天發表的「[動畫瘋]MM/DD 動漫通」創作：先取今天（台灣時間）那一篇，題目對不上時再依序比對創作列表第 1 頁的其餘文章（最多 10 篇）。
+  - 題目文字正規化後（去除空白；全形與半形、大小寫視為相同）必須完全相同；答案依「文章中第 n 個選項的文字」對應到目前題目的選項，不直接用編號，所以選項順序不同也能對上。
+  - 比對成功時顯示「建議答案：B. 狗派（來源：X洨妹 12/05）」與來源文章連結，並在對應選項加上「建議」標示。**只顯示，不會自動送出，也不會把焦點移到選項上**，仍要你自己點選。
+  - 比對失敗顯示「找不到相符題目」；來源格式改變顯示「來源格式無法解析」；網路錯誤、逾時或 HTTP 錯誤會顯示原因。失敗不影響答題，可以再按一次重試。
+  - 已讀過的文章在同一個頁面內會快取，不重複下載；查詢中關閉對話框或換題時，晚到的結果會直接丟棄。
+  - 建議答案來自第三方創作者，可能有誤或晚發表，請自行判斷。
 - **錯誤處理**
   - 未登入：顯示「請先登入巴哈姆特」與登入連結。
   - 伺服器拒絕取題（例如今日已答過）：照原文顯示伺服器訊息，不提供「重新取題」（結果不會改變）。
@@ -28,8 +36,8 @@
 ## 安裝（手動）
 
 1. 瀏覽器先安裝 [Tampermonkey](https://www.tampermonkey.net/)。
-2. 開啟 Tampermonkey 管理面板，先確認是否已安裝舊版 `ani-gamer-question`（v1.x）：
-   - **已安裝舊版**：不要新增腳本。點舊腳本進入編輯，把內容全部換成 `gamer-question.user.js` 的完整內容後儲存（`@name` 與 `@namespace` 相同，會視為同一支腳本升級到 2.0.0）。
+2. 開啟 Tampermonkey 管理面板，先確認是否已安裝舊版 `ani-gamer-question`（v1.x 或 2.0.0）：
+   - **已安裝舊版**：不要新增腳本。點舊腳本進入編輯，把內容全部換成 `gamer-question.user.js` 的完整內容後儲存（`@name` 與 `@namespace` 相同，會視為同一支腳本升級到新版）。
    - **沒有舊版**：按「新增腳本」，把 `gamer-question.user.js` 的完整內容貼上，取代預設範本後儲存。
 3. 重新整理巴哈頁面，確認左側欄出現「動畫瘋答題」。
 
@@ -41,20 +49,24 @@
 | --- | --- |
 | `@match https://www.gamer.com.tw/*`、`@match https://forum.gamer.com.tw/*` | 只在巴哈主站與論壇執行 |
 | `@grant GM_xmlhttpRequest`＋`@connect ani.gamer.com.tw` | 跨網域呼叫動畫瘋的取題與送答 API，需要帶上你在 ani.gamer.com.tw 的登入狀態 |
+| `@connect api.gamer.com.tw`、`@connect home.gamer.com.tw` | 只在按下「查閱建議答案」時讀取 X洨妹 的創作列表與文章；以 `anonymous` 送出，不帶 cookie |
 | `@grant GM_registerMenuCommand` | 註冊唯一一個選單「開啟動畫瘋答題」 |
 | `@noframes` | 不在 iframe 內執行，避免重複掛載 |
 | `@run-at document-idle` | 頁面載入完成後才執行 |
 
-呼叫的 API 只有兩個：
+呼叫的網址：
 
 - GET `https://ani.gamer.com.tw/ajax/animeGetQuestion.php`：取題，沒有副作用。
 - POST `https://ani.gamer.com.tw/ajax/animeAnsQuestion.php`（`token`、`ans`）：送答，**只在你點選選項後送出一次**。
+- 只在按下「查閱建議答案」時（都是 GET、不帶 cookie）：
+  - `https://api.gamer.com.tw/home/v2/creation_list.php?owner=blackxblue&page=1&row=10`：X洨妹 的創作列表第 1 頁（JSON）。創作列表頁 `creation.php` 本身的 HTML 不含文章，是頁面 JS 呼叫這支 API 再渲染的，所以腳本直接讀 API。只接受標題符合「[動畫瘋]MM/DD 動漫通」、編號為純數字的項目。
+  - `https://home.gamer.com.tw/artwork.php?sn=<數字>`：文章本文。以 `DOMParser` 解析，不插入網頁、不執行其中的 script；只讀 `#article_content` 的文字（排除 `<script>`、`<style>`），解析「問題：」「1.～4.」「A:n」三種行。
 
 隱私：腳本不讀取 cookie，不使用 GM storage 或 localStorage，也不在 console 輸出 API 回應。答題用的 `token` 只存在程式記憶體中，不寫進網頁 DOM；回應中的 `userid` 不讀取也不保存。
 
 ## 行為與限制
 
-- **不會自動答題，也不查答案**。整個腳本沒有任何自動送出的路徑。
+- **不會自動答題**。整個腳本沒有任何自動送出的路徑；「查閱建議答案」只在你按下時查詢，而且只顯示。
 - 每次開啟對話框都會重新取題；一天只能答一次，由伺服器判斷，已答過會直接顯示伺服器訊息。
 - 結果訊息一律照伺服器原文顯示。沒有 `error` 視為「已送出答案」，有 `error` 以「送答結果」顯示 `msg`；腳本不比對文字判斷答對或答錯。
 - 主站入口在 390px 等手機寬度預設看不到，要先點左上角選單打開側欄。
@@ -63,6 +75,7 @@
 - 主站收合列的懸停提示沿用官方 tippy（實測會自動綁定到收合列入口）；另有 `title` 屬性作為保底。
 - **已登入狀態尚未實測**：成功、已答過、答錯、逾時的實際回應格式，以及論壇 B/C 頁已登入時 `p.TOP-btn` 的外觀，目前只依舊碼與公開資料推定（SPEC Q10）。
 - 網站改版可能讓 selector 失效；失效時入口不會出現，但選單仍可使用。
+- 建議答案依賴 X洨妹 的發文格式與巴哈創作列表 API；格式或 API 改變時會顯示「來源格式無法解析」或錯誤，答題本身不受影響。
 
 ## 驗證方式
 
@@ -73,6 +86,8 @@ cd gamer-question/research/verification
 node --check ../../gamer-question.user.js
 node impl-selftest.mjs            # 含未登入實站
 node impl-selftest.mjs --no-live  # 只跑靜態與 mock
+node hint-selftest.mjs            # 查閱建議答案：靜態 + mock + 未登入實站（今天文章）
+node hint-selftest.mjs --no-live
 ```
 
 - 需要既有的 Playwright module 與 Chromium（路徑寫在 `impl-selftest.mjs` 開頭）。
