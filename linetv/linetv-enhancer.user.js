@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Line TV 增強功能
 // @namespace    https://greasyfork.org/users/429936
-// @version      2.0.0
-// @description  LINE TV 隱藏暫停廣告與快捷鍵快轉
+// @version      2.1.0
+// @description  LINE TV 快捷鍵快轉
 // @author       Vanisoul
 // @match        https://www.linetv.tw/*
 // @license      MIT
@@ -10,7 +10,6 @@
 // @run-at       document-idle
 // @grant        GM_getValue
 // @grant        GM_setValue
-// @grant        GM_addStyle
 // @grant        GM_registerMenuCommand
 // @grant        GM_addValueChangeListener
 // ==/UserScript==
@@ -19,7 +18,6 @@
   "use strict";
 
   // ---------- 設定 ----------
-  const KEY_AD = "lineTvAdSkipEnabled";
   const KEY_SKIP = "lineTvVideoSkipEnabled";
   const KEY_HOTKEY = "lineTvSkipHotkey";
   const KEY_SECONDS = "lineTvSkipSeconds";
@@ -42,7 +40,6 @@
     typeof value === "number" && Number.isInteger(value) && value >= 1 && value <= 300 ? value : DEFAULT_SECONDS;
 
   const NORMALIZERS = {
-    [KEY_AD]: normalizeBoolean,
     [KEY_SKIP]: normalizeBoolean,
     [KEY_HOTKEY]: normalizeHotkey,
     [KEY_SECONDS]: normalizeSeconds,
@@ -52,29 +49,15 @@
   const readSetting = (key) => NORMALIZERS[key](GM_getValue(key));
 
   const state = {
-    adHidden: readSetting(KEY_AD),
     skipEnabled: readSetting(KEY_SKIP),
     hotkey: readSetting(KEY_HOTKEY),
     seconds: readSetting(KEY_SECONDS),
   };
 
   const STATE_FIELD = {
-    [KEY_AD]: "adHidden",
     [KEY_SKIP]: "skipEnabled",
     [KEY_HOTKEY]: "hotkey",
     [KEY_SECONDS]: "seconds",
-  };
-
-  // ---------- 隱藏暫停廣告 ----------
-  // 樣式只注入一次（不依賴 GM_addStyle 的回傳值），開關只切換 <html> 上的屬性
-  const HIDE_PAUSE_AD_ATTR = "data-linetv-enhancer-hide-pause-ad";
-  const PAUSE_AD_CSS = `html[${HIDE_PAUSE_AD_ATTR}] .vjs-overlay-pause-ad { display: none !important; }`;
-
-  const applyPauseAdStyle = () => {
-    const root = document.documentElement;
-    if (!root) return;
-    if (state.adHidden) root.setAttribute(HIDE_PAUSE_AD_ATTR, "");
-    else root.removeAttribute(HIDE_PAUSE_AD_ATTR);
   };
 
   // ---------- 吐司 ----------
@@ -204,14 +187,12 @@
   };
 
   // ---------- Tampermonkey 選單 ----------
-  const MENU_AD = "ad";
   const MENU_SKIP = "skip";
   const MENU_SECONDS = "seconds";
   // GM_registerMenuCommand 第一次回傳的 id；之後用它原地更新文字
-  const menuIds = { [MENU_AD]: null, [MENU_SKIP]: null, [MENU_SECONDS]: null };
+  const menuIds = { [MENU_SKIP]: null, [MENU_SECONDS]: null };
 
   const menuText = {
-    [MENU_AD]: () => `${state.adHidden ? "✅" : "⬜"} 隱藏暫停廣告`,
     [MENU_SKIP]: () => `${state.skipEnabled ? "✅" : "⬜"} 快轉快捷鍵 ${state.hotkey.toUpperCase()}`,
     [MENU_SECONDS]: () => `⏩ 快轉秒數：${state.seconds} 秒`,
   };
@@ -219,13 +200,6 @@
   const nextSeconds = (current) => SECONDS_CYCLE.find((value) => value > current) ?? SECONDS_CYCLE[0];
 
   const menuHandlers = {
-    [MENU_AD]: () => {
-      state.adHidden = !state.adHidden;
-      GM_setValue(KEY_AD, state.adHidden);
-      applyPauseAdStyle();
-      renderMenu();
-      showToast(state.adHidden ? "已開啟隱藏暫停廣告" : "已關閉隱藏暫停廣告");
-    },
     [MENU_SKIP]: () => {
       state.skipEnabled = !state.skipEnabled;
       GM_setValue(KEY_SKIP, state.skipEnabled);
@@ -242,7 +216,7 @@
 
   // 第一次註冊不帶 id 並保存回傳值；之後傳入先前回傳的 id 原地更新
   const renderMenu = () => {
-    for (const item of [MENU_AD, MENU_SKIP, MENU_SECONDS]) {
+    for (const item of [MENU_SKIP, MENU_SECONDS]) {
       const text = menuText[item]();
       const id = menuIds[item];
       const result =
@@ -256,17 +230,14 @@
   // ---------- 跨分頁同步 ----------
   const onValueChange = (key) => {
     state[STATE_FIELD[key]] = readSetting(key);
-    applyPauseAdStyle();
     renderMenu();
   };
 
   // ---------- 初始化（只執行一次） ----------
-  GM_addStyle(PAUSE_AD_CSS);
-  applyPauseAdStyle();
   renderMenu();
   window.addEventListener("keydown", onKeyDown, true);
   document.addEventListener("fullscreenchange", removeToast);
-  for (const key of [KEY_AD, KEY_SKIP, KEY_HOTKEY, KEY_SECONDS]) {
+  for (const key of [KEY_SKIP, KEY_HOTKEY, KEY_SECONDS]) {
     GM_addValueChangeListener(key, () => onValueChange(key));
   }
 })();

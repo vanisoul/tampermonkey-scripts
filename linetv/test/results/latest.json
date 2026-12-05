@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-04T17:07:27.924Z",
-  "finishedAt": "2026-12-04T17:11:36.600Z",
+  "startedAt": "2026-12-05T03:34:21.864Z",
+  "finishedAt": "2026-12-05T03:39:27.877Z",
   "environment": {
     "episode": "/drama/23569/eps/1",
     "headless": true,
@@ -9,37 +9,45 @@
     "viewport": "1366x800",
     "locale": "zh-TW",
     "loadAvgAtStart": [
-      4.8,
-      7.3,
-      22.6
+      1,
+      1.2,
+      1.4
     ],
     "loadAvgAtEnd": [
-      3.9,
-      5.3,
-      18.1
+      1.3,
+      1.2,
+      1.4
     ]
   },
   "injection": "GM shim（page.addInitScript，DOMContentLoaded 後執行 user.js，主世界；非 Tampermonkey sandbox）",
   "summary": {
-    "PASS": 16
+    "PASS": 15
   },
   "diagnostics": {
     "mainStart": {
-      "manualPlay": 0
+      "manualPlay": 0,
+      "adSeen": true,
+      "waitedMs": 73333
     },
+    "playbackWaits": [
+      {
+        "label": "ensurePlaying",
+        "manualPlay": 0,
+        "adSeen": true,
+        "waitedMs": 60056
+      },
+      {
+        "label": "#14 seekFromEnd(1.3) 第 1 次",
+        "manualPlay": 0,
+        "adSeen": true,
+        "waitedMs": 29282
+      }
+    ],
     "pageErrorsMentioningScript": [],
     "shimErrors": [],
     "singleToast": {
       "hostsAfterTwoPresses": 1,
       "adds": 2
-    },
-    "pauseAdBaseline": {
-      "display": "block",
-      "siteHidden": false,
-      "w": 336,
-      "h": 280,
-      "gptIframe": true,
-      "screenshot": "linetv/test/results/screenshots/07-baseline-ad-hiding-off.jpg"
     }
   },
   "tests": [
@@ -52,7 +60,7 @@
         "elapsed": 0.5,
         "toast": {
           "type": "add",
-          "at": 1796404132903,
+          "at": 1796441747432,
           "text": "⏭️ 快轉 90 秒",
           "parentTag": "BODY",
           "parentClass": "is-desktop",
@@ -61,7 +69,7 @@
           "zIndex": "2147483647",
           "pointerEvents": "none"
         },
-        "toastLifetimeMs": 2300,
+        "toastLifetimeMs": 2301,
         "hostsAfter": 0,
         "screenshot": "linetv/test/results/screenshots/01-toast.jpg"
       }
@@ -72,8 +80,8 @@
       "status": "PASS",
       "evidence": {
         "activeElementIsVideoJs": true,
-        "delta": 90.6,
-        "elapsed": 1.3,
+        "delta": 90.5,
+        "elapsed": 1.2,
         "keydowns": [
           {
             "key": "j",
@@ -96,7 +104,7 @@
       "status": "PASS",
       "evidence": {
         "before": {
-          "t": 882.034111,
+          "t": 880.28609,
           "paused": true,
           "dur": 2567.085000000033,
           "ad": false
@@ -138,7 +146,7 @@
           "ad": true
         },
         "delta": 0,
-        "elapsed": 0.7,
+        "elapsed": 0.3,
         "keydowns": [
           {
             "key": "j",
@@ -153,7 +161,7 @@
         "toasts": [
           {
             "type": "add",
-            "at": 1796404056890,
+            "at": 1796441668880,
             "text": "廣告播放中，未快轉",
             "parentTag": "BODY",
             "parentClass": "is-desktop",
@@ -281,70 +289,13 @@
       }
     },
     {
-      "id": 7,
-      "name": "暫停廣告隱藏；選單關閉後恢復站方原本行為",
-      "status": "PASS",
-      "evidence": {
-        "enabled": {
-          "display": "none",
-          "siteHidden": false,
-          "w": 0,
-          "h": 0,
-          "hasGptSlot": true,
-          "hideAttr": true,
-          "styleCount": 1
-        },
-        "disabled": {
-          "display": "block",
-          "siteHidden": false,
-          "w": 0,
-          "h": 0,
-          "hasGptSlot": true,
-          "hideAttr": false,
-          "styleCount": 1
-        },
-        "disabledNextPause": {
-          "display": "block",
-          "siteHidden": false,
-          "w": 0,
-          "h": 0,
-          "hasGptSlot": true,
-          "hideAttr": false,
-          "styleCount": 1
-        },
-        "reEnabled": {
-          "display": "none",
-          "siteHidden": false,
-          "w": 0,
-          "h": 0,
-          "hasGptSlot": true,
-          "hideAttr": true,
-          "styleCount": 1
-        },
-        "note": "關閉後容器由站方 vjs-hidden 控制（display=block，siteHidden=false）。廣告位尺寸不列入驗收（SPEC §3 已知限制）：關閉當下 0×0、下一次暫停 0×0；對照 diagnostics.pauseAdBaseline（一開始就關閉隱藏）",
-        "screenshots": [
-          "linetv/test/results/screenshots/07-paused-ad-hidden.jpg",
-          "linetv/test/results/screenshots/07-paused-ad-site-default.jpg",
-          "linetv/test/results/screenshots/07-paused-ad-site-default-next-pause.jpg"
-        ]
-      }
-    },
-    {
       "id": 8,
-      "name": "選單三項文字、點擊效果、id 不變、秒數循環",
+      "name": "選單兩項文字、點擊效果、id 不變、秒數循環",
       "status": "PASS",
       "evidence": {
         "checks": [
           {
-            "label": "初始文字",
-            "ok": true
-          },
-          {
-            "label": "廣告關",
-            "ok": true
-          },
-          {
-            "label": "廣告開",
+            "label": "初始文字（只有兩項）",
             "ok": true
           },
           {
@@ -380,7 +331,7 @@
             "ok": true
           },
           {
-            "label": "選單 id 不變（只有 3 個 id）",
+            "label": "選單 id 不變（只有 2 個 id）",
             "ok": true
           },
           {
@@ -396,8 +347,7 @@
         ],
         "menuIds": [
           1,
-          2,
-          3
+          2
         ]
       }
     },
@@ -414,7 +364,6 @@
             "actual": 90,
             "expected": 90,
             "menu": [
-              "✅ 隱藏暫停廣告",
               "✅ 快轉快捷鍵 J",
               "⏩ 快轉秒數：90 秒"
             ],
@@ -429,7 +378,6 @@
             "actual": 90,
             "expected": 90,
             "menu": [
-              "✅ 隱藏暫停廣告",
               "✅ 快轉快捷鍵 J",
               "⏩ 快轉秒數：90 秒"
             ],
@@ -444,7 +392,6 @@
             "actual": "j",
             "expected": "j",
             "menu": [
-              "✅ 隱藏暫停廣告",
               "✅ 快轉快捷鍵 J",
               "⏩ 快轉秒數：90 秒"
             ],
@@ -459,7 +406,6 @@
             "actual": "j",
             "expected": "j",
             "menu": [
-              "✅ 隱藏暫停廣告",
               "✅ 快轉快捷鍵 J",
               "⏩ 快轉秒數：90 秒"
             ],
@@ -474,7 +420,6 @@
             "actual": "k",
             "expected": "k",
             "menu": [
-              "✅ 隱藏暫停廣告",
               "✅ 快轉快捷鍵 K",
               "⏩ 快轉秒數：90 秒"
             ],
@@ -491,7 +436,6 @@
       "status": "PASS",
       "evidence": {
         "listenerKeys": [
-          "lineTvAdSkipEnabled",
           "lineTvVideoSkipEnabled",
           "lineTvSkipHotkey",
           "lineTvSkipSeconds"
@@ -500,67 +444,33 @@
           {
             "label": "秒數 → 60",
             "menu": [
-              "✅ 隱藏暫停廣告",
               "✅ 快轉快捷鍵 J",
               "⏩ 快轉秒數：60 秒"
             ],
-            "hideAttr": true,
-            "styleCount": 1,
             "toastHosts": 0
           },
           {
             "label": "快捷鍵 → k",
             "menu": [
-              "✅ 隱藏暫停廣告",
               "✅ 快轉快捷鍵 K",
               "⏩ 快轉秒數：60 秒"
             ],
-            "hideAttr": true,
-            "styleCount": 1,
             "toastHosts": 0
           },
           {
             "label": "快轉 → false",
             "menu": [
-              "✅ 隱藏暫停廣告",
               "⬜ 快轉快捷鍵 K",
               "⏩ 快轉秒數：60 秒"
             ],
-            "hideAttr": true,
-            "styleCount": 1,
-            "toastHosts": 0
-          },
-          {
-            "label": "廣告 → false",
-            "menu": [
-              "⬜ 隱藏暫停廣告",
-              "⬜ 快轉快捷鍵 K",
-              "⏩ 快轉秒數：60 秒"
-            ],
-            "hideAttr": false,
-            "styleCount": 1,
-            "toastHosts": 0
-          },
-          {
-            "label": "廣告 → true",
-            "menu": [
-              "✅ 隱藏暫停廣告",
-              "⬜ 快轉快捷鍵 K",
-              "⏩ 快轉秒數：60 秒"
-            ],
-            "hideAttr": true,
-            "styleCount": 1,
             "toastHosts": 0
           },
           {
             "label": "秒數 → 999（不合法）",
             "menu": [
-              "✅ 隱藏暫停廣告",
               "⬜ 快轉快捷鍵 K",
               "⏩ 快轉秒數：90 秒"
             ],
-            "hideAttr": true,
-            "styleCount": 1,
             "toastHosts": 0
           }
         ],
@@ -581,7 +491,7 @@
         "delta": 90,
         "toast": {
           "type": "add",
-          "at": 1796404165515,
+          "at": 1796441838493,
           "text": "⏭️ 快轉 90 秒",
           "parentTag": "DIV",
           "parentClass": "video-js vjs-big-play-centered vjs-fill vjs-linetv theater-content player-dimens",
@@ -678,7 +588,7 @@
               "ad": false
             },
             "after": {
-              "t": 2566.169511,
+              "t": 2566.169047,
               "paused": false,
               "dur": 2567.168004,
               "ad": false
@@ -692,13 +602,13 @@
           },
           "C": {
             "before": {
-              "t": 2566.429139,
+              "t": 2566.428911,
               "paused": false,
               "dur": 2567.168004,
               "ad": false
             },
             "after": {
-              "t": 2566.459684,
+              "t": 2566.459577,
               "paused": false,
               "dur": 2567.168004,
               "ad": false
@@ -723,10 +633,11 @@
         },
         "start": {
           "dismissed": true,
-          "manualPlay": 0
+          "manualPlay": 0,
+          "adSeen": true,
+          "waitedMs": 74146
         },
         "menu": [
-          "⬜ 隱藏暫停廣告",
           "✅ 快轉快捷鍵 K",
           "⏩ 快轉秒數：90 秒"
         ],
@@ -746,94 +657,60 @@
     },
     {
       "id": 16,
-      "name": "保守 GM shim：選單項目總數維持 3；GM_addStyle 回傳 undefined 時開關仍有效",
+      "name": "保守 GM shim：多次切換後選單項目總數維持 2",
       "status": "PASS",
       "evidence": {
         "initialRegistrations": [
           {
             "id": 1,
-            "name": "✅ 隱藏暫停廣告",
-            "requestedId": null,
-            "update": false
-          },
-          {
-            "id": 2,
             "name": "✅ 快轉快捷鍵 J",
             "requestedId": null,
             "update": false
           },
           {
-            "id": 3,
+            "id": 2,
             "name": "⏩ 快轉秒數：90 秒",
             "requestedId": null,
             "update": false
           }
         ],
-        "addStyleCalls": 1,
-        "hideAttrAfterAdClicks": [
-          false,
-          true,
-          false
-        ],
         "menuAfterToggles": [
           {
             "id": 1,
-            "name": "⬜ 隱藏暫停廣告"
-          },
-          {
-            "id": 2,
             "name": "✅ 快轉快捷鍵 J"
           },
           {
-            "id": 3,
+            "id": 2,
             "name": "⏩ 快轉秒數：120 秒"
           }
         ],
-        "registrations": 63,
+        "registrations": 30,
         "shimSelfTest": {
-          "returnedId": 4,
-          "ignoredCustomId": true,
-          "addStyleReturned": "undefined"
+          "returnedId": 3,
+          "ignoredCustomId": true
         },
         "fromTest8": {
-          "menuSizeAfterToggles": 3,
-          "registrations": 51,
+          "menuSizeAfterToggles": 2,
+          "registrations": 26,
           "distinctIds": [
             1,
-            2,
-            3
+            2
           ],
-          "firstThree": [
+          "firstTwo": [
             {
               "id": 1,
-              "name": "✅ 隱藏暫停廣告",
-              "requestedId": null,
-              "update": false
-            },
-            {
-              "id": 2,
               "name": "✅ 快轉快捷鍵 J",
               "requestedId": null,
               "update": false
             },
             {
-              "id": 3,
+              "id": 2,
               "name": "⏩ 快轉秒數：90 秒",
               "requestedId": null,
               "update": false
             }
           ],
-          "laterAllUpdates": true,
-          "adToggle": {
-            "off": {
-              "hideAttr": false,
-              "styleCount": 1
-            },
-            "on": {
-              "hideAttr": true,
-              "styleCount": 1
-            }
-          }
+          "laterAllUpdates": true
         }
       }
     }
