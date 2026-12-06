@@ -11,7 +11,8 @@
 
 - **規格已確認（2026-12-05）；`youtube-enhancer.user.js` 已實作，通過 89 項自動測試、兩輪獨立程式審查，以及 Playwright 在公開 YouTube 頁的注入驗收（30 條 pass、0 fail）。**
 - 使用者已在真正的 Tampermonkey 手測通過（2026-12-05）。
-- 新版是單檔原生 JS：`youtube/youtube-enhancer.user.js`（`@name YouTube Enhancer`、1.0.0、author Vanisoul）。
+- 新版是單檔原生 JS：`youtube/youtube-enhancer.user.js`（`@name YouTube 快轉`、1.1.0、author Vanisoul）。
+- 已於 2026-12-06 上架 [Greasy Fork：YouTube 快轉](https://greasyfork.org/zh-TW/scripts/609307)，並設定 GitHub `main` Raw 自動同步；公開安裝檔移除站方更新網址後與正式檔逐字一致。本次重跑 89 項自動測試全數通過，未重新執行真正 Tampermonkey 手測。
 - 舊版 `src/youtube-video-skip.tsx` 與 `dist/src/youtube-video-skip.js`（TypeScript＋React，Tampermonkey 名稱 `youtube Video Skip`）已在使用者手測通過後移除；原始碼可從 git 歷史 `efe7695` 取得。文件中引用的「舊碼 `src/youtube-video-skip.tsx:行號`」都指該版本。新版不讀取舊版設定。
 - 功能摘要：
   - 按 `h` 讓影片往後跳 90 秒，觸發鍵與秒數都能在 Tampermonkey 選單修改，跳轉成功時顯示「+90 秒」小提示。
@@ -21,15 +22,15 @@
 ## 安裝
 
 1. 在 Tampermonkey **停用或刪除**舊的 `youtube Video Skip`。
-2. 開啟 Tampermonkey 控制台 →「新增腳本」，把 [`youtube-enhancer.user.js`](youtube-enhancer.user.js) 的完整內容貼上後存檔；或在 Tampermonkey「公用程式」用「從檔案匯入」選這個檔案。不需要 build，也沒有外部依賴。
+2. 開啟 [Greasy Fork：YouTube 快轉](https://greasyfork.org/zh-TW/scripts/609307)，點「安裝腳本」，再於 Tampermonkey 確認安裝。也可在控制台新增腳本並貼上 [`youtube-enhancer.user.js`](youtube-enhancer.user.js) 的完整內容，或從檔案匯入；不需要 build，也沒有外部依賴。
 3. 重新整理 YouTube 分頁。在影片頁按 `h` 會往後跳 90 秒，右下角顯示「+90 秒」。
-4. 要改觸發鍵或秒數：點 Tampermonkey 圖示 → `YouTube Enhancer` → 「設定觸發鍵」或「設定快轉秒數」。
+4. 要改觸發鍵或秒數：點 Tampermonkey 圖示 → `YouTube 快轉` → 「設定觸發鍵」或「設定快轉秒數」。
 
 注意：
 
 - 新版是另一支腳本，使用新的設定 key，舊設定不會帶過來，觸發鍵與秒數會回到預設 `h`／90 秒。
 - 安裝新版前，請先在 Tampermonkey **停用或刪除** `youtube Video Skip`。兩者觸發鍵相同時，新版會先攔下按鍵，只跳一次；但兩者觸發鍵不同時，舊版仍會獨立快轉（SPEC §7 #33）。
-- 未發布到 Greasy Fork，也沒有自動更新網址；更新時重新貼上新版內容。
+- 從 Greasy Fork 安裝會取得站方提供的自動更新網址；手動貼上或匯入本機檔案不會自動補上這些網址。
 
 ## 測試
 

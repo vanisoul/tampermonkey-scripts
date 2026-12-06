@@ -47,9 +47,15 @@ Crunchyroll 已於 2026-12-05 透過 Greasy Fork MCP 建立為 [609243](https://
 
 ANIHK 已於 2026-12-05 透過 `greasyfork-mcp@0.1.3` 建立為 609167，MCP 讀回狀態為 `verified`，提交原始碼 SHA-256 與本機一致；說明僅包含摘要與原始碼連結。補上與專案一致的 `@license MIT`，不略過缺少授權的警告。已設定自動同步並立即同步；管理頁顯示當日成功同步。公開安裝檔只多了 Greasy Fork 注入的 `@downloadURL`／`@updateURL`，移除這兩行後與本機正式檔逐字一致。
 
+### YouTube（2026-12-06）
+
+YouTube 快轉 1.1.0 已透過 Greasy Fork MCP 建立為 [609307](https://greasyfork.org/zh-TW/scripts/609307)，MIT 授權，建立結果為 `verified`。說明僅包含摘要與原始碼連結。提交原始碼 SHA-256 為 `cb0b1ca2e57b4cb537d613993c3b19d74803a8e1e0ee1d651b7f30dba2899a69`，與本機及 GitHub `main` Raw 一致。
+
+已設定 `https://raw.githubusercontent.com/vanisoul/tampermonkey-scripts/main/youtube/youtube-enhancer.user.js` 自動同步並執行立即同步；管理頁讀回 `automatic` 與 2026-12-06 成功同步紀錄。工具回報 `partial`（設定已讀回，需另驗公開檔）；另行下載公開安裝檔，移除站方注入的 `@downloadURL`／`@updateURL` 後與本機逐字一致。`node --check` 與 89 項自動測試通過，0 失敗、0 跳過；本次未重新執行真正 Tampermonkey 手測，既有驗收紀錄見 [YouTube README](youtube/README.md)。
+
 ## 其他尚未發佈的腳本
 
-Netflix、YouTube、LINE TV、Anime1、Bilibili 漫畫、優酷未出現在原先公開清單，未擅自建立新專案；需確認後再新增。
+Netflix、LINE TV、Anime1、Bilibili 漫畫、優酷未出現在原先公開清單，未擅自建立新專案；需確認後再新增。
 
 ## 官方資料
 
